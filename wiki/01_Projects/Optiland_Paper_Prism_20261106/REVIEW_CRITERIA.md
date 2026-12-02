@@ -1,0 +1,11 @@
+# Independent acceptance criteria
+
+- Bind current target turn and new model directory; source parameter/material hashes, no reuse of discarded material versions.
+- At least four sequential surfaces: object, echelle, prism entrance, prism exit. Disclosed local grating interaction; native Optiland refractive surfaces and frozen dispersive material, not custom end-to-end propagation.
+- Every face: actual normal/pose, previous point to hit has positive propagation distance; point lies on plane; local hit in effective aperture; native outgoing direction vs independent vector Snell and tangential optical wavevector continuity; n agrees with frozen four-term coefficients.
+- Paired tests must share incoming grating-out direction (equal m*lambda) and be inside both assigned bands. Compare all87 adjacent orders and sampled common-product range, not only centers or same-wavelength orders. Native no-prism and constant-index controls remain coincident.
+- Report signed local cross slope and vector angular gaps, worst order/wavelength pair, and convergence when sampling could hide minimum. A300mm ideal angular projection is an illustration, not a modeled camera or detector acceptance.
+- Full circular pupil: planar interfaces and parallel rays produce affine pupil-to-face/reference-plane maps. If native center and two independent rim directions plus remaining samples verify that map, analytical ellipse extrema give full-pupil clipping bounds; distinguish these from25-point sample bounds.
+- Finite-beam overlap must use a named common physical plane. Axis-aligned bounding-box overlap alone does not prove actual beam overlap. For affine ellipses, one beam center strictly inside the other's ellipse is a simple positive-area overlap witness. Report actual physical footprint widths and center gaps separately.
+- Plot colors and finite-pupil rays must not be mistaken for order separation. Label common prism deflection, true wavelength-dependent cross angle, finite-beam overlap and ideal focal reference distinctly.
+- Check final code/results hashes, reproduce path/environment, error/control logs and actual static visualization. No instrument resolution, PSF/FWHM, groove efficiency, experimental or finite slit qualification is inferred.

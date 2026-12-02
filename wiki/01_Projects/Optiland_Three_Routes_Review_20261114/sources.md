@@ -1,0 +1,41 @@
+# 来源
+
+当前用户目标、已确认A2/A4及150mm尺寸上限是本轮规则。旧Optiland母线程最近回合已读取；本地输入/脚本及哈希见dispatch/input_manifest_v1.json。昨日棱镜解析计算仅背景，不作为新原生基线追迹。
+
+近轴筛查公式由光栅微分关系和均匀圆芯投影推导；主参考https://www.newport.com/n/instrument-imaging、https://www.newport.com/n/resolving-power（搜索检索成功，页面展开网络失败；未以未获取的页面全文作依据）。具体数值见本任务review/paraxial_resolution_screen_v1.json，非文献整机结果。
+
+独立审查代码及复现：work任务review/REPRODUCE.md。1496个母线程原生文件及对应检查点作为人口/同像元碰撞证据；结果full_native_population_audit_v1.json和pixel_overlap_witness_details_v2.json。公开原厂来源及适用区间保存dispatch/PUBLIC_REFERENCE_NOTES_v1.md：IDEX/Semrock 2026目录p47/p55；未以未规格化的200–255nm区间或典型T曲线假设R=1−T。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/interim_routes_native_review_v1.json：实际A12raw抽查、B遮挡索引实证及输入SHA。
+- 同review/route_C_proposed_fiber_routing_bound_v1.py/.json/.md和中心线npz：独立物理重排几何候选，仅机械界。
+- 同review/independent_channel_slice_budget_v2.json/.md：近轴条带支持宽度预算，非实际器件验证。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_A_adjacent_order_alias_audit_v2.json：34份当前A raw的12个有限正权重同像元见证、来源SHA。
+- 同review/route_A_selected_fiber_clearance_audit_v1.json：仅四条件同波长跨纤最近样本点，不是A2完整包络证书。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_A_cross_branch_alias_audit_v1.json：75raw及来源SHA，交叉光栅q0/q2对q1的同像元正几何权重见证；非真实光栅效率解。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_C_corrected_ports_static_audit_v1.json：C v4实际端口变换数值审查及engine SHA，非全带追迹/导波损耗。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/resume_saved_output_audit_20261116_v1.json：A50/Bv2全部来源SHA与有限矩阵核验。
+- 同review/route_A_d50_adjacent_order_alias_audit_v1.json：A50当前候选A1正权重像元碰撞见证。
+- 同dispatch/RESUME_20261116_v1.json：2026-11-16实际派发恢复指令。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_C_distance_search_native_audit_20261116_v1.json：15个新C固定间距试点raw独立全人口/权重/正向/条件损失审查，非全带资格。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_AB_final_manifest_independent_audit_20261116_v1.json：A/B最终清单及全正式raw独立SHA。
+- 同review/route_C_full_population_independent_audit_20261116_v1.json：C1496raw完整数值接口核验，非实体通过。
+- 同review/route_C_fold_occlusion_independent_audit_20261116_v1.json及route_C_fold_witness_controls_20261116_v1.json：C新增镜挡上游beam的全量与不依赖厚度的薄镜面反例/控制。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_A_return_grating_interaction_audit_20261116_v1.json：完整5984顺序raw返程再次grating交互，否定原单pass接受，不是非顺序功率求解。
+- 同review/route_A_reference_halfspace_budget_20261116_v1.json：参考刚移半空间避让预算，不是全设计最低尺寸/新trace。
+- 同review/AB_supplements_independent_audit_20261116_v1.json及A_efficiency_erratum_independent_check_20261116_v1.json：root补充与勘误实际核验。
+
+- work/01_simulation_models/optiland_three_routes_20261114_v1/review/final_C_and_frozen_archive_independent_audit_20261116_v1.json：C4788与母4099登记项最终全量SHA/bytes/sidecar核验；额外缓存单列。
+- 同review/C_BASELINE_CHANGE_CLARIFICATION_20261116_v1.md：按实际C raw/参数澄清CCD、间距、新元件变化与几何路径/光程区别。
+- 同review/route_C_overlay_full_readback_20261116_v1.json：1496 overlay全量ID/λ/firstSegment/matrix/CCDmask复算。
+
+
+最终来源：review/completion_requirements_v4.json、review/FINAL_DELIVERY_REVIEW_20261116_v1.md及mother/synthesis/THREE_ROUTE_SYNTHESIS_v2.md；SHA绑定见最终JSON。
+
+2026-11-18 A图解来源：mother/synthesis/THREE_ROUTE_SYNTHESIS_v2.md；route_A/executor/supplement_v1/；review/route_A_cross_branch_alias_audit_v1.json；Newport Diffraction Orders。完整SHA见work/04_results_and_datasets/optiland_route_A_order_explainer_20261118_v1/source_manifest.json。

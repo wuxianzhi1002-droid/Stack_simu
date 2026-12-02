@@ -1,0 +1,6 @@
+# 来源
+
+冻结清单：work/01_simulation_models/optiland_five_fiber_M1_fixed_optics_20261112_v1/dispatch/frozen_inputs_v1.json。原生基线：旧Stage4 frozen_baseline及run_native_kernel_v2；处方：camera_focus实际v3。任务边界以新dispatch/task_prompt_v1.txt为准。
+
+
+独立证据：review/native_formal_independent_audit_v1.json、native_virtual_independent_audit_v1.json、baseline_and_marginal_boundary_audit_v3.json、local96_independent_audit_v1.json、cached_grating_snell_check_v1.json、delivered_table_independent_audit_v1.json、final_executor_manifest_independent_check_v1.json；原生与执行代码在executor。

@@ -1,4 +1,4 @@
-﻿---
+---
 type: experiment
 status: reviewed
 created: 2026-07-15
@@ -6,7 +6,6 @@ updated: 2026-07-15
 sources:
   - ../../../work/02_analysis_code/tmm_joint_inversion_lockin_v3.py
   - ../../../work/04_results_and_datasets/dynamic_stackrt_lockin_v2/dynamic_spectra_20260714_161153.npz
-  - ../../../work/04_results_and_datasets/tmm_joint_inversion_lockin_v3_20260715_112455/
 tags:
   - experiment
   - tmm
@@ -235,6 +234,7 @@ v3 仍保存 SciPy 的 `optimizer_robust_cost`，但不再用它排序。原因�
 
 - v3 代码：`../../../work/02_analysis_code/tmm_joint_inversion_lockin_v3.py`
 - 输入 NPZ：`../../../work/04_results_and_datasets/dynamic_stackrt_lockin_v2/dynamic_spectra_20260714_161153.npz`
-- 最终输出：`../../../work/04_results_and_datasets/tmm_joint_inversion_lockin_v3_20260715_112455/`
+- 最终输出：原 `../../../work/04_results_and_datasets/tmm_joint_inversion_lockin_v3_20260715_112455/` 目录当前缺失；本页保留当时已核对的结论、限制与后续验证计划。
 - v2 问题与历史：[[04_Experiments/Simulation_Reports/Height_Modulated_Lockin_Joint_Inversion_Progress_20260714]]
 - 方法页：[[03_Methods/Signal_Processing/height_modulated_lockin_observability]]
+

@@ -1,3 +1,17 @@
+---
+type: project
+status: stale
+created: 2026-07-14
+updated: 2026-09-12
+superseded_by: ../CURRENT_SIMULATION_TASK.md
+tags:
+  - historical-context
+  - dynamic-spectrum
+---
+
+> [!WARNING] 历史上下文
+> 本页记录 2026 年 7 月的动态时间序列与 FFT 任务，已不代表当前宽带绝对腔长/膜厚联合反演方向。新对话请读取 [[../CURRENT_SIMULATION_TASK|STACK_simu 当前项目上下文]]。
+
 # Chat1-Needs: 时间序列动态光谱仿真
 
 ## 1. 项目概述与目标

@@ -1,0 +1,3 @@
+绑定同一TASK_COMSOL_OPTILAND_REPRODUCTION_20261107_01，仅阶段3实现审查补充，不启动4。root已读取当前forward_stage3_v1.py/build_comsol_geometry_v1.py。核读取、eta一次、每lambda光子能量、4核及geometry-only owner路径目前符合边界。
+请注意平场来源：当前flat在科学粗网格循环中用p*(FLAT/S0)*fac累加，数学上等价于固定Sflat，但代码显式依赖科学S0。为使“独立flat”可审计，请使用独立固定Sflat源参数直接计算flat的每lambda功率/电子权重，并以独立flat前向入口/调用记录生成；不要从已经合成的科学CCD整体缩放作为平场。可以复用相同COMSOL几何索引、积分网格和单位线性响应计算；.005科学/flat同网格抵消仅是代数控制。已完成science前向结果保留且不必重算，flat单独生成新版本或由显式独立Sflat源的单位响应缓存渲染均可，保存实际版本和来源说明。
+零/.5/2倍科学输入要实际走参数化前向/读出API（线性单位响应缓存允许），证明科学幅度变更不改变已冻结独立flat。提取仅接收实际CCD、COMSOL标定/flat/settings，不读科学S0/真值/波长标签来修正谱形。不得复制旧Optiland flat/owner/transfer/波长解。请保留当前版本及计算结果，不修改本线程review/。完成全部阶段3要求后停止等审查。

@@ -1,0 +1,13 @@
+# 来源
+
+- work/01_simulation_models/optiland_five_fiber_spectrum_20261110_v1/dispatch/frozen_baseline_v1.json：当前单60度版本参数及理想入口。
+- work/01_simulation_models/optiland_five_fiber_camera_focus_20261109_v1/executor/actual_config_oap_tilt_m1_v3.json：OAP、CCD实际参数和探测器尺寸生成说明。
+- work/01_simulation_models/optiland_paper_camera_20261106_v1/build_camera_model.py：原相机68mm固定口径、35mm离轴和350mm参考间距来源。
+- work/01_simulation_models/optiland_paper_crossdisperser_20261106_v1/build_prism_model.py：光栅/棱镜有限50×40口径、80mm与45mm、计算源平面z=-20mm（不是实体准直镜距离）。
+- wiki/01_Projects/Paper_Chen2013_Echelle_200_600_20261105/DESIGN_REPORT.md：初始数学设计的参数属性、理想LSF和适用边界。
+- wiki/01_Projects/Optiland_Five_Fiber_Redesign_Review_20261109/FINAL_REVIEW.md：单60和双棱镜尝试、失败与截光背景。
+- wiki/01_Projects/Optiland_Five_Fiber_Camera_Focus_Review_20261109/FINAL_REVIEW.md：450/50/350候选筛选及局限。
+- wiki/01_Projects/Optiland_Paper_Camera_20261106/CAMERA_SCREENING_v2.md：早期350mm距离与避让筛选。
+- work/01_simulation_models/optiland_five_fiber_spectrum_20261110_v1/executor/checkpoints/power_metadata_layout_audit_v2.json：实际CCD轨迹范围纠错及定义。
+- wiki/01_Projects/Optiland_Five_Fiber_Spectrum_Review_20261110/FINAL_REVIEW.md：全带提取失败和PSF/收敛边界。
+- wiki/01_Projects/Optiland_Five_Fiber_High_Throughput_Review_20261109/FEASIBILITY_REVIEW.md：完整源NA接受、大尺寸入口试验以及非最小尺寸声明。

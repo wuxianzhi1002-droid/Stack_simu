@@ -21,6 +21,9 @@
       "**/*.npy": true,
       "**/*.joblib": true,
       "**/*.fsp": true
-    }
+    },
+    "code-runner.saveFileBeforeRun": true,
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 500
   }
 }

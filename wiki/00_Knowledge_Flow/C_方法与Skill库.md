@@ -2,7 +2,7 @@
 type: method
 status: draft
 created: 2026-07-04
-updated: 2026-07-15
+updated: 2026-08-08
 sources:
   - ../../work/
 tags:
@@ -69,3 +69,12 @@ tags:
 - 从已有仿真报告中提炼“Lumerical 批量仿真流程”。
 - 从 ML 运行记录中提炼“训练结果对比与复现实验流程”。
 - 从评审闭环中提炼“PDR Gate 检查清单模板”。
+
+## 2026-08-08 v7 方法入口
+
+- [[../03_Methods/Simulation/physical_spectral_noise_pipeline_v7|v7 物理噪声链与静态反演方法]]
+- [[../05_CodeNotes/Lumerical_Workflow/Physical_Noise_Pipeline_v7_Code_Walkthrough|v7 代码逐模块解读]]
+- [[../04_Experiments/Simulation_Reports/TMM_Joint_inversion/TMM_Physical_Noise_Pipeline_v7_20260808|v7 仿真结果报告]]
+## 2026-08-12 v8 方法入口
+
+- [[../04_Experiments/Simulation_Reports/TMM_Joint_inversion/TMM_Static_Single_Frame_V8_20260812|v8 单帧静态六参数反演与 L/P/MAP 参数化对比]]

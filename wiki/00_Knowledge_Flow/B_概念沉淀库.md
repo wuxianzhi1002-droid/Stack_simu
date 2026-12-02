@@ -2,7 +2,7 @@
 type: project
 status: draft
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-08-08
 sources:
   - ../../work/
 tags:
@@ -39,3 +39,9 @@ tags:
 
 - 哪些实验结论已经足够稳定，可以从 `04_Experiments/` 提炼到 `03_Methods/`。
 - 哪些评审问题应从 `06_Issues/` 提炼为项目设计约束或验收 Gate。
+
+## 2026-08-08 v7 概念沉淀
+
+- [[../03_Methods/Simulation/physical_spectral_noise_pipeline_v7|物理光谱噪声链]]：区分源漂移、真实波长映射、ILS、探测器和参考。
+- [[../04_Experiments/Simulation_Reports/TMM_Joint_inversion/TMM_Physical_Noise_Pipeline_v7_20260808|结果证据]]：主导问题是 ILS 和波长标定缺项。
+- 正式批量固定膜厚和角度，不能把零误差解释为联合反演精度。

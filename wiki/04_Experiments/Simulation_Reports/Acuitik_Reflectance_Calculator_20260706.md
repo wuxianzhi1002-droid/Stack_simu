@@ -79,7 +79,7 @@ tags:
 |---|---:|---:|---:|
 | SiO2 / Acrylic / Acrylic / Al2O3 / Si | `7.127% @ 598.8 nm` | `33.050% @ 400.0 nm` | `11.688%` |
 
-![Built-in substitute reflectance](../../../work/04_results_and_datasets/acuitik_reflectance_20260706_builtin_substitutes/builtin_substitute_reflectance.png)
+> 当前工作树中原始 `builtin_substitute_reflectance.png` 已不存在；本页保留文字结论，图片不再嵌入。
 
 ### 1 mm 空气腔测试
 
@@ -99,7 +99,7 @@ Delta lambda ~= lambda^2 / (2L) = 600^2 / (2 * 1,000,000) ~= 0.18 nm
 
 因此 Acuitik 默认 `500` 点扫描 400-800 nm 时步长约 `0.8 nm`，会欠采样并产生混叠；要看清条纹，采样需要约 `0.01-0.05 nm`。
 
-![1 mm air gap zoom](../../../work/04_results_and_datasets/acuitik_reflectance_20260706_1mm_air_gap/local_tmm_1mm_air_gap_zoom_590_605nm.png)
+> 当前工作树中原始 `local_tmm_1mm_air_gap_zoom_590_605nm.png` 已不存在；本页保留文字结论，图片不再嵌入。
 
 ### 自定义 n 近似版
 
@@ -108,7 +108,7 @@ Delta lambda ~= lambda^2 / (2L) = 600^2 / (2 * 1,000,000) ~= 0.18 nm
 | PSS_TiO2_on_Si_substitute | `4.048% @ 549.9 nm` | `20.198% @ 400.0 nm` | `7.901%` |
 | PSS_HfO2_on_Si_substitute | `5.081% @ 573.9 nm` | `26.162% @ 400.0 nm` | `9.139%` |
 
-![Acuitik reflectance comparison](../../../work/04_results_and_datasets/acuitik_reflectance_20260706/acuitik_reflectance_comparison.png)
+> 当前工作树中原始 `acuitik_reflectance_comparison.png` 已不存在；本页保留文字结论，图片不再嵌入。
 
 ## 来源路径
 

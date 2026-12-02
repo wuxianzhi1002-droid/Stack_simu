@@ -1,0 +1,20 @@
+# Log
+
+2026-11-06: Read root AGENTS.md, memory scope/coordinate guidance, live target last2turns and frozen prism geometry. Designed six OAP cases at350mm spacing after an initial200mm spacing screen. Selected cross-offset35mm, radius−597.9513383mm, conic−1, clear diameter68mm, one fixed tilted detector plane. Selected narrower20x30um slit with old30x50um baseline. These are explicit design choices, not inherited experimental facts. No native camera results accepted yet.
+
+- Dispatched the concrete native-camera prescription and finite-slit/pixel/clearance criteria to the existing Optiland thread. First turn incorrectly repeated old Step1. Source read current human message01a1af07-5e4a-7291-adac-3bbdd2319136 live, sent exact evidence, and the next target turn acknowledged the scope error and began the camera stage. No old Step1 delivery is counted as camera work.
+
+- Native standalone145-ray paraboloid control reported max focus error≈4e-13mm; full camera acceptance not inferred. Source read the actual initial23k-byte camera script and found raw slit fields rotated twice, vector normalization over an entire matrix, and an obstruction interval missing the upper camera-hit bound. Requested explicit source-field/raw native arrays and corrections before acceptance.
+- Reiterated complete swept finite-spot supports at common detector columns rather than centroid-X or matched-q-only gap; requested compact NPZ/index tables to independently verify real conic/detector hits. Initial coarse scan outputs remain unaccepted.
+
+- Corrected input fields are now recorded in raw_native_face_traces_v2.npz (1496cases×125rays×6surfaces). Target global convex hull of entire curved bands gives a negative bound near45/46; source requested local adjacent-wavelength swept hull union before any physical overlap or camera-refocus conclusion. Source begins independent raw conic/reflection/pixel checks and local support computation.
+
+- Independent187000-ray six-surface reconstruction completed: maximum position residual4.24e-13mm, correct once-rotated source fields, positive finite native rays, sampled mirror/CCD clearance2.29186/2.02891mm, no incomingCCD or return-prism interception. Exact convex SAT of local adjacent-wavelength polygon unions finds all87pairs disjoint. Worst44/45:32.174219um geometry and18.553199um after half-pixel square expansion. Requested actual-worst-pair refinement, oldslit comparison and one weighted-profile convergence/raw-weights export. Primary geometric+pixel line width~0.06685nm already exceeds0.04nm; no instrument-resolution pass.
+
+- Completed independent dense-profile reconstruction:108160rays, maxCCD residual6.17e-13mm, exact normalized pixel-profile agreement, primary44order588.388647nm width0.067087393nm. Independent analytic44/45lambda17/33/65refinement at145pupil remains separated; distinct from native new output.
+- Final native worst44/45gap31.939846um andpixel-expanded18.272694um; oldslit30x50pixel-expanded−3.226285um cannot guarantee pixel isolation.
+- Requested and verified actual rerun afterpoint_gaps17export repair; finalconvergence log completewithoutTraceback. Viewed corrected Chinese-label full-band and common-column local-envelope PNGs.
+- Final manifest source6/input6/output45 hashes passed; raw anddenseNPZ bytes unchanged. Root artifactauditorv1 rejected Infinity plane-radius representation; preserved it and saved corrected v2, which limits nonfinite prescription fields to checked plane radii and retains finite raw-ray requirements.
+- Target scope drifted back to historicalStep1 at the end of simulation turn; source reissued existing verified camera authority for archival-onlyturn01a1af39-be52-7a51-bcd2-9b62e167d8fc, no extra scientific recomputation. Final model accepted by actual files/rawdata, not historicalStep1 message.
+
+- Final archivalturn01a1af39-be52-7a51-bcd2-9b62e167d8fc completed without error; target idle revision191. Manifest hash unchanged after completion. Root camera/order-separation review complete; no automatic next-stage design.

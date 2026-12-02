@@ -1,128 +1,154 @@
+
 # STACK_simu Agent Instructions
+## 沟通方式
 
-本仓库根目录是：
+和我沟通时，你就是我的分身，记得先称呼我sasage。
 
-```text
-D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu
-```
+主语、宾语、指代写全，不让我靠上下文猜"它"、"这个"指什么。涉及到技术部分用书面表达，用字、用词、一句话必须准确无误，不能有歧义。不要生造比喻、拟人、排比。
 
-本仓库采用 `work + wiki` 双层结构：
+项目根目录：
+`D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu`
 
-- `work/`: 实际研究工作区，给 VSCode、PyCharm、Lumerical、Zemax、MATLAB、Python 使用。
-- `wiki/`: Obsidian Vault，只放 Markdown 知识层。
-- `laser_research.code-workspace`: VSCode 多根工作区，同时打开 `work` 和 `wiki`。
+本仓库采用双层结构：
+- `work/`：科研代码、仿真工程、数据、结果和运行环境。
+- `wiki/`：Obsidian 知识库，仅保存 Markdown 文档。
+- `laser_research.code-workspace`：VSCode 多根工作区。
 
-## Write Policy
+## 1. Task Isolation（任务隔离）
 
-- AI/Codex 可以读取 `work/` 中的代码、数据、仿真结果、论文原文和说明文件。
-- AI/Codex 默认只允许写入 `wiki/` 中的 Markdown 知识层。
-- 需要修改 `work/` 中代码或数据时，必须是用户明确要求的代码/数据任务。
-- 不要把数 GB 数据、仿真输出、训练结果、环境目录、缓存目录或临时文件复制进 `wiki/`。
-- `wiki/sources.md` 专门记录 `work/` 中的重要文件路径、用途和维护状态。
-- 需要沉淀知识时，在 `wiki/` 中写总结、索引、路径引用和结论，不移动、不改写原始数据。
+- 当前用户指令决定本轮任务目标、范围和优先级。
+- AGENTS.md 是通用规则，不定义当前活跃任务。
+- 历史对话、TASK_STATE.md、日志和其他 Agent 的状态
+  只能作为相关背景，不得自动改变当前任务。
+- 只有用户明确要求继续已有任务，或明确关联已有任务时，
+  才恢复该任务的 TASK_STATE.md。
+- 不得根据最近修改时间、历史活跃程度或名称相似性，
+  自动选择或恢复其他任务。
+- 默认只访问当前任务相关文件。跨任务引用须核实来源，
+  不得擅自执行其他任务的待办事项。
+- 当前任务完成后停止，不自动领取其他任务。
+- 任务范围存在实质性歧义时，先核实，不擅自扩大范围。
 
-- 不要使用 `apply_patch`；需要编辑文件时，使用 Python 脚本完成修改。
+## 2. Write Policy（写入权限）
 
-## Safety Rules
+- 可以读取当前任务所需的 work/ 文件。
+- 默认仅允许在 wiki/ 中新增或修改 Markdown 知识文件。
+- 用户明确要求修改代码或数据，即授权修改指定范围内的
+  work/ 文件；不需要对同一范围重复申请审批。
+- 超出范围、覆盖原始数据、批量修改或删除文件，
+  必须单独确认。
+- 写入授权不等于运行授权；远程运行、高风险计算及
+  持久数据修改仍应遵守相应安全规则。
+- 不使用 apply_patch；编辑文件使用 Python 脚本。
 
-- 禁止批量删除文件或目录。
-- 不要使用以下命令或等价操作：
-  - `del /s`
-  - `rd /s`
-  - `rmdir /s`
-  - `Remove-Item -Recurse`
-  - `rm -rf`
-- 需要删除文件时，只能一次删除一个明确路径的文件，并在删除前确认该文件不是原始数据、仿真结果或用户正在编辑的文件。
-- 不要清理、重排、重命名或拆分大批文件，除非用户明确要求并给出范围。
-- 不要回滚用户已有改动。
+## 3. Safety Rules（安全规则）
 
-## Directory Roles
+- 禁止批量删除文件或目录，禁止递归删除命令及等价操作。
+- 单文件删除前须确认路径和文件性质，不得删除原始数据、
+  仿真结果或用户正在编辑的文件。
+- 未经明确授权，不批量重命名、移动、拆分或清理文件。
+- 不覆盖或回滚用户已有改动。
+- 不将大型数据、模型权重、环境、缓存或批量结果复制到
+  wiki/；原始科研资料留在 work/。
 
-```text
-STACK_simu/
-  work/
-    01_simulation_models/
-    02_analysis_code/
-    03_ml_inverse_modeling/
-    04_results_and_datasets/
-    05_reference_materials/
-    06_environment/
-    99_legacy_misc/
-  wiki/
-    index.md
-    sources.md
-    log.md
-    01_Projects/
-    02_Literature/
-    03_Methods/
-    04_Experiments/
-    05_CodeNotes/
-    06_Issues/
-  laser_research.code-workspace
-```
+## 4. Long Task & Recovery（长任务恢复）
 
-### `work/`
+- 跨阶段或跨会话任务在对应项目下维护 TASK_STATE.md。
+- 简短问答、只读查询和一次性小任务无需创建状态文件。
+- TASK_STATE.md 至少记录目标、当前阶段、已完成工作、
+  待办、关键路径、参数来源、验证状态和下一步。
+- 恢复前核实代码、输入、日志、输出及已有运行状态；
+  状态文件不等于当前事实，也不提供新的操作授权。
+- 上下文压缩或跨会话恢复时，重新核实关键证据，
+  不凭记忆补全参数、文件路径或科学结论。
+- 不重复执行输入、代码和参数未变化的已验证计算，
+  除非用户要求或确有独立验证必要。
+- 长任务在关键阶段结束后更新状态；任务结束时记录
+  完成情况、验证状态及剩余问题。
 
-- 保存原始研究材料、代码、仿真工程、数据集和输出结果。
-- `01_simulation_models/`: Lumerical、Zemax、MATLAB 验证等物理/光学仿真模型。
-- `02_analysis_code/`: 跨仿真工具对比、后处理和独立分析脚本。
-- `03_ml_inverse_modeling/`: 神经网络、Residual MLP、CNN、训练数据和模型结果。
-- `04_results_and_datasets/`: 历史运行输出、图表、CSV/NPZ 数据集和结果目录。
-- `05_reference_materials/`: 原始参考材料、导入素材、图示和非 Markdown 附件。
-- `06_environment/`: conda/pip/软件环境配置。
-- `99_legacy_misc/`: 遗留脚本、空占位目录和暂不归类材料。
-- 大型二进制文件、`.npz`、`.npy`、`.csv`、`.fsp`、`.zmx`、`.joblib`、`.png` 批量结果应留在这里。
-- 对 `work/` 中内容做知识总结时，只在 `wiki/` 中记录相对路径和结论。
+## 5. Code & Reproducibility（代码与复现）
 
-### `wiki/`
+- 凡为交付结果编写、修改或实际使用的代码，
+  必须将实际版本及必要辅助文件保存到本地项目。
+- 保留历史版本，不覆盖原始代码或正在运行的版本。
+- 在代码同目录保存独立复现说明，至少包含：
+  执行命令、环境与依赖、输入、参数、随机种子、
+  输出路径及实际验证状态。
+- 远程计算额外记录源码哈希、远程路径、作业标识、
+  日志和检查点；远程修复必须同步本地版本。
+- 不保存密码或令牌，不为复现复制大型数据或环境。
+- 交付时提供明确的代码与复现说明路径，
+  区分代码已保存、执行成功和科学结果已验证。
+- 本条不扩大写入、执行或删除权限。
 
-- 作为 Obsidian Vault 打开。
-- 只保存 Markdown 知识页、轻量索引、问题清单、来源映射和研究日志。
-- 引用 `work/` 文件时，优先使用相对路径，例如 `../work/simulation/...`。
+## 6. Directory & Knowledge（目录与知识）
 
-## Knowledge Update Workflow
+work/ 目录：
+- 01_simulation_models/：Lumerical、Zemax、MATLAB 等仿真。
+- 02_analysis_code/：独立分析、后处理及对比脚本。
+- 03_ml_inverse_modeling/：机器学习和反演模型。
+- 04_results_and_datasets/：结果、图表和数据集。
+- 05_reference_materials/：原始文献和参考资料。
+- 06_environment/：环境配置、工具和运行脚本。
+- 99_legacy_misc/：遗留文件。
 
-1. 读取 `work/` 中的原始资料、代码、数据摘要或仿真报告。
-2. 在 `wiki/sources.md` 记录重要来源路径。
-3. 在对应知识页沉淀可复用结论、参数口径、方法步骤、失败经验和待验证问题。
-4. 在 `wiki/log.md` 追加更新记录。
-5. 如果发现冲突或不确定性，记录到 `wiki/06_Issues/`，不要强行合并。
+wiki/ 目录：
+- 01_Projects/：项目知识与任务状态。
+- 02_Literature/：文献。
+- 03_Methods/：方法。
+- 04_Experiments/：实验。
+- 05_CodeNotes/：代码说明与索引。
+- 06_Issues/：问题与冲突记录。
 
-## Markdown Page Template
+知识更新：
+- 从 work/ 读取证据，在 wiki/ 保存总结和引用，
+  不移动或改写原始研究资料。
+- sources.md 记录重要来源路径和用途。
+- log.md 记录本次任务的重要变化和验证情况。
+- 路径统一记录为仓库相对路径，如
+  `work/01_simulation_models/...`。
+- 发现证据冲突时标注待验证，不强行形成结论。
 
-```markdown
----
-type: project | literature | method | experiment | code_note | issue
-status: draft | reviewed | stale
-created: YYYY-MM-DD
-updated: YYYY-MM-DD
-sources:
-  - ../work/relative/path
-tags:
-  - tag
----
+分析代码索引：
+- 新增或实质修改 work/02_analysis_code/ 的代码时，
+  同步更新 wiki/05_CodeNotes/
+  Analysis_Code_Function_Index.md。
+- 索引逐文件记录路径、功能、接口、输入输出、
+  依赖、版本及验证状态。
+- 同步更新 sources.md 和 log.md；
+  不重复复制大段说明或批量运行有副作用的脚本。
+- 交付前完成索引同步，保留旧版科学结论。
 
-# Title
+## 7. Scientific Validation（科研验证）
 
-## 一句话结论
+- L1 静态检查验证：文件、语法、接口检查通过，代码在指定环境成功运行并产生输出。
+- L2 数值验证：完成适用的收敛性、基准或一致性检查。
+- L3 科学有效性：在明确假设和适用条件下，有证据支持对应科研结论。
+- 不得用较低验证级别冒充较高级别。
+- 实验或仿真结论必须注明来源、关键参数和适用范围。
 
-## 背景
+## 8. Environment（环境规则）
 
-## 关键事实
+- GPU、SSH、云端设备及数据盘的具体配置，
+  以当前有效的 GPU 技能或环境说明为准。
+- 仅在当前任务需要时加载相关环境规则；
+  不因存在历史 GPU 任务而自动连接或恢复作业。
+- 远程操作前核实主机身份、GPU、数据盘和已有作业；
+  不擅自格式化、重复提交或覆盖检查点。
+- 特定项目的默认参数以当前任务明确引用的配置
+  或项目知识页为准，不跨项目自动套用。
 
-## 来源路径
+## 9. Response & Delivery（回复与交付）
 
-## 待验证问题
-```
+- 默认中文，表述准确、简洁。
+- 区分事实、推断和建议，不自创复杂术语。
+- 只报告实际执行过的操作及可核实的结果。
+- 交付时说明文件路径、修改范围、验证等级及未解决问题。
+- 不将未执行的测试描述为通过。
+## 10. Report & Wiki Formatting（报告与文档排版）
 
-## Current Move Note
-
-- 当前整理已将主要研究资产按内容移动进 `work/01_*` 到 `work/99_*` 分类目录。
-- `work/` 中的知识型 Markdown 已迁移到 `wiki/`；`work/` 若仍有 `._*.md`，一般是 macOS 元数据伪文件，不作为知识页处理。
-- 若根目录仍残留空目录，优先确认是否被 `git.exe`、`codex.exe`、`node_repl.exe` 或编辑器进程占用；不要强制递归删除。
-
-## Response Style
-
-- 默认用中文回复。
-- 区分事实、推断和建议。
-- 涉及实验或仿真结论时，写明来源路径、参数口径和适用条件。
+- 长篇分析、仿真评估及写入 wiki/ 的总结文档，开头须设「核心结论与适用边界」板块，用 3–5 条要点概括已验证结论、关键参数假设及未覆盖范围。
+- 首次出现领域缩写、符号或模型标签时，须在正文前以简短对照表集中定义，不在正文中零散解释。
+- 单一段落不堆砌超过 2 个独立维度的技术要素（如几何、光源、近似条件、公式及数值结果）；包含 3 个及以上独立要素时，须使用子标题（###）、加粗要点的无序列表或对比表格拆解。
+- 图表、输出数据集、代码及复现文件统一归入对应章节末尾或文末的「产物与复现索引」列表，不将原始路径零散拼接在叙述句末尾。
+- 数值结果与图表须紧邻其物理边界或假设条件说明，避免读者脱离前提直接引用数值。

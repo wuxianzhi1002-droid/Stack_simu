@@ -1,0 +1,40 @@
+# Sources
+- wiki/01_Projects/Optiland_COMSOL_Feasibility_20261107/FEASIBILITY.md、sources.md、EVIDENCE.md：批准计划的可行性与原始参数来源。
+- 用户2026-11-07明确“PLEASE IMPLEMENT THIS PLAN”完整授权。
+- local/01a1a58e-314b-7e03-85de-1bb93f8347c2：本轮派发前read_thread确认最近历史turn 01a1aec2-69d4-7652-b7fc-196c065df14d；旧数据不作新复现依据。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_inputs_v1.py、input_audit_v1.json、REPRODUCE.md：本审查线程实际代码、22项输入核查及复现说明。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/stage0_manifest.json及review/review_manifest_stage0.json：阶段0执行/独立审查的文件身份。
+- wiki/01_Projects/COMSOL_Optiland_Reproduction_20261107/STAGE0_REPORT.md：执行侧交付，本线程以实际文件及原生重开复核。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/analytic_uniform_budget_v1.py及.json：冻结理想均匀源全带解析预算。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_grating_control_v1.py及stage1_prelim_grating_audit_v1.json：m0/44/65/127原生控制的独立方向核查，代码/日志SHA绑定。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/summarize_parabola_control_v1.py：实际执行的OAP母焦点诊断；不构成圆孔整机通过。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_prism_control_v1.py、stage1_prelim_prism_audit_v1.json：3lambda及n=1双面折射独立核查。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_source_packet_v1.py、stage1_source_audit_v1.json：4704源输入与4个实际原生自由传播样本核查。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_full_pilot_v1.py及stage1_full_pilot_audit_v1.json：8case实际原生日志/同输入Optiland参考的独立终点核查；3case超门槛。
+- https://doc.comsol.com/6.3/doc/com.comsol.help.comsol/comsol_ref_geometry.23.051.html ：本轮核对官方参数面内部B样条近似、相对包围盒对角线容差/最大节点及奇点限制；不可据此直接认定本地误差根因。
+- https://doc.comsol.com/6.3/doc/com.comsol.help.comsol/comsol_ref_geometry.23.084.html ：本轮核对原生几何交运算/修复容差，作为等价圆孔构造诊断依据。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_full_pilot_v2.py及stage1_full_pilot_audit_v2.json：修正几何8case37632原生终点独立核查；order044两个精确原生参考节点，含源/权重一致性。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_stage1_remaining_v1.py及stage1_remaining_audit_v1.json：2026-11-08实际96项角点/收敛/逐面原始数据核查。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/ReviewStage1V2.java、run_native_stage1_review_v2.py、review_stage1_v2_native_result.json及原生日志：11-08实际独立重新打开完整模型证据。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_stage1_delivery_v1.py和stage1_delivery_audit_v1.json：393文件/SHA及原生终点/孔外37样本身份分类426项核查。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/audit_stage2_orders_v1.py、stage2_order045_audit_v1.json及stage2_order044_audit_v1.json：选定级次的原生日志/cache全行绑定与插值独立核查，单级通过不代表全带通过。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/status_stage2_v1.py：当前任务原生worker/checkpoint只读监测，runner PID可核实。
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/stage2/run_stage2_orders_v1.py、watch_stage2_finalize_v1.py：限定阶段2串行恢复/后处理；未授权自动阶段3。
+
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage2_orders046_051_audit_v1.json：46-51原始/native cache/留出独立744检查。
+
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage2_orders052_056_audit_v1.json：52-56逐光线620检查。
+
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage2_local_envelopes044_072_audit_v1.json：29级/28对完整4704参数三次曲线的分段Bezier包络审查，当前插值模型保守最小间隔0.03552mm。
+
+- work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage2_envelope_method044_072_v1.png：已视觉核查的44/45级全局凸包与局部保守包络对照（非CCD强度图）。
+
+2026-11-09阶段2最终审查通过，见STAGE2_REVIEW.md和work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage2_review_summary_v1.json；不重算原生，进入阶段3。
+
+阶段3独立审查通过：STAGE3_REVIEW.md及work/01_simulation_models/comsol_optiland_reproduction_20261107_v1/review/stage3_delivery_audit_v1.json、stage3_numerical_audit_v1.json、stage3_owner_audit_v1.json。
+
+
+阶段4独立证据：review/stage4_numerical_audit_v1/v2.json、stage4_convergence_audit_v1.json、stage4_delivery_audit_v1.json；实际脚本同目录，STAGE4_REVIEW.md记录范围。
+
+
+最终独立证据：同任务review/review_final_native_result.json、final_native_endpoints_audit_v2.json、final_delivery_audit_v1/v2.json；最终清单final_manifest.json和5184原生端点日志。前后归档快照中原生模型/科学数据未变，详见FINAL_REVIEW.md。

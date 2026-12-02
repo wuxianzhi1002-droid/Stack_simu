@@ -2,7 +2,7 @@
 type: project
 status: draft
 created: 2026-07-04
-updated: 2026-07-04
+updated: 2026-08-08
 sources:
   - ../../work/
 tags:
@@ -38,3 +38,10 @@ tags:
 
 - 为重要原始资料补齐“可信度、生成日期、维护状态”。
 - 将反复使用的数据集和仿真工程标记为核心来源。
+
+## 2026-08-08 v7 核心来源包
+
+- 配置与测量链：noise_config_v7.json、noise_pipeline_v7.py。
+- 单次生成与 StackRT 桥接：main_dynamic_v7.py。
+- 独立反演：tmm_noise_inversion_v7.py。
+- 正式结果：Monte Carlo、Sensitivity、Reference 三个目录。

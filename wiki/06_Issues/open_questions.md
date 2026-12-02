@@ -1,8 +1,8 @@
-﻿---
+---
 type: issue
 status: draft
 created: 2026-07-03
-updated: 2026-07-15
+updated: 2026-08-30
 sources:
   - ../../work/
 tags:
@@ -11,20 +11,52 @@ tags:
 
 # Open Questions
 
-## 当前待验证
+## 当前高优先级
 
-- `work/04_results_and_datasets/` 中哪些结果目录仍有复用价值，哪些只是中间尝试？
-- Lumerical stackrt、Zemax、MATLAB 验证之间的参数口径是否完全一致？
-- 机器学习反演实验中各数据集的生成参数、标签定义和训练目标是否已经统一？
-- `label_uncertainty_v2` 的容差带指标是否应转化为正式设计约束，而不只保留为实验观察？
-- `label_uncertainty_v3` ? `label_uncertainty_v2` ??????????? RMSE ?????????????????? `u` ??????
-- 仓库根目录的空白文件 `image 2.png.md` 是否是误导入占位文件，是否需要后续人工确认其归属？
+- `static_stackrt_v9_20260819_121305/simulation_manifest.json` 里的 `Air=100.0` 与知识页中“`1 mm` 长腔 v9”叙述是否只是单位/字段差异，还是这条 follow-up 实际回到了 `100 um` 口径？
+- `tmm_joint_inversion_v9_20260819_142454/` 是否足以升级为新的 v9 参考结果，还是必须先补齐脚本 hash、配置 JSON 和环境快照？
+- `tmm_joint_inversion_v9_20260819_122421/` 是否应正式归档为合同/单位失配样例，而不再和后续修回结果并列比较？
 
-- `label_uncertainty_v4` ? `?10 nm` ???????????????????????????
-- `A0_cavity_air` ? realistic ?????????????????????????
-- `wiki/06_Issues/GPT_Reviews/??????.md` ?? `image 2.png` ??????????????????? `image 2.png.md`?
+## v8 / v9 方法口径
 
-- `tmm_joint_inversion_lockin_v3` ???????????? `work/04_results_and_datasets/tmm_joint_inversion_lockin_v3_20260715_112455/`??? `wiki` ???? `...105659/` ???????????????? rerun ???????????
-- `dynamic_stackrt_lockin_v2/single_spectrum_compare_tmm_stackrt/random_cavity_sweep_stackrt_tmm/` ??? 30 ??????????????????????????????????????????????????- `dynamic_stackrt_lockin_v5` 与 `tmm_joint_inversion_lockin_v4_20260717_182843` 当前每个 factor/level 只有一次 realization，是否需要补做多随机种子统计，才能把“波长主导”升级为正式鲁棒性结论？
-- `tmm_joint_inversion_lockin_v4` 是否应显式加入有界 `delta_lambda_nm` nuisance 参数，而不是继续把波长轴偏移吸收到膜厚误差里？
-- `high_speed_static_spectral_inversion_v1` 目前 smoke 仍离 `100 Hz` 约 30 倍以上；下一步是优先做解析 Jacobian / 编译型 TMM 内核，还是先补更大的 final StackRT 数据集？
+- v8 在 `fit.stride=5`、反演端缺 `ILS`、`theta_deg` 定义变化三项关闭前，是否明确禁止当作正式精度基线引用？
+- `P_fixed / P_theta_MAP` 已明显优于 `L_theta`；后续是否把 `P` 参数化作为默认主线，而不是继续默认 `L + theta` 联合自由拟合？
+- v9 若继续推进，是否把“校正后波长残差压到 `0.01 nm` 以下”设为硬门槛，而不是只看 clean 闭环或局部 RMSE？
+
+## V10 与 GPU 迁移
+
+- V10 当前 `static_stackrt_v10_20260825_232804/simulation_manifest.json` 同样写的是 `Air=100.0`；这一版是否也应明确视为 `100 um` 数据集，而不是沿用 `1 mm` 叙述？
+- `full_ils` clean smoke 仍有 `541.717 nm` Air 偏差；这个问题是否要先在 formal CPU 路径上归因关闭，再把 GPU 迁移视为主任务？
+- Phase 6 的 `401/401` 全量执行中，`21/401` 被记录为 formal non-convergence。后续是否接受“GPU 计算通过、优化科学问题另记”的验收口径？
+- `angle_in_spec_r0005_seed22260830` 的 case46 诊断显示 GPU 8 个 local starts 全部 `max_nfev`，而 CPU 同种子下有 2 个 start 收敛；这是否需要单独固化为回归测试或优化器诊断页？
+- Phase 5 / Phase 6 中大量 case 命中 `PSS` 或 `Angle` 边界；这应被视为当前模型可辨识性问题、边界设置问题，还是数据生成口径问题？
+
+## V9 固定中心拟合波段宽度
+
+- 带宽对比使用的是 `Air=100.0` 数据集；知识层是否需要把它和 `2026-08-17/19` 的 v9 主线彻底分拆命名，避免误读成同一批实验？
+- `absolute_accuracy_low` 下 `200-240 nm` 看起来更平衡，但 `320 nm` 仍给出更低的 film MAE；后续是否要扩展更多 realization 和噪声 case，验证这个窗口结论是否稳定？
+- 是否需要把“局部光谱 RMSE 更低不等于参数更准”沉淀成统一的反演评估规则，避免后续只凭 RMSE 做口径升级？
+
+## 知识库维护
+
+- `tmm_joint_inversion_lockin_v3_20260715_112455/` 缺失目录是否正式按“只保留知识页存档，不再视为活跃来源”处理？
+- 是否安排一次单独的历史 UTF-8 清洗，只处理 `2026-07-09` 到 `2026-07-12` 遗留乱码，不改动结论口径？
+- 根目录占位文件 `image 2.png.md` 及相关 GPT 评审页引用是否仍需要人工确认归属？
+
+## V13–V15 后续确认
+
+- 是否正式把 200–800 nm 设为默认候选波段，同时保留 220–580 nm 作为单位采样信息密度与历史对照基线？
+- V15 双角度是否只进入 `axis_offset` / `thermal_drift` 专项，而不作为默认精度方案？
+- 是否用同一组 0°/0.2° 数据测试逐角度协方差归一化、残差权重与共享/独立 nuisance 拆分？
+- 是否为多角度补做等总前向预算的单角度多起点对照，以分离信息增益与搜索预算差异？
+- V13 单 nuisance MAP 是否扩展到 combined 与 out-of-spec，避免把 typical-only PASS 外推为正式鲁棒性结论？
+- V15 光源/QE/探测器仍为代理曲线；何时用实测仪器响应替换并重新冻结输入哈希？
+
+## V16 后续确认
+
+- 当前 0.02° 是人为设置的非零候选下界；实验装置能够稳定保证的最小角度究竟是多少？
+- 是否按真实角度下界重新枚举双角组合，并加入机械重复定位误差？
+- 200–400/300–500 nm 的高信息是否能在更可信的材料色散、实测 EQ-99X 输出、QE 和探测器响应下保持？
+- 是否为高信息短波段补做实际反演误差实验，确认局部 Jacobian 指标能转化为 Air/film 精度？
+- 多角度是否加入逐角度协方差归一化、共享/独立 nuisance 与等总前向预算对照？
+- 400–600 与 500–700 nm 的 `sigma_min` 和 `log10 det` 排序不一致，最弱奇异向量分别由哪些参数组合主导？

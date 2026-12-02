@@ -1,0 +1,3 @@
+继续绑定TASK_COMSOL_OPTILAND_REPRODUCTION_20261107_01，仅确认阶段2交付，阶段3尚未放行。用户额度恢复后本线程已核实88/88完成、stage2_postprocess_status ready_for_independent_review、stage2_manifest_v1.json存在；本线程正在运行最后分段Bezier包络/文件绑定/原生重开审查。
+请读取实际阶段2报告、manifest、fit/geometry及checkpoint，回复本阶段已交付文件、实际基础/留出/独立标定条件规模（区别有效数据集、复用和重试补充求解），主要数值门槛及限制。不要把插值密集条件称原生求解，不把5个matched-q抽样当连续分离证明。本线程review/的分段包络证据是补充审查，并非原生物理处方调整。
+此轮仅只读核实和回复；不要重算、修改冻结stage2文件/manifest、报告或review/，不启动阶段3。若发现交付缺失或不一致，如实报告。交付后停止，待本线程正式派发阶段3。

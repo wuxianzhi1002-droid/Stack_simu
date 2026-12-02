@@ -1,0 +1,20 @@
+# 来源
+
+- wiki/01_Projects/Optiland_Five_Fiber_Adaptation_Review_20261109/STAGE1_REVIEW_R2.md：已确认旧结构失败及采样限制。
+- work/01_simulation_models/optiland_paper_camera_20261106_v1/optical_geometry.json：冻结OAP/CCD几何。
+- prompts/STAGE2A_REDESIGN_SCREEN.md：当前派发范围与验收边界。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/local_jacobian_budget_v1.json：父审查实际原生局部几何与入口预算，尚非全芯/改造验证。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/local_differential_step_check.json：局部步长稳定检查。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/local_packing_budget_v2.json：86对相邻级中心点线性诊断，m130/131匹配在带外故未外推；无全带保证。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/anisotropic_boundary_screen.json：公共非等倍率入口边界解析候选，非实体中继或分离通过结果。
+- Edmund官方应用说明 https://www.edmundoptics.com/knowledge-center/application-notes/optics/anamorphic-prism-pairs/ ：核对单方向倍率改变的一般光束整形原理，不证明本项目200–600nm中继或具体器件可用。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/critical_relay_native_v2.json及四份*_raw.npz：独立829440条原生入口缩像失败见证，严格半开FSR，原棱镜/OAP。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/point_source_pupil_diagnostic.json：1536条原生点源有限瞳几何诊断，非衍射PSF和完整支持收敛。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/physical_prism_preflight_v1.json及24份prism_preflight_*.npz：独立345600条实体棱镜原生传播；非执行线程不同顶角候选的结果。
+- review/physical_prism_preflight_physics_check.json、physical_prism_preflight_obstructions.json、detector_layout_screen.json：上述原生状态的Snell/平面/提前遮挡及矩形布局独立诊断，均在本work review子目录。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/stage2a/active_config.json：执行端检查点，原生结果仍待审查。
+- work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/review/executor_single60_raw_audit_v1.json、executor_single60_fresh_collision.json：读取执行端6原始文件并复算，追加2条新原生同像元见证。
+
+- FINAL_REVIEW.md、同任务work/review/candidate_comparison_independent.json：三候选最终结论。
+- review/executor_*_raw_audit_v1.json、*_fresh_collision.json、executor_witness_path_and_config_audit.json：全部18raw与6新原生反例。
+- stage2a/effective_config_v2.json：实际最小偏向几何；review/final_review_manifest.json：新任务全部数据/代码/文档hash。

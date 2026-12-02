@@ -1,0 +1,13 @@
+# 来源
+
+- `work/01_simulation_models/optiland_five_fiber_camera_focus_20261109_v1/executor/actual_config_oap_tilt_m1_v3.json`：camera_detector，SHA256 `ce2d4a55d628f3cb43694fe930fc07744646c4cb7961ca2d24fefae1ab433f3d`。
+- `wiki/01_Projects/Optiland_Five_Fiber_Camera_Focus_Review_20261109/FINAL_REVIEW.md`：camera_review，SHA256 `783b6575f5126b818be73e83d97325d378b55890de7489b5f0d648d820cd6d4c`。
+- `work/01_simulation_models/optiland_five_fiber_redesign_20261109_v1/stage2a/effective_config_v2.json`：earlier_effective_config，SHA256 `da3311da9d52c925813e9a8fd3b53abcae216afdc0ceb8bc1ec641b44af2bbb5`。
+- `work/01_simulation_models/optiland_paper_camera_20261106_v1/build_camera_model.py`：camera_builder，SHA256 `702b8afd2d361552d941c2b2fa225ab0afe7c29b49603ae0a0c6191b27e2e4eb`。
+- `work/01_simulation_models/optiland_paper_crossdisperser_20261106_v1/build_prism_model.py`：prism_builder，SHA256 `007c9874c1e172b38f4fb9c4e05a92de151eb8359d8e6f343964bdb3e094c3f6`。
+- `work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/final_config.json`：uniform_reference_config，SHA256 `98aa7e06026d2dacbee2f5bde6a1b09a5bf49d9b7990f12f40b207a7bb1ceea8`。
+- `work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/REPRODUCE.md`：uniform_reference_reproduction，SHA256 `7f927051bd70fd07ff2eca5b54bc98264f7571bafee07a913d70c6eeb55ca457`。
+
+旧提取方法只供算法参考；当前五纤几何须新标定与新flat。
+
+本轮独立证据：`work/01_simulation_models/optiland_five_fiber_spectrum_20261110_v1/review/`中的原生核、实际线性留出、标量能量、两档CCD、全像元混合、五路CSV及最终manifest检查JSON。执行源：`work/01_simulation_models/optiland_five_fiber_spectrum_20261110_v1/executor/`；冻结`dispatch/`两JSON和任务提示SHA256已核对。正式索引见ARTIFACTS.md。

@@ -1,0 +1,7 @@
+继续绑定TASK_COMSOL_OPTILAND_REPRODUCTION_20261107_01，仅阶段2交付程序修正，阶段3未放行。当前原生后台runner和root独立审查监控正常，请勿中断/重启任何原生COMSOL求解。
+
+root静态检查发现stage2/write_stage2_report_v1.py中maxfit取自stage2_wavelength_fit_summary_v3.json，而fit_stage2_calibration_v3.py实际生成的级次字段为order_m。报告f-string却使用maxfit['order']，将在88级完成后的report步骤KeyError，使watch_stage2_finalize_v1.py无法写最终manifest。
+
+请仅执行：先按新明确文件名保留修正前report脚本，再将上述字段引用修正为maxfit['order_m']。watcher当前已经运行，其后续subprocess仍调用write_stage2_report_v1.py，故可保留文件名，但必须保存修正前版本与实际修正版的hash/说明。核查该报告中其余字段与当前fitter/geometry/checkpoint schema一致；确认目标wiki/STAGE2_REPORT.md尚不存在，避免最终open x/assert意外失败。语法与schema静态检查即可，不要提前执行需要全部88输入的正式report/fit/geometry/manifest，不要伪造全带交付。勿修改冻结模型、源、核和已完成输出，不改本线程review/。
+
+报告修正文件、hash和静态核验结果后停止本轮；保持已有后台原生和watcher继续。最终88级完成仍须本线程独立审查，不能启动阶段3。

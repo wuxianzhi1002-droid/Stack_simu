@@ -1,0 +1,13 @@
+# Sources
+- wiki/01_Projects/Optiland_Uniform_Spectrum_20261106/HANDOFF.md：本轮定义与执行prompt。
+- work/01_simulation_models/optiland_spectrum_closed_loop_20261106_v1/final_manifest.json：已完成旧模型冻结输入，sha39f30d2993720403be935d1ebf3ab687d9df4bd86be45265e32d9c896a709df6。
+- work/01_simulation_models/optiland_spectrum_closed_loop_20261106_v1/extract_spectrum_v7.py：复用盲提取器；原生核/固定标定/平场使用旧清单逐文件引用，不复制。
+
+- work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/render_uniform_ccd.py：本轮实际新科学CCD前向渲染；两档midpoint积分，零谱线。
+- work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/recovered_uniform_step0025.csv：独立细网格主结果。
+- wiki/01_Projects/Optiland_Uniform_Spectrum_20261106/INDEPENDENT_UNIFORM_REVIEW_v2.md：实际独立数值检查代码及输出。
+
+- work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/final_manifest.json：最终来源/代码/输出hash绑定，新manifest72b762bc536fc54d8d87ffd8ba03682ef3098528091e6e1b2e64d489f64f35dd。
+- work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/REPRODUCE.md：实际环境、命令、依赖、执行结果与数值限制。
+- work/01_simulation_models/optiland_uniform_spectrum_20261106_v1/uniform_recovered_fullband.png、science_ccd_uniform_step0025.png、uniform_raw_electrons_and_flat.png、uniform_fsr_joins.png：实际查看通过的4类结果图。
+- wiki/01_Projects/Optiland_Uniform_Spectrum_20261106/INDEPENDENT_ARCHIVE_REVIEW_v1.md：实际独立归档检查代码和输出。
