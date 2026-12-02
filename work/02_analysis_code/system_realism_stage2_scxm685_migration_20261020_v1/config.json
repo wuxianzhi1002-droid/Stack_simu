@@ -1,0 +1,18 @@
+{
+  "account": "scxm685",
+  "partition": "gpu_5090",
+  "gpus": 1,
+  "cpus": 8,
+  "time_limit": "01:00:00",
+  "maximum_wait_seconds": 3600,
+  "partition_authority": "Explicit user approval in this conversation on 2026-10-20",
+  "remote": "/data/run01/scxm685/system_realism_stage2_scxm685_migration_20261020_v1",
+  "module": "miniforge3/25.11.0-1",
+  "previous_job": "277286",
+  "previous_snapshot": "work/04_results_and_datasets/system_realism_stage2_account_migration_20261020_v1/collection_277286_20261020_155819_352787/unpacked",
+  "seed_groups": 106,
+  "seed_cache": 3530,
+  "closure_max_relative": 1e-9,
+  "no_fallback": true,
+  "fullband_qualified": false
+}

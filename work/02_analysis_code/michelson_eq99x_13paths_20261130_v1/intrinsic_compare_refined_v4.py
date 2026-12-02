@@ -1,0 +1,9 @@
+import sys,importlib.util,csv,json
+from pathlib import Path
+import numpy as np
+import matplotlib;matplotlib.use('Agg');import matplotlib.pyplot as plt
+R=Path(__file__).resolve().parents[3];O=R/'work/04_results_and_datasets/michelson_eq99x_13paths_20261130_v1/corrected_v4/eq_band_dc_refined_v4';z=np.load(O/'truth_noise_thresholds_diagnostic.npz');w=z['wavelength_nm'];eff=z['truth_r'][0];p=R/'work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/bundle/frozen_snapshot/work/02_analysis_code/open_optics_validation_20261002/interfaces.py';spec=importlib.util.spec_from_file_location('it',p);it=importlib.util.module_from_spec(spec);sys.modules[spec.name]=it;spec.loader.exec_module(it);u=(w/1000)**2;n=np.sqrt(1+sum(b*u/(u-c) for b,c in ((.683740494,.004603528690),(.420323613,.01339688560),(.585027480,64.49327320))));ns=it.indices(w,reference=1.);ns[0]=n;rw=it.rt(w,ns[1:],[30,10,40,40],polarization='s')[0];r0=(n-1)/(n+1);rb=-r0;tdtu=4*n/(1+n)**2;phase=np.exp(4j*np.pi*100000/w);intrinsic=r0.copy().astype(complex)
+for j in range(1,13):intrinsic+=tdtu*rw*(rb*rw)**(j-1)*phase**j
+np.savez_compressed(O/'intrinsic_vs_effective_diagnostic.npz',wavelength_nm=w,effective_r=eff,intrinsic_13path_r=intrinsic);fig,ax=plt.subplots(2,1,figsize=(11,7),sharex=True);ax[0].plot(w,abs(intrinsic),color='k',lw=.5,label='Intrinsic normal-incidence 13-path')
+for i in range(5):ax[0].plot(w,abs(eff[i]),lw=.4,label=f'Effective ROI {i}');ax[1].plot(w,np.angle(eff[i]*np.conj(intrinsic)),lw=.4)
+ax[0].set_ylabel('Complex reflection amplitude');ax[1].set_ylabel('Phase difference (rad)');ax[1].set_xlabel('Wavelength (nm)');ax[0].legend(ncol=2,fontsize=8);ax[0].set_xlim(200,600);fig.suptitle('Diagnostic: ideal stack vs effective modeled response');fig.tight_layout();fig.savefig(O/'intrinsic_vs_effective_diagnostic.png',dpi=150);print('saved diagnostic intrinsic/effective comparison')

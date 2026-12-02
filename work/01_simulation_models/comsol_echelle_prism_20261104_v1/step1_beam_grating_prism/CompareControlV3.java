@@ -1,0 +1,5 @@
+import com.comsol.model.*;import com.comsol.model.util.*;import java.util.*;
+public class CompareControlV3 {
+ static double[][][] read(Model m) {m.result().numerical().create("cmp","Ray");m.result().numerical("cmp").set("data","ray1");String[] es={"qx","qy","qz"};double[][][] a=new double[3][][];for(int k=0;k<3;k++){m.result().numerical("cmp").set("expr",es[k]);m.result().numerical("cmp").set("unit","mm");a[k]=m.result().numerical("cmp").getReal();}return a;}
+ public static void main(String[] args)throws Exception {Model a=ModelUtil.load("glass","beam_echelle_prism_v3_solved.mph");Model b=ModelUtil.load("air","beam_echelle_prism_v3_n1_control.mph");double[][][] x=read(a),y=read(b);for(int t=0;t<x[0][0].length;t++){double max=0;int count=0;for(int i=0;i<x[0].length;i++){double d=0;boolean finite=true;for(int k=0;k<3;k++){double v=x[k][i][t]-y[k][i][t];if(!Double.isFinite(v)){finite=false;break;}d+=v*v;}if(finite){count++;max=Math.max(max,Math.sqrt(d));}}System.out.printf(Locale.ROOT,"STEP=%d PATH_MM=%d MAX_DIFFERENCE_MM=%.9f FINITE=%d%n",t,5*t,max,count);}ModelUtil.remove("glass");ModelUtil.remove("air");}
+}

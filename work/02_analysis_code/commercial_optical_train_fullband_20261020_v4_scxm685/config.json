@@ -1,0 +1,15 @@
+{
+  "version": "nominal-commercial-engineering-fullband-20261020-v2",
+  "user_authorization": "Engineering approximations approved; missing true parameters are not a waiting condition. No measured-coating or apparatus validation claim.",
+  "band_nm": [200.0,600.0], "output_step_nm": 0.02,
+  "native_knots_step_nm": 2.5,
+  "native_support_nm": [199.0,601.0],
+  "native_holdout_nm": [201.113,238.713,287.319,347.137,409.271,473.113,531.731,598.317],
+  "spatial": {"grid":512,"window_mm":1.6,"pupil_radial":128,"pupil_azimuthal":512,"roi_radial":24,"roi_azimuthal":96,"roi_diameter_m":0.0002,"roi_centers_m":[[0.0,0.0],[-0.00025,0.0],[0.00025,0.0],[0.0,-0.00025],[0.0,0.00025]],"na":0.0125},
+  "case": {"gap_um":100.0,"beta_x_deg":0.0008,"beta_y_deg":0.0006,"film_nm":[30.0,10.0,40.0,40.0]},
+  "source": {"fwhm_um":[100.0,180.0],"distribution":"untruncated independent Gaussian nominal emitting-plane brightness; NOT measured ensemble","polarization_probabilities":[0.5,0.5],"quadrature_orders":[3,5,7],"OAP_efl_mm":203.2,"source_mode_transport":"catalog ray-exact chief/Jones; local shift-invariant complex diffraction transfer proxy, checked separately against off-axis POP"},
+  "approximations":["OAP nominal conic with ordinary Al n=0.7+7i in exp(-iwt), not actual enhanced DUV stack","transparent Corning C79-80 nominal bulk, absorption unknown","effective source plane ignores internal bulb/window phase","first-order shift-invariant extended-source diffraction transport","unchanged ideal NA receiver; no complete ghost/return-optics model"],
+  "gates":{"ratio_max_abs":0.00002,"CPU_GPU_max_abs":0.00000001,"finite_required":true},
+  "rng":"none; deterministic Gauss-Hermite quadrature",
+  "production_release":false
+}

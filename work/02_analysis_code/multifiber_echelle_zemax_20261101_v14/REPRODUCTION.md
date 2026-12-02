@@ -1,0 +1,5 @@
+# v14 native seed diagnosis
+
+Task/report IDs fixed to TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01 / REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v14/analyze_seed.py` from repository root. Input: preserved v13 native chief report/surface table. No application launch, new trace, old-file modification or random seed. `analyze_seed.py` converts every ray to the common native detector/camera axes, exports CSV and proposes one common detector centering correction; this is geometry optimization calibration, not linewidth qualification. Outputs under matching v14 result namespace. Input and source SHA recorded.
+
+First read-only attempt failed before output with Windows default-GBK UnicodeDecodeError reading the UTF-8 native report. The only source repair was adding `encoding='utf-8'` to both `read_text` calls on line6. No scientific output or native model existed in v14 before repair, no native computation was repeated. This failure and exact one-line change are preserved here.

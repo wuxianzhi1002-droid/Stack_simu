@@ -1,0 +1,16 @@
+{
+  "task_id": "TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "report_id": "REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "phase": "P0",
+  "output_version": "multifiber_echelle_zemax_20261101_v8",
+  "material": "SUPRASIL_1_2A",
+  "catalog": "HERAEUS",
+  "wavelength_um": [0.2, 0.4, 0.6],
+  "prism_apex_deg": 30.0,
+  "relay": {"f1_mm": 500.0, "f2_mm": 50.0, "mirror1_aperture_center_x_mm": 50.0,
+    "mirror2_parent_x_mm": 55.0, "mirror_separation_mm": 250.0,
+    "fiber_center_y_mm": [-1.6, -0.8, 0.0, 0.8, 1.6], "core_radius_mm": 0.2,
+    "nominal_na": 0.00625, "stress_na": [0.02, 0.10, 0.22],
+    "mirror1_clear_radius_mm": 8.0, "mirror2_clear_radius_mm": 8.0,
+    "source_nodes": [37, 91], "angular_nodes": 61}
+}

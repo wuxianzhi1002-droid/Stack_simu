@@ -1,0 +1,17 @@
+{
+  "version": "oap_incident_collimation_20261023_v2",
+  "wavelengths_nm": [200, 400, 600],
+  "orders": [1, 3, 5, 7],
+  "padding": 2,
+  "padding_check": 4,
+  "propagation_m": [0, 0.0001, 0.001, 0.01, 0.05, 0.1],
+  "histogram_bin_rad": 0.000001,
+  "histogram_max_rad": 0.8,
+  "polarization_probabilities": [0.5, 0.5],
+  "source": "Frozen nominal EQ99X 100x180 um FWHM Gaussian; same saved shift-invariant mode transport as fullband, not measured source",
+  "interface": "Same lossless planar Corning-glass to air RF boundary as frozen cavity. Tangential p/s admittance transmission; no coating invented.",
+  "plane": "RF lower surface z=0; glass immediately before interface and transmitted forward field in air immediately after it. No receiver NA or ROI mask.",
+  "qualification": "Diagnostic of saved engineering model, not apparatus validation. No new POP or fullband/inversion. Padding is not native POP convergence.",
+  "rng": "none",
+  "runtime_limit_s": 3300
+}

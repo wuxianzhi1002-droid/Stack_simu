@@ -1,0 +1,58 @@
+from __future__ import annotations
+from pathlib import Path
+import importlib.util,json,hashlib,time,sys,math
+import numpy as np
+from scipy.interpolate import PchipInterpolator
+ROOT=Path.cwd();CODE=ROOT/"work/02_analysis_code/multifiber_echelle_python_validation_20261102_v7";RES=ROOT/"work/04_results_and_datasets/multifiber_echelle_python_validation_20261102_v7"
+spec=importlib.util.spec_from_file_location("w",CODE/"wavefront_huygens_pilot.py");w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
+TAB=RES.parent/"multifiber_echelle_zemax_20261101_v60/source_node_table.json";tab=json.loads(TAB.read_text(encoding="utf-8"));src=[x for x in tab["nodes"] if int(x["fiber"])==5];src.sort(key=lambda x:int(x["node"]))
+LAM=365.5;ORDER=61;NA=w.CFG["na"];PIX=9.;DEG=8;FIT_NR=32;FIT_NPHI=64
+NR=int(sys.argv[1]) if len(sys.argv)>1 else 32;NPHI=int(sys.argv[2]) if len(sys.argv)>2 else 64
+PATCH=int(sys.argv[3]) if len(sys.argv)>3 else 21;NSUB=int(sys.argv[4]) if len(sys.argv)>4 else 3
+OUT=RES/"v57_fullcore_direct_tilted_RS_extract_v2"/f"f5_{LAM:g}nm_m{ORDER}_nr{NR}_np{NPHI}_p{PATCH}_s{NSUB}";OUT.mkdir(parents=True,exist_ok=True)
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest().upper()
+def terms_upto(deg):return [(i,t-i) for t in range(deg+1) for i in range(t,-1,-1)]
+def design(u,v,terms):return np.column_stack([u**i*v**j for i,j in terms])
+def crossings(x,y):
+ x=np.asarray(x,float);y=np.asarray(y,float);pk=int(np.argmax(y));h=float(y[pk]/2);L=next((i for i in range(pk-1,-1,-1) if y[i]<h<=y[i+1]),None);R=next((i for i in range(pk,len(y)-1) if y[i]>=h>y[i+1]),None)
+ xl=None if L is None else float(x[L]+(h-y[L])*(x[L+1]-x[L])/(y[L+1]-y[L]));xr=None if R is None else float(x[R]+(y[R]-h)*(x[R+1]-x[R])/(y[R+1]-y[R]))
+ return {"peak_um":float(x[pk]),"left_um":xl,"right_um":xr,"fwhm_um":None if xl is None or xr is None or xr<=xl else xr-xl,"half_max":h,"invalid_reason":"missing_or_reversed_half_crossing" if xl is None or xr is None or xr<=xl else None}
+def saggrad(x,y):
+ c=CODE # use biconic params through helper below
+ rad=1-(1+ky)*cy*cy*x*x-(1+kx)*cx*cx*y*y;s=np.sqrt(np.maximum(rad,1e-14));N=cy*x*x+cx*y*y;den=1+s;sv=N/den;gx=(2*cx*x*den+N*(1+kx)*cx*cx*x/s)/(den*den);gy=(2*cy*y*den+N*(1+ky)*cy*cy*y/s)/(den*den);return sv,gx,gy
+orgc=np.array([np.median([x["field_x_mm"]-x["offset_x_mm"] for x in src]),np.median([x["field_y_mm"]-x["offset_y_mm"] for x in src]),0.]);det=w.SURF["Fixed_8192_detector"];cam=w.SURF["Camera_OAP"]
+cal_lams=np.array([360.,362.5,363.5,367.5,368.5,370.]);cal_xy=np.array([w.chief_detector(orgc,float(t)/1000.,ORDER)["xy"] for t in cal_lams]);pxcal=PchipInterpolator(cal_lams,cal_xy[:,0]);pycal=PchipInterpolator(cal_lams,cal_xy[:,1]);centerxy=np.array([pxcal(LAM),pycal(LAM)]);dispvec=np.array([pxcal.derivative()(LAM),pycal.derivative()(LAM)]);DISP=float(np.linalg.norm(dispvec));dhat=dispvec/DISP;direct_holdout_xy=np.asarray(w.chief_detector(orgc,LAM/1000.,ORDER)["xy"]);calibration_residual_um=float(np.linalg.norm((direct_holdout_xy-centerxy))*1000.)
+ix0=int(np.rint((centerxy[0]+36.864)/.009));iy0=int(np.rint((centerxy[1]+36.864)/.009));half=PATCH//2
+ix=np.arange(ix0-half,ix0+half+1);iy=np.arange(iy0-half,iy0+half+1);valid=(ix>=0)&(ix<8192);validy=(iy>=0)&(iy<8192);ix=ix[valid];iy=iy[validy];px=-36.864+(ix+.5)*.009;py=-36.864+(iy+.5)*.009
+# Gauss-Legendre subpixel area integral; weights average over each 9 um square.
+gn,gw=np.polynomial.legendre.leggauss(NSUB);gw=gw/2;subx=gn*.0045;suby=gn*.0045
+XX,YY=np.meshgrid(px,py);pixel_xy=np.column_stack((XX.ravel(),YY.ravel()));Qlocal=np.concatenate([np.column_stack((pixel_xy[:,0,None]+subx[a],pixel_xy[:,1,None]+suby[b])) for a in range(NSUB) for b in range(NSUB)],axis=0);Q=det["P"]+(np.column_stack((Qlocal,np.zeros(len(Qlocal))))@det["R"].T);NP=len(pixel_xy)
+cx,cy,kx,ky=w.g.curvatures(cam)
+def fit_node(origin):
+ pup=w.pupil_data(origin,LAM,ORDER,FIT_NR,FIT_NPHI);P=np.asarray(pup["points"]);loc=np.asarray(pup["local"]);wt=np.asarray(pup["weights"]);dirs,_=w.angle_rule(FIT_NR,FIT_NPHI,NA);uv=dirs[:,:2]/NA
+ if len(uv)!=len(P):raise RuntimeError("fit ray alignment failure")
+ qch=w.chief_detector(origin,LAM/1000.,ORDER);q0=det["P"]+np.r_[qch["xy"],0.]@det["R"].T;rr=np.linalg.norm(q0[None,:]-P,axis=1);W=np.asarray(pup["opls"])+rr;W-=np.average(W,weights=wt);keep=np.arange(len(W))%5!=0;hold=~keep;terms=terms_upto(DEG);A=design(uv[:,0],uv[:,1],terms);cxymat=np.linalg.lstsq(A[keep],loc[keep,:2],rcond=None)[0];coefw=np.linalg.lstsq(A[keep],W[keep],rcond=None)[0];xyerr=(A[hold]@cxymat-loc[hold,:2])*1000.;werr=(A[hold]@coefw-W[hold])*1e6
+ return qch,terms,cxymat,coefw,{"n_fit_rays":len(P),"degree":DEG,"map_holdout_p95_um":float(np.quantile(np.linalg.norm(xyerr,axis=1),.95)),"map_holdout_max_um":float(np.max(np.linalg.norm(xyerr,axis=1))),"opd_holdout_p95_nm":float(np.quantile(np.abs(werr),.95)),"opd_holdout_max_nm":float(np.max(np.abs(werr)))}
+def propagate(origin,qch,terms,cxymat,coefw):
+ gx0,gw0=np.polynomial.legendre.leggauss(NR);r=(gx0+1)*.5;wr=gw0*.5;phi=(np.arange(NPHI)+.5)*(2*np.pi/NPHI);U=(r[:,None]*np.cos(phi)[None,:]).ravel();V=(r[:,None]*np.sin(phi)[None,:]).ravel();A=design(U,V,terms);XY=A@cxymat;X,Y=XY.T;W=A@coefw
+ dxu=np.zeros(len(U));dxv=np.zeros(len(U));dyu=np.zeros(len(U));dyv=np.zeros(len(U))
+ for cc,(i,j) in zip(cxymat,terms):
+  if i:dxu+=cc[0]*i*U**(i-1)*V**j;dyu+=cc[1]*i*U**(i-1)*V**j
+  if j:dxv+=cc[0]*j*U**i*V**(j-1);dyv+=cc[1]*j*U**i*V**(j-1)
+ sag,gxv,gyv=saggrad(X,Y);J=np.abs(dxu*dyv-dxv*dyu)*np.sqrt(1+gxv*gxv+gyv*gyv);Rcam=np.asarray(cam["R"]);Pq=np.asarray(cam["P"])+(Rcam@np.column_stack((X,Y,sag)).T).T;N=(Rcam@np.column_stack((-gxv,-gyv,np.ones(len(X)))).T).T;N/=np.linalg.norm(N,axis=1)[:,None];q0=det["P"]+np.r_[qch["xy"],0.]@det["R"].T;rref=np.linalg.norm(q0[None,:]-Pq,axis=1);cos0=np.abs(np.einsum("ij,ij->i",((q0[None,:]-Pq)/rref[:,None]),N));tr=w.trace_path(origin,[0,0,1],LAM/1000.,ORDER);p0=tr["hits"][-1]["p"];d0=np.asarray(tr["direction"]);z=float((q0-p0)@d0);cosplane=np.abs(N@d0);rw=np.repeat(r*wr,NPHI)*(2*np.pi/NPHI);amp=np.sqrt(np.maximum(J,0))*rw*(cos0/np.maximum(cosplane,1e-12))*(z/rref);phasebase=W-rref;k=2*np.pi/(LAM*1e-6);out=np.empty(len(Q),float)
+ for start in range(0,len(Q),16):
+  q=Q[start:start+16];dv=q[:,None,:]-Pq[None,:,:];rr=np.linalg.norm(dv,axis=2);ob=np.abs(np.einsum("qpi,pi->qp",dv/rr[:,:,None],N));phs=np.remainder(k*(phasebase[None,:]+rr),2*np.pi);F=np.sum(amp[None,:]*ob*np.exp(1j*phs)/(LAM*1e-6*rr),axis=1);out[start:start+len(q)]=np.abs(F)**2
+ raw=out.reshape(NSUB,NSUB,NP);weights=gw[:,None]*gw[None,:];pix=np.einsum("ab,abn->n",weights,raw).reshape(len(iy),len(ix));return pix
+# Fixed candidate operator: integrate every valid pixel in fixed square patch, sum cross-dispersion rows; pixels are binned on calibrated local dispersion projection. This is an engineering candidate, not a taskbook-prescribed window.
+proj=((pixel_xy-centerxy[None,:])@dhat)*1000.;bin_um=9.;edges=np.arange(proj.min()-bin_um/2,proj.max()+bin_um*1.5,bin_um);x=(edges[:-1]+edges[1:])/2
+meta={"identity":"v57 full-core 2D pixel-area direct-RS anchor; pixel integrated then fixed projection-bin extraction","fiber":5,"wavelength_nm":LAM,"order":ORDER,"core_nodes_source":"v60 source_node_table.json original 37 equal-area nodes","core_nodes_total":len(src),"physical_fiber_center_mm":orgc.tolist(),"detector_active_shape":[8192,8192],"pixel_pitch_um":PIX,"pixel_center_indices":{"ix0":ix0,"iy0":iy0},"fixed_roi_pixel_shape":[len(iy),len(ix)],"requested_roi_pixel_shape":[PATCH,PATCH],"subpixel_gauss_order":NSUB,"dispersion_vector_local":dhat.tolist(),"dispersion_um_per_nm":DISP,"independent_calibration_wavelengths_nm":cal_lams.tolist(),"calibration_center_holdout_residual_um":calibration_residual_um,"fixed_operator":"area-integrate each 9um pixel with tensor Gauss-Legendre; sum pixel powers by fixed 9um projected-dispersion bins over fixed square ROI; no per-node recentering; finite ROI truncation reported","fit_pupil_grid":[FIT_NR,FIT_NPHI],"propagation_pupil_grid":[NR,NPHI],"pupil_model":"degree-8 OPD and pupil-coordinate fit; 20% ray holdout; smooth Jacobian amplitude","known_limits":["single fiber/order/wavelength anchor, not combined order extraction","fixed ROI is local 2D crop, not full 卤450um strip; report truncation and no PASS","scalar direct RS, unknown coatings/polarization, BODIES={} physical blockers absent","pupil/source quadrature convergence not yet established; preserve each stage"]}
+meta["input_sha256"]={"source_node_table":sha(TAB),"runner":sha(__file__),"wavefront_model":sha(CODE/"wavefront_huygens_pilot.py"),"v57_zmx":sha(ROOT/"work/01_simulation_models/multifiber_echelle_zemax_20261101_v57/v55_huygens_field_shift_validation.zmx")}
+cp=OUT/"checkpoint.json";start=time.time();records={}
+if cp.exists():
+ old=json.loads(cp.read_text(encoding="utf-8"));
+ if old.get("metadata",{}).get("input_sha256")==meta["input_sha256"]:records={int(x["node"]):x for x in old.get("node_results",[])}
+for s in src:
+ node=int(s["node"])
+ if node in records:continue
+ origin=np.array([s["field_x_mm"],s["field_y_mm"],0.]);qch,terms,cxy,cw,fd=fit_node(origin);pix=propagate(origin,qch,terms,cxy,cw);vec=pix.ravel();profile=np.histogram(proj,bins=edges,weights=vec)[0];rec={"node":node,"source_xy_mm":origin.tolist(),"area_weight":float(s["area_weight"]),"fit_diagnostics":fd,"pixel_map_shape":list(pix.shape),"pixel_map":pix.tolist(),"profile":profile.tolist(),"fwhm_projection_um":crossings(x,profile),"elapsed_s":time.time()-start};records[node]=rec;cp.write_text(json.dumps({"metadata":meta,"completed_nodes":sorted(records),"node_results":[records[k] for k in sorted(records)]},ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8");np.savez_compressed(OUT/f"node_{node:02d}.npz",pixel_map=pix,profile=profile,profile_x_um=x,area_weight=np.array(s["area_weight"]),pixel_x_index=ix,pixel_y_index=iy);print(json.dumps({"node":node,"completed":len(records),"total":len(src),"fwhm_projection_um":rec["fwhm_projection_um"]["fwhm_um"],"opd_holdout_p95_nm":fd["opd_holdout_p95_nm"],"elapsed_s":round(time.time()-start,1)},ensure_ascii=False),flush=True)
+weights=np.array([records[k]["area_weight"] for k in sorted(records)]);weights=weights/weights.sum();sumimg=np.sum(np.array([records[k]["pixel_map"] for k in sorted(records)])*weights[:,None,None],axis=0);sumprof=np.histogram(proj,bins=edges,weights=sumimg.ravel())[0];summary={"metadata":meta,"completed_nodes":sorted(records),"n_completed":len(records),"total_nodes":len(src),"weighted_fullcore_pixel_map":sumimg.tolist(),"weighted_extracted_profile":sumprof.tolist(),"profile_x_um":x.tolist(),"weighted_fwhm_projection_um":crossings(x,sumprof),"status":"FULLCORE_PIXEL_INTEGRATED_CANDIDATE_ANCHOR" if len(records)==len(src) else "PARTIAL_CORE_CHECKPOINT","not_acceptance":True};op=OUT/"result.json";op.write_text(json.dumps(summary,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8");print(json.dumps({"result":str(op),"sha256":sha(op),"n_nodes":len(records),"fwhm_um":summary["weighted_fwhm_projection_um"]["fwhm_um"],"elapsed_s":round(time.time()-start,1)},ensure_ascii=False),flush=True)

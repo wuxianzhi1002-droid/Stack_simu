@@ -1,0 +1,12 @@
+"""Independent initial-source equations from logical labels, not producer helper arrays."""
+import numpy as np
+def check_source(d,P,nc,na):
+ fi=d['fiber_id'].astype(np.int64);ci=d['core_id'].astype(np.int64);ai=d['angle_id'].astype(np.int64);ct=d['is_geometry_control'].astype(bool);br=d['accepted_branch'].astype(bool);M=P['relay_M'];F=P['fcol_mm'];off=P['parent_oap_offset_mm'];ns=P['source_NA'];ac=P['accepted_input_NA'];n=len(fi)
+ tests=dict(count=n==10*nc*na+5*(nc+1)*(na+1),control_count=int(ct.sum())==5*(nc+1)*(na+1),label_bounds=bool(((fi>=1)&(fi<=5)).all() and ((ci[~ct]>=0)&(ci[~ct]<nc)).all() and ((ai[~ct]>=0)&(ai[~ct]<na)).all() and ((ci[ct]>=-1)&(ci[ct]<nc)).all() and ((ai[ct]>=-1)&(ai[ct]<na)).all() and br[ct].all()))
+ r=.1*np.sqrt(np.maximum(ci+.5,0)/nc);phi=ci*np.pi*(3-np.sqrt(5.));r=np.where(ct,np.where(ci<0,0.,.1),r);phi=np.where(ct,2*np.pi*ci/nc,phi);core=np.column_stack([r*np.cos(phi),r*np.sin(phi)])
+ radius=np.sqrt(np.maximum(np.where(br,ac*ac*(ai+.5)/na,ac*ac+(ns*ns-ac*ac)*(ai+.5)/na),0))/M;theta=ai*np.pi*(3-np.sqrt(5.));radius=np.where(ct,np.where(ai<0,0.,ac/M),radius);theta=np.where(ct,2*np.pi*ai/na,theta);sine=np.column_stack([radius*np.cos(theta),radius*np.sin(theta)])
+ axis=np.array([off,0.,off*off/(4*F)-F]);axis=axis/np.linalg.norm(axis);x=np.cross([0.,1.,0.],axis);x=x/np.linalg.norm(x);y=np.array([0.,1.,0.]);pos=np.array([0.,0.,F])+M*core[:,0,None]*x+M*(core[:,1]+(fi-3)*P['fiber_pitch_mm'])[:,None]*y;dire=sine[:,0,None]*x+sine[:,1,None]*y+np.sqrt(1-(sine*sine).sum(1))[:,None]*axis;frac=(ac/ns)**2;w=np.where(ct,0.,np.where(br,frac,1-frac)/(nc*na));ids=(fi<<52)+(ct.astype(np.int64)<<51)+((~br).astype(np.int64)<<50)+((ci+ct.astype(np.int64))<<25)+(ai+ct.astype(np.int64))
+ residuals={}
+ for key,expected in [('source_core_input_xy_mm',core),('source_angle_input_sine_xy',sine*M),('source_angle_output_sine_xy',sine),('source_weight',w)]:residuals[key]=float(np.max(np.abs(d[key]-expected)))
+ residuals['initial_position_mm']=float(np.max(np.abs(d['positions'][:,0]-pos)));residuals['initial_direction']=float(np.max(np.abs(d['directions'][:,0]-dire)));tests['source_equations']=all(v<1e-12 for v in residuals.values());tests['unique_full_label_grid']=len(np.unique(ids))==n and np.array_equal(d['ray_id'],ids);tests['sampling_identity']=bool((d['sampling_config_id']==f'core{nc}_angle{na}').all())
+ return dict(passed=all(tests.values()),tests=tests,max_residuals=residuals)

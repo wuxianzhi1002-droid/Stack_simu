@@ -1,0 +1,9 @@
+import com.comsol.model.*; import com.comsol.model.util.*;
+public class Stage0MinimalRay { public static void main(String[] args) throws Exception {
+ Model m=ModelUtil.create("stage0"); m.label("Stage0 independent minimal ray optics");
+ m.component().create("comp1",true);m.component("comp1").geom().create("geom1",3);m.component("comp1").geom("geom1").lengthUnit("mm");
+ m.component("comp1").geom("geom1").create("blk1","Block");m.component("comp1").geom("geom1").feature("blk1").set("pos",new double[]{100,0,0});m.component("comp1").geom("geom1").feature("blk1").set("size",new double[]{1,1,1});m.component("comp1").geom("geom1").run();
+ m.component("comp1").physics().create("gop","GeometricalOptics","geom1");m.component("comp1").physics("gop").create("relg1","ReleaseGrid",-1);
+ m.component("comp1").physics("gop").feature("relg1").set("GridType","Hexapolar");m.component("comp1").physics("gop").feature("relg1").set("qcc",new String[]{"0[mm]","0[mm]","0[mm]"});m.component("comp1").physics("gop").feature("relg1").set("rcc",new String[]{"0","0","1"});m.component("comp1").physics("gop").feature("relg1").set("Rc","1[mm]");m.component("comp1").physics("gop").feature("relg1").setIndex("Ncr",2,0);m.component("comp1").physics("gop").feature("relg1").set("L0",new String[]{"0","0","1"});
+ m.component("comp1").mesh().create("mesh1");m.study().create("std1");m.study("std1").create("rtrac","RayTracing");m.study("std1").feature("rtrac").set("timestepspec","specifylength");m.study("std1").feature("rtrac").set("lunit","mm");m.study("std1").feature("rtrac").set("llist","range(0,10,50)");
+ m.save("stage0_minimal_config.mph");System.out.println("CONFIG_SAVED");m.study("std1").run();m.save("stage0_minimal_solved.mph");System.out.println("SOLVED_SAVED");ModelUtil.remove("stage0"); }}

@@ -1,0 +1,15 @@
+{
+  "task_id": "TASK_OPTILAND_FIVE_FIBER_HIGH_THROUGHPUT_20261109_03A",
+  "authoritative_version": "v2",
+  "files": {
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/calculate_throughput_geometry_v2.py": "fe5263289c4aa4a0e526c8805bf97177f5a1091894ac42185cf13789e558727f",
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/throughput_geometry_v2.json": "dc72455cc82b35d6abd806650d43282c045aa5bd15936d21c3745e840f1f28f3",
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/throughput_native_grating_rays_v2.npz": "16845e4b284f0879abfba1ce119e983f819a7051b10045ffed8dc890bce71fc7",
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/REPRODUCE.md": "089f64bbef52b96ea5d87abfd4666d3554d70d74d5471d9fa85778c8d56c0707",
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/STAGE3A_EXECUTOR_SUMMARY.md": "58a300dcbeb3f4f48b710de789ba472264310505fe9f4246c341e0ac953ded74",
+    "work/01_simulation_models/optiland_five_fiber_high_throughput_20261109_v1/executor/throughput_v2_stdout.log": "6bd1ad772e9e323a3925542822071edeae6b754d3a0b14b6bb68d77b797c4079",
+    "wiki/01_Projects/Optiland_Five_Fiber_High_Throughput_Review_20261109/TASK_STATE.md": "59c163ea8a5f24737935ca32f0277ecf82dd609dcb60d193e54231548d6edb13",
+    "wiki/01_Projects/Optiland_Five_Fiber_High_Throughput_Review_20261109/sources.md": "a433af75d49f8f441b7b07843fa90f464bf7a388cc016ab59cc6c7b8bc58dc11",
+    "wiki/01_Projects/Optiland_Five_Fiber_High_Throughput_Review_20261109/log.md": "b59a058e2685e1bc0e8ddea28bed32e2c5c00a46cffde146c6356464383da5c5"
+  }
+}

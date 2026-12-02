@@ -1,0 +1,26 @@
+# 接收端A/B整合 v4r5 复现说明
+
+任务 `TASK_RECEIVER_ROI_INTEGRATION_20261027_01`。本版本独立于v1-v4r1，保留所有失败包与回执。
+
+- 本地代码包：`work/02_analysis_code/receiver_roi_integration_20261027_v4r5/`
+- 本地输出：`work/04_results_and_datasets/receiver_roi_integration_20261027_v4r5/run_20261027_01/`
+- 版本单一来源：`receiver_package_identity.json`。代码先读该文件，将`package_version`与manifest版本核对；报告、continuation和P2续块记录使用已校验版本。
+- 云端根目录：`/mnt/stack_simu_data/STACK_simu/receiver_roi_integration_20261027_v4r5`；原生场及环境沿用已核验只读路径。
+- 运行示例：`bash code/launch_receiver.sh block_09 p1p2`。P1全部门槛通过后才执行P2。软预算3300秒、单块硬限3500秒、共享GPU锁。
+- P2跨块续行须使用新的递增block号及`p2`阶段；入口验证前一块存在终态回执，且P1报告/continuation哈希与当前包一致。
+- 代码包冻结后不热改；变更须复制到新独立版本。旧v4/v4r1失败材料不覆盖。
+
+本版本用于诊断P1旧/新理想接收比值不一致。`legacy_dual`仅作并列诊断，不替代物理Poynting默认路径、不改门槛；报告比较其与FFT/NUFFT差异，并记录腔网格、介质折射率和旧积分设置。未经结果验证不得据此判定根因。
+
+修正：复场已按固定接收轴去载波，FFT频率本身是相对频率；孔径与像面离焦使用相对频率，矢量功率计算只加回一次轴频率。P1报告保存逐ROI功率/比值。
+
+修正记录：v4r3在复场处理时遗留两个旧频率变量名，block_07在P1阶段触发NameError；v4r5把Jones变换后相同的绝对波矢网格传入通量计算，新增残留变量名静态测试。
+
+本地命令：`python -m unittest discover -s tests -v`；云端入口：`bash code/launch_receiver.sh block_09 p1p2`。单GPU、GPU锁串行，软预算3300秒、硬限3495秒。
+
+
+## block_09 diagnostic scope
+
+Only P1 is run first. The diagnostic adds a side-by-side `legacy_dual` flux convention copied from the frozen `continuous_receiver.py`, while the production/default receiver remains physical `E×H`; the P1 threshold remains `1e-8`. The report also records cavity/grid coordinate agreement, `c.nr`, path count, and frozen spatial integration settings. A positive compatibility result is evidence about implementation consistency, not a physical-model certification.
+
+Local checks: `python -m unittest discover -s tests -v`, Python AST parsing for every code module, and manifest size/SHA check. Upload command after checking the destination root is absent: `scp -r work/02_analysis_code/receiver_roi_integration_20261027_v4r5 GPU-cloud4090:/mnt/stack_simu_data/STACK_simu/`. Remote launch only after verifying machine, disk UUID, GPU UUID, no task process, and shared lock free. No existing version or result is overwritten.

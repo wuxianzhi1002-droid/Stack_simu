@@ -1,0 +1,4 @@
+from pathlib import Path
+import importlib.util,numpy as np,math
+E=Path(__file__).parent;s=importlib.util.spec_from_file_location('k',E/'angular_reference_kernel_v3.py');k=importlib.util.module_from_spec(s);s.loader.exec_module(k)
+d=np.array([[0.,0.,1.]]);L=np.array([400.]);n=k.index(L);a=math.radians(60);i=math.radians(30);N1=np.array([0,math.sin(i),-math.cos(i)]);N2=np.array([0,-math.sin(a-i),-math.cos(a-i)]);di=k.refract(d,N1,1/n);co=np.sum(di*N2,axis=-1);tan=n[...,None]*(di-co[...,None]*N2);rad=1-np.sum(tan*tan,axis=-1);print('n',n,'di',di,'N2',N2,'co',co,'tan',tan,'rad',rad,'refract',k.refract(di,N2,n))

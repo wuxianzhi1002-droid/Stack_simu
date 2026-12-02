@@ -1,0 +1,34 @@
+"""Candidate fast conjugate-plane LCT; compare with saved 400nm full wave.
+Ideal paraxial spherical relay with constant Jones fold and plate. Fixed FTS
+pupil included, but finite primary/fold apertures and spatially varying slab
+phase omitted; this is a numerical test, not a validated fast system.
+"""
+import json,time
+from pathlib import Path
+import numpy as np
+from scipy.signal import ZoomFFT
+ROOT=Path(__file__).resolve().parents[3];R=ROOT/'work/04_results_and_datasets/michelson_5roi_20261124_v1';O=R/'fast_lct_400_02';O.mkdir(parents=True,exist_ok=False)
+with np.load(R/'p0_main_zoom2_pad16_01/p0_main_400.npz') as z:source=z['fields'][:,:2].copy();x=z['x_m'].copy()
+with np.load(R/'vector_fts_transfer_01/transfer.npz') as z:Ja=z['J_reflected'].copy();Jb=z['J_transmitted'].copy();qx=z['qx'].copy();qy=z['qy'].copy()
+with np.load(R/'fiber_400_folded_02/fiber_data.npz') as z:xx=z['image_x_m'].copy();yy=z['image_y_m'].copy()
+g=json.loads((R/'unified_geometry_02/geometry.json').read_text(encoding='utf8'));fgeom=json.loads((R/'folded_layout_02/layout.json').read_text(encoding='utf8'));pm=json.loads((R/'folded_plate_mapping_02/mapping.json').read_text(encoding='utf8'));cent=np.array(pm['fixed_fiber_centers_mm'])*1e-3
+N=len(x);dx=x[1]-x[0];wl=400e-9;k=2*np.pi/wl;L1=g['mirror_z_from_p1_mm']*1e-3;L2=4.;focal=2.;AA=1-L2/focal;BB=L1+L2-L1*L2/focal;DD=1-L1/focal
+X,Y=np.meshgrid(x,x);input_phase=np.exp(1j*k*AA*(X*X+Y*Y)/(2*BB));ox,oy=np.meshgrid(xx-cent[0,0],yy-cent[0,1]);outphase=np.exp(1j*k*DD*(ox*ox+oy*oy)/(2*BB));fx=(xx-cent[0,0])/(wl*BB);fy=(yy-cent[0,1])/(wl*BB);zx=ZoomFFT(N,[fx[0],fx[-1]+fx[1]-fx[0]],m=len(fx),fs=1/dx);zy=ZoomFFT(N,[fy[0],fy[-1]+fy[1]-fy[0]],m=len(fy),fs=1/dx);px=np.exp(2j*np.pi*fx*(N//2)*dx);py=np.exp(2j*np.pi*fy*(N//2)*dx)
+# Same nominal constant mirror and chief fold polarization model as full wave.
+nf=np.array(fgeom['fold_normal_p1']);dout=np.array([0.,1.,0.]);din=dout-2*np.dot(dout,nf)*nf;s=np.cross(din,nf);s/=np.linalg.norm(s);pi=np.cross(s,din);po=np.cross(s,dout);ci=abs(np.dot(din,nf));metal=.7+7j;ct=np.sqrt(1-(1-ci**2)/metal**2);rs=(ci-metal*ct)/(ci+metal*ct);rp=(metal*ci-ct)/(metal*ci+ct);ib=np.array([[1.,0.,-din[0]/din[2]],[0.,1.,0.]]).T;ob=np.array(fgeom['fiber_plane_basis_x']+fgeom['fiber_plane_basis_y']).reshape(2,3).T;Jfold=ob.T@(rs*np.outer(s,s)+rp*np.outer(po,pi))@ib
+n=1.470127387399971;ciP=pm['plate_normal'][2];ctP=np.sqrt(1-(1-ciP*ciP)/n**2);ts=4*n*ciP*ctP/(ciP+n*ctP)**2;tp=4*n*ciP*ctP/(n*ciP+ctP)**2;Jconst=np.diag([tp,ts])@Jfold*((1-metal)/(1+metal));qz=np.sqrt(1-qx*qx-qy*qy);masks=[(ox-(c[0]-cent[0,0]))**2+(oy-(c[1]-cent[0,1]))**2<(100e-6)**2 for c in cent];pix=5e-6;Z=376.730313668
+
+def trans(F):
+ E=np.fft.ifft2(F,axes=(-2,-1));E=np.einsum('ij,jyx->iyx',Jconst,E);out=zy(zx(E*input_phase,axis=-1),axis=-2);out*=py[None,:,None]*px[None,None,:];return out*outphase[None]*dx**2/(1j*wl*BB)
+def power(E):return np.array([np.sum(abs(E[:,m])**2)*pix**2/(2*Z) for m in masks])
+def cross(A,B):return np.array([np.sum(A[:,m]*B[:,m].conj())*pix**2/(2*Z) for m in masks])
+test=[0,4,8,9,10,11,12];opds=np.r_[np.linspace(-.008,.008,9),[-.0071,-.0033,.0012,.0064]];rows=[];tic=time.perf_counter()
+for pol in range(2):
+ src=np.fft.fft2(source[pol],axes=(-2,-1));Fa=np.einsum('yxij,jyx->iyx',Ja,src);Fb=np.einsum('yxij,jyx->iyx',Jb,src);A=trans(Fa);pa=power(A)
+ with np.load(R/'fiber_400_folded_02'/f'pol{pol}_arm_a.npz') as z:refA=z['power'].copy()
+ for j in test:
+  B=trans(Fb*np.exp(1j*k*qz*opds[j]));pb=power(B);C=cross(A,B)*np.exp(1j*k*opds[j]);
+  with np.load(R/'fiber_400_folded_02'/f'pol{pol}_point{j:02d}.npz') as z:rb=z['power'].copy();rc=z['cross_slow'].copy()
+  rows.append({'polarization':pol,'opd_m':float(opds[j]),'arm_a_relative_error':((pa-refA)/refA).tolist(),'arm_b_relative_error':((pb-rb)/rb).tolist(),'cross_complex_error_relative_to_full_arm_a':(abs(C-rc)/refA).tolist()})
+r={'scope':'Candidate ABCD fast transform; no actual finite primary/fold pupils, no field-dependent correction plate or spherical aberration; fixed nominal chief Jones only. This is a diagnostic, not released for batch production.','A':AA,'B_m':BB,'D':DD,'seconds':time.perf_counter()-tic,'rows':rows,'max_abs_arm_a_relative_error':max(np.max(np.abs(q['arm_a_relative_error'])) for q in rows),'max_abs_arm_b_relative_error':max(np.max(np.abs(q['arm_b_relative_error'])) for q in rows),'max_cross_error_normalized':max(np.max(q['cross_complex_error_relative_to_full_arm_a']) for q in rows)}
+(O/'comparison.json').write_text(json.dumps(r,indent=2),encoding='utf8');print(json.dumps({k:v for k,v in r.items() if k!='rows'},indent=2))

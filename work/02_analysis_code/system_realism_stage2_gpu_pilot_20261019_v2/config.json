@@ -1,0 +1,42 @@
+{
+  "version": "system_realism_stage2_gpu_pilot_20261019_v2",
+  "scope": "GPU_interface_and_three_wavelength_effective_port_pilot_not_fullband_production",
+  "materials": "original_nominal_user_waiver_not_validated_identity",
+  "wavelengths_nm": [200.0, 400.0, 600.0],
+  "cases": {
+    "interior_A": [100.24, 0.0013, -0.0009, 23.0, 17.0, 47.0, 33.0],
+    "zero_tilt": [101.16, 0.0, 0.0, 26.0, 13.0, 44.0, 36.0]
+  },
+  "spatial": {
+    "grid": 3072,
+    "window_mm": 1.6,
+    "beam_mm": 1.0,
+    "profile": "hard",
+    "theta_deg": 0.1,
+    "na": 0.0125,
+    "pupil_radial": 512,
+    "pupil_azimuthal": 2048,
+    "roi_radial": 96,
+    "roi_azimuthal": 384,
+    "roi_um": 200.0,
+    "focus_um": 0.0,
+    "node_step_nm": 0.625,
+    "audit_returns": 12,
+    "roi_centers_m": [[0.0,0.0],[0.00025,0.0],[-0.00025,0.0],[0.0,0.00025],[0.0,-0.00025]]
+  },
+  "single_source_control": {
+    "source_xy_sigma": [1.0, 1.0],
+    "source_fwhm_um_xy": [100.0, 180.0],
+    "focal_length_mm": 203.2,
+    "relay_magnification": 1.0,
+    "chief_direction_deg_xy": [0.1, 0.0],
+    "polarization_probabilities": [0.5, 0.5],
+    "plane_wave_flux_density": 1.0,
+    "power_scale": "relative_pre_aperture_shape_control_not_source_collection_power"
+  },
+  "gates": {"closure_max_abs": 1e-9, "subsequent_discretization_max_abs": 2e-5},
+  "formal_report_axis": {"start_nm": 200.0,"stop_nm": 600.0,"step_nm": 0.02,"points_per_roi": 20001,"rois": 5,"holdouts": 17},
+  "fullband_qualified": false,
+  "real_OAP_validated": false,
+  "production_release": false
+}

@@ -1,0 +1,35 @@
+# 接收端A/B整合 v4r7 复现说明
+
+任务 `TASK_RECEIVER_ROI_INTEGRATION_20261027_01`。本版本独立于v1-v4r1，保留所有失败包与回执。
+
+- 本地代码包：`work/02_analysis_code/receiver_roi_integration_20261027_v4r7/`
+- 本地输出：`work/04_results_and_datasets/receiver_roi_integration_20261027_v4r7/run_20261027_01/`
+- 版本单一来源：`receiver_package_identity.json`。代码先读该文件，将`package_version`与manifest版本核对；报告、continuation和P2续块记录使用已校验版本。
+- 云端根目录：`/mnt/stack_simu_data/STACK_simu/receiver_roi_integration_20261027_v4r7`；原生场及环境沿用已核验只读路径。
+- 运行示例：`bash code/launch_receiver.sh block_10 p1p2`。P1全部门槛通过后才执行P2。软预算3300秒、单块硬限3500秒、共享GPU锁。
+- P2跨块续行须使用新的递增block号及`p2`阶段；入口验证前一块存在终态回执，且P1报告/continuation哈希与当前包一致。
+- 代码包冻结后不热改；变更须复制到新独立版本。旧v4/v4r1失败材料不覆盖。
+
+本版本用于诊断P1旧/新理想接收比值不一致。`legacy_dual`仅作并列诊断，不替代物理Poynting默认路径、不改门槛；报告比较其与FFT/NUFFT差异，并记录腔网格、介质折射率和旧积分设置。未经结果验证不得据此判定根因。
+
+修正：复场已按固定接收轴去载波，FFT频率本身是相对频率；孔径与像面离焦使用相对频率，矢量功率计算只加回一次轴频率。P1报告保存逐ROI功率/比值。
+
+修正记录：v4r3在复场处理时遗留两个旧频率变量名，block_07在P1阶段触发NameError；v4r7把Jones变换后相同的绝对波矢网格传入通量计算，新增残留变量名静态测试。
+
+本地命令：`python -m unittest discover -s tests -v`；云端入口：`bash code/launch_receiver.sh block_10 p1p2`。单GPU、GPU锁串行，软预算3300秒、硬限3495秒。
+
+
+## block_09 diagnostic scope
+
+Only P1 is run first. The diagnostic adds a side-by-side `legacy_dual` flux convention copied from the frozen `continuous_receiver.py`, while the production/default receiver remains physical `E×H`; the P1 threshold remains `1e-8`. The report also records cavity/grid coordinate agreement, `c.nr`, path count, and frozen spatial integration settings. A positive compatibility result is evidence about implementation consistency, not a physical-model certification.
+
+Local checks: `python -m unittest discover -s tests -v`, Python AST parsing for every code module, and manifest size/SHA check. Upload command after checking the destination root is absent: `scp -r work/02_analysis_code/receiver_roi_integration_20261027_v4r7 GPU-cloud4090:/mnt/stack_simu_data/STACK_simu/`. Remote launch only after verifying machine, disk UUID, GPU UUID, no task process, and shared lock free. No existing version or result is overwritten.
+
+
+## block_10 correction
+
+Frozen `Cavity.paths(returns=12)` returns 13 physical sample-return fields (prompt plus 12 returns); `c.incident` is the separate reference field. v4r2-v4r5 incorrectly added the reference field into the sample and also expected 12 paths in the P2 field builder. v4r7 centralizes the 13-path coherent sum in `receiver_eval.coherent_return_field`, keeps the reference separate, and updates both P1/P2 path-count checks. No optical thresholds or model bounds changed.
+
+## block_11 correction
+
+block_10 showed that the P1 legacy-ideal comparison had overridden the frozen relay's f3 from 50.8 mm to 203.2 mm and used a 200 um image-plane fiber, rather than the frozen 50 um fiber. The comparison must use the package's f2=203.2 mm, f3=50.8 mm (|m|=0.25), 50 um image-plane core (200 um object-equivalent), 5.08 mm pupil and NA=0.0125. v4r7 derives f2/f3/fiber from the frozen receiver configuration, reports those geometry values, and adds a regression test. The 1e-8 legacy-degeneration gate is unchanged.

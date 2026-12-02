@@ -1,0 +1,5 @@
+# v16 positional surface-type adapter
+
+Same exact task/report, same physical candidate as v15, output_version v16. v15 failed during construction because its layout wrapper did not accept the native builder's positional DiffractionGrating type argument; no complete v15 model/trace was produced. v15 source and failure report remain unchanged. v16 adds a narrow positional-to-keyword adapter; all fixed geometry changes and original source/NA/detector targets remain v15 inputs, now fully saved in v16 config.
+
+Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v16/run_native_p1.py` from repository root. Uses local v15 layout/v13 builder/v8-v10 API helper chain; frozen v13 SHA enforced by v15. Actual v16 entry/config SHA in final report. All model/results in matching v16 namespace, existing final report refuses overwrite. Only owned API application launched/closed; no install/remote work. Native representative geometry remains a candidate and does not establish PSF/FWHM or fullband coverage. Code index: entry adapter, complete config, this reproduction record.

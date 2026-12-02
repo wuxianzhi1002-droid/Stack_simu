@@ -1,0 +1,12 @@
+import json,sys,os,time,hashlib,importlib.util
+from pathlib import Path
+import numpy as np
+p=Path(__file__).with_name('lct_anchor.py');sp=importlib.util.spec_from_file_location('m',p);m=importlib.util.module_from_spec(sp);sys.modules[sp.name]=m;sp.loader.exec_module(m);w=m.w;m.models=m.models[:3];G=m.BASE/f'geometry_{w:g}.json';meta=m.O/f'field_interface_{w:g}.json';data=json.loads(meta.read_text());rows=data['rows'];ck=m.BASE/f'first_checkpoint_{w:g}.npz';signature=hashlib.sha256(G.read_bytes()+meta.read_bytes()+p.read_bytes()+Path(__file__).read_bytes()).hexdigest();cross=np.zeros((5,2),complex);power=np.zeros((3,5));start=0
+if ck.exists():
+ a=np.load(ck);assert str(a['signature'])==signature;start=int(a['done']);cross=a['cross'];power=a['power'];print('resume mode',start,flush=True)
+t0=time.perf_counter()
+for j in range(start,len(rows)):
+ row=rows[j];f=np.load(m.O/row['output'])['field_bs'].astype(complex);f=np.roll(f[:,:,::-1],1,axis=-1);f[0]*=-1;F,W=m.calc(f,24,64);ref=-.5*F[0];wt=row['source_weight']*row['polarization_weight'];power+=wt*np.sum(abs(F)**2*W[None,None,None],axis=(2,3,4));cross+=wt*np.sum(F[1:]*np.conj(ref)[None]*W[None,None,None],axis=(2,3,4)).T
+ if (j+1)%5==0:
+  tmp=m.BASE/f'first_checkpoint_{w:g}.tmp.npz';np.savez_compressed(tmp,done=j+1,cross=cross,power=power,signature=signature);tmp.replace(ck);print('mode',j+1,'seconds',time.perf_counter()-t0,flush=True)
+geom=json.loads(G.read_text());L=geom['L_um'];bx=geom['beta_x_deg'];by=geom['beta_y_deg'];centers=np.array([[0,0],[-250,0],[250,0],[0,-250],[0,250]],float);local=L+centers@np.tan(np.deg2rad([bx,by]));orders=np.array([0,1]);phase=np.exp(-1j*4*np.pi/w*local[:,None]*1000*orders[None,:]);shape=cross/cross[:,0,None]*phase;np.savez_compressed(m.BASE/f'first_overlap_{w:g}.npz',cross=cross,power=power,K=shape,orders=orders,signature=signature);out={'anchor':os.environ['ABCD_ANCHOR'],'wavelength_nm':w,'elapsed_s_this_run':time.perf_counter()-t0,'modes':len(rows),'source_normalization':'same source mode weight and polarization weight once; no TMM coefficients or target observation used','shape_definition':'Cj/C0 * exp(-i 4 pi j L_ROI / lambda); Cj are independently traced raw path/reference overlaps','min_abs_C0':float(np.min(abs(cross[:,0]))),'K1_abs':abs(shape[:,1]).tolist(),'K1_phase_rad':np.angle(shape[:,1]).tolist(),'signature':signature};(m.BASE/f'first_overlap_{w:g}.json').write_text(json.dumps(out,indent=2));print(json.dumps(out,indent=2))

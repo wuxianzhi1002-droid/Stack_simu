@@ -1,0 +1,22 @@
+{
+  "task_id": "TASK_OAP_TILT_DEFAULT_20261026_01",
+  "version": "oap_tilt_default_20261026_postprocess_v1",
+  "purpose": "read-only audit of collected cloud run outputs",
+  "files": [
+    {
+      "path": "audit_completed_run.py",
+      "sha256": "21af3df4e4b16f222504ade5f33a822456d1a381935081f1294fff772cc33e9a",
+      "bytes": 11678
+    },
+    {
+      "path": "REPRODUCTION.md",
+      "sha256": "8ea6cb3a5bf50bbfe8011e8b627d46c0a5d5cee026bc22995aec8c7218177113",
+      "bytes": 1663
+    }
+  ],
+  "dependencies": [
+    "Python 3",
+    "NumPy"
+  ],
+  "execution": "local postprocessing only; optional read-only SSH for remote SHA comparison"
+}

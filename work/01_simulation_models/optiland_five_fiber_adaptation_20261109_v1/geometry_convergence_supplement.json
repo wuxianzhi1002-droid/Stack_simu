@@ -1,0 +1,44 @@
+{
+  "task_id": "TASK_OPTILAND_FIVE_FIBER_ADAPTATION_20261109_01",
+  "scope": "metadata clarification only; no optical retrace and no source endpoint or scientific NPZ modification",
+  "overlap_robustness": {
+    "result": "robustly present at tested local sampling levels",
+    "direct_same_pixel_counts": {
+      "4x24": 113,
+      "8x64_combined": 123,
+      "10x96_combined": 128
+    },
+    "interpretation": "The order-45/order-46 sampled ray supports continue to occupy the same CCD pixels across refinements. This supports the negative geometric feasibility decision; it is not a claim that signed support geometry has fully converged."
+  },
+  "width_stability": {
+    "8x64_combined_to_10x96_combined_percent_change": {
+      "m45_u_pct": 0.7009780796648712,
+      "m45_v_pct": 0.7463434067816133,
+      "m46_u_pct": 0.700614872710914,
+      "m46_v_pct": 0.7429423960411796
+    },
+    "criterion_percent": 2.0,
+    "criterion_met": true
+  },
+  "signed_SAT_gap": {
+    "8x64_mm": -0.11939603543279453,
+    "10x96_mm": -0.12110201431359968,
+    "absolute_change_mm": 0.001705978880805148,
+    "pixel_pitch_mm": 0.0135,
+    "absolute_change_pixels": 0.12636880598556652,
+    "criterion_pixels": 0.1,
+    "criterion_mm": 0.00135,
+    "criterion_met": false,
+    "conclusion": "NOT CONVERGED to the 0.1-pixel signed-gap diagnostic threshold. Do not treat the zero pixel-support gap caused by overlap as signed-SAT convergence."
+  },
+  "original_json_status_retained": false,
+  "source_index_verification": {
+    "effective_version": "v3",
+    "parents": 90,
+    "max_source_lmn_abs_component_residual": 2.8354646408601525e-08,
+    "max_float32_wavelength_label_error_nm": 3.0232586254896887e-05,
+    "original_run_manifest_sha256": "91be73f1a7189db4750ce1e183e70a53145a266471d96a35c2db923e29dfbe79",
+    "v2_manifest_sha256": "4c717ef46e0ed24fa105b550403adaedbf082714c97ad1d211a1cdd5d7304637",
+    "fiber_identity": "fiber_id_local=1 maps to array_fiber_id=3 (du=0)"
+  }
+}

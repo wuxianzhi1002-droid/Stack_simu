@@ -1,0 +1,15 @@
+import argparse,json,sys,importlib.util
+from pathlib import Path
+import numpy as np
+from scipy.interpolate import CubicSpline
+R=Path(__file__).resolve().parents[3];import os;O=R/'work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1'/os.environ['RF_CASE'];D=O/'full13_scan';centers=np.array(json.loads((R/'work/04_results_and_datasets/michelson_sample_arm_optiland_20261128_v1/geometry.json').read_text())['fiber_centers_mm']);P=argparse.ArgumentParser();P.add_argument('--train',nargs='+',type=int,required=True);P.add_argument('--holdout',type=int,required=True);a=P.parse_args();p=R/'work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/bundle/frozen_snapshot/work/02_analysis_code/open_optics_validation_20261002/interfaces.py';spec=importlib.util.spec_from_file_location('it',p);it=importlib.util.module_from_spec(spec);sys.modules[spec.name]=it;spec.loader.exec_module(it)
+def n(w):
+ u=(w/1000)**2;return np.sqrt(1+sum(b*u/(u-c) for b,c in ((.683740494,.004603528690),(.420323613,.01339688560),(.585027480,64.49327320))))
+def fac(w):
+ nw=n(w);ns=it.indices([w],reference=float(nw));rw=it.rt([w],ns[1:],[30,10,40,40],polarization='s')[0][0];r=(nw-1)/(nw+1);tout=4*nw/(nw+1)**2;return np.r_[.5*tout*r,np.array([.5*tout*4*nw/(1+nw)**2*rw*(-r*rw)**(j-1) for j in range(1,13)])]
+def read(w):
+ d=np.load(D/f'gh5_{w}_polar_fast_gram.npz');mod=json.loads((O/f'ray_lct_all_{w}.json').read_text());
+ def action(model):
+  q=np.array(model['chief']);M=np.array(model['jacobian'])[:4,:];B=M[:2,2:4];D0=M[2:4,2:4];T=D0@np.linalg.inv(B);y=centers-q[:2];return q[4]+y@q[2:4]+.5*np.einsum('ni,ij,nj->n',y,T,y)
+ phase=np.stack([action(z)-action(mod[0]) for z in mod[1:]],axis=1);factors=fac(w)[None,:]*np.exp(2j*np.pi/(w*1e-6)*phase);return d['cross']/factors,d['gram']/(factors[:,:,None]*np.conj(factors[:,None,:])),d['Pr'],factors,d['cross'],d['gram']
+train=sorted(a.train,key=n);assert min(n(v) for v in train)<n(a.holdout)<max(n(v) for v in train);r=[read(w) for w in train];actual=read(a.holdout);xi=np.array([n(w) for w in train]);x=n(a.holdout);est=[CubicSpline(xi,np.array([t[j] for t in r]),axis=0)(x) for j in range(3)];factors=actual[3];C=(est[0]*factors).sum(axis=1);C0=actual[4].sum(axis=1);P=(est[1]*(factors[:,:,None]*np.conj(factors[:,None,:]))).sum(axis=(1,2)).real;P0=actual[5].sum(axis=(1,2)).real;result={'train_wavelengths_nm':train,'independent_holdout_nm':a.holdout,'cross_total_relative_by_roi':(abs(C-C0)/abs(C0)).tolist(),'cross_total_abs_error_by_roi':abs(C-C0).tolist(),'actual_cross_abs_by_roi':abs(C0).tolist(),'sample_power_relative_by_roi':(abs(P-P0)/P0).tolist(),'reference_power_relative_by_roi':(abs(est[2]-actual[2])/actual[2]).tolist(),'decomposition':'remove per-core reference-plane quadratic eikonal and TMM path coefficient before spline in C79 refractive index; do not interpolate fast phase','warning':'not a proof between nodes; errors relative to small cross can be unstable'};dest=D/f'holdout_v4_{a.holdout}_train_{"_".join(str(i) for i in sorted(train))}.json';dest.write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))

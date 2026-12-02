@@ -1,0 +1,24 @@
+{
+  "files": {
+    "REPRODUCTION.md": "dbaf7351d088883a1524222ee4d09d213321c9ea8c19f790bda2cefb1ce7d6bc",
+    "code/cloud_static_check.py": "a95eeaf0547c9bd77ada863c0cf06a32ae88781943bd7f8742b15846c8313c9d",
+    "code/freeze_package.py": "be5f192cf8901543e00b71fcb8423bb507c7eafe92994e85930d013b64a55b53",
+    "code/inverse_backend_v2.py": "a6b5162bf329fed687021b639e2280d141cd552a001c5538eb89184689787361",
+    "code/launch_p4.sh": "f55075bd71f30951627285ab700fc56eb7a3f1c11cc2520b14b332b5c5c5603a",
+    "code/locked_run_p4.sh": "9d59b2a811ee377cd6002a24cf58eb19b6d03eaf01aa00c150dd76c7017f4ce8",
+    "code/preflight_p4.py": "92b2588312fc9f3406db2de9c88104bb0ba0c62d83e72e1ae9d0a03d17faf131",
+    "code/qualification_v2.py": "cbc06004b69c38fbd450fc87052fac3dbeedab7031a8b2c9bf40da4eb26becc4",
+    "code/run_receiver_p4.py": "dfcd98bdb522835bc791c306898a611d4c696c0b152cea5283f2308b71e0cbf4",
+    "data/instrument.json": "854f9c2a1e10fc1ef9a1617a44a8c2a4f6ce347d7153eef35d55e392ee955e35",
+    "data/instrument.npz": "3c15ddce53251c5a36708729d3dce70f4364cbfae9b57457134d719e3329e635",
+    "data/known.json": "1722b48397f22a5941a6f73de3a018a6c444ee4c08ec7c5b943b2dfba33136c8",
+    "data/reference_calibration.npz": "3e1870f80456ebb79b8b6b439f4a20eca3ba2126b25ede9f88de53593cd064ca",
+    "frozen/array_namespace.py": "75f9235f0aadc468a8e0f997b98261da7e896508ef717c677d566d0a9ddf7b2a",
+    "frozen/commercial_model.py": "bcfb069bb7e902353b70bc4fba0320e056d955d91824f08b26814248348d48d3",
+    "frozen/interfaces.py": "0cf0358f518f9e9fa6e8d8b82dd5a6b9c4e3b8027eb5119f566b29ff6a4cbf61",
+    "frozen/seven_backend.py": "6b0a20329d03f5c89c23961407a9efeb4dce1aa894f71bb0e3f7634d9427a4a4",
+    "p4_cases.json": "6ed81bc16941904509ceee93ba3b34daf42a7411be14e1c1527daefdcf1d0904"
+  },
+  "task_id": "TASK_RECEIVER_ROI_INTEGRATION_20261027_01",
+  "version": "receiver_roi_integration_20261028_p4_v2"
+}

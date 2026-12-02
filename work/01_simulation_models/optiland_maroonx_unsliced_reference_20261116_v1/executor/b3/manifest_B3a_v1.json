@@ -1,0 +1,247 @@
+{
+  "task_id": "TASK_OPTILAND_MAROONX_UNSLICED_20261116_01",
+  "stage": "B3a_ONLY",
+  "generated_utc_note": "local task execution, timestamp recorded by filesystem; no remote compute",
+  "python_executable": "work/06_environment/open_optics_validation_20261001/Scripts/python.exe",
+  "python_version": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "optiland_version": "0.6.2",
+  "bounded_native_ray_histories": 187560,
+  "raw_files": 8,
+  "input_manifest_sha256": "238ae101b72c812de353091a5b4fe472bac4e85d86aa73210ca22fc989c9cd7e",
+  "files": [
+    {
+      "path": "executor/b3/native_pilot_controls_v1.py",
+      "bytes": 4580,
+      "sha256": "21d01e919ca0e4cfbdf675ee254dff8dd7ebbb5df29c3712cc2f5f5ef301d072"
+    },
+    {
+      "path": "executor/b3/results/native_pilot_controls_v1.json",
+      "bytes": 1686,
+      "sha256": "edc0b1ed9c9bd654434a4d114abb8557254b3053737b15222052dc07da9b53c8"
+    },
+    {
+      "path": "executor/b3/run_b3a_native_frozen_v2.py",
+      "bytes": 15771,
+      "sha256": "4d3613fae66f8840b0878a8671f45e304dc64d4febb8627a79adc9757a27305c"
+    },
+    {
+      "path": "executor/b3/input_manifest_v1.json",
+      "bytes": 13810,
+      "sha256": "238ae101b72c812de353091a5b4fe472bac4e85d86aa73210ca22fc989c9cd7e"
+    },
+    {
+      "path": "executor/b3/models/B3a_fixed_geometry_v1.json",
+      "bytes": 3555,
+      "sha256": "7017fcf77e14417afe14ac7f0f582d00888b89ae9a6263930d1b860bc7111c74"
+    },
+    {
+      "path": "executor/b3/TASK_STATE_B3.md",
+      "bytes": 1270,
+      "sha256": "adccb263501f52e152febb95e5ba7cb1fddde306fcfccf78b08a22ceaed0046e"
+    },
+    {
+      "path": "executor/b3/B3A_READY.md",
+      "bytes": 1408,
+      "sha256": "1358f7125b59ea4f96ded20366121200ac3519471bc432c55eadcdeae3d4941e"
+    },
+    {
+      "path": "executor/b3/checkpoints/B3a_checkpoint_v1.json",
+      "bytes": 3962,
+      "sha256": "0fd7fbe9644434caea69733d41050ad281ea16ee0b5ecfec67ffd0bf6aefef25"
+    },
+    {
+      "path": "executor/b3/results/B3a_execution_summary_v1.json",
+      "bytes": 5065,
+      "sha256": "a19da643eca9623fb77f8c4defe7f048b3ac24ec10b73dda5c7949820634619d"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_blue_q-1_anchor_300_v1.npz",
+      "bytes": 6931197,
+      "sha256": "53b7dd42d7e0ec8cd126fdfe34a744c8282099c2caf2a5e125fb7dad5ce1ca0e"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_blue_q-1_fsr_m90_hi_v1.npz",
+      "bytes": 6950909,
+      "sha256": "af0b16ef94367b32661d518acf9a2e71488cb60987499c575f88b415b2ab2185"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_red_q-1_anchor_500_v1.npz",
+      "bytes": 6830664,
+      "sha256": "769a03fac0e6c8cb5ed994c1c887d6391e4c12be83eec1c13c19c21cdb8ee28f"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_red_q-1_fsr_m55_hi_v1.npz",
+      "bytes": 6874989,
+      "sha256": "1811c6f2a34f0aa3dd84ca3c6b21a9eba904a42e36687de70fbbc6c2ab88c77b"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_blue_q+0_anchor_300_v1.npz",
+      "bytes": 6929294,
+      "sha256": "04467ec6d1bec4c7227256f8139cdc52df99e55c9f683213f83e9dfc79183054"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_blue_q+0_fsr_m90_hi_v1.npz",
+      "bytes": 6954526,
+      "sha256": "2d18995c71770417132a18116730dd23f6b275fbcd2386c3379b82c35439da2b"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_red_q+0_anchor_500_v1.npz",
+      "bytes": 6826511,
+      "sha256": "02a381dfef733d3df155e734c9731d458bf3a9dd6460512c76ef41bda736a008"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_red_q+0_fsr_m55_hi_v1.npz",
+      "bytes": 6867104,
+      "sha256": "33e477cbb8d0e72eeb4841d577abaddf135238c5daf1458f7985c6c6e4cdb75d"
+    },
+    {
+      "path": "executor/b3/results/B3a_execution_summary_v1.json",
+      "bytes": 5065,
+      "sha256": "a19da643eca9623fb77f8c4defe7f048b3ac24ec10b73dda5c7949820634619d"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_blue_q-1_anchor_300_v1.json",
+      "bytes": 10307,
+      "sha256": "71321e33ae1e4d24fc1d04af3e22425d6e1794b541386e9d3183284cb7066060"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_blue_q-1_fsr_m90_hi_v1.json",
+      "bytes": 10476,
+      "sha256": "0ed7a80c0b03afffe3e12fda6acce85664195ca287d574e42947f3cec085da3b"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_red_q-1_anchor_500_v1.json",
+      "bytes": 10317,
+      "sha256": "436f6345181a85945f624ba2701cd9b4213ed6398bcf42f13a2c222ef2ba54a9"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_red_q-1_fsr_m55_hi_v1.json",
+      "bytes": 10498,
+      "sha256": "e083c371188e6ff535769e85d67b94185ec2747a0875ca4d35a2b99fa9fae816"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_blue_q+0_anchor_300_v1.json",
+      "bytes": 10315,
+      "sha256": "b26a5c5c57039d63afe42932fc820a6a1724ff59679488aea64938014e39d5cc"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_blue_q+0_fsr_m90_hi_v1.json",
+      "bytes": 10483,
+      "sha256": "9ae2fe3e08f0240f45880db4533d3df5c66ff49e6599c868c64d5fc7e1ccb314"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_red_q+0_anchor_500_v1.json",
+      "bytes": 10324,
+      "sha256": "fd88a00d9c34588c54a95e0396a070e17874e277a67082ea0c106e1dfd3e9b11"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_red_q+0_fsr_m55_hi_v1.json",
+      "bytes": 10505,
+      "sha256": "a7a36e51ada7e176ea7d0c2073ca9ede09a48fd7b7b235cd4d387a5ea629017c"
+    },
+    {
+      "path": "executor/b3/REPRODUCE_B3a.md",
+      "bytes": 1554,
+      "sha256": "766717ead644ae539a1cdc8af9b3d30122a7362cc06b2a607a604e60a1b3baed"
+    }
+  ],
+  "known_failures_preserved": [
+    "B3a_failure_v1.json contains initial pilot code path/declaration errors; no successful output was overwritten."
+  ],
+  "scope_limit": "Four case/q bundles; not B3b, full band, all q, or CCD.",
+  "formal_b3a_raw_files": [
+    {
+      "path": "executor/b3/raw/B3a_selected_blue_q-1_anchor_300_v1.npz",
+      "bytes": 6931197,
+      "sha256": "53b7dd42d7e0ec8cd126fdfe34a744c8282099c2caf2a5e125fb7dad5ce1ca0e"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_blue_q-1_fsr_m90_hi_v1.npz",
+      "bytes": 6950909,
+      "sha256": "af0b16ef94367b32661d518acf9a2e71488cb60987499c575f88b415b2ab2185"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_red_q-1_anchor_500_v1.npz",
+      "bytes": 6830664,
+      "sha256": "769a03fac0e6c8cb5ed994c1c887d6391e4c12be83eec1c13c19c21cdb8ee28f"
+    },
+    {
+      "path": "executor/b3/raw/B3a_selected_red_q-1_fsr_m55_hi_v1.npz",
+      "bytes": 6874989,
+      "sha256": "1811c6f2a34f0aa3dd84ca3c6b21a9eba904a42e36687de70fbbc6c2ab88c77b"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_blue_q+0_anchor_300_v1.npz",
+      "bytes": 6929294,
+      "sha256": "04467ec6d1bec4c7227256f8139cdc52df99e55c9f683213f83e9dfc79183054"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_blue_q+0_fsr_m90_hi_v1.npz",
+      "bytes": 6954526,
+      "sha256": "2d18995c71770417132a18116730dd23f6b275fbcd2386c3379b82c35439da2b"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_red_q+0_anchor_500_v1.npz",
+      "bytes": 6826511,
+      "sha256": "02a381dfef733d3df155e734c9731d458bf3a9dd6460512c76ef41bda736a008"
+    },
+    {
+      "path": "executor/b3/raw/B3a_zero_order_control_red_q+0_fsr_m55_hi_v1.npz",
+      "bytes": 6867104,
+      "sha256": "33e477cbb8d0e72eeb4841d577abaddf135238c5daf1458f7985c6c6e4cdb75d"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_blue_q-1_anchor_300_v1.json",
+      "bytes": 10307,
+      "sha256": "71321e33ae1e4d24fc1d04af3e22425d6e1794b541386e9d3183284cb7066060"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_blue_q-1_fsr_m90_hi_v1.json",
+      "bytes": 10476,
+      "sha256": "0ed7a80c0b03afffe3e12fda6acce85664195ca287d574e42947f3cec085da3b"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_red_q-1_anchor_500_v1.json",
+      "bytes": 10317,
+      "sha256": "436f6345181a85945f624ba2701cd9b4213ed6398bcf42f13a2c222ef2ba54a9"
+    },
+    {
+      "path": "executor/b3/results/B3a_selected_red_q-1_fsr_m55_hi_v1.json",
+      "bytes": 10498,
+      "sha256": "e083c371188e6ff535769e85d67b94185ec2747a0875ca4d35a2b99fa9fae816"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_blue_q+0_anchor_300_v1.json",
+      "bytes": 10315,
+      "sha256": "b26a5c5c57039d63afe42932fc820a6a1724ff59679488aea64938014e39d5cc"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_blue_q+0_fsr_m90_hi_v1.json",
+      "bytes": 10483,
+      "sha256": "9ae2fe3e08f0240f45880db4533d3df5c66ff49e6599c868c64d5fc7e1ccb314"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_red_q+0_anchor_500_v1.json",
+      "bytes": 10324,
+      "sha256": "fd88a00d9c34588c54a95e0396a070e17874e277a67082ea0c106e1dfd3e9b11"
+    },
+    {
+      "path": "executor/b3/results/B3a_zero_order_control_red_q+0_fsr_m55_hi_v1.json",
+      "bytes": 10505,
+      "sha256": "a7a36e51ada7e176ea7d0c2073ca9ede09a48fd7b7b235cd4d387a5ea629017c"
+    }
+  ],
+  "formal_case_set": [
+    "executor/b3/raw/B3a_selected_blue_q-1_fsr_m90_hi_v1.npz",
+    "executor/b3/raw/B3a_selected_red_q-1_fsr_m55_hi_v1.npz",
+    "executor/b3/raw/B3a_zero_order_control_blue_q+0_fsr_m90_hi_v1.npz",
+    "executor/b3/raw/B3a_zero_order_control_red_q+0_fsr_m55_hi_v1.npz"
+  ],
+  "exploratory_preserved_case_set": [
+    "executor/b3/raw/B3a_selected_blue_q-1_anchor_300_v1.npz",
+    "executor/b3/raw/B3a_selected_red_q-1_anchor_500_v1.npz",
+    "executor/b3/raw/B3a_zero_order_control_blue_q+0_anchor_300_v1.npz",
+    "executor/b3/raw/B3a_zero_order_control_red_q+0_anchor_500_v1.npz"
+  ],
+  "file_scope_note": "Eight raw bundles retained: four formal B3a pilot bundles and four earlier exploratory bundles. Parent formal audit covers formal set; parent exploratory audit covers earlier set. No files removed."
+}

@@ -1,0 +1,309 @@
+{
+  "task_id": "TASK_OPTILAND_PAPER_CAMERA_20261106_01",
+  "created_utc": "2026-11-06T05:00:29+00:00",
+  "source_code": [
+    {
+      "path": "build_camera_model.py",
+      "sha256": "702b8afd2d361552d941c2b2fa225ab0afe7c29b49603ae0a0c6191b27e2e4eb"
+    },
+    {
+      "path": "camera_convergence_validation.py",
+      "sha256": "07932b88ede4d82930a7d5273546d88c3cdb1a299bec6efac31409ab0a8252ae"
+    },
+    {
+      "path": "camera_final_analysis.py",
+      "sha256": "656575756c416e56dc032039101334b7817d724e2a302f355f631016010dfca5"
+    },
+    {
+      "path": "line_profile_convergence.py",
+      "sha256": "64cea51a706d0685a3dbac1f64a52a7e5c49a62b3ceb349fc809d90ba0cd7cc6"
+    },
+    {
+      "path": "make_camera_figures.py",
+      "sha256": "fda68e8ea9071ab0224f9c7a70554303e283bfeb8869096968f5c3b74d69421b"
+    },
+    {
+      "path": "finalize_camera_manifest.py",
+      "sha256": "c4c3d7951119b19ae66e26670871058fa21888b77c716c077a2166a564a5b542"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "work\\01_simulation_models\\optiland_paper_crossdisperser_20261106_v1\\build_prism_model.py",
+      "bytes": 45557,
+      "sha256": "007c9874c1e172b38f4fb9c4e05a92de151eb8359d8e6f343964bdb3e094c3f6"
+    },
+    {
+      "path": "work\\01_simulation_models\\optiland_paper_crossdisperser_20261106_v1\\ray_traces_all_conditions.csv",
+      "bytes": 53427479,
+      "sha256": "fd38ece616f8bf91845dcb49ac642a9f9922ff05bdca1fcb97af5f8dbc4fb36b"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\results_v3\\system_parameters_v3.json",
+      "bytes": 8321,
+      "sha256": "7881efc569cdd46e239445ed59cf6804202060df555d8c54ef44bb01811dcb95"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\results_v3\\order_intervals_v3.csv",
+      "bytes": 6907,
+      "sha256": "f8fe0c6030a0a1e8939b8549e9f01e3dc5a24a9849d90fb691f540814dd51bcf"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\material_caf2_2014.json",
+      "bytes": 1182,
+      "sha256": "82918a1f7711f9b187d0d85111d8b5a41baaecc93b6697d9fe10a242e9567fe6"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\design_model_v3.py",
+      "bytes": 10234,
+      "sha256": "2dafb9e298217b373f72bcfb9f30615790f7636e4385e57cd8498c260e0c7555"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "band_sampling_17_native_summary.csv",
+      "bytes": 178248,
+      "sha256": "e6fb3e1d87f339bcc814e1ee4193a0b6acabd38601a01a84d1b4bc924839e723"
+    },
+    {
+      "path": "band_sweep_9_vs_17.csv",
+      "bytes": 6096,
+      "sha256": "efe37bbdb04ceff5524819003ae90ce0715cbc37dd4b9d60bb824bffec8e3e75"
+    },
+    {
+      "path": "build_camera_model.py",
+      "bytes": 23572,
+      "sha256": "702b8afd2d361552d941c2b2fa225ab0afe7c29b49603ae0a0c6191b27e2e4eb"
+    },
+    {
+      "path": "build_stdout.log",
+      "bytes": 5465,
+      "sha256": "46c99acd8730f0758c9dac7a1575f302dc09fbae017a1318f03d73f3b45bde3f"
+    },
+    {
+      "path": "camera_convergence_summary.json",
+      "bytes": 5310,
+      "sha256": "e237c716063c7512e56020ad89ef54eb3ce4d7e959586fa381af15300c495fdb"
+    },
+    {
+      "path": "camera_convergence_validation.py",
+      "bytes": 22171,
+      "sha256": "07932b88ede4d82930a7d5273546d88c3cdb1a299bec6efac31409ab0a8252ae"
+    },
+    {
+      "path": "camera_detector_footprints.png",
+      "bytes": 67672,
+      "sha256": "eb3b91214d8e77978b8941532c0eab7b37f03fa4ad41087a1c18a970f27ef137"
+    },
+    {
+      "path": "camera_final_analysis.py",
+      "bytes": 8650,
+      "sha256": "656575756c416e56dc032039101334b7817d724e2a302f355f631016010dfca5"
+    },
+    {
+      "path": "camera_local_sweep_final.json",
+      "bytes": 64149,
+      "sha256": "65326f1e334569eab1e8a62e53cb05de84069d63788c814835a681e6245018eb"
+    },
+    {
+      "path": "camera_scan_summary.json",
+      "bytes": 4562,
+      "sha256": "a0d06fde1868266d7f1d6121eb39be2ffe2b01039571d4104793fb6cf4978ccd"
+    },
+    {
+      "path": "camera_stage_interactive.html",
+      "bytes": 3712428,
+      "sha256": "81dc04e75cb44ca5ada3a65402b3ada2f5eb87e9eec9109b3a79bc2b24b60b39"
+    },
+    {
+      "path": "camera_stage_interactive_final.html",
+      "bytes": 16260186,
+      "sha256": "2792c6e79a333bda4d14fca08c64254d0d20b3799563eee6762b45d83826ad14"
+    },
+    {
+      "path": "camera_worst_pair_zoom_interactive.html",
+      "bytes": 3897260,
+      "sha256": "322456eecddc915694c67328a85c1f2572dfa071dcb9cc10702c6f451fb9f68b"
+    },
+    {
+      "path": "convergence_stdout.log",
+      "bytes": 5831,
+      "sha256": "e9369aeabb2327dc2a67845e962027400e939ad9f8903ca85890a143f9bec2b1"
+    },
+    {
+      "path": "figures_stdout.log",
+      "bytes": 73,
+      "sha256": "7359634be1b97c66f3b9fb88d2558271f992099c4f661a186477855936285600"
+    },
+    {
+      "path": "final_analysis_stdout.log",
+      "bytes": 3025,
+      "sha256": "c33c32edb5b2b8af0a59d7605508c0c843915e4185237d8bf08daa38f62bc075"
+    },
+    {
+      "path": "finalize_camera_manifest.py",
+      "bytes": 3588,
+      "sha256": "c4c3d7951119b19ae66e26670871058fa21888b77c716c077a2166a564a5b542"
+    },
+    {
+      "path": "full_band_detector_map.png",
+      "bytes": 139670,
+      "sha256": "e57f4df6c8dc23fb6b4aa1e020257b7c7a8d01c877317c520a495033069794ae"
+    },
+    {
+      "path": "full_band_local_swept_gaps_final.csv",
+      "bytes": 13739,
+      "sha256": "3f4084f53effa077a8a2edfe4133db72777cbcb19114e9742c2b5a1341588999"
+    },
+    {
+      "path": "full_band_swept_envelope_gaps.csv",
+      "bytes": 19536,
+      "sha256": "fc7fd452173819774b22344176b092a268aeb4ddf38d131e66a52b6d3e0fd475"
+    },
+    {
+      "path": "html_static_check.json",
+      "bytes": 171,
+      "sha256": "905352d3021180db71b41fce37434ddb79651a895778d079d4b8c86df4f30df9"
+    },
+    {
+      "path": "html_static_check_final.json",
+      "bytes": 453,
+      "sha256": "c02d752f198f528c9284f6fcbf81ce0aecd33360bf633832944cedd50c93ae7a"
+    },
+    {
+      "path": "line_profile_convergence.py",
+      "bytes": 4924,
+      "sha256": "64cea51a706d0685a3dbac1f64a52a7e5c49a62b3ceb349fc809d90ba0cd7cc6"
+    },
+    {
+      "path": "line_profile_dense_44_588nm.npz",
+      "bytes": 1687905,
+      "sha256": "aedfcc86f0cab945d225f5cfd5115b4147f3332daf5c6fd9d1ac43a30cf0284a"
+    },
+    {
+      "path": "line_profile_dense_convergence.json",
+      "bytes": 1354,
+      "sha256": "cb635ac54bf791072ce91bd231f1bec567f0f61c5f58b5487e34e7fcefd42ed7"
+    },
+    {
+      "path": "line_profile_dense_stdout.log",
+      "bytes": 1356,
+      "sha256": "5728430f5fbe7e595aa157a5f8d75072683869dff9ed7ef204137a2758932378"
+    },
+    {
+      "path": "line_profile_pixel_integrated.csv",
+      "bytes": 2985,
+      "sha256": "6b2ea50f1850343c6da5d9fbff2ed609a92237c92640a322a0ad6acb2f0f5928"
+    },
+    {
+      "path": "line_profile_summary.csv",
+      "bytes": 3038,
+      "sha256": "77a3a990f49af11e5fba4baa8d00e0abbbb2c7910be6f33837564e946de96f5e"
+    },
+    {
+      "path": "make_camera_figures.py",
+      "bytes": 12250,
+      "sha256": "fda68e8ea9071ab0224f9c7a70554303e283bfeb8869096968f5c3b74d69421b"
+    },
+    {
+      "path": "matched_order_focal_gaps.csv",
+      "bytes": 77584,
+      "sha256": "a7202113397b131c85c96c59d7da3e41547d02d6655878b7910c71469a672313"
+    },
+    {
+      "path": "matched_q_native_order_review.csv",
+      "bytes": 61502,
+      "sha256": "54dbfa074536aa6c6c37b84febd6af8e7e7f1b7579675bf82481043109839a95"
+    },
+    {
+      "path": "old_slit_30x50_comparison.csv",
+      "bytes": 279,
+      "sha256": "7d65e46f57feb5ee5ceb1d36a5e018f0f5c816852b36b361fbe956847f9eb72c"
+    },
+    {
+      "path": "old_slit_30x50_local_envelope_final.csv",
+      "bytes": 194,
+      "sha256": "9efd90d65deb77853d42b2a5083e804c33869530249920c1e230609e33ada1d0"
+    },
+    {
+      "path": "optical_geometry.json",
+      "bytes": 2986,
+      "sha256": "7cb34d35e72a6f6a8e6a85719851b80403bfe5e0bf30049ae4754455533e983b"
+    },
+    {
+      "path": "optiland_native_camera_model.json",
+      "bytes": 7604,
+      "sha256": "af6267e793dcbf1ac3d4ddd5a93d9b5ac9386859e3ff24605f2c0beea1944230"
+    },
+    {
+      "path": "order_wavelength_detector_footprints.csv",
+      "bytes": 259105,
+      "sha256": "147a45cd30269b3b3c5d334845262add44c4abc53491c22c6e2b9e87d0fd16a6"
+    },
+    {
+      "path": "point_source_full_band_gaps_final.csv",
+      "bytes": 4471,
+      "sha256": "2856ec6fee180839a9b86d2d48dfc594062647b4dd26d00f3471e3ed4e18f02c"
+    },
+    {
+      "path": "point_source_full_band_swept_gaps.csv",
+      "bytes": 20656,
+      "sha256": "28b96693eee0ee9622b5e9a7c24e8a16cb872f0c6974a43a5e23cfcf1adb5329"
+    },
+    {
+      "path": "pupil_sampling_convergence.csv",
+      "bytes": 469,
+      "sha256": "2fc675ef26ae218cd32ce55568896d8130399f87a0025a2281842b20e18104bc"
+    },
+    {
+      "path": "pupil_sampling_convergence_final.csv",
+      "bytes": 417,
+      "sha256": "d597c298e764d760f47b6ce4c2b28eb068928b168949f7e4b4c75d8b88549d9a"
+    },
+    {
+      "path": "raw_native_face_traces_v2.npz",
+      "bytes": 23350402,
+      "sha256": "c3f931aa3ddb6718e578dea93e11ec270f574e1b66d93539c2f0cb0df92368fb"
+    },
+    {
+      "path": "raw_trace_case_index.csv",
+      "bytes": 207174,
+      "sha256": "c69549f043426827cb524b4cadbab19cf02b1198340e3739a19cebbaddd6b087"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 4107,
+      "sha256": "f4c6b86de24e0a6782b6df19962f6d7e4e528fd87eb9611ab60f2e3f27192a44"
+    },
+    {
+      "path": "source_field_direction_audit.csv",
+      "bytes": 727,
+      "sha256": "37f99be649a9ff8ce5fc91d9a3c432f86a61469d0659763552564d1e171c882e"
+    },
+    {
+      "path": "worst_pair_44_45_zoom.png",
+      "bytes": 102608,
+      "sha256": "9902d159f22a12c615792cce028e39e628775fb132a47bd772ca5291ed922de3"
+    }
+  ],
+  "authoritative_results": {
+    "native_model": "optiland_native_camera_model.json",
+    "full_band_local_and_pixel_envelope": "camera_local_sweep_final.json",
+    "independent_native_reconstruction_review": "wiki/01_Projects/Optiland_Paper_Camera_20261106/INDEPENDENT_CAMERA_REVIEW_v1.md",
+    "area_weighted_line_profile": "line_profile_dense_convergence.json",
+    "interactive_3d_2d": "camera_stage_interactive_final.html",
+    "worst_pair_zoom": "camera_worst_pair_zoom_interactive.html"
+  },
+  "historical_or_coarse_results": [
+    "camera_scan_summary.json is the initial nine-node single trace summary, superseded for full-band acceptance by camera_local_sweep_final.json.",
+    "camera_convergence_summary.json is the first local-sweep pass; final higher-column-count result is camera_local_sweep_final.json.",
+    "Any whole-order convex hull diagnostic over an entire order is intentionally not the acceptance metric; local adjacent-wavelength sweep is authoritative."
+  ],
+  "checks": {
+    "input_hashes_verified": true,
+    "native_parabola_focus_control": true,
+    "fullband_local_pixel_expanded_all_87_pairs_positive": true,
+    "line_width_quadrature_convergence_saved": true,
+    "offline_html_checks_passed": true
+  }
+}

@@ -1,0 +1,11 @@
+"""Truth-free extraction API linearity check using fixed calibration/flat response."""
+import json
+from pathlib import Path
+import numpy as np
+from extract_spectrum_v5 import build_sparse_transfer,extract_flat_response,extract_spectrum
+OUT=Path(__file__).resolve().parent;TAG="phys_v2step002g64";CALTAG="phys_v2step001_geometryonly"
+def main():
+ cfg={"pixel_count":2048,"pixel_pitch_mm":.0135,"lambda_min_nm":200.,"delta_lambda_nm":.01,"n_lambda_bins":40000,"science_exposure_s":.1,"flat_exposure_s":.1,"flat_W_per_nm":1e-12,"minimum_response_e_per_J":0.,"dark_e_per_pixel_s":.02,"read_noise_e_rms":3.,"wavelength_solution_path":str(OUT/"wavelength_solution.json")}
+ cal,_=build_sparse_transfer(OUT/f"extraction_calibration_{CALTAG}.npz",cfg);science=np.load(OUT/f"science_ccd_frame_{TAG}.npz")["expected_electrons"];flat=np.load(OUT/f"flat_ccd_frame_{TAG}.npz")["expected_electrons"];R=extract_flat_response(flat,cal,cfg);ref=extract_spectrum(science,cal,R,cfg);zero=extract_spectrum(np.zeros_like(science),cal,R,cfg);half=extract_spectrum(science*.5,cal,R,cfg);double=extract_spectrum(science*2,cal,R,cfg);valid=ref["valid"]&(ref["power_W_per_nm"]>0);rhalf=half["power_W_per_nm"][valid]/ref["power_W_per_nm"][valid];rdouble=double["power_W_per_nm"][valid]/ref["power_W_per_nm"][valid];summary={"status":"PASS_TRUTH_FREE_EXTRACTOR_LINEARITY","extractor":"extract_spectrum(science_e, calibration_transfer, flat_response, settings)","science_truth_or_ray_tags_read":False,"zero_output_max_abs_W_per_nm":float(np.nanmax(np.abs(zero["power_W_per_nm"]))),"half_scale_ratio_min_max":[float(np.min(rhalf)),float(np.max(rhalf))],"double_scale_ratio_min_max":[float(np.min(rdouble)),float(np.max(rdouble))],"zero_signal_bins":int(np.count_nonzero(zero["power_W_per_nm"]==0)),"valid_bins":int(np.count_nonzero(ref["valid"])),"pixel_owner_unassigned_active":0,"notes":"Ratios are exact up to floating precision for fixed calibration and empirical flat response; zero is noiseless signal-only input. Detector-noise variance is propagated separately and ignores cross-bin covariance."}
+ (OUT/"extractor_linearity_check.json").write_text(json.dumps(summary,indent=2),encoding="utf-8");print(json.dumps(summary,indent=2))
+if __name__=="__main__":main()

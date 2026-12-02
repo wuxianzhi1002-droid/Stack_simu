@@ -1,0 +1,14 @@
+{
+  "task_id": "TASK_OAP_TILT_DE60_20261026_01",
+  "version": "oap_tilt_de60_audit_20261026_v3",
+  "files": {
+    "audit_result_arrays.py": {
+      "sha256": "240eac1616c47dd3294f4bdcf95de8ddf878890bd1076c1ab8ff761203a2e7c8",
+      "bytes": 2173
+    },
+    "REPRODUCTION.md": {
+      "sha256": "ac6c83cb5b27533d1109d438273780121f9eade8b048cdda071c07a460fbf310",
+      "bytes": 574
+    }
+  }
+}

@@ -1,0 +1,3 @@
+from pathlib import Path
+import json,importlib.util
+T=Path('work/01_simulation_models/optiland_maroonx_unsliced_reference_20261116_v1');s=importlib.util.spec_from_file_location('P',T/'review/frozen_pupil_point_stats_v1.py');P=importlib.util.module_from_spec(s);s.loader.exec_module(P);q=json.loads((T/'executor/c1a/checkpoints/C1a_smoke_checkpoint_v1.json').read_text(encoding='utf-8'));rows=[dict(case_id=r['target_case_id'],**P.stats(r['B3_native_raw'],r['arm'])) for r in q['cases']];out=dict(cases=rows,passed=all(r['pass_F2'] for r in rows));(T/'review/C1a_first4_pupil_audit_v1.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print([(r['case_id'],r['working_F_min'],r['pass_F2']) for r in rows])

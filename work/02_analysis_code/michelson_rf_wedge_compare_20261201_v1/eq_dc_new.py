@@ -1,0 +1,7 @@
+import numpy as np,json
+from pathlib import Path
+R=Path(__file__).resolve().parents[3];import os;B=R/'work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1'/os.environ['RF_CASE']/'full13_scan';D=B/'eq_band';O=B/'eq_band_dc';O.mkdir(exist_ok=True);scan=np.load(D/'scan_13_2_mirror_path0_path1.npy',mmap_mode='r');n=scan.shape[-1];x=np.linspace(-1,1,n);V=np.polynomial.legendre.legvander(x,4);pinv=np.linalg.pinv(V);F=np.empty((3,5,n),complex);coeff=np.empty((3,5,5));
+for k in range(3):
+ for j in range(5):
+  v=np.asarray(scan[k,j]);coeff[k,j]=pinv@v;res=v-V@coeff[k,j];F[k,j]=np.fft.fftshift(np.fft.ifft(np.fft.ifftshift(res)))*n
+np.save(O/'fft_complex_full.npy',F);np.save(O/'dc_legendre_coeff.npy',coeff);freq=np.fft.fftshift(np.fft.fftfreq(n,.00008));sel=(freq>=1/.0006)&(freq<=1/.0002);f=freq[sel];rec=np.stack([-F[t,:,sel].T/F[2,:,sel].T for t in range(2)]);np.savez_compressed(O/'recovered_fft.npz',frequency_per_mm=f,wavelength_nm=1e6/f,recovered=rec);(O/'dc_method.json').write_text(json.dumps({'method':'independent degree-4 Legendre least-squares background fit, same physical 200001 positions and algorithm for each sample and standard scan','raw_scan':'../eq_band_refined_v4/scan_13_2_mirror_path0_path1.npy','warning':'known simulated scan; real background stability and fitted-background noise require experimental verification','fft_sign':'positive spectral branch via inverse FFT','calibration':'-C_sample/C_standard; r_cal=-1'},indent=2));print('saved corrected spectra')

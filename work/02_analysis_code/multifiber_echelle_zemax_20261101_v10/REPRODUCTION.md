@@ -1,0 +1,9 @@
+# v10 rotated source and actual finite OAP apertures
+
+TASK_ID=TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01; REPORT_ID=REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01.
+
+Run from repository root: `D:/Users/wuxianzhi/anaconda3/envs/POP_V2/python.exe work/02_analysis_code/multifiber_echelle_zemax_20261101_v10/run_relay_p0.py`. Existing POP_V2 numpy/pythonnet and OpticStudio 2024 R1 only. No random seed; equal-area golden-angle nodes. Raw joint rays and boundary diagnostics save to matching v10 result directory. Native model saves to matching v10 model directory. Preexisting processes cause refusal; entry closes only its owned application. Existing reports cannot be overwritten.
+
+Code index: `run_relay_p0.py`: exact orthogonal source-plane/cone rotation, circular native apertures decentered to actual OAP footprints, 37/91 core quadrature, 61 cone quadrature, full boundary ring, exact incoming-ray/secondary-paraboloid obstruction, nominal and stress NA diagnostics. `config_p0.json`: frozen source/sampling/geometry inputs. `inspect_interfaces.py`: read installed .NET API metadata only; supplies exact native aperture and Huygens property signatures in `api_metadata.json`. Native helper and coordinate normalization are frozen local dependencies v8/v9; SHA hashes are recorded in report. Config identity/namespace guard is checked before application launch and result writing. JSON null denotes nonfinite Zemax planar/infinite values; original semantics are retained by surface type and zero curvature.
+
+This is relay geometry only. A successful relay cannot establish spectrometer acceptance, spectral linewidth, final common focal plane, or physical system certification. Stress-NA tests here use wavelength-independent ideal reflective relay; full spectrometer representative-wavelength stress tests remain necessary.

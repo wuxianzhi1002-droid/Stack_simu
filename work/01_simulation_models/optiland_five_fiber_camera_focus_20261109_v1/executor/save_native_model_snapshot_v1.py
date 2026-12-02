@@ -1,0 +1,5 @@
+from pathlib import Path
+import json,hashlib,sys,importlib.util
+ROOT=Path.cwd();OUT=ROOT/'work/01_simulation_models/optiland_five_fiber_camera_focus_20261109_v1/executor'
+spec=importlib.util.spec_from_file_location('screen',OUT/'run_camera_focus_screen_v5.py');s=importlib.util.module_from_spec(spec);sys.modules[spec.name]=s;spec.loader.exec_module(s)
+P,Dp,mat,F,iv,cfg,faces=s.build_inputs();c=json.loads((OUT/'actual_config_oap_tilt_m1_v2.json').read_text(encoding='utf8'));model=s.build_model(P,F,mat,44,faces,c['camera'],Dp);s.add_detector(model,F,c['detector']);d=model.to_dict();p=OUT/'models'/'optiland_f450mm_off50_dist350_tiltm1_ccd_model_order044_v1.json';p.write_text(json.dumps(d,indent=2,ensure_ascii=False,default=lambda x:x.tolist() if hasattr(x,'tolist') else x.item() if hasattr(x,'item') else str(x)),encoding='utf8');print(json.dumps({'model_path':str(p.relative_to(ROOT)),'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'surface_count':len(model.surfaces),'sequence':[x.get('comment','') for x in d['surface_group']['surfaces']] if 'surface_group' in d else list(d.keys())},ensure_ascii=False,indent=2))

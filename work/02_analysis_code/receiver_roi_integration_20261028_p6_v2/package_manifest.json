@@ -1,0 +1,16 @@
+{
+  "files": {
+    "REPRODUCTION.md": "f3c13b217d2aaa289c55a49db2abdd994588a355a47adf8e013ae510532f4ec4",
+    "code/cloud_static_check.py": "5d1bc2a90b95d13ae5dfd20865ca9c59718fa13a25fc4b46ba9a0bf6b460d201",
+    "code/freeze_package.py": "367243ce72576b0fea49786026bb9ac753043196f82adf896a2704d5892f3cd0",
+    "code/inverse_backend_v2.py": "a6b5162bf329fed687021b639e2280d141cd552a001c5538eb89184689787361",
+    "code/launch_p4.sh": "01b76cacd3c1761d8e8ba78075b4582accd87f6dbb00933b6126e497f8e92a7f",
+    "code/locked_run_p4.sh": "790f7bfff347184dc3095003501b95f07b829c6e36a056fd05afa14d52016320",
+    "code/preflight_p4.py": "36c04d1a029e1736df90457c332ef99c4cea8d84e73aa87964c5894af6cb5136",
+    "code/qualification_v2.py": "cbc06004b69c38fbd450fc87052fac3dbeedab7031a8b2c9bf40da4eb26becc4",
+    "code/run_receiver_p4.py": "86c83f3d09aa31ba65d0f26d2b93f9599814fe81128f19b3df00b14f43de5adb",
+    "p4_cases.json": "a4e5283c0638fba051dcfa53c94326242d4bbe5307819b4c13f4c67d2d387414"
+  },
+  "task_id": "TASK_RECEIVER_ROI_INTEGRATION_20261027_01",
+  "version": "receiver_roi_integration_20261028_p6_v2"
+}

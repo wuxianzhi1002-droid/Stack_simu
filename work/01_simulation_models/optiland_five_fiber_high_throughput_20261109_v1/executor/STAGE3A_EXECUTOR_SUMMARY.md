@@ -1,0 +1,13 @@
+# Stage 3A executor result
+
+Uniform-radiance angular fraction is `eta = NA_acc^2 / 0.22^2`; five-fiber etendue is `0.0238844 mm^2 sr` in air (`0.00477689 mm^2 sr` per fiber). Sixty-percent acceptance needs `NA_acc=0.17041`, half-angle `9.812 deg`; 80 percent needs `NA_acc=0.19677`, half-angle `11.348 deg`. In air, an ideal isotropic relay with output NA capped at 1 needs `M >= 0.1704` for 60 percent and `M >= 0.1968` for 80 percent; `M=0.1` has an absolute ceiling of 20.66 percent, before real lens limits.
+
+For 60 percent, thin-lens beam diameter is about 104 mm at f=300 mm, 623 mm at 1800 mm, and 830 mm at 2400 mm; its 46 deg / 7.5 deg echelle surface footprint is about 151 mm, 904 mm, and 1.21 m. At 80 percent, diameters are about 120, 723, and 965 mm. The old 25 mm pupil at f=300 accepts only about 3.58 percent of full NA for M=1; at M=0.1 the idealized source-side fraction is about 0.0358 percent. A larger CCD alone cannot recover clipped etendue.
+
+Simple first-order core projection estimates at f=300 are above 0.04 nm near 400 and 600 nm. Increasing focal length reduces that source-only contribution but drives apertures to hundreds of millimeters or more. Parent-thread exact 3D Jacobian results for M=1: f=1800/D=750 mm gives worst core-projection FWHM 0.02893 nm; f=2400/D=1000 mm gives 0.02169 nm. These are source angular-spread estimates, not whole-system LSF.
+
+Parent-thread physical OAP entrance and native finite grating experiment (f=2400 mm, OAP clear 1000 mm, grating 1600x1200 mm) reports 84.2465-84.2603 percent entrance acceptance per fiber by an independently converged projected-surface integral. Its full-NA native angular ray quadrature ranged 83.33-88.89 percent across sample levels and was not converged. The 599.9 nm directional wavelength span including zero-weight boundary guards was 0.036509 nm; FWHM histogram was explicitly not converged. This is front-end-only evidence.
+
+**Stage verdict:** the old M=0.1 / 25 mm entrance cannot meet the 60 percent angular target. A physically modeled large OAP/grating front-end can accept over 60 percent in the checked geometry, but no prism/camera/CCD path or converged instrumental FWHM exists here. Therefore simultaneous 200-600 nm / >=60 percent / <=0.04 nm whole-instrument performance is **not demonstrated**; do not mark it PASS.
+
+Alternatives only: high-blaze candidates can reduce the source-width/focal-length burden in ideal 2D estimates, but require new order/geometry design. Image slicing was not modeled; it redistributes conserved etendue into additional channels and detector area, so it cannot be treated as an automatic throughput gain.

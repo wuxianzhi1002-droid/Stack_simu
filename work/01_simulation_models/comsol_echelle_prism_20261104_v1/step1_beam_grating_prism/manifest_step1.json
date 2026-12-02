@@ -1,0 +1,30 @@
+{
+  "beam_echelle_prism_step1_zh.mph": {
+    "bytes": 2730070,
+    "sha256": "d6fdb15c4aa462d9584b43ab994b4ec1d3ed9e325d8e27db58fc8f99414e84eb"
+  },
+  "BuildBeamGratingPrismV3.java": {
+    "bytes": 12934,
+    "sha256": "4076683c034a1905b928a0f42a27fb5e9f9bf1658ac8f92e165a8ccfb7ba8c24"
+  },
+  "InspectStep1V3.java": {
+    "bytes": 1985,
+    "sha256": "1dce49a4aef81c3f6dbac92409cb7e2428ebb6691a31681f336f8e7151a1af65"
+  },
+  "RunControlV3.java": {
+    "bytes": 905,
+    "sha256": "d9a239fa39800e41fec5e4a9c64e2481d1160b4bc54cc3df3b391520ee243804"
+  },
+  "CompareControlV3.java": {
+    "bytes": 1130,
+    "sha256": "63b9e6fc61eecd9a0658056655c62e5a2408726572adb1bd80d750fb1a477b70"
+  },
+  "LabelStep1Chinese.java": {
+    "bytes": 1768,
+    "sha256": "99279242b6e617f4f46497a4c5835783903f18b04a4af26b54376cdb13b86d4c"
+  },
+  "beam_echelle_prism_v3.png": {
+    "bytes": 15420,
+    "sha256": "3dc8b72a46e0c443936aeba56a1afea210929b930a29fe3b8026353e31aca5da"
+  }
+}

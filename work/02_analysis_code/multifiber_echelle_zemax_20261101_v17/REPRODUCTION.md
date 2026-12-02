@@ -1,0 +1,7 @@
+# v17 physical geometry audit
+
+Task/report IDs fixed to current multifiber Echelle task. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v17/diagnose_native_geometry.py` from repository root after v16 terminates. Dependencies numpy/scipy/matplotlib and v8 actual catalog Sellmeier/Snell helpers. No native launch or old-file mutation.
+
+`diagnose_native_geometry.py`: transforms actual native physical intersections into source coordinates, verifies each reflected/refracted/diffracted outgoing segment against independent vector laws, records positive forward parameters and physical OPL, checks unintended finite paraboloid/plane intersections and finite triangular-prism convex body penetration on every representative segment; outputs surface_table.csv, physical_segment_laws.csv, physical_collisions.csv, geometry_audit.json, and actual-ray two-view layout PNG. Material/reflection model remains ideal mirror plus catalog refractive dispersion. Source/input SHA are recorded. CSV contains per-case wavelength/order/channel and working-order flag; no negative result is suppressed.
+
+This is a representative chief-ray geometry audit; it does not prove continuous full-bundle collision freedom or PSF/FWHM/throughput qualification. A failure is used to repair a new physical version, not to hide an obstructing body. Surface radius null means plane, explicitly accompanied by planar flag.

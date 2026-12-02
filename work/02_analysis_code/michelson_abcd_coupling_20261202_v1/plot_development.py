@@ -1,0 +1,6 @@
+import json
+from pathlib import Path
+import numpy as np
+import matplotlib;matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+R=Path(__file__).resolve().parents[3];B=R/"work/04_results_and_datasets/michelson_abcd_coupling_20261202_v1";old=json.loads((B/"calibration_200_holdout_check.json").read_text())["rows"];new=json.loads((B/"calibration_200_development_v2.json").read_text())["rows"];hi=json.loads((B/"high_order_full13_200_holdB.json").read_text())["rows"];fig,axs=plt.subplots(1,2,figsize=(12,4.2));x=np.arange(3);a=[max(abs(np.array(v["phase_error_rad_per_roi"]))) for v in old];b=[max(abs(np.array(v["phase_error_rad_per_roi"]))) for v in new];axs[0].bar(x-.18,a,.36,label="initial quadratic");axs[0].bar(x+.18,b,.36,label="refined cubic");axs[0].set_xticks(x,[v["case"] for v in old]);axs[0].set_ylabel("maximum absolute phase error (rad)");axs[0].set_title("200 nm first-return DEVELOPMENT points");axs[0].legend();axs[1].semilogy([v["order"] for v in hi],[v["max_abs_reflectance_amplitude_error"] for v in hi],"o-");axs[1].set_xlabel("return order");axs[1].set_ylabel("max absolute complex reflectance difference");axs[1].set_title("200 nm, one independent geometry, example film");axs[1].grid(True,which="both",alpha=.25);fig.tight_layout();fig.savefig(B/"development_coupling_diagnostics.png",dpi=180);plt.close(fig)

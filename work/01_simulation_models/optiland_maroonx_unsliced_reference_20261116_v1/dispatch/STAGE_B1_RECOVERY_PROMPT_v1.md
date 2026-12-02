@@ -1,0 +1,13 @@
+当前唯一任务 TASK_OPTILAND_MAROONX_UNSLICED_20261116_01，执行本消息指定的阶段 B1（单λ原生grism连接）后立即停止。本消息是父线程按用户“Implement the proposed plan”授权的明确新阶段。你上一条最终回复回到了旧 M1_FIXED_OPTICS，答非所托，不作为新任务交付。不要读取、写入、归档或恢复任何旧M1/三路线/COMSOL任务；不要让旧goal/摘要/旧TASK_STATE改变本次范围。
+
+cwd必须 D:/激光干涉仪/simulation/Lumerical_simulation/STACK_simu。只写 work/01_simulation_models/optiland_maroonx_unsliced_reference_20261116_v1/executor/。先在此新目录写 TASK_STATE_B1.md，记录这个任务ID/B1范围。解释器使用绝对路径 D:/激光干涉仪/simulation/Lumerical_simulation/STACK_simu/work/06_environment/open_optics_validation_20261001/Scripts/python.exe -B -X utf8。文件读取UTF8；write_text只给encoding，省略newline参数；不删除/覆盖旧版本。
+
+本次无需重算已通过的上游。实际输入 executor/results/stageB_upstream_lambda402.696_v3.npz（实际生产脚本stageB_native_pilot_v4.py，原始SHA 5930377353663a8762cbe603cfb5088b833a4daaa24174e2bee1482fe6227418），同名JSON与stageB_seed40_native_parameters_v1.json。父线程已从原始p/d独立通过主镜→echelle→同镜返回→固定fold→反射relay的表面/反射/相位/正t/源权重子集，见review/stage_B_upstream_raw_audit_first_v1.json。15360全源记录，7680接受、7680理想入口拒绝，各纤全源1、接受.4。不要重跑这套未变上游。source_angle_input_sine_xy旧字段实存输出侧angs，附erratum说明input=该字段*M；后续新源码改字段，不覆盖旧NPZ。
+
+B1只接单λ402.69588141772nm、m61的红臂两面CaF2 surface grism：顶角60deg、入射30deg、1000线/mm、q=-1。仿照本任务review/native_relay_cross_smoke_v1.py已执行正确的Optiland Surface/LinearGratingPhaseProfile构造；不要从头猜API，不执行root脚本重写root输出。新executor脚本读取上述NPZ最后一面positions/directions/valid和原始source_weight/fiber_id，重建RealRays继续传播，拒绝人口保持无效；几何权重与native强度分离，未知物理效率不得当100%。
+
+固定几何起点（B1试验用，不宣称真实white-pupil位置）：beam axis A=(0,-1,0)，U=(1,0,0)，V=(0,0,1)。C1=review/native_relay_cross_smoke_v1.json里的grism_entry_mm，固定[-299.6278642355341,-1084.0336470738332,1082.5140258262793]。N1=-sin30*V+cos30*A，N2=sin30*V+cos30*A。出口中心必须固定：使用474nm（红臂bandmid）的Corning CaF2 n做A到N1的Snell方向inside_ref，然后 C2=C1+350mm*inside_ref；不能根据本次科学λ逐次移动C2。两面初始半宽180mm，材料系数来自executor/caf2_source_reference.json。当前单λ可用该λ精确n的IdealMaterial并明确仅单λ有效，或正确的BaseMaterial色散类。exit须与entry在同一Optic中，使material_pre确为CaF2；出口native phase period=1/1000 mm、q=-1、局部angle=-pi/2（frame=[U,cross(N2,U),N2]），不能只赋.order修改缓存。
+
+本步实际验算：①每面t>0/plane/单位向量；②入口Snell与出口切向相位独立残差；③两面clear cap顶点及convex body不相交、先entry后exit、入射段无提前穿体/侧面，玻璃内路径不从侧面漏出；④全源加权每纤账目与损失原因；⑤旧角metadata erratum与唯一ray_id。保留失败原始快照，不抛异常后丢数据。实现错误先修正一次新版本，不能把语法/KeyError当物理失败。
+
+交付限定：新脚本、固定几何JSON、原始p/d/valid/weights/IDs的NPZ、残差和权重JSON、简短B1_READY.md及实际哈希/命令/依赖REPRODUCE_B1.md。若失败交付B1_BLOCKED与首个真实原因，不无限扩展。本步不做全波段、不做CCD、不做总体B_READY、不做真实F2/分辨率宣称、不做PDF。最后仅汇报本新任务B1的实际结果和路径，然后停止等父线程审查，绝不返回旧M1的最终报告。

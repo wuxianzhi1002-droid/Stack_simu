@@ -1,0 +1,38 @@
+import sys
+import unittest
+from pathlib import Path
+BASE=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(BASE/'code'))
+import run_stage34 as p
+
+class Stage34ContractTests(unittest.TestCase):
+    def test_package_and_predecessor_are_explicit(self):
+        src=(BASE/'code/run_stage34.py').read_text(encoding='utf-8')
+        self.assertIn("ident.get('package_version')!=VERSION",src)
+        self.assertIn("PREV='v4r12'",src)
+        self.assertIn('P2_anchors_complete',src)
+    def test_receiver_gram_uses_shared_polar_quadrature(self):
+        src=(BASE/'code/receiver_fourf.py').read_text(encoding='utf-8')
+        self.assertIn('def receiver_path_gram_polar',src)
+        self.assertIn("cross=xp.einsum('ripq,rjpq,q->rij'",src)
+        self.assertIn('gram=(cross+cross.conj().transpose(0,2,1))*0.5',src)
+    def test_sample_and_reference_detector_order_is_separate(self):
+        src=(BASE/'code/run_stage34.py').read_text(encoding='utf-8')
+        self.assertIn('det.apply(xp.asarray(raws,dtype=xp.float64))',src)
+        self.assertIn('det.apply(xp.asarray(rawr,dtype=xp.float64))',src)
+        self.assertIn('ratio=sample_det/reference_det',src)
+    def test_holdouts_and_local_field_interpolation_are_declared(self):
+        self.assertEqual(len(p.HOLDOUTS),8)
+        src=(BASE/'code/run_stage34.py').read_text(encoding='utf-8')
+        self.assertIn('local4(self.w,w)',src)
+        self.assertIn('complete_holdout_gate_failed',src)
+        self.assertIn('maxhold<=2e-5',src)
+    def test_calibration_selection_does_not_access_truth(self):
+        src=(BASE/'code/run_stage34.py').read_text(encoding='utf-8')
+        selector=src[src.index('def select_cases'):src.index('def cached')]
+        self.assertNotIn('config.json',selector)
+        self.assertNotIn('truth_parameters',selector.lower())
+        self.assertIn("'A_star'",selector)
+        self.assertIn("'A_bad'",selector)
+
+if __name__=='__main__':unittest.main()

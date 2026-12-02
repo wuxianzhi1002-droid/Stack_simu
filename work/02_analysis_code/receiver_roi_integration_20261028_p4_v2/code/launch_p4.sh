@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+PACKAGE=/mnt/stack_simu_data/STACK_simu/receiver_roi_integration_20261028_p4_v2
+DATA=/mnt/stack_simu_data/STACK_simu/receiver_roi_integration_20261028_accel_v4/runs/run_20261027_01
+RESULTS="$PACKAGE/results/run_20261028_01"
+CASE_ID=${1:?case id required}
+SEED=${2:?registered seed required}
+case "$CASE_ID" in A_D47|B0|A_Yp) ;; *) echo "unauthorized case: $CASE_ID" >&2; exit 64;; esac
+case "$SEED" in 2026102601|2026102602) ;; *) echo "unauthorized seed: $SEED" >&2; exit 64;; esac
+
+mkdir -p "$RESULTS/receipts"
+STAMP=$(date -u +%Y%m%dT%H%M%SZ)
+RECEIPT="$RESULTS/receipts/${CASE_ID}_seed_${SEED}_${STAMP}_$$"
+OUT="$RESULTS/cases/$CASE_ID/seed_$SEED"
+mkdir -p "$RECEIPT" "$OUT"
+case "$CASE_ID" in
+  A_D47) SUB=block_30/recovered_spectrum_A_D47 ;;
+  B0) SUB=block_33/recovered_spectrum_B0 ;;
+  A_Yp) SUB=block_36/recovered_spectrum_A_Yp ;;
+esac
+OBS="$DATA/$SUB/full_spectrum.npz"
+REPORT="$DATA/$SUB/spectrum_report.json"
+CONT="$DATA/$SUB/continuation.json"
+for file in "$OBS" "$REPORT" "$CONT"; do
+  test -s "$file" || { echo "missing P3 input: $file" >&2; exit 66; }
+done
+sha256sum "$OBS" "$REPORT" "$CONT" > "$RECEIPT/p3_input_sha256.txt"
+nohup bash "$PACKAGE/code/locked_run_p4.sh" "$CASE_ID" "$SEED" "$OUT" "$RECEIPT" \
+  "$OBS" "$REPORT" "$CONT" > "$RECEIPT/stdout.log" 2>&1 < /dev/null &
+PID=$!
+printf '%s\n' "$PID" > "$RECEIPT/launcher.pid"
+printf '%s\n' "task_id=TASK_RECEIVER_ROI_INTEGRATION_20261027_01" "case=$CASE_ID" "seed=$SEED" \
+  "version=receiver_roi_integration_20261028_p4_v2" "package=$PACKAGE" "output=$OUT" "receipt=$RECEIPT" "pid=$PID" > "$RECEIPT/receipt.txt"
+echo "$PID $RECEIPT $OUT"

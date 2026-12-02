@@ -1,0 +1,2 @@
+import com.comsol.model.*;import com.comsol.model.util.*;import java.util.*;
+public class InspectGeometryV3{public static void main(String[] args)throws Exception{Model m=ModelUtil.load("a","beam_echelle_prism_v3_solved.mph");double[][] xyz=m.component("comp1").geom("geom1").getVertexCoord();for(int d:new int[]{1,2}){int[] v=m.component("comp1").geom("geom1").getAdj(3,0,d);System.out.println("DOMAIN="+d+" VERTICES="+Arrays.toString(v));for(int k:v)System.out.printf(Locale.ROOT,"V=%d XYZ=%.4f %.4f %.4f%n",k,xyz[0][k-1],xyz[1][k-1],xyz[2][k-1]);}ModelUtil.remove("a");}}

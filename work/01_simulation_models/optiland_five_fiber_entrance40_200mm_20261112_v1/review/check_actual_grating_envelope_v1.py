@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,numpy as np
+OUT=Path(__file__).resolve().parent;ROOT=OUT.parents[3];E=OUT.parent/'executor'
+def unit(x):return np.array(x)/np.linalg.norm(x)
+data=json.loads((ROOT/'work/01_simulation_models/paper_chen2013_echelle_200_600_20261105_v1/results_v3/system_parameters_v3.json').read_text());mapping=json.loads((ROOT/'work/01_simulation_models/optiland_beam_echelle_prism_20261105_v2_paperparams_step1/model_coordinate_mapping.json').read_text());H=np.array(mapping['optiland_to_design_rotation']);G=H@np.array(mapping['surface_local_to_optiland_rotation']);n=unit(data['grating_normal']);en=json.loads((E/'models/optiland_entrance75_model_v1.json').read_text())['entrance'];V=np.array(en['vertex_design_mm']);B=np.array(en['parent_axes_design_columns']).T;full=json.loads((OUT/'fullNA_independent_raw_audit_v1.json').read_text());rows=[];pts=[]
+for fi in range(1,6):
+ with np.load(E/'raw'/f'fullNA_8192_fiber{fi}_v2.npz') as z:
+  sel=z['mirror_accepted'];p=z['mirror_hit_design_mm'][sel];d=z['mirror_output_direction_design'][sel];t=-(p@n)/(d@n);g=p+t[:,None]*d;gl=g@G;inside=(t>0)&(abs(gl[:,0])<=25)&(abs(gl[:,1])<=20);w=z['input_weight_full_NA'][sel];pq=(g-V)@B;pts.extend([pq,(p-V)@B,(z['source_position_design_mm']-V)@B]);rows.append({'fiber':fi,'native_mirror_fraction':float(w.sum()),'mirror_fraction_projected_inside_finite_actual_grating':float(w[inside].sum()),'mirror_power_outside_finite_grating':float(w[~inside].sum()),'actual_grating_hit_parent_bounds_mm':{'lo':pq.min(0).tolist(),'hi':pq.max(0).tolist()}})
+# Include full luminous cladding outline and entire finite reflecting patch rim, not only positive interior rays.
+ax=np.array(en['source_ex_design']);ay=np.array(en['source_ey_design']);S=np.array(en['source_center_design_mm']);ang=np.linspace(0,2*np.pi,4097);th=np.deg2rad(-15);source=[]
+for c in [-1.6,-.8,0,.8,1.6]:
+ u=c*np.cos(th)+.2*np.cos(ang);v=c*np.sin(th)+.2*np.sin(ang);source.append((S+u[:,None]*ax+v[:,None]*ay-V)@B)
+x=25+12.5*np.cos(ang);y=12.5*np.sin(ang);pts.extend(source);pts.append(np.column_stack((x,y,(x*x+y*y)/300)));a=np.concatenate(pts);lo=a.min(0);hi=a.max(0)
+boxlo=np.array([-25,-50,-10]);boxhi=np.array([75,50,150]);res={'scope':'Full NA8192 accepted native front rays projected to actual unchanged grating plane; surface intersection geometry only, not new native diffraction. Includes cladding outlines and full mirror rim; finite sampled support.','rows':rows,'optical_front_to_actual_grating_bounds_parent_mm':{'lo':lo.tolist(),'hi':hi.tolist(),'span':(hi-lo).tolist()},'proposed_handoff_reserve_box_mm':{'lo':boxlo.tolist(),'hi':boxhi.tolist(),'span':(boxhi-boxlo).tolist(),'contains_sampled_optical_support':bool(np.all(lo>=boxlo)&np.all(hi<=boxhi)),'all_dimensions_le200':bool(np.all(boxhi-boxlo<=200))},'caution':'100x100x160mm is a design space allocation including grating handoff, not mount/ferrule/connector CAD qualification. Original 75x60x120mm box covered only to legacy input reference plane.'}
+(OUT/'actual_grating_entrance_envelope_v1.json').write_text(json.dumps(res,indent=2),encoding='utf8');print(json.dumps(res,indent=2))

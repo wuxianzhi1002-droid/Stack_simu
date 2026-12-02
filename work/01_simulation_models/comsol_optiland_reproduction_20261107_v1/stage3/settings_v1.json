@@ -1,0 +1,14 @@
+{
+  "pixel_count": 2048,
+  "pixel_pitch_mm": 0.0135,
+  "lambda_min_nm": 200.0,
+  "delta_lambda_nm": 0.01,
+  "n_lambda_bins": 40000,
+  "science_exposure_s": 0.1,
+  "flat_exposure_s": 0.1,
+  "flat_W_per_nm": 1e-12,
+  "minimum_response_e_per_J": 0.0,
+  "dark_e_per_pixel_s": 0.02,
+  "read_noise_e_rms": 3.0,
+  "wavelength_solution_path": "D:\\\u6fc0\u5149\u5e72\u6d89\u4eea\\simulation\\Lumerical_simulation\\STACK_simu\\work\\01_simulation_models\\comsol_optiland_reproduction_20261107_v1\\stage2\\wavelength_solution.json"
+}

@@ -1,0 +1,6 @@
+from pathlib import Path
+import numpy as np,json
+p=Path(__file__).resolve().parent;f=json.loads((p.parent/'frozen_prescription.json').read_text());weights=np.genfromtxt(p/'stage1_source_science_v1.csv',delimiter=',',skip_header=1)[:,-1];checks=json.loads((p/'stage1_cases_comparison_v2.json').read_text());checks.append(json.loads((p/'stage1_400nm_comparison_v2.json').read_text()));rows=[]
+for case in sorted(checks,key=lambda x:x['lambda_nm']):
+ l=case['lambda_nm'];eta=.25*(1+.2*np.cos(2*np.pi*(l-200)/400));count=int(case['comsol_actual_hit_count']);rows.append({'lambda_nm':l,'order':case['order'],'source_weight':float(weights.sum()),'ccd_hit_count':count,'weights_preserved':bool(count==len(weights)),'hit_weight_before_eta':float(weights.sum()) if count==len(weights) else None,'synthetic_eta_applied_once':float(eta),'unit_source_hit_weight_after_eta':float(eta*weights.sum()) if count==len(weights) else None,'note':'geometry-only rays; power/reflectance not solved in COMSOL, no claim of real throughput'})
+out={'policy':'single FSR route; input weights unchanged; eta once in shared postprocessing; no added interface absorption/Fresnel in ideal comparison','cases':rows};(p/'stage1_weight_accounting_v1.json').write_text(json.dumps(out,indent=2));print(json.dumps(out,indent=2))

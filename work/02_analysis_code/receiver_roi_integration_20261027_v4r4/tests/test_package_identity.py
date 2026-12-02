@@ -1,0 +1,70 @@
+import hashlib
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+CODE = Path(__file__).resolve().parents[1] / "code"
+sys.path.insert(0, str(CODE))
+import run_p1_p2 as runner
+
+class PackageIdentityTests(unittest.TestCase):
+    def make_package(self, folder, manifest_version="vX"):
+        folder.mkdir(parents=True, exist_ok=True)
+        payload = folder / "payload.txt"
+        payload.write_text("frozen\n", encoding="utf-8")
+        digest = hashlib.sha256(payload.read_bytes()).hexdigest()
+        (folder / "receiver_package_identity.json").write_text(json.dumps({"task_id": runner.TASK, "package_version": "vX"}), encoding="utf-8")
+        (folder / "receiver_package_manifest.json").write_text(json.dumps({"task_id": runner.TASK, "version": manifest_version, "files": {"payload.txt": {"sha256": digest, "size_bytes": payload.stat().st_size}}}), encoding="utf-8")
+        return payload
+
+    def test_matching_identity_manifest_and_file_pass(self):
+        with tempfile.TemporaryDirectory() as td:
+            self.make_package(Path(td))
+            runner.PACKAGE_VERSION = None
+            self.assertEqual(runner.validate_package(Path(td))["version"], "vX")
+            self.assertEqual(runner.PACKAGE_VERSION, "vX")
+
+    def test_identity_manifest_version_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            self.make_package(Path(td), manifest_version="vOld")
+            with self.assertRaisesRegex(RuntimeError, "package identity mismatch"):
+                runner.validate_package(Path(td))
+
+    def test_manifest_file_hash_mismatch_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            payload = self.make_package(Path(td))
+            payload.write_text("changed\n", encoding="utf-8")
+            with self.assertRaisesRegex(RuntimeError, "package file identity mismatch"):
+                runner.validate_package(Path(td))
+
+
+class AngularFrequencyGridTests(unittest.TestCase):
+    def test_demodulated_grid_is_centered_and_axis_is_added_back_once(self):
+        import numpy as np
+        from receiver_fourf import angular_frequency_grids
+        n, dx, wl = 16, 2.0e-6, 400.0
+        ux, uy = 0.001, -0.002
+        qx, qy, kx, ky = angular_frequency_grids(np, n, dx, wl, (ux, uy))
+        self.assertEqual(float(qx[0, 0]), 0.0)
+        self.assertEqual(float(qy[0, 0]), 0.0)
+        self.assertAlmostEqual(float(kx[0, 0]), ux / (wl * 1e-9), places=8)
+        self.assertAlmostEqual(float(ky[0, 0]), uy / (wl * 1e-9), places=8)
+        mask = (qx*qx + qy*qy) <= (2.0e4)**2
+        self.assertTrue(bool(mask[0, 0]))
+        self.assertTrue(bool(mask[0, 1]) == bool(mask[0, -1]))
+
+if __name__ == "__main__":
+    unittest.main()
+
+class FrequencyVariableReferenceTests(unittest.TestCase):
+    def test_receiver_uses_defined_frequency_grid_names(self):
+        source=(CODE / "receiver_fourf.py").read_text(encoding="utf-8")
+        self.assertNotIn("fx_rel", source)
+        self.assertNotIn("fy_rel", source)
+
+    def test_launcher_points_to_its_own_package_root(self):
+        source=(CODE / "launch_receiver.sh").read_text(encoding="utf-8")
+        self.assertIn("receiver_roi_integration_20261027_v4r4", source)
+        self.assertNotIn("receiver_roi_integration_20261027_v4r3", source)

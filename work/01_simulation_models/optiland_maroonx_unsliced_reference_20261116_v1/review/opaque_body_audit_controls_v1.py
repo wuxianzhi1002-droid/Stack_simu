@@ -1,0 +1,12 @@
+from pathlib import Path
+import importlib.util,numpy as np,json
+from scipy.spatial.transform import Rotation
+T=Path(__file__).resolve().parents[1];s=importlib.util.spec_from_file_location('body',T/'review/audit_upstream_opaque_bodies_v1.py');B=importlib.util.module_from_spec(s);s.loader.exec_module(B)
+# Independently known vertical/side/end-contact cases against sag=r^2/(4f), backing[-5,0].
+p0=np.array([[0,0,10],[0,0,10],[0,0,0],[-20,0,-2],[-20,0,-20],[0,0,-2]],float);p1=np.array([[0,0,-10],[0,0,0],[0,0,10],[20,0,-2],[20,0,-20],[0,0,-3]],float);expected=np.array([1,0,0,1,0,1],bool)
+res=B.shell_hit(p0,p1,np.zeros(3),np.eye(3),100,[0,0],10,5);R=Rotation.from_euler('xyz',[.1,.2,.3]).as_matrix();v=np.array([100,200,300]);rr=B.shell_hit(p0@R.T+v,p1@R.T+v,v,R,100,[0,0],10,5)
+a=np.array([[0,0,-10],[0,0,-10],[0,0,0],[20,0,-10],[0,0,2]],float);b=np.array([[0,0,10],[0,0,0],[0,0,-10],[20,0,10],[0,0,3]],float);exp2=np.array([1,0,0,0,1],bool);rs=B.slab_hit(a,b,np.zeros(3),np.eye(3),10,10,5)
+P=json.loads((T/'executor/stageB_seed40_native_parameters_v1.json').read_text(encoding='utf-8'));raw=next((T/'review/red_edge_upstream_probe_v1').glob('*591*.npz'));bad=B.audit(raw,P,{'fold_half_u_mm':200,'fold_half_v_mm':10});good=B.audit(raw,P,{'fold_half_u_mm':180,'fold_half_v_mm':10});sourcebad=B.audit(raw,P,{'fold_half_u_mm':180,'fold_half_v_mm':15})
+checks=dict(analytic_shell_cases=bool(np.array_equal(res,expected)),rotated_shell_invariance=bool(np.array_equal(rr,expected)),analytic_slab_cases=bool(np.array_equal(rs,exp2)),detects_post_relay_fold_overlap=bool(any(x['segment']=='post_relay_to_reference_plane' and x['body']=='fold' for x in bad['unexpected_body_hits'])),detects_original_source_fold_backing_overlap=bool(any(x['segment']=='collimator_forward' and x['body']=='fold' for x in sourcebad['unexpected_body_hits'])),resized_fold_clears_red_edge_case=good['unique_bad_records']==0)
+out=dict(task_id='TASK_OPTILAND_MAROONX_UNSLICED_20261116_01',checks=checks,pass_controls=all(checks.values()),shell_actual=res.tolist(),shell_expected=expected.tolist(),slab_actual=rs.tolist(),slab_expected=exp2.tolist(),negative_case_hits=bad['unexpected_body_hits'],source_negative_case_hits=sourcebad['unexpected_body_hits'],scope='Controls validate declared analytic body interval auditor only. No additional native optical run or full-band system pass.')
+(T/'review/opaque_body_audit_controls_v1.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps(out,ensure_ascii=False))

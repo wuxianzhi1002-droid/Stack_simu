@@ -1,0 +1,10 @@
+"""Same finite-window operator for all groups, initialized from standard scan only."""
+from pathlib import Path
+import numpy as np
+class SharedFTS:
+ def __init__(self,standard_fft_full):
+  F=np.asarray(standard_fft_full,complex);assert F.shape==(5,200001);self.n=F.shape[-1];self.nfft=400000;self.opd_step=.00008;self.t=np.arange(-100000,100001);self.V=np.polynomial.legendre.legvander(np.linspace(-1,1,self.n),4);self.pinv=np.linalg.pinv(self.V);time=np.fft.fftshift(np.fft.fft(np.fft.ifftshift(F,axes=-1),axis=-1),axes=-1).real/self.n;pad=np.zeros((5,self.nfft));pad[:,self.t%self.nfft]=time;self.S=np.fft.ifft(pad,axis=-1)*self.nfft;self.pos=np.arange(1,self.nfft//2);self.nu=self.pos/32.;self.inside=(self.nu>=1/.0006)&(self.nu<=1/.0002);self.wave=1e6/self.nu[self.inside];freq=np.fft.fftshift(np.fft.fftfreq(self.n,self.opd_step));self.target_idx=np.flatnonzero((freq>=1/.0006)&(freq<=1/.0002));self.target_freq=freq[self.target_idx];self.target_wave=1e6/self.target_freq;self.fft_standard=F
+ def project(self,r_inside,edge_extend=True):
+  r=np.asarray(r_inside);assert r.shape==(5,len(self.wave));q=np.empty((5,len(self.pos)),complex);q[:,self.inside]=r;low=~self.inside & (self.nu<1/.0006);high=~self.inside & (self.nu>1/.0002);q[:,low]=r[:,0,None] if edge_extend else 0;q[:,high]=r[:,-1,None] if edge_extend else 0;A=np.zeros((5,self.nfft),complex);A[:,self.pos]=-self.S[:,self.pos]*q;A[:,-self.pos]=np.conj(A[:,self.pos]);A[:,0]=-self.S[:,0]*q[:,0].real;A[:,self.nfft//2]=(-self.S[:,self.nfft//2]*q[:,-1]).real;scan=(np.fft.fft(A,axis=-1)/self.nfft).real[:,self.t%self.nfft];scan-=np.einsum('nk,ik->in',self.V,(self.pinv@scan.T).T);F=np.fft.fftshift(np.fft.ifft(np.fft.ifftshift(scan,axes=-1),axis=-1),axes=-1)*self.n;return F[:,self.target_idx]
+ def standard_identity_error(self):
+  predicted=self.project(-np.ones((5,len(self.wave)),complex));actual=self.fft_standard[:,self.target_idx];return float(np.linalg.norm(predicted-actual)/np.linalg.norm(actual)),float(np.max(abs(predicted-actual)))

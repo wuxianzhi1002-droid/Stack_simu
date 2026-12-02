@@ -1,0 +1,12 @@
+from pathlib import Path
+import json
+b=Path('work/01_simulation_models/optiland_three_routes_20261114_v1');d=json.loads((b/'review/route_A_return_grating_interaction_audit_20261116_v1.json').read_text(encoding='utf-8'));w=Path('wiki/01_Projects/Optiland_Three_Routes_Review_20261114')
+md='\n## A返程再次命中交叉光栅 — 全5984条件\n\n独立用实际d25/v6与d50/v7各自平面/基向量、140×140mm清口径检查camera(index5)→CCD(index6)，四支路每个1496条件均有原CCD路径先再次撞交叉光栅。\n\n| 支路 | 原CCD正权重条件光线历史 | 返回光栅后仍被原程序计CCD | 7480纤×λ中剔除该交互后原单pass路径为零 |\n|---|---:|---:|---:|\n'
+for k,r in d['branches'].items():
+ t=r['totals'];md+=f"|{k}|{t['original_positive_CCD_ray_conditions']}|{t['return_cross_grating_interactions_on_original_CCD_ray_conditions']}|{t['fiber_conditions_with_zero_remaining_original_path']}|\n"
+md+='\n这里只否定原single-pass顺序路径。二次光栅会再衍射/反射，不能等同吸收，也不能称完整非顺序总功率为零；剔除后的正权重仅是还需其他全局实体检查的上界。原A1碰撞、几何CCD收光及R90应标反事实，不是实物接收/分辨率。证据review/route_A_return_grating_interaction_audit_20261116_v1.json。A已另存五条件独立样本和勘误，原包保留。\n\n同一d25参考几何中，camera片中心和CCD中心在交叉光栅平面的相反侧，符号距离分别−55.486mm与+114.748mm，解释回程必过该无限平面。沿既定post-grating轴整块刚移、仅令CCD中心到camera侧需再移413.611mm，令整块139.968mm有效CCD到同侧需647.386mm；只是参考半空间避让预算、不是完整新模型或普遍最小光程。总间距本就允许调整，这个失败本身不证明150mm实体约束不可行，不能据此要求放宽上限。来源review/route_A_reference_halfspace_budget_20261116_v1.json。\n'
+with (w/'HANDOFF_AND_C_PHYSICAL_REVIEW_20261116_v1.md').open('a',encoding='utf-8') as f:f.write(md)
+with (b/'review/REPRODUCE.md').open('a',encoding='utf-8') as f:f.write('\n新增audit_route_A_return_grating_interaction_20261116_v1.py实际重读四支路5984原始ray位置/权重，以各自真实JSON平面计算cam→CCD的再次grating命中，保存同名JSON；raw SHA引用此前root已全量核验manifest，不重复称本脚本再SHA。calculate_A_reference_halfspace_budget_20261116_v1.py只算固定参考刚移预算，不启动任何native求解、不等于新方案或普遍下界。所有原文件只读，环境/命令同本页。\n')
+with (w/'sources.md').open('a',encoding='utf-8') as f:f.write('\n- work/01_simulation_models/optiland_three_routes_20261114_v1/review/route_A_return_grating_interaction_audit_20261116_v1.json：完整5984顺序raw返程再次grating交互，否定原单pass接受，不是非顺序功率求解。\n- 同review/route_A_reference_halfspace_budget_20261116_v1.json：参考刚移半空间避让预算，不是全设计最低尺寸/新trace。\n- 同review/AB_supplements_independent_audit_20261116_v1.json及A_efficiency_erratum_independent_check_20261116_v1.json：root补充与勘误实际核验。\n')
+with (w/'log.md').open('a',encoding='utf-8') as f:f.write('\n2026-11-16实体终审追加：root独立完整5984 A条件发现返回grating再次交互，当前d25 q1原CCD中9325237/9654755条件光线路径失效，6448/7480纤×λ剔除后零原路径；所有原图/宽度改标反事实。C实体mask制作者已独立算得全部11026692原CCD路径被折镜抢先截获，正在交付负结果。A/B补充与效率勘误已核实。未将任何失败泛化整个架构不可行。\n')
+print('A full return interaction audit and reference budget recorded')

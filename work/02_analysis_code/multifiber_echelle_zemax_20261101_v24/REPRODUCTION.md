@@ -1,0 +1,5 @@
+# v24 conical fixture result serialization repair
+
+Same current task/report IDs. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v24/test_conical_grating.py` from repository root. v23 native fixture executed and saved a model but its result writer failed on numpy.bool_ (`TypeError: Object of type bool is not JSON serializable`); the owned application was closed before this write failure. Its source and native model remain untouched. The raw result was not persisted, so a new isolated v24 native test is necessary rather than claiming unrecorded results.
+
+v24 retains the full local v23 test code and changes only scalar-to-JSON conversion/output namespace. Entry and dependency SHA included in output. All positive first propagation, native endpoint input direction, six diffraction-sign/reference tests and1e-7rad criterion are identical to v23. No package install/remote process; existing native process refuses launch; only owned instance closes. No spectral PSF qualification implied.

@@ -1,0 +1,15 @@
+import json,sys,csv
+from pathlib import Path
+import numpy as np
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+ROOT=Path(__file__).resolve().parents[3];OUT=Path(__file__).resolve().parent;sys.path.insert(0,str(OUT));import run_stage1 as s
+P,Dp,mat,mapping,intervals=s.cm.upstream.load_inputs();rows=[]
+for m in (45,46):
+ b=next(x for x in intervals if int(x['m'])==m);rows.append({'order':m,'fsr_lo_nm':float(b['lo']),'fsr_hi_nm':float(b['hi'])})
+a=np.load(OUT/'direct_worst_order_45.npz');b=np.load(OUT/'direct_worst_order_46.npz');pitch=13.5/1000;side=27.648
+pa=set(map(tuple,np.column_stack([a['ccd_ix'],a['ccd_iy']])[a['ccd_inside']].tolist()));pb=set(map(tuple,np.column_stack([b['ccd_ix'],b['ccd_iy']])[b['ccd_inside']].tolist()));shared=np.array(sorted(pa&pb));cent=np.column_stack([(shared[:,0]+.5)*pitch-side/2,(shared[:,1]+.5)*pitch-side/2]);A=np.column_stack([a['ccd_u_mm'],a['ccd_v_mm']]);B=np.column_stack([b['ccd_u_mm'],b['ccd_v_mm']]);ha=A[s.ConvexHull(A).vertices];hb=B[s.ConvexHull(B).vertices];allp=np.vstack([A,B]);lo=allp.min(0)-.05;hi=allp.max(0)+.05
+fig,ax=plt.subplots(figsize=(9,7),dpi=180);ax.fill(ha[:,0],ha[:,1],color='#3c78a8',alpha=.23,label=f"m=45, {float(a['wavelength_nm']):.6f} nm");ax.plot(*np.vstack([ha,ha[0]]).T,color='#205780',lw=1.2);ax.fill(hb[:,0],hb[:,1],color='#e18b38',alpha=.23,label=f"m=46, {float(b['wavelength_nm']):.6f} nm");ax.plot(*np.vstack([hb,hb[0]]).T,color='#b75f12',lw=1.2);ax.scatter(cent[:,0],cent[:,1],s=7,c='black',label=f'{len(shared)} same CCD pixels');ax.set_xlim(lo[0],hi[0]);ax.set_ylim(lo[1],hi[1]);ax.set_aspect('equal');ax.set_xlabel('CCD main u (mm)');ax.set_ylabel('CCD cross v (mm)');ax.set_title('Central full 200 um core: direct native-ray local overlap\n8x64 core and pupil sampling; square pixels 13.5 um');ax.legend();ax.grid(alpha=.2);fig.tight_layout();fig.savefig(OUT/'figures/central_worst_overlap_zoom.png');plt.close(fig)
+summary={'order_a':45,'wavelength_a_nm':float(a['wavelength_nm']),'order_a_FSR_nm':[next(x['fsr_lo_nm'] for x in rows if x['order']==45),next(x['fsr_hi_nm'] for x in rows if x['order']==45)],'order_b':46,'wavelength_b_nm':float(b['wavelength_nm']),'order_b_FSR_nm':[next(x['fsr_lo_nm'] for x in rows if x['order']==46),next(x['fsr_hi_nm'] for x in rows if x['order']==46)],'sampling':'8 radial x 64 azimuth core and pupil equal-area quadrature','same_pixel_count':len(shared),'protected_by_square_pixel_hit_support':'the same native ray hits occupy the same detector pixels; exact overlap remains at the pixel support level','ccd_local_bbox_mm':{'u':[float(lo[0]),float(hi[0])],'v':[float(lo[1]),float(hi[1])]},'ray_counts':[len(a['ccd_u_mm']),len(b['ccd_u_mm'])],'limits':'Geometric support only; no diffraction PSF or probabilistic crosstalk model.'}
+(OUT/'central_worst_overlap_local.json').write_text(json.dumps(summary,indent=2),encoding='utf8');np.savez_compressed(OUT/'central_worst_overlap_pixels.npz',shared_pixels=shared.astype('i2'),shared_centers_mm=cent.astype('f4'));print(json.dumps(summary,indent=2))

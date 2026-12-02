@@ -1,0 +1,56 @@
+{
+  "created_local_date": "2026-11-05",
+  "scope": "Step 1 collimated beam to reflective echelle only",
+  "files": [
+    {
+      "path": "build_stdout.log",
+      "bytes": 1586,
+      "sha256": "cf1b71685c64e77f02f7ea2e6f21e67166e3961d870d7ffe00f8b96899512f1a"
+    },
+    {
+      "path": "build_step1_echelle.py",
+      "bytes": 14692,
+      "sha256": "ad843f525988b0183856f40b74d6feae7b8678ea8e41fcfe55b6f65b014a9667"
+    },
+    {
+      "path": "echelle_only_ray_paths.csv",
+      "bytes": 9305,
+      "sha256": "adf457894c9493e7bb49f60d8ef44f3a8a76b564cb474f1449d65b6f2e5f9c2b"
+    },
+    {
+      "path": "html_static_check.json",
+      "bytes": 148,
+      "sha256": "2cd0b62e89b36733b07399676e7b51e0b3eed3a8ca91b8fc681f087056010e1a"
+    },
+    {
+      "path": "optiland_echelle_only_model.json",
+      "bytes": 3247,
+      "sha256": "e4c6f0efd3156dc8a779db84baafe7e70b927af58f4dc5c9a0b1721e1d178f75"
+    },
+    {
+      "path": "order_grid_summary.json",
+      "bytes": 764,
+      "sha256": "ac94a0d2bfbe8dc5cd1c9b6ea719cd7a02b6689f6f0dd0d6672363f013b03ebb"
+    },
+    {
+      "path": "order_wavelength_grid.csv",
+      "bytes": 3450888,
+      "sha256": "c049a7c23201c04a8a8d24c1f23dfc7ebbd3b2facb378eab975b09b985dd5453"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 2462,
+      "sha256": "b12404f0f61933b9f5ecaff35f9dd0798f19d867b6114ed2cd2e08418a6223f5"
+    },
+    {
+      "path": "step1_echelle_interactive.html",
+      "bytes": 5245205,
+      "sha256": "abd2645b2c64c57a7e2b5e5cbf39e399f45a1605463b3fa783f9d353d53b0faa"
+    },
+    {
+      "path": "step1_summary.json",
+      "bytes": 2682,
+      "sha256": "2caf939106577dfd6b70ec7406da5ef585acdb8e23cb0cbb47dcb06057d5a37d"
+    }
+  ]
+}

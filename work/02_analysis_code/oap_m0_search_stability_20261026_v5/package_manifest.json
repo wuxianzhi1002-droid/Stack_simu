@@ -1,0 +1,8 @@
+{
+  "version": "oap_m0_search_stability_20261026_v5_analysis_only",
+  "script_sha256": "141b61c790d5961e5de8e416b6beda4565896ae08e451bbd983b2631a2254e38",
+  "input": "work/04_results_and_datasets/oap_m0_search_stability_20261026_v3/analysis_01/inverse_strategy_audit.json",
+  "output": "work/04_results_and_datasets/oap_m0_search_stability_20261026_v3/analysis_02/strategy_delta_summary.json",
+  "network_access": false,
+  "remote_execution": false
+}

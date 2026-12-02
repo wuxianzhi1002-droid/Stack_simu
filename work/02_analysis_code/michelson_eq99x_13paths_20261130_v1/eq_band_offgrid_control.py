@@ -1,0 +1,11 @@
+import json
+from pathlib import Path
+import numpy as np
+from scipy.interpolate import CubicSpline
+R=Path(__file__).resolve().parents[3];src=R/'work/02_analysis_code/michelson_eq99x_13paths_20261130_v1/eq_band_diagnostic.py';text=src.read_text(encoding='utf8').split('dnu=1/32.')[0];e={'__file__':str(src),'__name__':'quadrature_control'};exec(compile(text,str(src),'exec'),e);out=e['OUT'];nfun=e['nfun'];coeff=e['coeff'];X=e['X'];Rx=e['Rx'];acts=e['acts'];Cnorm=e['Cnorm'];Cdiff=e['Cdiff'];Pdiff=e['Pdiff'];Pr=e['Pr'];dnu=1/32;idx=np.arange(int(np.ceil((1/.0006)/dnu)),int(np.floor((1/.0002)/dnu)));nu=(idx+.5)*dnu;w=1e6/nu;n=nfun(w);co,r=coeff(w);act=CubicSpline(X,acts,axis=0)(n);fac=co[:,None,:]*np.exp(2j*np.pi*nu[:,None,None]*act);base=CubicSpline(X,Cnorm,axis=0)(n)*fac;cd=CubicSpline(Rx,Cdiff,axis=0)(n);cshift=base[:,None,:,:]+cd*fac[:,None,:,:];pn=CubicSpline(X,Pr,axis=0)(n);pd=CubicSpline(Rx,Pdiff,axis=0)(n);source=np.genfromtxt(R/'wiki/02_Literature/Materials/EQ-99X_datasheet_digitized_220_580nm_5nm.csv',delimiter=',',names=True,encoding='utf-8-sig');L=np.interp(w,source['wavelength_nm'],source['approx_spectral_radiance_mW_mm2_sr_nm']);weights=L*w*dnu/nu**2;weights/=weights.sum();Rshift=np.sum((pn[:,None,:]+pd)*weights[:,None,None],axis=0);ps=np.array(json.loads((out/'diagnostics.json').read_text())['sample_dc']);scan=np.load(out/'scan_13_2_mirror_path0_path1.npy',mmap_mode='r');nodes=np.array([-1,-.5,0,.5,1.]);positions=np.array([-100000,-99997,-50013,-117,0,231,49999,99991,100000]);rows=[]
+for index in positions:
+ opd=index*.00008;delta=opd/2;u=delta/4;Lagrange=np.array([np.prod([(u-nodes[j])/(nodes[i]-nodes[j]) for j in range(5) if j!=i]) for i in range(5)]);cv=np.einsum('s,nsri->nri',Lagrange,cshift).sum(axis=2);val=2*np.real(np.sum(cv*weights[:,None]*np.exp(-2j*np.pi*nu[:,None]*opd),axis=0));dc=ps+Lagrange@Rshift;fast=np.array(scan[0,:,index+100000])-dc
+ for roi in range(5):rows.append(dict(roi=roi,opd_mm=opd,fft_interference=fast[roi],midpoint_direct=val[roi],abs_difference=abs(fast[roi]-val[roi])))
+import csv
+with (out/'independent_midpoint_quadrature.csv').open('w',newline='',encoding='utf8') as f:wr=csv.DictWriter(f,fieldnames=rows[0]);wr.writeheader();wr.writerows(rows)
+print('max absolute signal error vs midpoint off-grid',max(r['abs_difference'] for r in rows),flush=True)

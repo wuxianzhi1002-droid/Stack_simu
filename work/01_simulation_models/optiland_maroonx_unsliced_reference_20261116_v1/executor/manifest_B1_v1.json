@@ -1,0 +1,93 @@
+{
+  "task_id": "TASK_OPTILAND_MAROONX_UNSLICED_20261116_01",
+  "stage": "B1_READY",
+  "upstream_reused_not_retraced": true,
+  "native_optiland_version": "0.6.2",
+  "artifacts": [
+    {
+      "path": "executor/TASK_STATE_B1.md",
+      "bytes": 1584,
+      "sha256": "5c88ff69b3fc358f52fc367973961930ea9781f48846358ef53abbb8d213ec7c"
+    },
+    {
+      "path": "executor/TASK_STATE_B1_v1.md",
+      "bytes": 1584,
+      "sha256": "5c88ff69b3fc358f52fc367973961930ea9781f48846358ef53abbb8d213ec7c"
+    },
+    {
+      "path": "executor/B1_READY.md",
+      "bytes": 1406,
+      "sha256": "73b527ca07bc507050826fafa1348fcbe66b577c422387c7cd5edecd6939e687"
+    },
+    {
+      "path": "executor/REPRODUCE_B1.md",
+      "bytes": 1768,
+      "sha256": "d27780fd570fb915926099c9fb7c0cceaaf81a2dd5c7bee02309bfa08ac2c15c"
+    },
+    {
+      "path": "executor/run_grism_B1_v1.py",
+      "bytes": 14901,
+      "sha256": "dede454728d169bc69b68f5895506031b530cae028e309f18243e76eaade08d6"
+    },
+    {
+      "path": "executor/run_grism_B1_v2.py",
+      "bytes": 14936,
+      "sha256": "d200d70daefa9d98ead520a8f37e9d3f9d0957f4db886d8416abf2a72d491375"
+    },
+    {
+      "path": "executor/run_grism_B1_v3.py",
+      "bytes": 15070,
+      "sha256": "6c9d6c1ef16d0ccb66b511c6e1be2133d6629d65735cde6bff959b9e807d4976"
+    },
+    {
+      "path": "executor/stageB_grism_B1_fixed_geometry_v1.json",
+      "bytes": 1982,
+      "sha256": "77aa58ce7ff213517ae855b5aa16ab379b13e94eb70f92a3ad6bb41dbca6db64"
+    },
+    {
+      "path": "executor/results/stageB_grism_B1_lambda402p695881_v1.npz",
+      "bytes": 3286458,
+      "sha256": "2f63fccc531aa883b4c089941967c22f6c40ca64d13b913b58c772abc40f1140"
+    },
+    {
+      "path": "executor/results/stageB_grism_B1_lambda402p695881_v1.json",
+      "bytes": 10092,
+      "sha256": "d163128239777676bce363df5882c6a6e99809c3d8543f8be8af2b0bf8db009e"
+    },
+    {
+      "path": "executor/logs/stageB_grism_B1_v1.log",
+      "bytes": 1951,
+      "sha256": "97dfc611eb44745d876924aa0248c8bc1a3a331206b87aaaa412f319c810395f"
+    },
+    {
+      "path": "executor/logs/stageB_grism_B1_v2.log",
+      "bytes": 1779,
+      "sha256": "68b6e618a546866b56b90d015ac4286ed1ca26ad9d79741504c2b3db2c257612"
+    },
+    {
+      "path": "executor/logs/stageB_grism_B1_v3.log",
+      "bytes": 2410,
+      "sha256": "1859f514d3d4f022ac48f07d6a3d05550a41003415420d6efdcaad49c1596c3d"
+    },
+    {
+      "path": "executor/logs/stageB_grism_B1_failure_v1.json",
+      "bytes": 1976,
+      "sha256": "f4aefb4225e062600b192c2ff51212e4b2bf9e39f118c81b818d9f4aca41ffe8"
+    },
+    {
+      "path": "review/B1_analytic_expected_summary_v1.json",
+      "bytes": 1740,
+      "sha256": "4cf791f9062042f3caf352b727205228cdb4a26ef84af5b3f78f909301bc48a9"
+    },
+    {
+      "path": "review/B1_analytic_expected_v1.npz",
+      "bytes": 650105,
+      "sha256": "9cb49a11b68b2a43fe1ac0aba91079a01994fe2dd8e2f84cbabf8378bc90d59e"
+    },
+    {
+      "path": "review/B1_NATIVE_REVIEW_v1.json",
+      "bytes": 2262,
+      "sha256": "c2ef0d9fa884cb0a8e7b713f21a48a6b5cf7ace935d10913392887c6df054385"
+    }
+  ]
+}

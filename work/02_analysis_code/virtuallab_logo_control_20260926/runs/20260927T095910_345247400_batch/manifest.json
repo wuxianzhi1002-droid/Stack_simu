@@ -1,0 +1,25 @@
+{
+  "sample": "C:\\Program Files\\Wyrowski Photonics\\VirtualLab Fusion (7.5.0) Trial\\FocusTopicFiles\\Diffractive_Beam_Shaping_0001_Diffuser_Design_for_LightTrans_Logo.os",
+  "sample_sha256": "621ba621abe3f832c2b86b720941add486c6a5db06228460aac79f3e224aa647",
+  "engine": 0,
+  "engine_name": "Classic Field Tracing",
+  "command": [
+    "C:\\Program Files\\Wyrowski Photonics\\VirtualLab Fusion (7.5.0) Trial\\VirtualLab.exe",
+    "-performLPD",
+    "C:\\Program Files\\Wyrowski Photonics\\VirtualLab Fusion (7.5.0) Trial\\FocusTopicFiles\\Diffractive_Beam_Shaping_0001_Diffuser_Design_for_LightTrans_Logo.os",
+    "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\virtuallab_logo_control_20260926\\runs\\20260927T095910_345247400_batch",
+    "-engine",
+    "0"
+  ],
+  "cwd": "C:\\Program Files\\Wyrowski Photonics\\VirtualLab Fusion (7.5.0) Trial",
+  "mode": "batch",
+  "timeout_seconds": 120,
+  "prepare_only": false,
+  "snapshot_sha256": "621ba621abe3f832c2b86b720941add486c6a5db06228460aac79f3e224aa647",
+  "gui_baseline": "User screenshot: completion 17:56:16, ~2.736 s; numerical data unavailable",
+  "binaries": {
+    "VirtualLab.exe": "4999f7481208d4f10edf795cae73946f9f6105be2759d960c543f4ab0f6fc564",
+    "VirtualLabAPI.dll": "5cff5781ac52c5b0fdc144bc8f506696897468312de7c5f138f908a4576b139e",
+    "VirtualLab.Programming.dll": "9f00335282f1e771bb4baca1af6d6942b4d8e990915bb94c2a0319e5f9c55eb2"
+  }
+}

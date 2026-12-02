@@ -1,0 +1,15 @@
+{
+  "version": "external-beam-local-control-20261020-v1",
+  "band_nm": [400.0, 402.0],
+  "node_step_nm": 0.5,
+  "holdout_fractions": [0.00731, 0.13, 0.31, 0.53, 0.73, 0.99137],
+  "parameters": {"start_nm": 400.0, "stop_nm": 402.0, "output_step_nm": 0.02, "node_step_nm": 0.5, "grid": 256, "window_mm": 1.6, "pupil_radial": 128, "pupil_azimuthal": 512, "roi_radial": 24, "roi_azimuthal": 96, "theta_deg": 0.1, "beta_x_deg": 0.0008, "beta_y_deg": 0.0006, "check_level": "spectral"},
+  "coupling_hypothesis": "ideal_aligned_unit_relay_to_air_plane_then_declared_phase_ramp_and_zero_distance_uncoated_air_silica_interface",
+  "aperture_diameter_mm": 1.0,
+  "polarization": "x",
+  "mode_probability": 1.0,
+  "source_identity": "one_coherent_Gaussian_point_mode_OAP_control_not_EQ99X_ensemble",
+  "gates": {"legacy_closure_max_abs": 1e-9, "spectral_holdout_max_abs": 2e-5, "interface_energy_relative": 1e-12},
+  "fullband_qualified": false,
+  "production_release": false
+}

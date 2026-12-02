@@ -1,0 +1,34 @@
+{
+  "version": "receiver_roi_AB_diagrams_20261027_v8",
+  "task_id": "TASK_RECEIVER_ROI_INTEGRATION_20261027_01",
+  "derived_from": "receiver_roi_AB_diagrams_20261027_v6 with user-corrected synchronized architectures B1 and B2; v7 retained as an intermediate draft",
+  "slides": 4,
+  "files": {
+    "create_deck.mjs": {
+      "sha256": "9a2cf712963dadff2537c354498aaed2017ab3ff469ef13f0cfe541935f3fb27",
+      "bytes": 18247
+    },
+    "REPRODUCTION.md": {
+      "sha256": "dccfb002bcd0c8fe8fb1c36ee44274c0232e3712be936e3a7cf269ccaf8b8efc",
+      "bytes": 3007
+    }
+  },
+  "output": {
+    "path": "work/04_results_and_datasets/receiver_roi_AB_diagrams_20261027_v8/Receiver_ROI_AB_Diagrams_20261027_v8.pptx",
+    "sha256": "5428990417138b719443fdd21b9929b0f2980d8f8c3ada79a548fa7a476d733b",
+    "bytes": 64000
+  },
+  "validation": {
+    "artifact_tool_finalizer": "passed",
+    "package_integrity": "passed",
+    "layout_findings": 0,
+    "layout_warnings": 0,
+    "native_table_slide": [
+      4
+    ],
+    "artifact_tool_import": "passed",
+    "manual_render_review": "4 slides inspected",
+    "powerpoint_native_open": "not performed",
+    "zemax_optical_validation": "not performed"
+  }
+}

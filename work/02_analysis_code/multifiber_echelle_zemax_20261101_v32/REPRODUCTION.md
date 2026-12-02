@@ -1,0 +1,5 @@
+# v32 camera self-obstruction and source-pupil setting gates
+
+Exact current task/report IDs. Repository root, existing POP_V2 Python. `audit_three_mirror_seed.py` reads preserved v30 candidate and native v26 entrance rays, forces native Standard sag sheet, checks every unintended finite mirror intersection along all four camera segments, stops at first physical blocker. No native application is used and an optimizer RMS is never enough to pass this gate.
+
+`probe_pupil_settings.py` creates one owned native application on preserved v20 model, explicit ObjectSpaceNA.00625/actual R1 stop/ObjectHeight fields, then tests TelecentricObjectSpace false/true with actual installed Off/Paraxial/Real aiming settings. Saves actual normalized pupil endpoints/source cone directions and native vignette/error codes; no Huygens is calculated. Preexisting native process or prior output refuses execution, owned instance closes. Local v31/v30/v28/v27 helpers are versioned dependencies. These gates guide repair; neither provides full400um/PSF/spectral qualification. Source/input hashes retained in outputs.

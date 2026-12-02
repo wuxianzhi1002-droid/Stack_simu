@@ -1,0 +1,12 @@
+# Stage 2 reproduction and live status
+
+Task: TASK_COMSOL_OPTILAND_REPRODUCTION_20261107_01. Work from this directory. Original inputs and stage 1 outputs are read-only. `stage2_fixed_inputs_manifest_v1.json` binds major inputs; the 88 anchor paths are listed in `stage2_case_plan_v1.json` and per-order checkpoints bind processed outputs and raw logs. Source uses deterministic fixed node positions; no random seed.
+
+- Python: `D:\Users\wuxianzhi\anaconda3\python.exe`; dependencies NumPy, SciPy, Matplotlib. COMSOL 6.3 native batch and compiler; one batch at a time, `-np 4`.
+- Source generation: `python prepare_stage2_inputs_v1.py`; preserve existing outputs before reproducing. Calibration-only v2 contains the 480 calibration source rows and correct physical newlines.
+- Serial calculation: `python run_stage2_orders_v1.py`. Existing successful case markers/checkpoints are resumed. Do not start a second runner. Successful cases are retained across attempts; attempt names are unique. The running order 47 used the former generator; from order 48 generated representatives carry attempt numbers. COMSOL rejected the Java file-existence guard on attempts 01-03; the guard moved into the Python generator before attempt 04. Each attempt has a distinct representative name.
+- Order 44 merge: `python merge_stage2_order44_v1.py`. It retains original coordinates, supplements path diagnostics and preserves hashes; two endpoints reuse stage 1 data.
+- After all orders complete: `python fit_stage2_calibration_v3.py`, then `python summarize_stage2_geometry_v1.py`; `watch_stage2_finalize_v1.py <runner_pid>` waits and executes these once, with logs and manifest. These output files must not already exist.
+- Outputs: per-attempt native stdout and COMSOL batch logs, assembly provenance, `order_*_native_*.npz`, per-order checkpoints, independent holdouts; overall status in `stage2_live_checkpoint_v1.json` and `stage2_postprocess_status_v1.json`.
+- 17 wavelength nodes per order plus independent 0.371 FSR holdout; each comprises 4704 science rays (two m44 endpoint science cases reused) and 480 calibration rays. Full sampled rays are geometric, not PSFs. OAP path flags infer turning from sampled trajectories or use separate stage 1 stop diagnostics, not a full native event log. No continuous-band, wave-optical resolution, extraction or crosstalk acceptance is claimed.
+- Current verification: per-order runtime gates and independent selected-order reviewer audits; full-band independent review remains pending. Stage 3 is not started.

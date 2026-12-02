@@ -1,0 +1,5 @@
+# v35 clear decentered3-conic camera
+
+Exact current task/report IDs. Run POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v35/optimize_decentered_tma.py` from repository root. Inputs frozen in complete saved starting parameter vector and SHA of v33 best clear folded candidate plus v26 native camera entrance rays. Existing local numpy/scipy only, no native application/remote/install. Max2200 least-squares evaluations, no random seed;30sec progress/checkpoint outputs preserve current parameter vector.
+
+`optimize_decentered_tma.py` adds independent fixed x/y parent decenter and y tilt for M2/M3 to the previous16 shared conic/fold/detector variables. Native Standard sag branch, positive physical segments, finite rectangles containing all working ray footprints+12mm and continuous8mm obstruction margin remain in the objective. All physical parameters fixed for every configuration. The output is an independent geometric design seed, not Huygens/full400um/native/spectral qualification. Actual finite-surface audit over all pupil rays and native replay must precede fullband acceptance or PSF claims.

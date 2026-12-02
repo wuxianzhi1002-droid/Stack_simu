@@ -1,0 +1,9 @@
+# v13 fixed native spectrometer seed
+
+TASK_ID=TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01; REPORT_ID=REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01.
+
+Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v13/run_native_p1.py` from repository root. Sources/config are preserved before execution; numpy/scipy/pythonnet/OpticStudio 2024 R1 installed dependencies only. `config_p1.json` specifies source, physical seed and fixed 8192x8192 9um detector. Direction seed comes from v12 result with exact task/report and SHA checks; native helpers and actual source-frame normalization derive from local v8/v9/v10, whose paths are retained in code.
+
+`run_native_p1.py`: native model builder with explicit source-frame physical poses and exact CB pose readback, circular finite OAP apertures, native 0.079 lines/um reflective grating, three finite triangular prisms with two native interfaces each, actual SUPRASIL_1_2A catalog, one native paraboloid camera, one fixed detector; representative five-channel chief-ray batch and configuration geometry hashes. All m/lambda changes preserve physical object/plane properties; only diffraction order and wavelength change. Single OAP camera is an initial allowed seed, not an asserted final imager. Prism size is enlarged from initial 160mm side to 400mm face/200mm edge to preserve grazing footprints, explicitly retained in finite-body coordinates.
+
+Results/models use matching v13 directories. Existing final report refuses overwrite. Process check is fail-closed; only owned application is closed. No random samples in representative batch. This run is native geometric debugging only; finite-core/pupil fullband response, PSF/LSF/pixel integration, coverage/collisions, extraction and high-NA qualification remain separate required steps. Standard JSON encodes native planar/infinite radius as null with surface type semantics.

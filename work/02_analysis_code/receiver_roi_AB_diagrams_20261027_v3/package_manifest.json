@@ -1,0 +1,14 @@
+{
+  "version": "receiver_roi_AB_diagrams_20261027_v2",
+  "task_id": "TASK_RECEIVER_ROI_INTEGRATION_20261027_01",
+  "files": {
+    "create_deck.mjs": {
+      "sha256": "0e5f2dcde51d32a60e375bc4c4f1ddb6dd22c2de5e175287a5bd466ea6d951a0",
+      "bytes": 10519
+    },
+    "REPRODUCTION.md": {
+      "sha256": "6ba991c1e4063facd5ef7770685a90857c1d77bd3a14efc648a44b097b4aa573",
+      "bytes": 2043
+    }
+  }
+}

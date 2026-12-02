@@ -1,0 +1,10 @@
+当前唯一任务 TASK_OPTILAND_MAROONX_UNSLICED_20261116_01 / C1a_POST_ONLY；不是旧M1/三路线/COMSOL。C1a native255已由父实际读raw/hash/反射/相位/Snell/源/声明实体核查通过，review/C1a_native255_independent_audit_v2.json（v1漏识别2个new_native_smoke_registered状态，v2只补这2个physics审计，不重跑已过225）。255源实际文件标签/hash一致。唯一新native227，旧复用28，实际追迹229=4smoke+185初批+40续算，2个蓝重复已勘误。不要再改计数/旧报告，不恢复旧M1。
+
+本次只执行已保存并语法检查的后处理runner，不新增任何native、波长、源角取样或光学参数，不C1b/17。所有输入旧目录只读，输出唯一executor/c1a_post/。父提供实际代码 review/run_C1a_post_shared_v1.py，SHA256=322fae952395ca07498fcd49d80ff0cd9455b3313ad916c701a0c907b3672233；冻结配置dispatch/stage_C1A_post_only_v1.json绑定native索引v3和父native审查hash。
+
+先核实cwd D:/激光干涉仪/simulation/Lumerical_simulation/STACK_simu、taskID、脚本/config/hash及无另一个本task后处理写进程，然后直接运行：
+work/06_environment/open_optics_validation_20261001/Scripts/python.exe -B -X utf8 work/01_simulation_models/optiland_maroonx_unsliced_reference_20261116_v1/review/run_C1a_post_shared_v1.py
+
+不要重写或修改该受审runner。它从不可变255 native p/d经已审共享world-plane核固定B4c相机，保留23445行/source IDs/源权重/有效/方向/真实plane residual与loss原因；核对每source点瞳F2、finite镜面/CCD和6个声明实体，逐case checkpoint；完整3节点全级次分段凸包距离和实际点对诊断由共享谱迹核完成。源点/control不删，科学权重从raw汇总，未模型化效率仍unknown。所有共享内核明确引用hash，父将用独立局部标量几何复核。
+
+每25case打印短进度，若工具yield则继续等待同一进程，不重复启动。若发生异常保留完整错误和已保存raw/index后停止报告父，由父修复另存v2，不临时内联重写科学逻辑或覆盖输出。完成后仅报告C1a_post_summary/manifest/index的实际路径、是否有camera失败、粗3节点gap下界/实际反例个数及进程退出；保存一份最小执行命令/环境/hash的REPRO说明即可停止。图表/最终报告由父整理，不再长turn。最终首行必须TASK_OPTILAND_MAROONX_UNSLICED_20261116_01 / C1a_POST。

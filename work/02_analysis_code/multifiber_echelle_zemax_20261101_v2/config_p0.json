@@ -1,0 +1,30 @@
+{
+  "task_id": "TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "report_id": "REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "phase": "P0",
+  "output_version": "multifiber_echelle_zemax_20261101_v2",
+  "design_inputs_status": "approved nominal assumptions, not vendor prescriptions",
+  "fibers": {
+    "count_primary": 5,
+    "count_backup": 3,
+    "core_diameter_mm": 0.4,
+    "bare_cladding_diameter_mm": 0.44,
+    "nominal_output_na": 0.00625,
+    "na_stress_cases": [0.02, 0.1, 0.22],
+    "spacing_mm": 0.8,
+    "center_y_mm": [-1.6, -0.8, 0.0, 0.8, 1.6]
+  },
+  "echelle_seed": {
+    "type": "reflective diffraction grating",
+    "line_density_lines_per_mm": 79.0,
+    "line_density_lines_per_um": 0.079,
+    "nominal_blaze_angle_deg": 63.435
+  },
+  "detector_seed": {
+    "pixels": [8192, 8192],
+    "pixel_pitch_um": 9.0,
+    "active_size_mm": [73.728, 73.728],
+    "status": "approved format assumption, not commercial detector evidence"
+  },
+  "units": {"system_length": "mm", "wavelength": "um", "grating_density": "lines/um"}
+}

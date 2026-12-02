@@ -1,0 +1,14 @@
+{
+  "version": "oap_m0_search_stability_20261026_v4_analysis_only",
+  "script": "code/analyze_strategy_results.py",
+  "script_sha256": "b10567fe4b3e52a8757892278ee4b5707212a8aa27bd742c29bc789ccedf7f98",
+  "reads": [
+    "work/04_results_and_datasets/oap_m0_search_stability_20261026_v3/run_20261026_02/",
+    "work/02_analysis_code/oap_m0_search_stability_20261026_v3/"
+  ],
+  "writes": [
+    "work/04_results_and_datasets/oap_m0_search_stability_20261026_v3/analysis_01/"
+  ],
+  "network_access": false,
+  "remote_execution": false
+}

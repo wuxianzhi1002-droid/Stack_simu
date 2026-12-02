@@ -1,0 +1,5 @@
+# v26 native camera input diagnosis
+
+Exact current task/report IDs. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v26/reconstruct_camera_input.py` from repository root. Inputs: frozen v20 native endpoint trace/surface poses and completed v25 representative91×61 full-source/pupil NPZ files. numpy only; no native application, overwrite of earlier evidence or random seed.
+
+`reconstruct_camera_input.py` reverses the saved native detector direction through the known actual paraboloid using its physical intersection and reflection law, then validates reconstructed camera intersection/incoming direction against independent saved v20 camera/P3 native endpoints. Any parity/coordinate mismatch refuses output. It saves full camera-entrance joint ray arrays and per-wavelength/channel pupil extent/collimation diagnostics, separating finite source width from nearest-source-point angular divergence. This is a fast independent diagnostic and optimization input; all native endpoints/source hashes preserved. It is not a PSF, not final linewidth, and cannot turn geometric cloud into Huygens response.

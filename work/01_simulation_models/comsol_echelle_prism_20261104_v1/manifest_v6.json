@@ -1,0 +1,26 @@
+{
+  "base_official_6p3.mph": {
+    "bytes": 18991434,
+    "sha256": "dc46d0b34f458b3be4fe299f9906fb4643d9b4b4b22d114fe6342cccdac91e4e"
+  },
+  "prism_candidate_v6_solved.mph": {
+    "bytes": 67923969,
+    "sha256": "5b690e118bb9f5589031907217f0dc06e8a0836306b7193674008781cc06ba0e"
+  },
+  "BuildPrismV6.java": {
+    "bytes": 4350,
+    "sha256": "8bd0583e959c5cadaa9917a7524589540688c37a506f65a379fc99f2308b7524"
+  },
+  "MeasureSpotV6.java": {
+    "bytes": 2304,
+    "sha256": "092e83d44c5ba07226ff0ef3ee0ad79e4c3fe55fb441196f258a418a4c03310f"
+  },
+  "RunAirControlV6.java": {
+    "bytes": 638,
+    "sha256": "1655236e532b7d0b7ac13d2e38581633ac8cb933254e7d986b1b110a37728311"
+  },
+  "prism_v6_centroids.png": {
+    "bytes": 107607,
+    "sha256": "d312aa9508af97cb1bdf4c7a40c84ae458575803ae9a55032e0b3fadebed11a0"
+  }
+}

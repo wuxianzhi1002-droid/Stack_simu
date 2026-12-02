@@ -1,0 +1,19 @@
+from pathlib import Path
+import json,numpy as np
+from scipy.optimize import minimize_scalar
+T=Path(__file__).resolve().parents[1];G=json.loads((T/'dispatch/stage_B4A_nominal_camera_v1.json').read_text(encoding='utf-8'));cfg=json.loads((T/'dispatch/stage_B4B_f275_local_refinement_v1.json').read_text(encoding='utf-8'));cat=json.loads((T/'review/B3b_final_case_q_catalog_v1.json').read_text(encoding='utf-8'))['rows'];aud=json.loads((T/'review/B4b_native_refinement_audit_v1.json').read_text(encoding='utf-8'))['cases'];F=cfg['camera_f_mm'];items={}
+for r in cat:
+ if r['q']!=-1:continue
+ with np.load(T/r['raw']) as d:m=int(d['echelle_order'][0]);L=float(d['source_lambda_nm'][0])
+ items[(r['arm'],m,round(L,9))]=dict(arm=r['arm'],order=m,lambda_nm=L,case_id=r['case_id'],raw=r['raw'])
+for r in aud:items[(r['arm'],r['order'],round(r['lambda_nm'],9))]=dict(arm=r['arm'],order=r['order'],lambda_nm=r['lambda_nm'],case_id=r['case_id'],raw=r['B3_raw'])
+results=[]
+for arm in G['arms']:
+ name=arm['name'];z=np.array(arm['nominal_axis_global']);uv=np.column_stack([arm['x_axis_global'],arm['y_axis_global']]);C=np.array(arm['lens_center_mm']);records=[];normal=np.zeros((3,3));rhs=np.zeros(3);number_by_order={m:sum(k[1]==m and k[0]==name for k in items) for m in set(k[1] for k in items if k[0]==name)}
+ for r in items.values():
+  if r['arm']!=name:continue
+  with np.load(T/r['raw']) as d:
+   p=d['positions'][:,-1];di=d['directions'][:,-1];good=d['valid'][:,-1].astype(bool)&~d['is_geometry_control'].astype(bool);den=di@z;tt=((C-p)@z)/den;P=(p+tt[:,None]*di-C)@uv;S=(di@uv)/den[:,None];image=F*S;V=S-P/F;I=image[good].reshape(5,32,48,2);VV=V[good].reshape(5,32,48,2);IE=I-I.mean(2,keepdims=True);VE=VV-VV.mean(2,keepdims=True);AA=float(np.mean(VE*VE));BB=float(np.mean(IE*VE));CC=float(np.mean(IE*IE));best=-BB/AA;centers=I.mean(2);features=np.concatenate([np.ones((*centers.shape[:2],1)),centers],axis=2);gA=np.sum(VE*VE,axis=(2,3));gB=np.sum(IE*VE,axis=(2,3));weight=1/number_by_order[r['order']];normal+=weight*np.einsum('...i,...j,...->ij',features,features,gA);rhs-=weight*np.einsum('...i,...->i',features,gB);records.append(dict(case_id=r['case_id'],order=r['order'],lambda_nm=r['lambda_nm'],AA=AA,BB=BB,CC=CC,best_parallel_focus_delta_mm=best,RMS_point_source_before_px=float(np.sqrt(2*CC)/.015),RMS_point_source_at_own_best_px=float(np.sqrt(2*max(CC-BB*BB/AA,0))/.015)))
+ weights=np.array([1/number_by_order[r['order']] for r in records]);AA=np.array([r['AA'] for r in records]);BB=np.array([r['BB'] for r in records]);CC=np.array([r['CC'] for r in records]);LS=float(-np.sum(weights*BB)/np.sum(weights*AA));minimax=minimize_scalar(lambda delta:float(np.max(CC+2*BB*delta+AA*delta*delta)),bounds=(-20,20),method='bounded');tilt=np.linalg.solve(normal,rhs);results.append(dict(arm=name,pilot_cases=len(records),equal_order_weighted_LS_parallel_delta_mm=LS,minimax_point_source_RMS_parallel_delta_mm=float(minimax.x),RMS_worst_before_px=float(np.sqrt(2*CC.max())/.015),RMS_worst_after_minimax_px=float(np.sqrt(2*minimax.fun)/.015),approximate_flat_plane_LS=dict(delta0_mm=float(tilt[0]),dz_dx=float(tilt[1]),dz_dy=float(tilt[2]),tilt_x_deg=float(np.degrees(np.arctan(tilt[1]))),tilt_y_deg=float(np.degrees(np.arctan(tilt[2])))),per_case=records))
+out=dict(task_id=cfg['task_id'],f_mm=F,arms=results,scope='Planning diagnostic only. Uses native p/d and fixed ideal post-lens rays; one common parallel focus or a small-tilt flat-plane LS initial guess per arm. Per-case best focus is diagnostic only, NEVER a separate readout plane. No new native trace, no finite CCD/clearance/NA/PSF pass; any pose must be tested by exact global ray-plane intersections.')
+(T/'review/B4c_global_focus_diagnostic_v1.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps([{k:v for k,v in r.items() if k!='per_case'} for r in results],ensure_ascii=False))

@@ -1,0 +1,81 @@
+{
+  "task_id": "TASK_OPTILAND_PAPER_PARAMS_STEP1_20261105",
+  "scope": "Step 1 collimated beam to reflective echelle only",
+  "files": [
+    {
+      "path": "all_propagating_order_grid.csv",
+      "bytes": 4583732,
+      "sha256": "4ef20490e1e435eba10d1f8fbcf1aad1c94b604fe2cf3e8cb863a0da5f36fd9d"
+    },
+    {
+      "path": "build_stdout.log",
+      "bytes": 3953,
+      "sha256": "1e272e56edf9681801588893da52907e900e107266bfc07d3cf1fbe8a8c867c5"
+    },
+    {
+      "path": "build_step1.py",
+      "bytes": 25227,
+      "sha256": "594dd5218098f2c3f03e40bc9ecbdc641b09e3bbb57164c47d57494818fefc56"
+    },
+    {
+      "path": "builtin_interaction_control.json",
+      "bytes": 3179,
+      "sha256": "9194a37be3a8aee7e3cd94c6d7f8636d28b8ea79ac9ff3f0b0079e7e601fac20"
+    },
+    {
+      "path": "frozen_parameters_used.json",
+      "bytes": 1694,
+      "sha256": "64bf562d99cf274f39b5bf659d08394bb7d7599af692972914edff374c49e9c4"
+    },
+    {
+      "path": "html_static_check.json",
+      "bytes": 176,
+      "sha256": "d08b0be65452989dc2d8c0359eca775ec247e554f60cfb314883ab6d578ae6c9"
+    },
+    {
+      "path": "model_coordinate_mapping.json",
+      "bytes": 1681,
+      "sha256": "d9ea3c8bfe112e2c8a6487368a98658ee1d5bb26477033f8e1e1ee446aaed9bc"
+    },
+    {
+      "path": "native_ray_traces.csv",
+      "bytes": 2611833,
+      "sha256": "e92625f8c7fff6c1bc820af5b287b2ce8905b31367a1350c3e5b614500a60efa"
+    },
+    {
+      "path": "optiland_native_step1_model.json",
+      "bytes": 2648,
+      "sha256": "9a36bafbd1af3d030f82f0608685415c7f5953b65b3458e6de558da434637c29"
+    },
+    {
+      "path": "order_intervals_used.csv",
+      "bytes": 7482,
+      "sha256": "274b63d726ea43b5b97d00b6a59fac6562d244524509cc33b0db72d9ec239bb5"
+    },
+    {
+      "path": "project_grating_interaction.py",
+      "bytes": 3404,
+      "sha256": "5d84b4b7c99f66f9c7f446157a92daa8f8cba39e3420a4e3c03850ac62242131"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3382,
+      "sha256": "4d5a40b290677f0f8d5c727404a8f7edcd02ce57a584adbda12b669b75ba9c9a"
+    },
+    {
+      "path": "step1_interactive.html",
+      "bytes": 4163113,
+      "sha256": "b05a6cb28f741460139f1b54bc3bdfd954f0dbce2afc7f7abe4ced812bd1cb6f"
+    },
+    {
+      "path": "step1_layout_beta.png",
+      "bytes": 595545,
+      "sha256": "c967b6bd1b274bffc520a2784107687af4f982a584342434f37a61c5379cbad7"
+    },
+    {
+      "path": "step1_validation_summary.json",
+      "bytes": 153802,
+      "sha256": "c5232f43d7c32dccd0494b31d0644fd2ab7578b52f1f91d9bb59523f7cffbf07"
+    }
+  ]
+}

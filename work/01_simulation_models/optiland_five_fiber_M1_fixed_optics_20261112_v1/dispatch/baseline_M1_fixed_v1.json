@@ -1,0 +1,203 @@
+{
+  "task_id": "TASK_OPTILAND_FIVE_FIBER_M1_FIXED_OPTICS_20261112_01",
+  "user_decision": "Change entrance isotropic M from 0.1 to1 only; keep all actual optical apertures, focal lengths, poses and detector unchanged. Native size/coverage/loss verification, not a high-throughput redesign.",
+  "source": {
+    "fiber_count": 5,
+    "core_shape": "circle",
+    "core_diameter_um": 200,
+    "outer_diameter_um": 400,
+    "input_NA": 0.22,
+    "physical_centers_duv_mm": [
+      [
+        -1.6,
+        0
+      ],
+      [
+        -0.8,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0.8,
+        0
+      ],
+      [
+        1.6,
+        0
+      ]
+    ],
+    "physical_pitch_mm": 0.8,
+    "isotropic_M": 1.0,
+    "mechanical_array_axis": "unrotated du",
+    "array_rotation_deg": 0,
+    "minus15_source_transform_count": 1,
+    "exit_microlens": false
+  },
+  "spectral_system": {
+    "band_nm": [
+      200,
+      600
+    ],
+    "orders": [
+      44,
+      131
+    ],
+    "order_count": 88,
+    "line_density_per_mm": 54.49,
+    "blaze_deg": 46,
+    "gamma_deg": 7.5,
+    "collimator_f_mm": 300,
+    "pupil_diameter_mm": 25,
+    "prism_apex_deg": 60,
+    "prism_reference_nm": 400,
+    "prism_pose": [
+      {
+        "normal_design": [
+          0.4265564340189474,
+          0.8052148135443913,
+          0.4119207601538318
+        ],
+        "center_design_mm": [
+          57.05485989019348,
+          10.442095377604126,
+          55.097237744150206
+        ],
+        "entry_to_caf2": true,
+        "clear_aperture_mm": [
+          50,
+          40
+        ]
+      },
+      {
+        "normal_design": [
+          0.7149001042026238,
+          -0.11093112930518909,
+          0.6903710057368814
+        ],
+        "center_design_mm": [
+          86.71077067266518,
+          28.480114617130205,
+          83.7356178934632
+        ],
+        "entry_to_caf2": false,
+        "clear_aperture_mm": [
+          50,
+          40
+        ]
+      }
+    ],
+    "order_assignment": "single selected order per half-open FSR, ideal routing, not full physical efficiency"
+  },
+  "camera": {
+    "axis": [
+      0.5272263763377728,
+      0.6614518944521088,
+      0.5333982934163339
+    ],
+    "ex": [
+      -0.4758811526933399,
+      0.7498987188053747,
+      -0.45955308729820943
+    ],
+    "ey": [
+      -0.7039669570405982,
+      -0.011545685764554153,
+      0.7101388741191591
+    ],
+    "f_parent_mm": 450.0,
+    "radius_mm": -900.0,
+    "conic": -1.0,
+    "offset_mm": 50.0,
+    "sag_at_offset_mm": -1.3888888888888888,
+    "patch_center_design_mm": [
+      271.24000239088565,
+      259.9882776753683,
+      270.42502058918006
+    ],
+    "vertex_design_mm": [
+      295.7663188815773,
+      223.4120249218386,
+      294.14350591716874
+    ],
+    "clear_radius_mm": 34.0,
+    "clear_diameter_mm": 68.0
+  },
+  "detector": {
+    "center_design_mm": [
+      62.80043963470137,
+      -72.52372500298856,
+      47.16278878449806
+    ],
+    "normal_design": [
+      -0.46873662389255977,
+      -0.7410434491242912,
+      -0.4807708226710299
+    ],
+    "main_axis_design": [
+      0.7042855897064122,
+      0.014987976818726193,
+      -0.7097585284325737
+    ],
+    "cross_axis_design": [
+      0.533167689900369,
+      -0.6712897787549393,
+      0.5148808089115855
+    ],
+    "pixels": [
+      1792,
+      3584
+    ],
+    "pixel_um": 13.5,
+    "active_side_mm": null,
+    "physical_extent_u_v_mm": [
+      24.192,
+      48.384
+    ],
+    "sampled_track_bounds_uv_mm": [
+      [
+        -2.8254847858299144,
+        -23.256940137669673
+      ],
+      [
+        18.61443355490629,
+        18.46142328332777
+      ]
+    ],
+    "safety_margin_each_side_mm": [
+      1.0719959170368103,
+      2.085918171049872
+    ],
+    "required_track_extent_estimate_mm": [
+      23.583910174809827,
+      45.890199763097186
+    ]
+  },
+  "source_power": {
+    "baseline": "All five equal, constant optical PSD across200-600nm, no additional lines",
+    "S0_per_full_fiber_W_per_nm": 1.2018309886183794e-12,
+    "entrance_acceptance_factor_estimate": 0.03580789778993654,
+    "entrance_factor_scope": "Derived ideal uniform-radiance entrance budget for M=1 at fixed 25mm/f300. Apply once; not measured or native physical entrance coupling."
+  },
+  "detector_electronics_reference": {
+    "exposure_s": 0.1,
+    "gain_e_per_ADU": 2.0,
+    "bias_ADU": 100.0,
+    "dark_e_per_pixel_s": 0.02,
+    "read_noise_e_rms": 3.0,
+    "frame": "noiseless expected counts; no random realization"
+  },
+  "synthetic_response_reference": {
+    "eta_lambda": "0.25*(1+0.20*cos(2*pi*(lambda_nm-200)/400))",
+    "QE": 0.8,
+    "measured_calibration": false
+  },
+  "validation_scope": "Geometrical synthetic CCD and extraction first. Five full spectra, resolution target and photon throughput are not pre-certified. No PSF/full-efficiency claim.",
+  "restore_scope": "Use this bound configuration in isolated new output directory; do not edit historical active_config or overwrite previous results.",
+  "metadata_notes": [
+    "Inherited old sampled_track_bounds_uv_mm/safety_margin fields are historical M0.1 estimates with known coordinate issues, not active geometry and must not determine M1 bounds. Recompute all hit/footprint bounds from actual rays.",
+    "Frozen geometry means source physical fiber size/pitch/NA, grating, single60 CaF2 faces, OAP and fixed CCD from Stage4; no use of the newer double-prism structural drawing."
+  ]
+}

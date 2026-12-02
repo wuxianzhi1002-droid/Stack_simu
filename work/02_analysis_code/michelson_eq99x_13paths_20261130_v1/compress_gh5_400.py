@@ -1,0 +1,7 @@
+import json,time
+from pathlib import Path
+import numpy as np
+R=Path(__file__).resolve().parents[3];O=R/'work/04_results_and_datasets/michelson_eq99x_13paths_20261130_v1';rows=json.loads((O/'field_interface_400.json').read_text())['rows'];t=time.perf_counter();F=np.empty((50,2*512*512),np.complex64)
+for j,row in enumerate(rows):
+ f=np.load(O/row['output'])['field_bs'];f=f.reshape(2,512,2,512,2).mean(axis=(2,4));F[j]=f.reshape(-1)*np.sqrt(row['source_weight']*row['polarization_weight'])
+G=F@F.conj().T;vals,U=np.linalg.eigh(G);idx=np.argsort(vals)[::-1];vals=np.maximum(vals[idx],0);U=U[:,idx];tail=np.r_[np.cumsum(vals[::-1])[::-1],0.]/sum(vals);rank=int(np.flatnonzero(tail<1e-5)[0]);basis=(U[:,:rank].T@F).reshape(rank,2,512,512);residual=float(np.linalg.norm(G-U[:,:rank]@np.diag(vals[:rank])@U[:,:rank].conj().T)/np.linalg.norm(G));np.savez_compressed(O/'gh5_weighted_svd_400.npz',basis=basis,eigenvalues=vals,source_vectors=U,tail_fraction=tail);out=dict(rank=rank,total_modes=50,discarded_weighted_power_fraction=float(tail[rank]),gram_relative_fro_error=residual,elapsed_s=time.perf_counter()-t,definition='weighted coherent-mode decomposition of original GH5 positions and two polarizations; each basis field carries its source probability amplitude; propagation linear and incoherent basis powers add');(O/'gh5_weighted_svd_400.json').write_text(json.dumps(out,indent=2),encoding='utf8');print(json.dumps(out,indent=2),flush=True)

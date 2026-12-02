@@ -1,0 +1,29 @@
+{
+  "version": "system_realism_stage2_modes_run_20261019_v1",
+  "base_pilot_config_sha256": "8b6f95588edaa285589c379496352a54410ca9072df65f870b7939c86f431067",
+  "cases": ["interior_A", "zero_tilt"],
+  "wavelengths_nm": [200.0, 400.0, 600.0],
+  "designs": [
+    {"id":"f203.2_D1", "focal_length_mm":203.2, "stop_diameter_mm":1.0},
+    {"id":"f101.6_D1", "focal_length_mm":101.6, "stop_diameter_mm":1.0},
+    {"id":"f152.4_D1", "focal_length_mm":152.4, "stop_diameter_mm":1.0},
+    {"id":"f203.2_D0.75", "focal_length_mm":203.2, "stop_diameter_mm":0.75},
+    {"id":"f203.2_D1.5", "focal_length_mm":203.2, "stop_diameter_mm":1.5}
+  ],
+  "orders": [0, 3, 5, 7, 9],
+  "order_zero": "same_aperture_and_equal_polarization_central_source_control",
+  "source_fwhm_um_xy": [100.0, 180.0],
+  "relay_magnification": 1.0,
+  "chief_direction_deg_xy": [0.1, 0.0],
+  "relative_pre_aperture_plane_flux_density": 1.0,
+  "time_budget_seconds": 3100,
+  "closure_max_abs": 1e-9,
+  "mode_quadrature_max_abs": 2e-5,
+  "same_source_distribution_for_all_orders": true,
+  "all_spatial_sampling_and_returns_from_frozen_pilot": true,
+  "instrument_on_three_points": false,
+  "scope": "five_single_factor_designs_two_geometries_three_wavelength_physical_raw_powers_and_source_quadrature_convergence",
+  "absolute_throughput_or_real_OAP_claimed": false,
+  "fullband_qualified": false,
+  "production_release": false
+}

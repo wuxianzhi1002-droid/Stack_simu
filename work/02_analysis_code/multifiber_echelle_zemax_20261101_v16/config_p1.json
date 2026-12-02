@@ -1,0 +1,5 @@
+{"task_id":"TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01","report_id":"REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01","phase":"P1","output_version":"multifiber_echelle_zemax_20261101_v16",
+"core_radius_mm":0.2,"nominal_na":0.00625,"fiber_center_y_mm":[-1.6,-0.8,0,0.8,1.6],"grating_density_lines_per_um":0.079,"detector_half_width_mm":36.864,
+"seed_result":"work/04_results_and_datasets/multifiber_echelle_zemax_20261101_v12/format_seed_search.json","prism_chief_internal_path_mm":160,"prism_face_length_mm":400,"prism_edge_length_mm":200,
+"camera_focal_mm":350,"camera_offaxis_mm":100,"representative_wavelength_um":[0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.55,0.6],
+"collimator_offaxis_mm":150,"camera_after_P3_mm":600,"camera_clear_radius_mm":220,"detector_common_shift_mm":[10.725387702552801,18.227704147965824]}

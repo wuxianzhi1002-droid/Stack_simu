@@ -1,0 +1,61 @@
+{
+  "task": "TASK_M0_SEARCH_REPAIR_20261026_01",
+  "version": "oap_m0_search_stability_20261026_v2",
+  "files": {
+    "case_plan.json": "8b007e7cd789b3827f6be812d4e905c0873fc2f65d382067a4a2d6f8b9b4419c",
+    "code/analyze_strategy_results.py": "aa14f3d8e1543b69c75cfdfd047de37e8e3b49ee25a01db9f56f730f8776a49d",
+    "code/build_manifest.py": "36f35afdddf8d6e0f6a20e9382376bd15feaade4d8f5d7e18ec8fcb00e84dd5d",
+    "code/inverse_backend_v2.py": "a6b5162bf329fed687021b639e2280d141cd552a001c5538eb89184689787361",
+    "code/launch_remote.sh": "4379eecc56ea83338075997343f5263261060653e0b374d537ee742f0de2bb8c",
+    "code/qualification_v2.py": "cbc06004b69c38fbd450fc87052fac3dbeedab7031a8b2c9bf40da4eb26becc4",
+    "code/run_batch.py": "df61427d31acd16aaa0ae692dc84f293e36a051bc07d1d9108e7549083800025",
+    "code/run_inverse_strategy.py": "bd30d99431a031995b7417112b9039f5b583c5342a28c2f98ac26aeb7b24fd56",
+    "code/source_bridge.py": "27480a7664b42b032421c1e9dc1d5ff214cfbd62aab6ad784e3b92885bb39d84",
+    "data/instrument.json": "854f9c2a1e10fc1ef9a1617a44a8c2a4f6ce347d7153eef35d55e392ee955e35",
+    "data/instrument.npz": "3c15ddce53251c5a36708729d3dce70f4364cbfae9b57457134d719e3329e635",
+    "data/known.json": "1722b48397f22a5941a6f73de3a018a6c444ee4c08ec7c5b943b2dfba33136c8",
+    "data/observations_GH5.npz": "2381465add1c8b7dbabd3361bad88b9803aa86b9144f58386e47b9de0f679ceb",
+    "data/observations_GH7.npz": "2c5419fa7e6b1aab77bf2d41cf86180f55b45666dece2a4c43325f148e29517f",
+    "data/observations_GH9.npz": "8bb3275d18c5a729c635feacb0817b0bffe9da6705546bfde9316cfbee7f93d0",
+    "data/reference_calibration.npz": "3e1870f80456ebb79b8b6b439f4a20eca3ba2126b25ede9f88de53593cd064ca",
+    "frozen/array_namespace.py": "75f9235f0aadc468a8e0f997b98261da7e896508ef717c677d566d0a9ddf7b2a",
+    "frozen/commercial_model.py": "bcfb069bb7e902353b70bc4fba0320e056d955d91824f08b26814248348d48d3",
+    "frozen/interfaces.py": "0cf0358f518f9e9fa6e8d8b82dd5a6b9c4e3b8027eb5119f566b29ff6a4cbf61",
+    "frozen/seven_backend.py": "6b0a20329d03f5c89c23961407a9efeb4dce1aa894f71bb0e3f7634d9427a4a4",
+    "REPRODUCTION.md": "1e503426580dbd58e518a6b541c7ada6a5da4cfc4d4986d8a7f4cb727aba8f8f"
+  },
+  "observations_sha256": {
+    "observations_GH5.npz": "2381465add1c8b7dbabd3361bad88b9803aa86b9144f58386e47b9de0f679ceb",
+    "observations_GH7.npz": "2c5419fa7e6b1aab77bf2d41cf86180f55b45666dece2a4c43325f148e29517f",
+    "observations_GH9.npz": "8bb3275d18c5a729c635feacb0817b0bffe9da6705546bfde9316cfbee7f93d0"
+  },
+  "code_files_sha256": {
+    "code/analyze_strategy_results.py": "aa14f3d8e1543b69c75cfdfd047de37e8e3b49ee25a01db9f56f730f8776a49d",
+    "code/build_manifest.py": "36f35afdddf8d6e0f6a20e9382376bd15feaade4d8f5d7e18ec8fcb00e84dd5d",
+    "code/inverse_backend_v2.py": "a6b5162bf329fed687021b639e2280d141cd552a001c5538eb89184689787361",
+    "code/qualification_v2.py": "cbc06004b69c38fbd450fc87052fac3dbeedab7031a8b2c9bf40da4eb26becc4",
+    "code/run_batch.py": "df61427d31acd16aaa0ae692dc84f293e36a051bc07d1d9108e7549083800025",
+    "code/run_inverse_strategy.py": "bd30d99431a031995b7417112b9039f5b583c5342a28c2f98ac26aeb7b24fd56",
+    "code/source_bridge.py": "27480a7664b42b032421c1e9dc1d5ff214cfbd62aab6ad784e3b92885bb39d84"
+  },
+  "frozen_files_sha256": {
+    "frozen/array_namespace.py": "75f9235f0aadc468a8e0f997b98261da7e896508ef717c677d566d0a9ddf7b2a",
+    "frozen/commercial_model.py": "bcfb069bb7e902353b70bc4fba0320e056d955d91824f08b26814248348d48d3",
+    "frozen/interfaces.py": "0cf0358f518f9e9fa6e8d8b82dd5a6b9c4e3b8027eb5119f566b29ff6a4cbf61",
+    "frozen/seven_backend.py": "6b0a20329d03f5c89c23961407a9efeb4dce1aa894f71bb0e3f7634d9427a4a4"
+  },
+  "support_inputs_sha256": {
+    "data/instrument.json": "854f9c2a1e10fc1ef9a1617a44a8c2a4f6ce347d7153eef35d55e392ee955e35",
+    "data/instrument.npz": "3c15ddce53251c5a36708729d3dce70f4364cbfae9b57457134d719e3329e635",
+    "data/known.json": "1722b48397f22a5941a6f73de3a018a6c444ee4c08ec7c5b943b2dfba33136c8",
+    "data/reference_calibration.npz": "3e1870f80456ebb79b8b6b439f4a20eca3ba2126b25ede9f88de53593cd064ca"
+  },
+  "source_origins": {
+    "M0 backend": "work/02_analysis_code/oap_input_uncertainty_transfer_20261025_v4/code/",
+    "frozen model": "work/02_analysis_code/oap_input_uncertainty_transfer_20261025_v4/frozen/",
+    "GH5 observation": "work/02_analysis_code/oap_input_uncertainty_transfer_20261025_v1/data/observations.npz",
+    "GH7 observation": "work/04_results_and_datasets/oap_input_uncertainty_transfer_20261025_v1/collection_01/observations_GH7.npz",
+    "GH9 observation": "work/02_analysis_code/oap_input_uncertainty_transfer_20261025_v4/data/observations_GH9.npz"
+  },
+  "truth_access": "none"
+}

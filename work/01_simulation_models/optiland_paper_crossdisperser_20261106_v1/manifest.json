@@ -1,0 +1,153 @@
+{
+  "task_id": "TASK_OPTILAND_PAPER_PRISM_20261106_01",
+  "created_utc": "2026-11-06T03:31:39+00:00",
+  "run_log": "build_stdout.log (excluded from hash list because it is written by the parent shell)",
+  "source_code": {
+    "path": "build_prism_model.py",
+    "sha256": "007c9874c1e172b38f4fb9c4e05a92de151eb8359d8e6f343964bdb3e094c3f6"
+  },
+  "inputs": [
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\results_v3\\system_parameters_v3.json",
+      "bytes": 8321,
+      "sha256": "7881efc569cdd46e239445ed59cf6804202060df555d8c54ef44bb01811dcb95"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\results_v3\\order_intervals_v3.csv",
+      "bytes": 6907,
+      "sha256": "f8fe0c6030a0a1e8939b8549e9f01e3dc5a24a9849d90fb691f540814dd51bcf"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\material_caf2_2014.json",
+      "bytes": 1182,
+      "sha256": "82918a1f7711f9b187d0d85111d8b5a41baaecc93b6697d9fe10a242e9567fe6"
+    },
+    {
+      "path": "work\\01_simulation_models\\paper_chen2013_echelle_200_600_20261105_v1\\design_model_v3.py",
+      "bytes": 10234,
+      "sha256": "2dafb9e298217b373f72bcfb9f30615790f7636e4385e57cd8498c260e0c7555"
+    },
+    {
+      "path": "work\\01_simulation_models\\optiland_beam_echelle_prism_20261105_v2_paperparams_step1\\model_coordinate_mapping.json",
+      "bytes": 1681,
+      "sha256": "d9ea3c8bfe112e2c8a6487368a98658ee1d5bb26477033f8e1e1ee446aaed9bc"
+    },
+    {
+      "path": "work\\01_simulation_models\\optiland_beam_echelle_prism_20261105_v2_paperparams_step1\\project_grating_interaction.py",
+      "bytes": 3404,
+      "sha256": "5d84b4b7c99f66f9c7f446157a92daa8f8cba39e3420a4e3c03850ac62242131"
+    },
+    {
+      "path": "work\\01_simulation_models\\optiland_beam_echelle_prism_20261105_v2_paperparams_step1\\build_step1.py",
+      "bytes": 25227,
+      "sha256": "594dd5218098f2c3f03e40bc9ecbdc641b09e3bbb57164c47d57494818fefc56"
+    },
+    {
+      "path": "work\\01_simulation_models\\optiland_beam_echelle_prism_20261105_v2_paperparams_step1\\step1_validation_summary.json",
+      "bytes": 153802,
+      "sha256": "c5232f43d7c32dccd0494b31d0644fd2ab7578b52f1f91d9bb59523f7cffbf07"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "build_prism_model.py",
+      "bytes": 45557,
+      "sha256": "007c9874c1e172b38f4fb9c4e05a92de151eb8359d8e6f343964bdb3e094c3f6"
+    },
+    {
+      "path": "build_prism_model_pre_grating_local_fix.py",
+      "bytes": 44565,
+      "sha256": "925d3a4f4cd37bb1b8917c457d560b735324c4ecee3ad1e6a8fa8b6dab3be1c0"
+    },
+    {
+      "path": "coordinate_frame_fix_audit.json",
+      "bytes": 1368,
+      "sha256": "3d9ede2e1015538a92f90ce6b1f42c69d10721b20722efd5bbf180467f2ccd34"
+    },
+    {
+      "path": "html_static_check.json",
+      "bytes": 181,
+      "sha256": "88e3865a5617c49c5b372f5f31eba592fab4b3bc164a7eb8e1911e454e29708a"
+    },
+    {
+      "path": "matched_adjacent_order_separation.csv",
+      "bytes": 301899,
+      "sha256": "ab02eae025745e7ffc67b9a635dccbfc20f897dc363209ae6e7516494e5ac57d"
+    },
+    {
+      "path": "material_benchmark.json",
+      "bytes": 2219,
+      "sha256": "e4fa345087e5f6bc2d76168094193064c9a99f42e60c0e96d945d9b9db933581"
+    },
+    {
+      "path": "optical_geometry.json",
+      "bytes": 4548,
+      "sha256": "4951bc7163c36cb707cf0806177f29eeb9db7e13b1ee95b76599c7aecfec93b2"
+    },
+    {
+      "path": "optiland_model_constant_index.json",
+      "bytes": 4902,
+      "sha256": "589113efd380232d12524cbbe662623c7de89a3060f2f1f2c0185824ad610a6e"
+    },
+    {
+      "path": "optiland_model_dispersive_CaF2.json",
+      "bytes": 5217,
+      "sha256": "16037a6cc509b53d1e56482e1fb303f44b81bcc7ffb1c62fbb800bd7c2a9f511"
+    },
+    {
+      "path": "optiland_model_no_prism.json",
+      "bytes": 2638,
+      "sha256": "cb6a60636bfe04c7843709d6fd02d0cde10ef79a3ca2dac275344ce502264b3f"
+    },
+    {
+      "path": "order_band_footprints.csv",
+      "bytes": 296489,
+      "sha256": "85e6cd5a2f90b162ef6466adc710fb57b3ff70b5298940e2f92df023366eb5f4"
+    },
+    {
+      "path": "pupil_convergence.csv",
+      "bytes": 5758,
+      "sha256": "e0b8f2fc718dcf74f77b70dad2ea861e23865213e7031fd905e4d41164731139"
+    },
+    {
+      "path": "ray_traces_all_conditions.csv",
+      "bytes": 53427479,
+      "sha256": "fd38ece616f8bf91845dcb49ac642a9f9922ff05bdca1fcb97af5f8dbc4fb36b"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3963,
+      "sha256": "4c9ab07440fa1cf66be005e6ad4f7a3266ec4ea3dbf602e773a74fa3928dcde2"
+    },
+    {
+      "path": "step2_prism_interactive.html",
+      "bytes": 3776667,
+      "sha256": "c2809af555ca8967f91d87c406cfc0f0bfd41cfe6bc248f4807b075d021d1e3d"
+    },
+    {
+      "path": "step2_prism_model.png",
+      "bytes": 491697,
+      "sha256": "339ae3461bfa920c11971938d4b3e9fbfe0d4db238a2a1d932d5e5d9aa26c449"
+    },
+    {
+      "path": "step2_prism_validation_summary.json",
+      "bytes": 18762,
+      "sha256": "f72e532a42dd713b5cd65ddd62f84969b069e18f56787469f5d375d24d51ab61"
+    }
+  ],
+  "summary_checks": {
+    "frozen_source_hashes_match": true,
+    "88_assigned_orders_44_to_131": true,
+    "87_adjacent_pairs_have_common_q": true,
+    "all_435_q_samples_traced_for_each_condition": true,
+    "no_prism_and_constant_index_controls_coincident": true,
+    "dispersive_caF2_changes_cross_direction": true,
+    "grating_direction_matches_independent_vector_law": true,
+    "native_snell_positions_and_directions_match_independent_vectors": true,
+    "native_material_matches_frozen_sellmeier": true,
+    "all_full_circular_pupils_pass_grating_and_prism_clear_apertures": true,
+    "planar_pupil_map_affine_residual_below_1e-8mm": true,
+    "refined_pupil_bounds_change_below_0p001mm": true,
+    "area_overlap_test_recorded_for_all_matched_order_samples": true
+  }
+}

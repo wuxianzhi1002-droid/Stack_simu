@@ -1,0 +1,4 @@
+TASK_OPTILAND_MAROONX_UNSLICED_20261116_01 / C1b_POST_ONLY
+额度恢复后只恢复此任务，cwd必须D:/激光干涉仪/simulation/Lumerical_simulation/STACK_simu。不要恢复旧M1/COMSOL/三路线。父已读实际1445原生索引与stream审查，review/C1b_native_closure_v1.json全部通过；1106个B2/B3各只执行一次，339复用，没有断点重跑。
+本短阶段仅执行已保存review/run_C1b_post_shared_v1.py，配置dispatch/stage_C1B_post_only_v1.json。使用本项目work/06_environment/open_optics_validation_20261001/Scripts/python.exe -B -X utf8，路径用正斜杠或不显式传cwd以免反斜杠破坏。启动前读当前AGENTS及该脚本/配置，确认没有另一个同名执行进程，核对冻结输入hash。输出executor/c1b_post：1445固定CCD映射，339已审mapped原文件直接引用，1106增量新map，逐case checkpoint、pupil、全源科学权重及control、实体遮挡账目，结束manifest。
+禁止新增native、调整相机平面/roll/尺寸/源/NA/取样或阈值。完整谱带净空由父随后评估，不在本短turn算包络/线宽/PSF/源角收敛。发现真实损失如实记录不能改模型消除。运行失败保留全部文件，只报告错误并停止；不得擅自换回旧任务。成功后保存executor本阶段复现说明/实际命令和状态，交付停止等待父审查。子线程之前quota失败不代表本次native失败，原生进程实际已exit0且1445已审全通过，严禁重跑native。

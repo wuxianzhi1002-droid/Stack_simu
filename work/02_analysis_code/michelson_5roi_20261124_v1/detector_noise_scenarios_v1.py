@@ -1,0 +1,11 @@
+"""Explicit hypothetical per-sample detector noise; no estimated real source power."""
+import json,argparse
+from pathlib import Path
+import numpy as np
+ROOT=Path(__file__).resolve().parents[3];R=ROOT/'work/04_results_and_datasets/michelson_5roi_20261124_v1';p=argparse.ArgumentParser();p.add_argument('--run',required=True);p.add_argument('--power-nw',type=float,default=1.);p.add_argument('--qe',type=float,default=.3);p.add_argument('--integration-ms',type=float,default=1.);p.add_argument('--dark-pa',type=float,default=10.);p.add_argument('--read-electrons',type=float,default=5.);p.add_argument('--relative-source-rms',type=float,default=.001);p.add_argument('--well-electrons',type=float,default=1e7);p.add_argument('--visibility',type=float,default=.5);a=p.parse_args();O=R/a.run
+if O.exists():raise FileExistsError(O)
+if min(a.power_nw,a.qe,a.integration_ms,a.well_electrons)<0 or a.qe>1 or not 0<=a.visibility<=1:raise ValueError('invalid assumptions')
+h=6.62607015e-34;c=299792458.;e=1.602176634e-19;t=a.integration_ms*1e-3;rows=[]
+for wl in [200.,400.,600.]:
+ signal=a.power_nw*1e-9*wl*1e-9/(h*c)*a.qe*t;dark=a.dark_pa*1e-12/e*t;shot=np.sqrt(signal+dark);read=a.read_electrons;source=a.relative_source_rms*signal;noise=np.sqrt(shot**2+read**2+source**2);peak=signal*(1+a.visibility)+dark;rows.append({'wavelength_nm':wl,'signal_electrons_at_dc':signal,'dark_electrons':dark,'shot_noise_electrons_rms':shot,'read_noise_electrons_rms':read,'source_noise_electrons_rms':source,'total_noise_electrons_rms':noise,'dc_signal_to_noise_per_sample':signal/noise,'fringe_amplitude_to_noise_per_sample':a.visibility*signal/noise,'peak_electrons':peak,'peak_over_assumed_well':peak/a.well_electrons,'saturates_assumed_well':peak>a.well_electrons})
+O.mkdir();r={'scope':'Hypothetical monochromatic received DC optical power per fiber AFTER all optical/fiber loss, arbitrary constant QE/read/dark/well; not a real EQ-99X radiometric prediction or absolute SNR. Independent point noise only; source drift correlations, detector frequency response, FFT noise covariance and reference uncertainty require separate treatment.','assumptions':vars(a),'opd_points':200001,'scan_total_s':200001*t,'mirror_step_nm':40.,'mirror_speed_um_s':40e-3/t,'rows':rows};(O/'report.json').write_text(json.dumps(r,indent=2));print(json.dumps(r,indent=2))

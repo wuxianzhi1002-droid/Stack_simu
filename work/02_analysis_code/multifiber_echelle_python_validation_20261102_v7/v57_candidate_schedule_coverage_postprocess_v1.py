@@ -1,0 +1,18 @@
+from __future__ import annotations
+import json,hashlib
+from pathlib import Path
+ROOT=Path.cwd();RES=ROOT/"work/04_results_and_datasets/multifiber_echelle_python_validation_20261102_v7";S=RES/"v57_fullband_lsf_candidate_schedule_20261103.json";G=RES/"v57_all_order_handoff_coverage_recheck_v1/all_order_coverage.json";OUT=RES/"v57_candidate_schedule_coverage_postprocess_v1";OUT.mkdir(parents=True,exist_ok=True)
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest().upper()
+s=json.loads(S.read_text(encoding="utf-8"));g=json.loads(G.read_text(encoding="utf-8"));segments={}
+for x in s["branch_segment_minima"]:segments.setdefault(int(x["fiber"]),[]).append((int(x["order"]),float(x["segment_nm"][0]),float(x["segment_nm"][1])))
+rows=[]
+for x in g["rows"]:
+ f=int(x["fiber"]);lam=float(x["wavelength_nm"]);cand=sorted({m for m,a,b in segments.get(f,[]) if a-1e-9<=lam<=b+1e-9});direct={int(q["order"]):q for q in x["orders"]};received=[m for m in cand if direct.get(m,{}).get("state")=="in_array"];planes=[m for m in cand if direct.get(m,{}).get("state") in ("in_array","outside_array")];best=max((direct[m] for m in received),key=lambda q:q["margin_px"],default=None)
+ rows.append({"fiber":f,"wavelength_nm":lam,"probe_origins":x["probe_origins"],"scheduled_candidate_orders":cand,"n_candidate_orders":len(cand),"scheduled_orders_in_detector_plane":planes,"scheduled_orders_in_active_array":received,"schedule_order_coverage":bool(received),"best_scheduled_order":None if best is None else best["order"],"best_scheduled_edge_margin_px":None if best is None else best["margin_px"],"candidate_order_results":[direct.get(m,{"order":m,"state":"missing_trace"}) for m in cand]})
+by={}
+for f in range(1,6):
+ rr=[r for r in rows if r["fiber"]==f];gaps=[r for r in rr if not r["schedule_order_coverage"]];valid=[r for r in rr if r["best_scheduled_edge_margin_px"] is not None];by[str(f)]={"points":len(rr),"scheduled_coverage_points":len(rr)-len(gaps),"gap_count":len(gaps),"min_candidates_per_point":min((r["n_candidate_orders"] for r in rr),default=0),"max_candidates_per_point":max((r["n_candidate_orders"] for r in rr),default=0),"minimum_scheduled_margin_px":min((r["best_scheduled_edge_margin_px"] for r in valid),default=None),"minimum_margin_point":min(valid,key=lambda r:r["best_scheduled_edge_margin_px"]) if valid else None,"gap_points":gaps}
+meta={"identity":"Schedule-constrained geometric coverage derived by filtering direct all-order traces to saved v57 branch-segment candidate orders","schedule_sha256":sha(S),"all_order_direct_trace_sha256":sha(G),"method":"candidate m are the union of branch_segment_minima fiber/order segments containing this wavelength (inclusive endpoints); only those saved candidate orders may satisfy geometric coverage","limits":"sampled geometry only; segment schedule inherited 0.25nm centerline screen, no finite core/NA, diffraction efficiency/order assignment, or mechanical solids"}
+summary={"metadata":meta,"n_fiber_lambda_points":len(rows),"candidate_schedule_geometric_gaps":sum(v["gap_count"] for v in by.values()),"by_fiber":by,"status":"CONDITIONAL GEOMETRY ONLY; order efficiency/physical assignment absent"}
+for name,data in [("candidate_schedule_coverage.json",{"metadata":meta,"rows":rows}),("summary.json",summary)]: (OUT/name).write_text(json.dumps(data,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+print(json.dumps({"output":str(OUT),"summary_sha256":sha(OUT/"summary.json"),"raw_sha256":sha(OUT/"candidate_schedule_coverage.json"),"points":len(rows),"gaps":summary["candidate_schedule_geometric_gaps"],"by_fiber":{f:{"covered":v["scheduled_coverage_points"],"gaps":v["gap_count"],"min_margin_px":v["minimum_scheduled_margin_px"]} for f,v in by.items()}},ensure_ascii=False),flush=True)

@@ -1,0 +1,17 @@
+{
+  "input_W": 7.327323974560308e-10,
+  "eta_loss_W": 5.456459300842242e-10,
+  "optical_loss_W": -1.589920385524308e-18,
+  "geometric_clip_W": 0.0,
+  "science_deposited_W": 1.8708646896171722e-10,
+  "flat_input_W": 4.000000000000242e-10,
+  "flat_eta_loss_W": 3.000000000012132e-10,
+  "flat_optical_loss_W": -8.498318493262999e-19,
+  "flat_geometric_clip_W": 0.0,
+  "flat_deposited_W": 1.00000000848617e-10,
+  "status": "RENDERED_CONTINUUM_STEP_0P05NM_PLUS_32PT_LINE_GAUSS",
+  "note": "CCD photon counts use 400 nm reference energy pending wavelength-aware calibrated extraction; pixel_power_W is the primary conserved optical detector-plane array. Optical ray throughput and synthetic eta/QE are separate.",
+  "relative_energy_residual_W": -9.719372197498075e-24,
+  "flat_relative_energy_residual_W": -2.5849394142282115e-23,
+  "elapsed_s": 7.598243236541748
+}

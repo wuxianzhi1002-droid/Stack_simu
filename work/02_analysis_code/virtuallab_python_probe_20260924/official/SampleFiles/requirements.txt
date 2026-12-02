@@ -1,0 +1,7 @@
+# Required Packages
+
+wheel                   # For installing Python.NET
+pythonnet		        # CLR for C#/.NET in Python
+numpy                   # For mathematical functions
+pandas                  # For data science
+matplotlib              # For plotting

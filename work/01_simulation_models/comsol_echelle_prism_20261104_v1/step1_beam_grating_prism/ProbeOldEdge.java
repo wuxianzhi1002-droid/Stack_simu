@@ -1,0 +1,2 @@
+import com.comsol.model.*;import com.comsol.model.util.*;import java.util.*;
+public class ProbeOldEdge {public static void main(String[] args) throws Exception {Model m=ModelUtil.load("a","../prism_candidate_v6_solved.mph");int[] v=m.component("comp1").geom("geom1").getAdj(1,0,39);double[][] xyz=m.component("comp1").geom("geom1").getVertexCoord();System.out.println("VERTICES="+Arrays.toString(v));for(int k:v)System.out.println("VERT "+k+" "+xyz[0][k-1]+","+xyz[1][k-1]+","+xyz[2][k-1]);ModelUtil.remove("a");}}

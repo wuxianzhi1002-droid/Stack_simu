@@ -1,0 +1,12 @@
+{
+  "task_id": "TASK_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "report_id": "REPORT_MULTIFIBER_ECHELLE_ZEMAX_20261101_01",
+  "phase": "P0 independent Python component check",
+  "model_source": "read-only references to native v6, v9 and v20 exports",
+  "wavelength_um": 0.4,
+  "order": 56,
+  "grating_density_lines_per_um": 0.079,
+  "prism_dispersion": "Sellmeier-1 coefficients read from native v20 material record; no extrapolation",
+  "solver": "NumPy double precision vector equations; no third-party optical package",
+  "random_seed": null
+}

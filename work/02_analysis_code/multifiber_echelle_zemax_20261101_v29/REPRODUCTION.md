@@ -1,0 +1,3 @@
+# v29 diagnostic stage freeze
+
+Exact current task/report IDs. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v29/freeze_stage_manifest.py` from repository root. Standard library only; no native process, original mutation, network or random seed. Hashes explicit v8–v28 task namespace files (excluding caches) plus formal draft report; completed manifest refuses overwrite. This is a P0/P1 diagnostic artifact freeze with task_complete=false, no final0.020nm/five/three-channel qualification. It preserves failed versions and source/reproduction chains for recovery while authorized P1–P4 work continues.

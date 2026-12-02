@@ -1,0 +1,20 @@
+from __future__ import annotations
+import hashlib, importlib.util, json, sys
+from pathlib import Path
+import numpy as np
+ROOT=Path.cwd();CODE=ROOT/'work/02_analysis_code/multifiber_echelle_python_validation_20261102_v7/v57_gpu_migration_v1';RES=ROOT/'work/04_results_and_datasets/multifiber_echelle_python_validation_20261102_v7'
+SOURCE=RES/'v57_fixed_aperture_calibration_response_v2/f5_400nm_m56_nr64_np128_p201_s3';CTX=RES/'v57_branchctx_f5m56_v2/f5_m56_row0003.json';OUT=RES/'v57_branch_streaming_cpu_reference_v1/p201_branch_pchip_replay_v1'
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest().upper()
+def main():
+ if OUT.exists():raise SystemExit(f'output exists; preserve it: {OUT}')
+ cp=CODE/'branch_stream_fixed_extraction_v1.py';sp=importlib.util.spec_from_file_location('consumer',cp);c=importlib.util.module_from_spec(sp);sys.modules[sp.name]=c;sp.loader.exec_module(c)
+ oldp=SOURCE/'result.json';old=json.loads(oldp.read_text(encoding='utf-8'));ctx=json.loads(CTX.read_text(encoding='utf-8'))
+ img=np.asarray(old['weighted_fullcore_pixel_map'],dtype=np.float64);meta=dict(old['metadata']);meta.update({'coarse_detector_center_local_mm':ctx['centerxy_mm'],'dispersion_vector_local':ctx['dispersion_vector_local'],'cross_dispersion_vector_local':[-ctx['dispersion_vector_local'][1],ctx['dispersion_vector_local'][0]],'dispersion_um_per_nm':ctx['dispersion_um_per_nm'],'branch_dispersion_map':ctx['branch_dispersion_map'],'centerline_status':ctx['centerline_status'],'operator_manifest_sha256':ctx['operator_manifest_sha256'],'operator_context_sha256':sha(CTX)})
+ nodes=sorted(SOURCE.glob('node_*.npz'));nh=[{'name':p.name,'sha256':sha(p)} for p in nodes]
+ if len(nodes)!=37:raise SystemExit(f'expected 37 raw source node maps, found {len(nodes)}')
+ rec={'fiber':5,'order':56,'wavelength_nm':400.0,'role':'nominal_calibration','handoff_id':None};OUT.mkdir(parents=True)
+ item=c.reduce_pixel_map(img,meta,rec,result_path=oldp,result_hash=sha(oldp),node_hashes=nh);width=float(item['W90_um']);profile=c.profile_reduce(item,width)
+ npz=OUT/'profile.npz';np.savez_compressed(npz,bins_um=profile['bins_um'],profile_power=profile['profile_power'])
+ result={'status':'P201_EXISTING_FULLCORE_MAP_BRANCH_PCHIP_REPLAY_CLOSED_NOT_NEW_PROPAGATION_OR_ACCEPTANCE','source_result_sha256':sha(oldp),'source_node_count':len(nodes),'source_node_hash_set_sha256':c.canonical_sha(nh),'consumer_sha256':sha(cp),'operator_manifest_sha256':ctx['operator_manifest_sha256'],'context_sha256':sha(CTX),'response_identity':rec,'map_shape':list(img.shape),'map_total_pixel_power':float(img.sum()),'center_pixel_indices':meta['pixel_center_indices'],'branch_center_xy_mm':ctx['centerxy_mm'],'branch_dispersion_um_per_nm':ctx['dispersion_um_per_nm'],'W90_i_um_within_saved_p201_ROI':item['W90_um'],'EE90_within_saved_p201_ROI':item['EE90'],'roi_edge_perimeter_fraction':item['edge_perimeter_fraction'],'pilot_fixed_width_um':width,'profile_captured_fraction_within_saved_p201_ROI':profile['captured_fraction'],'profile_fwhm':profile['fwhm'],'profile_npz':str(npz.relative_to(ROOT)),'profile_npz_sha256':sha(npz),'source_old_reported_w90_um':old.get('W90_um',old.get('w90_um')),'source_old_reported_fwhm':old.get('fwhm'),'not_acceptance':True,'limits':['reuses existing p201 full-core map and 37 node NPZs; no propagation rerun','single f5/order56/400nm calibration row; W_branch not frozen from full calibration set','W90 and captured energy are limited to the saved 201x201 ROI; ROI remains truncated/nonconverged','pilot fixed width equals this one response W90 and must not be applied to holdout','not a full-band coverage or worst-FWHM result']}
+ rp=OUT/'result.json';rp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(json.dumps({'status':result['status'],'W90_um':item['W90_um'],'EE90':item['EE90'],'edge_fraction':item['edge_perimeter_fraction'],'FWHM':profile['fwhm'],'result':str(rp),'result_sha256':sha(rp),'profile_sha256':sha(npz)},ensure_ascii=False,indent=2))
+if __name__=='__main__':main()

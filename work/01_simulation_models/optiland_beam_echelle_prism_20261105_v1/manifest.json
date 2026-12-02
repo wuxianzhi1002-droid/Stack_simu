@@ -1,0 +1,54 @@
+{
+  "run_date": "2026-11-05",
+  "interactive_generation_command": "work/06_environment/open_optics_validation_20261001/Scripts/python.exe work/01_simulation_models/optiland_beam_echelle_prism_20261105_v1/make_interactive_html.py",
+  "interactive_generation_checks": {
+    "has_plotly_newplot": true,
+    "has_embedded_plotly_bundle": true,
+    "has_wavelength_filter": true,
+    "has_3d_trace_type": true,
+    "has_hover_template_and_ray_customdata": true,
+    "no_external_script_src": true
+  },
+  "files": {
+    "run_model.py": {
+      "bytes": 15780,
+      "sha256": "f1f140ece3d19d2ca7f23a9b6de265ccb87f5bac2c37866bbd090364fbefb540"
+    },
+    "optiland_native_model.json": {
+      "bytes": 4917,
+      "sha256": "61ab6acfcf414a27df733e0f8c0e00a1c3cae1dbe7d3e569f709dfd6e1fb05c7"
+    },
+    "ray_summary.json": {
+      "bytes": 9512,
+      "sha256": "a03d6645a6e32b514823d7f94fcd99fdcb7db327bf72ad1356bb3f20cab2d36d"
+    },
+    "ray_paths.csv": {
+      "bytes": 10692,
+      "sha256": "5fd73b417cf8a30af6313a0a90a91e1f82a4d8d3328cec2eab3ed6b6291f671a"
+    },
+    "optiland_beam_grating_prism_3d.png": {
+      "bytes": 601885,
+      "sha256": "b287dd1d418beb06905a949b1d93dbfffd6a8e2a0cc7eacd00b8e760148878e0"
+    },
+    "run_stdout.log": {
+      "bytes": 3912,
+      "sha256": "b09509f730cf343c44d8d555aadb3fb4a4bccfe06898b438987ac6eb2af512e4"
+    },
+    "make_interactive_html.py": {
+      "bytes": 6302,
+      "sha256": "883b1ae2f1a4e1ac75f693cea531727e4645475992a945ebf066b560b98339c3"
+    },
+    "make_interactive_html.log": {
+      "bytes": 269,
+      "sha256": "4ecce4e6d86b410d1f2367e576393087b30da0cfb88f5247ea18478897c87e16"
+    },
+    "optiland_beam_grating_prism_interactive.html": {
+      "bytes": 3664715,
+      "sha256": "607fe44d59fbd27767e3fa7298af8a5606e8f8aaa0dd59350a76cb3b3d6c6e06"
+    },
+    "REPRODUCE.md": {
+      "bytes": 4852,
+      "sha256": "f33cd8f26da10c4ce89e08c9674ca4320c7c64dc57055677f7f8070a64a3c591"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "design_model_v3.py": {
+    "bytes": 10234,
+    "sha256": "2dafb9e298217b373f72bcfb9f30615790f7636e4385e57cd8498c260e0c7555"
+  },
+  "validate_model_v3.py": {
+    "bytes": 9832,
+    "sha256": "8695bb2ca507a7c6a565f23a8eb50a77e02620b48c5dc8249cec968ea2faa344"
+  },
+  "final_checks_v1.py": {
+    "bytes": 1521,
+    "sha256": "63b40235f0b81aee6466077b52633c17df0288ffcaa5f2e20c9e73c04ee068e5"
+  },
+  "material_check_v1.py": {
+    "bytes": 559,
+    "sha256": "b921dcfcdea0ebd806db0a9fd2677b26987883f6dcd261ae9e6727279b31a9bf"
+  },
+  "extract_paper_v1.py": {
+    "bytes": 480,
+    "sha256": "9d1c0262b185136dad2fc2492508974b41cf461fc89587e995c722c9d19cfa82"
+  },
+  "inspect_material_pdf_v1.py": {
+    "bytes": 491,
+    "sha256": "ee300fd17616cbcd0a3835fef8ddaf87146b51ab3312d40b06e9f472e5c50254"
+  },
+  "make_manifest_v1.py": {
+    "bytes": 835,
+    "sha256": "707058d07c367914faa7c34646cacd624749ae1dc58d638e7f9af6a67917c8ff"
+  },
+  "REPRODUCE.md": {
+    "bytes": 4652,
+    "sha256": "1e9fdd76aef93c41decf9b70db6c28ea957fa851ab8173d78846e82f7e881aca"
+  },
+  "material_caf2_2014.json": {
+    "bytes": 1182,
+    "sha256": "82918a1f7711f9b187d0d85111d8b5a41baaecc93b6697d9fe10a242e9567fe6"
+  },
+  "sources/Chen2013_1030001.pdf": {
+    "bytes": 1890174,
+    "sha256": "424ebde6a036514125c39b7d91143313153ee2d0c49a1524de901b508d470c07"
+  },
+  "sources/Corning_Code9575_CaF2_2014.pdf": {
+    "bytes": 527247,
+    "sha256": "ea9206122cae688a5dcd1cc1b4c2f7c38c2e4b013defb0b18a47fc9fba20ed40"
+  },
+  "results_v3/final_checks_v1.json": {
+    "bytes": 673,
+    "sha256": "ef3d6e7049e6eff6fa3bb681c48a57f647b469d708e149524e25d79954475f3f"
+  },
+  "results_v3/linewidth_samples_v3.csv": {
+    "bytes": 347154,
+    "sha256": "7424f03ce07ae3dc392c184d20bd6046baeca99aced3370eddabb3248cb3e144"
+  },
+  "results_v3/material_check_v1.json": {
+    "bytes": 3627,
+    "sha256": "1004c15ce3097541c9c9add67e73503371cd708bf2d7cbb5c90bea4a547cac36"
+  },
+  "results_v3/order_intervals_v3.csv": {
+    "bytes": 6907,
+    "sha256": "f8fe0c6030a0a1e8939b8549e9f01e3dc5a24a9849d90fb691f540814dd51bcf"
+  },
+  "results_v3/order_traces_v3.csv": {
+    "bytes": 1617138,
+    "sha256": "5a8e288aaeed51af526b08d2c8e57a4ac8e56a350114a36cbade5a416087cfe1"
+  },
+  "results_v3/resolution_and_sampling_v3.png": {
+    "bytes": 158722,
+    "sha256": "0fb71b48239a2ae788c9fac278e87497ca134becf128663ded04f3e23bef6bb8"
+  },
+  "results_v3/spectral_format_v3.png": {
+    "bytes": 202419,
+    "sha256": "b825cceca173ef3de5759d81c3fe2dbac1dfe38e0929138d4d9a1eb5b6654ebc"
+  },
+  "results_v3/system_parameters_v3.json": {
+    "bytes": 8321,
+    "sha256": "7881efc569cdd46e239445ed59cf6804202060df555d8c54ef44bb01811dcb95"
+  },
+  "results_v3/validation_v3.json": {
+    "bytes": 8643,
+    "sha256": "82cce28823b94d7261ee75ded79e2a0bafffd6983e6a5670802ca703bd66df63"
+  }
+}

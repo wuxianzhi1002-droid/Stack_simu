@@ -1,0 +1,13 @@
+# 独立审查复现说明
+
+任务目录：work/01_simulation_models/optiland_five_fiber_entrance40_200mm_20261112_v1/。
+
+从仓库根目录使用work/06_environment/open_optics_validation_20261001/Scripts/python.exe，参数-B -X utf8，设置OPENBLAS_NUM_THREADS=1。
+
+按序执行本review目录内的design_entrance_preflight_v1.py、check_design_support_v1.py、benchmark_full_NA_v1.py、check_entrance_collision_v1.py、audit_fullNA_raw_v1.py、audit_downstream_raw_v1.py、audit_front_return_mask_v1.py、audit_refinement_raw_v1.py、diagnose_zero_CCD_v2.py、draw_entrance_review_v3.py。每项实际已执行；绘图v1失败版本保留，v2成功并已视觉检查。审查脚本只读取冻结输入和执行端原始数据，输出本目录JSON/PNG；前三项为独立数学积分/解析基准，其他为已存数据复算，不新增Optiland原生光线。
+
+输入：dispatch候选及冻结清单、executor全NA v1、全88级raw和refinement_v2索引/scene_v2；旧M1基线和其只读几何辅助文件。无随机采样，固定等面积圆芯、方向盘/镜面求积。
+
+验证：入口有限几何L2通过；新前端与原后级整机光路兼容性失败。全带粗积分不收敛，无真实效率、机械CAD、PSF或分辨率通过结论。正式修正元数据索引见执行端v2清单，未重算不变的原生数据。
+
+补充实际执行：check_actual_grating_envelope_v1.py、diagnose_zero_CCD_v1.py及v2、audit_task_scope_recovery_v1.py、write_final_review_v1.py、finalize_review_archive_v1.py。均已本机执行；scope recovery只读重查旧353原文件并保存事件记录。最终归档步骤仅核验已有文件和写本任务review/wiki，不启动原生计算。完整仿真重跑应遵循executor/REPRODUCE.md在新隔离目录执行，不能直接重跑到本交付目录。

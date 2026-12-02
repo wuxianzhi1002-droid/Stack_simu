@@ -1,0 +1,61 @@
+{
+  "configuration": {
+    "mode": "spatial",
+    "gap_um": 100.0,
+    "hsq_nm": 30.0,
+    "pss_nm": 10.0,
+    "soc_nm": 40.0,
+    "tio2_nm": 40.0,
+    "theta_deg": 0.1,
+    "beta_x_deg": 0.0008,
+    "beta_y_deg": 0.0006,
+    "beam_mm": 1.0,
+    "profile": "hard",
+    "roi_um": 200.0,
+    "roi_x_um": 0.0,
+    "roi_y_um": 0.0,
+    "na": 0.0125,
+    "focus_um": 0.0,
+    "roi_layout": "cross5",
+    "roi_baseline_um": 500.0,
+    "grid": 512,
+    "window_mm": 1.6,
+    "pupil_radial": 128,
+    "pupil_azimuthal": 512,
+    "roi_radial": 24,
+    "roi_azimuthal": 96,
+    "node_step_nm": 0.625,
+    "check_level": "spectral",
+    "output_step_nm": 0.02,
+    "start_nm": 200.0,
+    "stop_nm": 600.0,
+    "ils_nm": 0.02
+  },
+  "sources": {
+    "open_optics_tilt_relay_20261002/spatial.py": "34ce2792d6d6e42fb01f4e9a500ece6b5147fcfeed8aca0143ebc8e4870d41c2",
+    "optical_spectrum_web_multi_roi_20261009/continuous_receiver.py": "e9873fa790cc850e45aeb1eeb2bac9ec8b6a126e0005f76bad6426ecc81ca298",
+    "open_optics_validation_20261002/interfaces.py": "0cf0358f518f9e9fa6e8d8b82dd5a6b9c4e3b8027eb5119f566b29ff6a4cbf61",
+    "optical_spectrum_web_multi_roi_20261009/simulator.py": "fe7e48abef1f975413de72c104295e8ec73ff5efad515f565dd8f40ea09e2879",
+    "multi_roi_known_film_fullband_20261009/run.py": "07ca2093f407020c41f7dc3cbf831f37843f9c5878889f6b8c9332fb7e9b1164"
+  },
+  "runtime": {
+    "available": true,
+    "cupy": "13.6.0",
+    "cufinufft": "2.5.1",
+    "visible_devices": 1,
+    "device_name": "NVIDIA GeForce RTX 5090",
+    "driver_version": 13000
+  },
+  "gpu_sources": {
+    "source_bridge.py": "75f9235f0aadc468a8e0f997b98261da7e896508ef717c677d566d0a9ddf7b2a",
+    "backend.py": "b753d537127ab9a1929d6de905c800193c40e72dc6ba739ee6afaf6e21d708bc",
+    "inverse.py": "895a2487d8264db08c1e8db081bb2fbc272d345e14d25780053f4d21d3d0eece",
+    "run_gpu.py": "b76dd52f81e0719bb0f58a9eb34d460ff7695db7cac64ac4cb3d11f7e2a636f5",
+    "validate_gpu.py": "4317610d943b0e26e4aee5f5af6630aaccdc340195d41c4240b4ce7540944558"
+  },
+  "qualification": "/vast/scxl838/multi_roi_gpu_20261010_v01/work/04_results_and_datasets/gpu_qualification_1686832/qualification.json",
+  "cpu_algorithm": "501-point proxy grid + 14 starts + defect correction",
+  "precision": "float64/complex128",
+  "spatial_candidate_chunk": 1,
+  "wavelength_block": 2048
+}

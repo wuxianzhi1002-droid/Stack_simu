@@ -1,0 +1,8 @@
+import argparse,json,sys,importlib.util
+from pathlib import Path
+import numpy as np
+from scipy.interpolate import CubicSpline
+R=Path(__file__).resolve().parents[3];D=R/'work/04_results_and_datasets/michelson_eq99x_13paths_20261130_v1/corrected_v2/frame_v3';src=R/'work/02_analysis_code/michelson_eq99x_13paths_20261130_v1/eq_band_diagnostic.py';prefix=src.read_text(encoding='utf8').split('X=nfun(nodes.astype(float))')[0];env={'__file__':str(src),'__name__':'scan_holdout'};exec(compile(prefix,str(src),'exec'),env);nfun=env['nfun'];coeff=env['coeff'];actions=env['actions'];p=argparse.ArgumentParser();p.add_argument('--train',type=int,nargs='+',required=True);p.add_argument('--holdout',type=int,required=True);a=p.parse_args();train=sorted(a.train,key=nfun)
+def read(w):
+ z=np.load(D/f'gh5_refscan_{w}.npz');c=z['cross_slow'];co,_=coeff(np.array([float(w)]));fac=co[0][None,:]*np.exp(2j*np.pi/(w*1e-6)*actions(w));return (c-c[2:3])/fac[None],c
+pred=CubicSpline(nfun(np.array(train,float)),np.array([read(w)[0] for w in train]),axis=0)(nfun(a.holdout));true,raw=read(a.holdout);co,_=coeff(np.array([float(a.holdout)]));fac=co[0][None,:]*np.exp(2j*np.pi/(a.holdout*1e-6)*actions(a.holdout));err=abs((pred-true)*fac[None]);norm=abs(raw[2:3]);result={'train_nm':train,'holdout_nm':a.holdout,'max_abs_delta_C_error':float(np.max(err)),'max_error_relative_to_zero_shift_C':float(np.max(err/np.maximum(norm,1e-30))),'max_error_relative_to_zero_shift_C_first_two_paths':float(np.max(err[:,:,:2]/np.maximum(norm[:,:,:2],1e-30))),'shifts_mm':[-4,-2,0,2,4]};(D/f'scan_spectral_holdout_{a.holdout}_{"_".join(map(str,sorted(train)))}.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))

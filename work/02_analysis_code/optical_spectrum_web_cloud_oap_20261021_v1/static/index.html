@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>修正OAP光谱 · 云GPU · 8769</title><link rel="stylesheet" href="/static/style.css">
+<script defer src="/assets/plotly.js"></script><script defer src="/static/app.js?v=cloud-oap-20261021-v1"></script></head><body>
+<header class="topbar"><div class="brand"><span class="brand-icon">∿</span><div><strong>修正OAP光场 · 云GPU光谱</strong><span>8769 · 独立云端内核</span></div></div><div class="header-tags"><span class="tag">RTX4090 · 云主机</span><span class="tag">无CPU/旧集群回退</span></div></header>
+<div class="workspace"><aside><div class="panel-heading"><h1>光谱生成参数</h1><button id="reset" type="button">恢复名义值</button></div>
+<section class="parameter-section"><h2>修正OAP原生光场 + Python空间模型</h2><p class="hint">EQ99X名义有限源；原生光场固定，腔长/倾角/四膜厚与波段可修改。灰色设置绑定当前光场，不会静默换回理想入射。</p>
+<p class="hint">全谱通常需数十分钟；可先试400–402nm。单GPU任务含等待最多3500秒；状态未知不是排队，不会重复提交。完成结果自动保存在本地。</p></section>      <form id="parameters">
+        <label class="field wide">计算模型<select name="mode"><option value="spatial">二维倾斜腔 · 有限光斑</option><option value="plane">平行层 TMM · 快速计算</option></select></label>
+        <p id="modelHint" class="hint">连续 pupil 接收；细节点全波段可能需要数十分钟，建议先计算窄波段。</p>
+        <section class="parameter-section">
+          <h2><span>01</span>腔长与膜厚</h2>
+          <div class="fields">
+            <label class="field">原点 Air gap L₀ <em>μm</em><input name="gap_um" type="number" min="95" max="105" step=".001" required></label>
+            <label class="field">HSQ <em>nm</em><input name="hsq_nm" type="number" min="20" max="40" step=".1" required></label>
+            <label class="field">PSS <em>nm</em><input name="pss_nm" type="number" min="1" max="20" step=".1" required></label>
+            <label class="field">SOC <em>nm</em><input name="soc_nm" type="number" min="30" max="50" step=".1" required></label>
+            <label class="field">TiO₂ <em>nm</em><input name="tio2_nm" type="number" min="30" max="50" step=".1" required></label>
+            <label class="field">腔内入射角 <em>°</em><input name="theta_deg" type="number" min="0" max=".2" step=".001" required></label>
+          </div>
+        </section>
+        <section class="parameter-section spatial-only">
+          <h2><span>02</span>几何与照明</h2>
+          <div class="fields">
+            <label class="field">wafer 倾斜 βx <em>°</em><input name="beta_x_deg" type="number" min="-.2" max=".2" step=".001" required></label>
+            <label class="field">wafer 倾斜 βy <em>°</em><input name="beta_y_deg" type="number" min="-.2" max=".2" step=".001" required></label>
+            <label class="field">光斑直径 <em>mm</em><input name="beam_mm" type="number" min=".3" max="1" step=".05" required></label>
+            <label class="field">光斑形状<select name="profile"><option value="supergaussian8">平滑 · 超高斯8阶</option><option value="hard">硬边 · 圆孔径</option></select></label>
+          </div>
+          
+          
+        </section>
+        <details class="parameter-section spatial-only" open>
+          <summary><span>03</span>接收区域与空间网格</summary>
+          <div class="fields">
+            <label class="field">ROI 布局<select name="roi_layout"><option value="cross5">五 ROI · 十字形</option><option value="single">单 ROI · 对照</option></select></label>
+            <label class="field">对向 ROI 中心距 <em>μm</em><input name="roi_baseline_um" type="number" min="100" max="800" step="10" required></label>
+            <label class="field">ROI 直径 <em>μm</em><input name="roi_um" type="number" min="50" max="400" step="10" required></label>
+            <label class="field">接收 NA<input name="na" type="number" min=".0003" max=".0125" step=".0001" required></label>
+            <label class="field">布局中心 x <em>μm</em><input name="roi_x_um" type="number" min="-100" max="100" step="5" required></label>
+            <label class="field">布局中心 y <em>μm</em><input name="roi_y_um" type="number" min="-100" max="100" step="5" required></label>
+            <label class="field">空气等效离焦 <em>μm</em><input name="focus_um" type="number" min="-100" max="100" step="10" required></label>
+            <label class="field">空间网格 N<select name="grid"><option value="256">256 × 256 · 探索</option><option value="512">512 × 512</option><option value="1024">1024 × 1024 · 慢</option></select></label>
+            <label class="field">空间窗口 W <em>mm</em><input name="window_mm" type="number" min="1.2" max="3.2" step=".1" required></label>
+          </div>
+          
+          
+        </details>
+        <details class="parameter-section spatial-only" open>
+          <summary><span>04</span>数值积分与谱节点</summary>
+          <div class="fields">
+            <label class="field">pupil 径向点数<select name="pupil_radial"><option>16</option><option>32</option><option>64</option><option>128</option><option>256</option></select></label>
+            <label class="field">pupil 圆周点数<select name="pupil_azimuthal"><option>64</option><option>128</option><option>256</option><option>512</option><option>1024</option></select></label>
+            <label class="field">ROI 径向点数<select name="roi_radial"><option>12</option><option>24</option><option>48</option></select></label>
+            <label class="field">ROI 圆周点数<select name="roi_azimuthal"><option>48</option><option>96</option><option>192</option></select></label>
+            <label class="field">几何谱节点间隔 <em>nm</em><input name="node_step_nm" type="number" min=".3125" max="10" step="any" required></label>
+            <label class="field">数值抽查<select name="check_level"><option value="extended">谱 + 空间 + pupil + ROI</option><option value="spectral">仅谱插值 · 不认证空间</option></select></label>
+          </div>
+        
+          <p class="hint" id="numericalEstimate"></p>
+        </details>
+        <details class="parameter-section">
+          <summary><span>05</span>波段与仪器响应</summary>
+          <div class="fields">
+            <label class="field">起始波长 <em>nm</em><input name="start_nm" type="number" min="200" max="598" step="1" required></label>
+            <label class="field">结束波长 <em>nm</em><input name="stop_nm" type="number" min="202" max="600" step="1" required></label>
+            <label class="field">ILS FWHM <em>nm</em><input name="ils_nm" type="number" min=".005" max=".1" step=".005" required></label>
+            <label class="field">输出采样间隔 <em>nm</em><select name="output_step_nm"><option>0.01</option><option>0.02</option><option>0.04</option><option>0.08</option></select></label>
+          </div>
+          
+        </details>
+        <div class="run-actions"><button class="primary" type="submit" id="run">计算新光谱 <span>→</span></button><button class="secondary" type="button" id="cancel" hidden>停止计算</button></div>
+        <p id="error" class="error" role="alert" hidden></p>
+      </form>
+<section class="parameter-section"><h2>七参数近似盲反演 · 云GPU</h2><p class="hint">下方是搜索候选范围，不是光谱生成参数。初始总体、501点腔长粗扫、DE和局部拟合统一使用本次范围；不读生成值或旧拟合初值。扩展范围不代表精度/唯一性认证。</p>
+<div id="boundsFields"></div><button id="resetBounds" type="button">恢复默认候选范围</button><p id="boundsHint" class="hint"></p>
+<button id="inverseCurrent" type="button">用当前原始光谱反演</button><label class="field">导入本内核的完整五ROI NPZ<input id="inverseFile" type="file" accept=".npz"></label><button id="inverseUpload" type="button">按当前候选范围反演文件</button>
+<p class="hint">反演要求200–600nm完整五ROI；窄带不自动补齐。使用原13路径TMM/局部楔角/均匀ROI近似，不是完整空间候选反演。固定seed2026102101、56候选、40代DE、局部最多100次评估。</p></section></aside>    <main>
+      <div class="main-heading"><div><p class="eyebrow">SPECTRAL SIMULATION</p><h2>反射光谱</h2><p>调节参数，查看结构与空间接收对光谱的影响。</p></div><span id="dataStatus" class="status-badge">载入名义光谱</span></div>
+      <div class="metrics">
+        <div><span>当前结果 · 原点 Air gap L₀</span><strong id="gapMetric">—</strong><small>相对 RF 下表面</small></div>
+        <div><span>波段与输出点</span><strong id="bandMetric">—</strong><small id="pointMetric">—</small></div>
+        <div><span>计算时间</span><strong id="timeMetric">—</strong><small id="timeCaption">—</small></div>
+      </div>
+      <section class="result-card" style="margin-bottom:20px">
+        <div class="result-heading"><h3>ROI 布局与几何间隙</h3><span id="roiLayoutStatus" class="hint">布局预览 · 非测量结果</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+          <svg id="roiMap" viewBox="0 0 280 280" width="240" height="240" role="img" aria-label="光斑与五个ROI位置示意"></svg>
+          <div style="flex:1;min-width:240px"><pre id="roiTable" style="font:13px/1.9 Consolas,monospace;white-space:pre-wrap"></pre><p id="roiMeaning" class="hint">这里的间隙是输入几何计算值，不是反演结果。多ROI要求实验具有空间分辨光谱通道，单条混合光谱不能事后拆分。</p></div>
+        </div>
+      </section>
+      <section class="result-card" id="inverseCard" hidden style="margin-bottom:20px">
+        <h3>腔长与倾角 · 联合解算结果</h3>
+        <pre id="inverseSummary" style="white-space:pre-wrap"></pre>
+        <p class="hint">L(x,y)=L₀+x·tanβx+y·tanβy。有限候选不能证明全局唯一；无噪声恢复误差不等于实验精度。下图为五通道整段拟合残差（预测−观测）。</p>
+        <div id="residualChart" style="height:320px"></div>
+      </section>
+      <section class="chart-card">
+        <div class="chart-toolbar"><div class="legend"><span class="dot"></span><strong id="traceLabel">名义二维光谱</strong></div><div class="toolbar-actions"><label><input type="checkbox" id="comparePlane">平行层对照</label><label><input type="checkbox" id="comparePrevious">上次结果</label><button id="zoomDetail" type="button">400 nm 局部</button><button id="zoomFull" type="button">全波段</button></div></div>
+        <div id="chart" role="img" aria-label="可缩放的反射光谱"></div>
+        <div class="chart-footer"><span id="chartCaption">历史名义结果，等待载入</span><span>拖动框选缩放 · 双击恢复</span></div>
+      </section>
+      <section class="progress-card" id="progressCard" hidden aria-live="polite"><div><strong id="progressMessage">准备计算</strong><span id="progressPercent">0%</span></div><progress id="progressBar" max="100" value="0"></progress><p>修改参数会重新计算对应空间传播。停止操作在当前波长计算完成后生效。</p></section>
+      <section class="result-card">
+        <div class="result-heading"><h3>结果与数值检查</h3><div><button id="downloadCsv" type="button" disabled>下载 CSV</button><button id="downloadJson" type="button" disabled>参数与结果 JSON</button><button id="downloadNpz" type="button" disabled>下载 NPZ</button></div></div>
+        <div id="checks" class="checks">正在载入…</div>
+        <ul id="warnings"></ul>
+        <details><summary>本条光谱对应的参数</summary><pre id="resultParameters"></pre></details>
+      </section>
+      <p class="footnote">修正OAP原生场固定输入；GH3/GH5及原生谱留出检查随波段执行，GH7仅锚点。3%工程继续门不等于严格场/源积分收敛或实验精度。</p>
+    </main></div></body></html>

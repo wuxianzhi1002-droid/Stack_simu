@@ -1,0 +1,5 @@
+import json,sys
+import numpy as np
+from pathlib import Path
+from shared_fts import SharedFTS
+R=Path(__file__).resolve().parents[3];B=R/"work/04_results_and_datasets/michelson_abcd_coupling_20261202_v1";case=sys.argv[1];z=np.load(B/"blind_observations"/case/"observation.npz");op=SharedFTS(z["standard_fft_full"]);assert np.max(abs(op.target_wave-z["wavelength_nm"]))<1e-8;rel,ma=op.standard_identity_error();delta=float(np.max(abs(z["standard_fft"]-z["standard_fft_full"][:,op.target_idx])));sig=z["sigma_fixed"];out={"case":case,"standard_identity_relative_L2":rel,"standard_identity_max_abs":ma,"public_standard_selection_max_abs":delta,"native_positive_band_points":len(z["wavelength_nm"]),"sigma_positive_finite":bool(np.all(np.isfinite(sig)) and np.all(sig>0)),"scope":"public independent standard FFT only; no private sample truth accessed"};assert rel<1e-10 and delta==0 and out["sigma_positive_finite"];(B/f"{case}_public_interface_check.json").write_text(json.dumps(out,indent=2));print(json.dumps(out))

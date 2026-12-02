@@ -1,0 +1,9 @@
+from pathlib import Path
+import os
+for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS'):os.environ[k]='4'
+import numpy as np,json,sys,hashlib
+from scipy.interpolate import PchipInterpolator
+P=Path(__file__).resolve().parent;S=P.parent/'stage2';m=int(sys.argv[1]);assert m in (44,45);base=P/f'forward_order_{m:03d}_v1.npz';meta=json.loads((P/f'forward_order_{m:03d}_v1.json').read_text());out=P/f'forward_order_{m:03d}_v2.npz';info=P/f'forward_order_{m:03d}_v2.json';assert not out.exists() and not info.exists();z=np.load(base);d={k:z[k] for k in z.files};idx=d['pixel_id'];coords=np.load(S/('order_044_native_merged_v1.npz' if m==44 else 'order_045_native_v2p3.npz'));good=coords['valid'].all(axis=0);fn=PchipInterpolator(coords['wavelength_nm'],coords['coords_mm'][:,good,:],axis=0,extrapolate=False);rw=coords['ray_weights'][good];lo,hi=meta['lo_nm'],meta['hi_nm'];n=int(np.ceil((hi-lo)/.005));dl=(hi-lo)/n;lam=lo+(np.arange(n)+.5)*dl;elect=np.zeros(2048*2048)
+for k in range(0,n,32):
+ l=lam[k:k+32];ij=np.floor(fn(l)/.0135+1024).astype(int);ok=(ij[:,:,0]>=0)&(ij[:,:,0]<2048)&(ij[:,:,1]>=0)&(ij[:,:,1]<2048);pixels=(ij[:,:,1]*2048+ij[:,:,0])[ok];eta=.25*(1+.20*np.cos(2*np.pi*(l-200)/400));weights=1.2018309886183792e-12*dl*eta[:,None]*rw[None,:]*(.8*.1*(l*1e-9)/(6.62607015e-34*299792458.))[:,None];np.add.at(elect,pixels,weights[ok])
+assert np.count_nonzero(elect)==np.count_nonzero(elect[idx]);d['coarse_electrons']=elect[idx];np.savez_compressed(out,**d);meta['output_sha256']=hashlib.sha256(out.read_bytes()).hexdigest();meta['provenance']='v1 all arrays reused unchanged; only coarse electrons recomputed from same COMSOL PCHIP grid';meta['prior_sha256']=hashlib.sha256(base.read_bytes()).hexdigest();info.write_text(json.dumps(meta,indent=2));print('completed coarse electron backfill',m)

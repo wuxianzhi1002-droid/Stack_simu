@@ -1,0 +1,5 @@
+# v12 corrected direction seed
+
+Same task/report IDs as v11. Run existing POP_V2 Python on `work/02_analysis_code/multifiber_echelle_zemax_20261101_v12/format_seed_search.py` from repository root. Local numpy/scipy only, deterministic DE seed20261101/popsize12/maxiter140. Uses preserved v11 independent grating/Snell code and v8 catalog parser; dependency hashes recorded. No Zemax application is launched by this seed search.
+
+v11 metric compared equal wavelengths at adjacent orders, which does not locate order overlap along the dispersion coordinate. v12 compares m,lambda with m+1,m*lambda/(m+1), equal grating output angle before prism dispersion. All prism normals are fixed; model geometry will be built independently in native Zemax after search. This is only a candidate heuristic, not collision, complete coverage, imaging or PSF qualification. v11 failure output retained. `format_seed_search.py` is the only new analysis entry, local configurations/material validity inherited from versioned dependencies. Output shares v12 result namespace and cannot overwrite a completed search.
