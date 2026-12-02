@@ -27,6 +27,7 @@ def main() -> None:
     latencies = []
     backends = []
     run_rows = []
+    generations = []
     reference_config = None
     for run_dir in args.runs:
         condition, metadata, config = condition_name(run_dir)
@@ -41,6 +42,7 @@ def main() -> None:
         backend.insert(0, "condition", condition)
         backends.append(backend)
         generation = json.loads(metadata["dataset_generation"]) if metadata.get("dataset_generation", "unknown") != "unknown" else {}
+        generations.append(generation)
         run_rows.append({
             "condition": condition,
             "run_dir": str(run_dir.resolve()),
@@ -76,6 +78,38 @@ def main() -> None:
 
     threshold = reference_config["fit"]["correct_air_threshold_um"]
     global_budget = reference_config["fit"]["global_budget"]
+    profile = str(reference_config["dataset"]["profile"])
+    if profile == "final":
+        scale_limit_text = "This satisfies the configured 100-sample final scale; broader random seeds and noise models remain future validation work."
+    elif profile == "development":
+        scale_limit_text = "This satisfies the configured 30-sample development scale but does not replace 100-sample final evaluation."
+    else:
+        scale_limit_text = "This satisfies the configured smoke scale but does not replace development or final evaluation."
+    config_filename = f"config_{profile}.json" if profile in {"development", "final"} else "config_default.json"
+    dataset_suffix = f"_{profile}" if profile in {"development", "final"} else ""
+    sample_counts = sorted({int(item.get("sample_count", 0)) for item in generations if item.get("sample_count")})
+    sample_count_text = ", ".join(map(str, sample_counts)) or "unknown"
+    seed_count = len(reference_config["benchmark"]["random_seeds"])
+    trajectories = ", ".join(sorted({str(item.get("trajectory", "unknown")) for item in generations}))
+    closure_path = project_root / "diagnostics" / "stackrt_tmm_closure.json"
+    closure = json.loads(closure_path.read_text(encoding="utf-8")) if closure_path.exists() else {}
+    closure_count = closure.get("sample_count", "unknown")
+    closure_points = closure.get("wavelength_count", "unknown")
+    closure_error = closure.get("max_abs_error")
+    closure_error_text = f"{closure_error:.6g}" if isinstance(closure_error, (int, float)) else "unknown"
+    fastest = aggregate.loc[aggregate["latency_p50_ms"].idxmin()]
+    fastest_p50 = float(fastest["latency_p50_ms"])
+    fastest_ratio = fastest_p50 / 10.0
+    absolute_rank = (
+        aggregate[aggregate["run_mode"] == "absolute"]
+        .groupby("algorithm", as_index=False)
+        .agg(
+            correct_air_order_rate=("correct_air_order_rate", "mean"),
+            Air_MAE=("Air_MAE", "mean"),
+        )
+        .sort_values(["correct_air_order_rate", "Air_MAE"], ascending=[False, True])
+    )
+    reacquisition_algorithm = str(absolute_rank.iloc[0]["algorithm"]) if not absolute_rank.empty else "de_best1bin"
     text = f"""# Global Optimizer Comparison
 
 ## 1. 项目目的
@@ -96,7 +130,7 @@ def main() -> None:
 
 ## 5. 静态数据生成
 
-每组参数只生成一条光谱，无时间轴、调制和锁相字段。本报告的正式smoke数据由FDTD命令行CLI/LSF调用内置`stackrt`生成，元数据标记为`StackRT_CLI`。随机3组、完整6501点的StackRT–TMM闭环最大绝对误差为`5.95324e-12`。
+每组参数只生成一条光谱，无时间轴、调制和锁相字段。本报告的正式{profile}数据由FDTD命令行CLI/LSF调用内置`stackrt`生成，元数据标记为`StackRT_CLI`。随机{closure_count}组、完整{closure_points}点的StackRT–TMM闭环最大绝对误差为`{closure_error_text}`。 Dataset size: {sample_count_text} spectra per set; trajectories: {trajectories}.
 
 ## 6. 光谱采样与混叠
 
@@ -113,7 +147,7 @@ def main() -> None:
 
 ## 8. 算法参数
 
-本次 smoke 使用全局预算 {global_budget} 次量级候选评估、局部 `max_nfev={reference_config['fit']['local_max_nfev']}`、Air 聚类间隔 {reference_config['fit']['cluster_air_um']} um。预算故意很小，只验证流程，不能据此形成正式算法排名。
+本次 {profile} 使用全局预算 {global_budget} 次量级候选评估、局部 `max_nfev={reference_config['fit']['local_max_nfev']}`、Air 聚类间隔 {reference_config['fit']['cluster_air_um']} um。预算故意很小，只验证流程，不能据此形成正式算法排名。
 
 ## 9. 公平预算
 
@@ -129,7 +163,7 @@ def main() -> None:
 
 ## 12. 延迟与吞吐率
 
-同上表。所有方法 P50/P95/P99 均明显大于 10 ms，当前基础实现未达到 100 Hz。最快 Local 的 smoke P50 约 0.31–0.34 s，只达到约 3 spectra/s。
+All P50/P95/P99 values exceed 10 ms, so the current implementation does not reach 100 Hz. The lowest P50 is {fastest_p50:.3f} ms ({fastest['algorithm']}, {fastest['run_mode']}), or {fastest_ratio:.1f} times the 10 ms frame budget.
 
 ## 13. 首帧绝对反演时间
 
@@ -157,17 +191,17 @@ def main() -> None:
 - 首帧绝对盲反演达到 100 Hz：否。
 - 连续跟踪达到 100 Hz：否。
 
-当前距离 100 Hz 约 30 倍以上。后续需要解析/自动微分 Jacobian、编译型 TMM 内核、减少每帧拟合维数，以及将全局重捕获与常规跟踪分离。
+The lowest P50 is {fastest_ratio:.1f} times the 100 Hz frame budget; accurate global reacquisition is slower. Further work requires analytic/automatic-differentiation Jacobians, a compiled TMM kernel, fewer per-frame fit variables, and separate reacquisition/tracking paths.
 
 ## 18. 推荐部署路线
 
-当前 smoke 证据支持两级方案：失锁时先用 DE `rand1bin` 重捕获，锁定后只使用上一帧局部跟踪。FFT 多候选是有物理依据的后续优化方向，但本次命中率不足，尚不能替代 DE。下一步优先修正 FFT 候选评分，并实现解析 Jacobian 或 Numba/JAX 内核，再在真实 StackRT final 数据集上验证。
+当前 {profile} 证据支持两级方案：失锁时先用 `{reacquisition_algorithm}` 重捕获，锁定后只使用上一帧局部跟踪。FFT 多候选是有物理依据的后续优化方向，但本次命中率不足，尚不能替代 DE。下一步优先修正 FFT 候选评分，并实现解析 Jacobian 或 Numba/JAX 内核，再在真实 StackRT final 数据集上验证。
 
 ## 19. 已知限制
 
-- 当前只有3条、单随机种子的真实StackRT smoke，不能替代至少100条、多种子的正式评估。
+- Current real StackRT {profile} data: {sample_count_text} spectra per set and {seed_count} random seeds. {scale_limit_text}
 - 本机本地Python Interop仍受QProcess IPC限制，因此真实数据通过官方CLI/LSF路径生成。
-- smoke 全局预算过低，部分算法失败或错误阶次是预期的流程测试现象。
+- {profile} 全局预算过低，部分算法失败或错误阶次是预期的流程测试现象。
 - 四线程 map 不是进程池部署结论，仍需在目标硬件复测。
 
 ## 20. 运行与文件
@@ -177,12 +211,15 @@ def main() -> None:
 ## 21. 完整命令
 
 ```powershell
-python src\\validate_project.py --stackrt --stackrt-count 3
-python src\\generate_static_dataset.py --backend stackrt-cli --noise-level ideal
-python src\\generate_static_dataset.py --backend stackrt-cli --noise-level noisy
-python src\\run_all_benchmarks.py --dataset datasets\\static_stackrt_cli_ideal.npz
-python src\\run_all_benchmarks.py --dataset datasets\\static_stackrt_cli_noisy.npz --loss linear
-python src\\run_all_benchmarks.py --dataset datasets\\static_stackrt_cli_noisy.npz --loss soft_l1
+python src\\validate_project.py --config {config_filename} --stackrt --stackrt-count {closure_count}
+python src\\generate_static_dataset.py --config {config_filename} --backend stackrt-cli --noise-level ideal --trajectory random --output datasets\\static_stackrt_cli_ideal{dataset_suffix}.npz
+python src\\generate_static_dataset.py --config {config_filename} --backend stackrt-cli --noise-level noisy --trajectory random --output datasets\\static_stackrt_cli_noisy{dataset_suffix}.npz
+python src\\generate_static_dataset.py --config {config_filename} --backend stackrt-cli --noise-level noisy --trajectory tracking --output datasets\\static_stackrt_cli_noisy_tracking{dataset_suffix}.npz
+python src\\run_all_benchmarks.py --config {config_filename} --dataset datasets\\static_stackrt_cli_ideal{dataset_suffix}.npz --loss linear --modes absolute
+python src\\run_all_benchmarks.py --config {config_filename} --dataset datasets\\static_stackrt_cli_noisy{dataset_suffix}.npz --loss linear --modes absolute
+python src\\run_all_benchmarks.py --config {config_filename} --dataset datasets\\static_stackrt_cli_noisy{dataset_suffix}.npz --loss soft_l1 --modes absolute
+python src\\run_all_benchmarks.py --config {config_filename} --dataset datasets\\static_stackrt_cli_noisy_tracking{dataset_suffix}.npz --loss linear --modes tracking
+python src\\run_all_benchmarks.py --config {config_filename} --dataset datasets\\static_stackrt_cli_noisy_tracking{dataset_suffix}.npz --loss soft_l1 --modes tracking
 ```
 """
     args.output.parent.mkdir(parents=True, exist_ok=True)

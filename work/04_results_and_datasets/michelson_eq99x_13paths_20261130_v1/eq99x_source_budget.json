@@ -1,0 +1,15 @@
+{
+  "source_file": "wiki/02_Literature/Materials/EQ-99X_datasheet_digitized_220_580nm_5nm.csv",
+  "source_sha256": "462db8177d04d97e80163b8f366952b92bf104e905ef2c427975a5b34812793a",
+  "source_columns": "approx_spectral_radiance_mW_mm2_sr_nm, 200\u2013600 nm, piecewise linear",
+  "spatial_brightness_assumption": "2D Gaussian FWHM 0.100 x 0.180 mm, digitized radiance treated as peak, not experimentally calibrated",
+  "angular_assumption": "Gaussian intensity exp[-2(f*tan(theta)/8mm)^2], f=203.2mm, integrated to NA 0.47; 8mm is nominal input beam amplitude 1/e radius on OAP; paraxial effective etendue model, not independently measured source angular radiance",
+  "source_area_effective_mm2": 0.02039562063822237,
+  "solid_angle_effective_sr": 0.0024319142551256227,
+  "emission_etendue_mm2_sr": 4.960040057222734e-05,
+  "full_band_upstream_nominal_W": 0.0004348970024634078,
+  "full_band_upstream_nominal_photons_per_s": 909278343904479.5,
+  "normalization_contract": "P_per_nm = L_per_nm * 1e-3 * area_eff * omega_eff once. Multiply by 1W-normalized BS/fiber propagation outputs and GH5/polarization probabilities exactly once; native OAP loss and stop already retained. No extra OAP collection-factor or stop transmission. A shared source illuminates all ROIs simultaneously. Unknown throughput factors wavelength-dependent and normalized-input geometry must be independently validated.",
+  "independent_upstream_throughput": "unmeasured window, coatings/alignments and finite source field; no unconditional hardware SNR",
+  "nonnominal_global_throughput_factor": "T_lambda between source radiance and assumed upstream gaussian reference"
+}

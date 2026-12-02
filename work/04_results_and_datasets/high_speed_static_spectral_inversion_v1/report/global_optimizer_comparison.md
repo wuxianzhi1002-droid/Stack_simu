@@ -18,7 +18,7 @@
 
 ## 5. 静态数据生成
 
-每组参数只生成一条光谱，无时间轴、调制和锁相字段。本报告的正式smoke数据由FDTD命令行CLI/LSF调用内置`stackrt`生成，元数据标记为`StackRT_CLI`。随机3组、完整6501点的StackRT–TMM闭环最大绝对误差为`5.95324e-12`。
+每组参数只生成一条光谱，无时间轴、调制和锁相字段。本报告的正式final数据由FDTD命令行CLI/LSF调用内置`stackrt`生成，元数据标记为`StackRT_CLI`。随机10组、完整6501点的StackRT–TMM闭环最大绝对误差为`8.82711e-12`。 Dataset size: 100 spectra per set; trajectories: random, tracking.
 
 ## 6. 光谱采样与混叠
 
@@ -35,7 +35,7 @@
 
 ## 8. 算法参数
 
-本次 smoke 使用全局预算 40 次量级候选评估、局部 `max_nfev=15`、Air 聚类间隔 0.1 um。预算故意很小，只验证流程，不能据此形成正式算法排名。
+本次 final 使用全局预算 240 次量级候选评估、局部 `max_nfev=80`、Air 聚类间隔 0.1 um。预算故意很小，只验证流程，不能据此形成正式算法排名。
 
 ## 9. 公平预算
 
@@ -47,127 +47,106 @@
 
 ## 11. 反演精度与阶次命中
 
-| condition                 | algorithm   | run_mode   |   success_rate |   correct_air_order_rate |    Air_MAE |   HSQ_MAE |   PSS_MAE |   SOC_MAE |   TiO2_MAE |   spectral_rmse_mean |   latency_p50_ms |   latency_p95_ms |   latency_p99_ms |   spectra_per_second |
-|:--------------------------|:------------|:-----------|---------------:|-------------------------:|-----------:|----------:|----------:|----------:|-----------:|---------------------:|-----------------:|-----------------:|-----------------:|---------------------:|
-| stackrt_cli_ideal_linear  | cmaes       | absolute   |        0.66667 |                  0       | 0.70173    |  12.488   | 10.683    | 13.326    |  12.351    |           0.14539    |           747.5  |           924.23 |           939.94 |              1.2395  |
-| stackrt_cli_ideal_linear  | cmaes       | tracking   |        0.66667 |                  0       | 0.70173    |  12.488   | 10.683    | 13.326    |  12.351    |           0.14539    |           716.77 |           856.94 |           869.4  |              1.6803  |
-| stackrt_cli_ideal_linear  | de_best1bin | absolute   |        0.33333 |                  0.66667 | 0.12031    |   5.5385  |  3.5681   |  6.6877   |   5.6822   |           0.029275   |           873.94 |           892.16 |           893.77 |              1.1847  |
-| stackrt_cli_ideal_linear  | de_best1bin | tracking   |        0.66667 |                  0.33333 | 0.24056    |  11.057   |  7.1293   | 13.338    |  11.361    |           0.058369   |           791.99 |           902.82 |           912.67 |              1.5779  |
-| stackrt_cli_ideal_linear  | de_rand1bin | absolute   |        0       |                  1       | 7.1229e-05 |   0.16754 |  0.045941 |  0.2057   |   0.028582 |           6.4793e-06 |          1173.5  |          1237.3  |          1243    |              0.88323 |
-| stackrt_cli_ideal_linear  | de_rand1bin | tracking   |        0       |                  1       | 7.1229e-05 |   0.16754 |  0.045941 |  0.2057   |   0.028582 |           6.4793e-06 |           924.85 |          1029    |          1038.2  |              1.0591  |
-| stackrt_cli_ideal_linear  | direct      | absolute   |        0.66667 |                  1       | 0.232      |   3.4255  |  8.3119   |  0.031648 |  17.031    |           0.13997    |           839.73 |           934.19 |           942.59 |              1.1639  |
-| stackrt_cli_ideal_linear  | direct      | tracking   |        0.66667 |                  1       | 0.232      |   3.4255  |  8.3119   |  0.031648 |  17.031    |           0.13997    |           875.25 |           911.84 |           915.1  |              1.4129  |
-| stackrt_cli_ideal_linear  | fft_hybrid  | absolute   |        0.33333 |                  0       | 0.92923    |   7.833   |  9.1032   |  6.6715   |  17.021    |           0.25912    |           784.01 |          1040.6  |          1063.4  |              1.2856  |
-| stackrt_cli_ideal_linear  | fft_hybrid  | tracking   |        0.33333 |                  0       | 0.92906    |   7.833   |  9.1032   |  6.6715   |  17.03     |           0.25912    |           480.43 |          1002.5  |          1048.9  |              1.5723  |
-| stackrt_cli_ideal_linear  | local       | absolute   |        0.33333 |                  1       | 0.23203    |   3.4255  |  8.3119   |  0.031648 |  17.011    |           0.13997    |           354.31 |           373.67 |           375.39 |              2.8125  |
-| stackrt_cli_ideal_linear  | local       | tracking   |        0.66667 |                  1       | 0.232      |   3.4255  |  8.3119   |  0.031648 |  17.031    |           0.13997    |           356.33 |           392.24 |           395.43 |              2.7464  |
-| stackrt_cli_ideal_linear  | sobol       | absolute   |        0       |                  0.33333 | 0.44688    |   7.8325  |  9.1048   |  6.6719   |  15.869    |           0.18915    |           936.43 |          1243    |          1270.3  |              1.024   |
-| stackrt_cli_ideal_linear  | sobol       | tracking   |        0       |                  0.33333 | 0.44688    |   7.8325  |  9.1048   |  6.6719   |  15.869    |           0.18915    |           966.17 |          1131.1  |          1145.7  |              1.0513  |
-| stackrt_cli_noisy_linear  | cmaes       | absolute   |        0.66667 |                  0.33333 | 0.65885    |   8.0844  |  9.8948   |  6.6838   |  12.351    |           0.16283    |           847.78 |           883.61 |           886.8  |              1.2093  |
-| stackrt_cli_noisy_linear  | cmaes       | tracking   |        0.66667 |                  0       | 0.70026    |  12.455   | 10.684    | 13.319    |  12.351    |           0.14555    |           736.38 |           860.36 |           871.38 |              1.6383  |
-| stackrt_cli_noisy_linear  | de_best1bin | absolute   |        0.33333 |                  0.66667 | 0.12186    |   9.067   |  7.2027   |  6.6933   |   5.8317   |           0.030394   |           869.49 |           940.4  |           946.7  |              1.1527  |
-| stackrt_cli_noisy_linear  | de_best1bin | tracking   |        0.66667 |                  0.33333 | 0.24071    |  12.167   |  8.2469   | 13.328    |  11.405    |           0.059822   |           793.36 |           910.75 |           921.19 |              1.549   |
-| stackrt_cli_noisy_linear  | de_rand1bin | absolute   |        0       |                  1       | 0.001646   |   4.6968  |  4.7812   |  0.06483  |   0.20071  |           0.00112    |           976.6  |          1006.1  |          1008.7  |              1.0393  |
-| stackrt_cli_noisy_linear  | de_rand1bin | tracking   |        0       |                  1       | 0.001646   |   4.6968  |  4.7812   |  0.06483  |   0.20071  |           0.00112    |          1015.1  |          1035.6  |          1037.5  |              1.0207  |
-| stackrt_cli_noisy_linear  | direct      | absolute   |        0.66667 |                  1       | 0.23204    |   3.4255  |  8.3119   |  0.031648 |  17.023    |           0.14111    |           857.45 |           919.71 |           925.25 |              1.1703  |
-| stackrt_cli_noisy_linear  | direct      | tracking   |        0.66667 |                  1       | 0.23204    |   3.4255  |  8.3119   |  0.031648 |  17.023    |           0.14111    |           869.5  |           899.6  |           902.27 |              1.4018  |
-| stackrt_cli_noisy_linear  | fft_hybrid  | absolute   |        0.33333 |                  0       | 1.2232     |   7.8332  |  9.1045   |  6.6703   |  17.024    |           0.26168    |           832.77 |           953.28 |           964    |              1.3328  |
-| stackrt_cli_noisy_linear  | fft_hybrid  | tracking   |        0.33333 |                  0       | 1.2228     |   7.8332  |  9.1045   |  6.6702   |  17.026    |           0.26169    |           451.36 |           902.62 |           942.73 |              1.699   |
-| stackrt_cli_noisy_linear  | local       | absolute   |        0.33333 |                  1       | 0.23218    |   3.4255  |  8.3119   |  0.031648 |  16.924    |           0.14112    |           364.73 |           406.52 |           410.23 |              2.7302  |
-| stackrt_cli_noisy_linear  | local       | tracking   |        0.66667 |                  1       | 0.23203    |   3.4255  |  8.3119   |  0.031648 |  17.03     |           0.14111    |           332.2  |           359.17 |           361.57 |              2.9822  |
-| stackrt_cli_noisy_linear  | sobol       | absolute   |        0       |                  0.33333 | 0.44809    |   7.8331  |  9.1048   |  6.6719   |  16.045    |           0.18985    |          1058.6  |          1190.2  |          1201.9  |              0.98454 |
-| stackrt_cli_noisy_linear  | sobol       | tracking   |        0       |                  0.33333 | 0.44809    |   7.8331  |  9.1048   |  6.6719   |  16.045    |           0.18985    |           957.6  |          1183.1  |          1203.2  |              1.0381  |
-| stackrt_cli_noisy_soft_l1 | cmaes       | absolute   |        0.66667 |                  0.33333 | 0.65558    |   6.7124  |  7.2939   |  7.7774   |  14.215    |           0.16298    |           745.86 |           797.18 |           801.74 |              1.3166  |
-| stackrt_cli_noisy_soft_l1 | cmaes       | tracking   |        0.66667 |                  0       | 0.69658    |  11.083   |  8.083    | 14.412    |  14.215    |           0.14558    |           730.96 |           748.07 |           749.59 |              1.7499  |
-| stackrt_cli_noisy_soft_l1 | de_best1bin | absolute   |        0.33333 |                  0.66667 | 0.12272    |   8.6257  |  8.7961   |  9.0913   |   6.0056   |           0.031158   |           866.53 |           869.79 |           870.08 |              1.1851  |
-| stackrt_cli_noisy_soft_l1 | de_best1bin | tracking   |        0.66667 |                  0.33333 | 0.24164    |  11.744   |  9.8718   | 15.728    |  11.583    |           0.06059    |           867.53 |           872.65 |           873.11 |              1.5457  |
-| stackrt_cli_noisy_soft_l1 | de_rand1bin | absolute   |        0.33333 |                  0.66667 | 0.1302     |  10.695   |  8.6057   | 10.95     |   7.445    |           0.035029   |           851.97 |           915.74 |           921.41 |              1.1442  |
-| stackrt_cli_noisy_soft_l1 | de_rand1bin | tracking   |        0.66667 |                  0.33333 | 0.24912    |  13.813   |  9.6814   | 17.587    |  13.023    |           0.064461   |           833.56 |           857.62 |           859.75 |              1.5829  |
-| stackrt_cli_noisy_soft_l1 | direct      | absolute   |        0.66667 |                  1       | 0.23337    |   3.4255  |  8.3119   |  0.031648 |  17.031    |           0.14143    |           791.82 |           884.3  |           892.52 |              1.2493  |
-| stackrt_cli_noisy_soft_l1 | direct      | tracking   |        0.66667 |                  1       | 0.23337    |   3.4255  |  8.3119   |  0.031648 |  17.031    |           0.14143    |           339.11 |           763.33 |           801.04 |              2.0643  |
-| stackrt_cli_noisy_soft_l1 | fft_hybrid  | absolute   |        0.66667 |                  0       | 1.2376     |   7.8001  |  8.2841   |  6.6386   |  17.03     |           0.26182    |           617.52 |           715.09 |           723.77 |              1.6096  |
-| stackrt_cli_noisy_soft_l1 | fft_hybrid  | tracking   |        0.66667 |                  0       | 1.2376     |   7.8001  |  8.2841   |  6.6386   |  17.03     |           0.26182    |           527.12 |           696.03 |           711.05 |              1.9839  |
-| stackrt_cli_noisy_soft_l1 | local       | absolute   |        0       |                  1       | 0.23635    |   3.3052  |  8.298    |  0.026419 |  15.1      |           0.14187    |           373    |           394.24 |           396.13 |              2.6329  |
-| stackrt_cli_noisy_soft_l1 | local       | tracking   |        0       |                  1       | 0.23635    |   3.3052  |  8.298    |  0.026419 |  15.1      |           0.14187    |           344.49 |           363.11 |           364.76 |              2.8979  |
-| stackrt_cli_noisy_soft_l1 | sobol       | absolute   |        0.66667 |                  0.33333 | 0.44828    |   7.8333  |  9.1048   |  6.6719   |  17.009    |           0.18997    |           940.24 |          1063.8  |          1074.8  |              1.0448  |
-| stackrt_cli_noisy_soft_l1 | sobol       | tracking   |        1       |                  0       | 0.61626    |  16.575   | 10.688    | 19.968    |  17.031    |           0.20093    |           218.14 |           882.87 |           941.96 |              2.2963  |
+| condition                 | algorithm   | run_mode   |   success_rate |   correct_air_order_rate |    Air_MAE |    HSQ_MAE |    PSS_MAE |     SOC_MAE |    TiO2_MAE |   spectral_rmse_mean |   latency_p50_ms |   latency_p95_ms |   latency_p99_ms |   spectra_per_second |
+|:--------------------------|:------------|:-----------|---------------:|-------------------------:|-----------:|-----------:|-----------:|------------:|------------:|---------------------:|-----------------:|-----------------:|-----------------:|---------------------:|
+| stackrt_cli_ideal_linear  | cmaes       | absolute   |          1     |                    0.89  | 0.078746   |  1.202     | 1.0924     |  1.1529     |  1.2566     |           0.022532   |          1844.4  |          2175.8  |          2393.8  |              0.53657 |
+| stackrt_cli_ideal_linear  | de_best1bin | absolute   |          1     |                    1     | 2.0088e-12 |  3.621e-09 | 4.8116e-09 |  3.6436e-09 |  1.1194e-09 |           1.9045e-12 |          2072.4  |          2342.3  |          2440.4  |              0.47672 |
+| stackrt_cli_ideal_linear  | de_rand1bin | absolute   |          1     |                    0.995 | 0.0012833  |  0.089223  | 0.05515    |  0.04315    |  0.086592   |           0.0006778  |          2152.4  |          2395.4  |          2557.3  |              0.46422 |
+| stackrt_cli_ideal_linear  | direct      | absolute   |          1     |                    0.3   | 0.62058    |  8.1919    | 6.8914     |  7.8163     |  7.4033     |           0.14688    |          2066.4  |          2825.4  |          3510.9  |              0.46977 |
+| stackrt_cli_ideal_linear  | fft_hybrid  | absolute   |          1     |                    0.01  | 1.4965     |  9.7665    | 8.3438     |  8.2315     |  9.6516     |           0.26154    |           895.45 |          1653.4  |          1918.9  |              1.0854  |
+| stackrt_cli_ideal_linear  | local       | absolute   |          1     |                    0.05  | 1.435      |  8.6767    | 9.6096     |  8.9346     |  9.2435     |           0.23252    |           375.53 |           779    |          1217.2  |              2.5059  |
+| stackrt_cli_ideal_linear  | sobol       | absolute   |          0.985 |                    0.35  | 0.37431    |  7.5078    | 6.3411     |  6.7957     |  6.7377     |           0.12174    |          3034.9  |          4064.8  |          4393.3  |              0.3373  |
+| stackrt_cli_noisy_linear  | cmaes       | absolute   |          1     |                    0.89  | 0.067174   |  4.0209    | 4.4199     |  3.5913     |  1.7218     |           0.021738   |          1796.8  |          2110.8  |          2287.8  |              0.54624 |
+| stackrt_cli_noisy_linear  | cmaes       | tracking   |          1     |                    1     | 0.0018804  |  4.3605    | 4.2895     |  0.21922    |  0.17398    |           0.0011297  |           326.15 |           449.39 |           494.73 |              3.0169  |
+| stackrt_cli_noisy_linear  | de_best1bin | absolute   |          0.995 |                    1     | 0.0011356  |  3.2076    | 3.3906     |  2.6168     |  0.46809    |           0.0010512  |          2046.3  |          2274.1  |          2518.7  |              0.48498 |
+| stackrt_cli_noisy_linear  | de_best1bin | tracking   |          1     |                    1     | 0.001879   |  4.3634    | 4.2894     |  0.22159    |  0.1743     |           0.0011297  |           318.49 |           442.18 |           493.42 |              3.0431  |
+| stackrt_cli_noisy_linear  | de_rand1bin | absolute   |          1     |                    0.995 | 0.0028335  |  3.2355    | 3.4325     |  2.7183     |  0.5432     |           0.0014825  |          2083.4  |          2363.7  |          2544.5  |              0.47539 |
+| stackrt_cli_noisy_linear  | de_rand1bin | tracking   |          1     |                    1     | 0.0018811  |  4.3624    | 4.2967     |  0.21384    |  0.17366    |           0.0011297  |           324.78 |           442.84 |           520.62 |              2.9974  |
+| stackrt_cli_noisy_linear  | direct      | absolute   |          1     |                    0.29  | 0.66518    |  8.7348    | 7.5493     |  8.0637     |  7.6601     |           0.14967    |          2059.6  |          2675.5  |          3024.6  |              0.47675 |
+| stackrt_cli_noisy_linear  | direct      | tracking   |          1     |                    1     | 0.23201    |  3.4445    | 8.2085     |  0.09126    | 17.222      |           0.13899    |           266.83 |           385.36 |           526.56 |              3.55    |
+| stackrt_cli_noisy_linear  | fft_hybrid  | absolute   |          1     |                    0.02  | 1.4454     |  9.3096    | 8.5557     |  8.0744     |  9.8454     |           0.26014    |           904.39 |          1688.1  |          1955.7  |              1.0671  |
+| stackrt_cli_noisy_linear  | fft_hybrid  | tracking   |          0.99  |                    0     | 1.5675     |  3.7396    | 8.4016     |  1.6891     |  6.7227     |           0.26175    |           315.21 |           782.62 |          1495.9  |              2.7011  |
+| stackrt_cli_noisy_linear  | local       | absolute   |          1     |                    0.06  | 1.4745     |  8.9104    | 9.1447     |  8.5706     |  9.177      |           0.23271    |           362.52 |           634.78 |          1234.5  |              2.7143  |
+| stackrt_cli_noisy_linear  | local       | tracking   |          1     |                    1     | 0.23201    |  3.4445    | 8.2085     |  0.09126    | 17.222      |           0.13899    |           256.97 |           381.46 |           504.54 |              3.839   |
+| stackrt_cli_noisy_linear  | sobol       | absolute   |          0.97  |                    0.355 | 0.3569     |  8.593     | 7.6548     |  7.5441     |  7.1077     |           0.12091    |          2800.8  |          3625.1  |          4086    |              0.36542 |
+| stackrt_cli_noisy_linear  | sobol       | tracking   |          1     |                    0.5   | 0.18136    | 10.458     | 7.5475     | 10.057      |  8.6976     |           0.044517   |           227.99 |           370.7  |           453.75 |              4.1601  |
+| stackrt_cli_noisy_soft_l1 | cmaes       | absolute   |          0.995 |                    0.875 | 0.085922   |  4.0732    | 4.2355     |  3.4421     |  1.5908     |           0.024859   |          2056.9  |          2486.2  |          2801.9  |              0.47937 |
+| stackrt_cli_noisy_soft_l1 | cmaes       | tracking   |          1     |                    0.5   | 0.42451    |  8.906     | 7.2569     |  7.6732     |  7.0352     |           0.12657    |           352.29 |           534.78 |           640.07 |              3.4497  |
+| stackrt_cli_noisy_soft_l1 | de_best1bin | absolute   |          1     |                    1     | 0.0011396  |  3.1968    | 3.3683     |  2.6353     |  0.47489    |           0.0010504  |          2298.9  |          2653    |          2824.9  |              0.43316 |
+| stackrt_cli_noisy_soft_l1 | de_best1bin | tracking   |          1     |                    1     | 0.0018585  |  4.3781    | 4.3217     |  0.19695    |  0.17034    |           0.0011308  |           538.51 |           817.02 |           942.72 |              1.7586  |
+| stackrt_cli_noisy_soft_l1 | de_rand1bin | absolute   |          0.995 |                    0.995 | 0.0028273  |  3.2259    | 3.366      |  2.6872     |  0.54719    |           0.001482   |          2360.4  |          2633.5  |          2777.1  |              0.42359 |
+| stackrt_cli_noisy_soft_l1 | de_rand1bin | tracking   |          1     |                    1     | 0.0018594  |  4.3798    | 4.3199     |  0.19861    |  0.17088    |           0.0011308  |           539.09 |           818.1  |           926.04 |              1.7595  |
+| stackrt_cli_noisy_soft_l1 | direct      | absolute   |          0.98  |                    0.31  | 0.62023    |  8.5722    | 7.4751     |  7.9467     |  7.2234     |           0.14542    |          2039.1  |          3063.1  |          3417.2  |              0.46717 |
+| stackrt_cli_noisy_soft_l1 | direct      | tracking   |          1     |                    1     | 0.23325    |  3.4445    | 8.2085     |  0.09126    | 17.222      |           0.13928    |           203.11 |           387.78 |           463.67 |              4.1645  |
+| stackrt_cli_noisy_soft_l1 | fft_hybrid  | absolute   |          0.98  |                    0     | 1.4201     |  9.3085    | 8.6837     |  6.792      |  9.0537     |           0.26154    |           870.62 |          2174.2  |          2381.5  |              0.98296 |
+| stackrt_cli_noisy_soft_l1 | fft_hybrid  | tracking   |          0.98  |                    0     | 1.7054     |  8.838     | 9.201      |  8.479      | 16.69       |           0.2626     |           181.31 |          1061.3  |          1726.4  |              3.7514  |
+| stackrt_cli_noisy_soft_l1 | local       | absolute   |          0.98  |                    0.06  | 1.5689     |  8.8054    | 9.2861     |  8.892      |  8.9985     |           0.23719    |           264.95 |           947.91 |          1707.7  |              2.821   |
+| stackrt_cli_noisy_soft_l1 | local       | tracking   |          1     |                    1     | 0.23325    |  3.4445    | 8.2085     |  0.09126    | 17.222      |           0.13928    |           198.96 |           397.32 |           438.64 |              4.5553  |
+| stackrt_cli_noisy_soft_l1 | sobol       | absolute   |          0.75  |                    0.35  | 0.36753    |  8.8589    | 7.5092     |  7.7508     |  7.0159     |           0.12253    |          2766.6  |          3547.2  |          3936.6  |              0.37    |
+| stackrt_cli_noisy_soft_l1 | sobol       | tracking   |          0.995 |                    0.5   | 0.2961     |  9.9785    | 9.4532     |  9.9783     | 17.107      |           0.11379    |           180.2  |           335.22 |          1808.2  |              4.2681  |
 
 ## 12. 延迟与吞吐率
 
-同上表。所有方法 P50/P95/P99 均明显大于 10 ms，当前基础实现未达到 100 Hz。最快 Local 的 smoke P50 约 0.31–0.34 s，只达到约 3 spectra/s。
+All P50/P95/P99 values exceed 10 ms, so the current implementation does not reach 100 Hz. The lowest P50 is 180.203 ms (sobol, tracking), or 18.0 times the 10 ms frame budget.
 
 ## 13. 首帧绝对反演时间
 
 | condition                 | algorithm   | run_mode   |   total_online_ms |
 |:--------------------------|:------------|:-----------|------------------:|
-| stackrt_cli_ideal_linear  | cmaes       | absolute   |           943.862 |
-| stackrt_cli_ideal_linear  | cmaes       | tracking   |           872.516 |
-| stackrt_cli_ideal_linear  | de_best1bin | absolute   |           894.179 |
-| stackrt_cli_ideal_linear  | de_best1bin | tracking   |           915.129 |
-| stackrt_cli_ideal_linear  | de_rand1bin | absolute   |          1173.47  |
-| stackrt_cli_ideal_linear  | de_rand1bin | tracking   |          1040.55  |
-| stackrt_cli_ideal_linear  | direct      | absolute   |           944.685 |
-| stackrt_cli_ideal_linear  | direct      | tracking   |           875.253 |
-| stackrt_cli_ideal_linear  | fft_hybrid  | absolute   |           480.401 |
-| stackrt_cli_ideal_linear  | fft_hybrid  | tracking   |           480.425 |
-| stackrt_cli_ideal_linear  | local       | absolute   |           375.822 |
-| stackrt_cli_ideal_linear  | local       | tracking   |           356.328 |
-| stackrt_cli_ideal_linear  | sobol       | absolute   |          1277.08  |
-| stackrt_cli_ideal_linear  | sobol       | tracking   |          1149.4   |
-| stackrt_cli_noisy_linear  | cmaes       | absolute   |           887.592 |
-| stackrt_cli_noisy_linear  | cmaes       | tracking   |           874.133 |
-| stackrt_cli_noisy_linear  | de_best1bin | absolute   |           948.276 |
-| stackrt_cli_noisy_linear  | de_best1bin | tracking   |           923.798 |
-| stackrt_cli_noisy_linear  | de_rand1bin | absolute   |           976.605 |
-| stackrt_cli_noisy_linear  | de_rand1bin | tracking   |          1037.93  |
-| stackrt_cli_noisy_linear  | direct      | absolute   |           857.448 |
-| stackrt_cli_noisy_linear  | direct      | tracking   |           869.498 |
-| stackrt_cli_noisy_linear  | fft_hybrid  | absolute   |           451.404 |
-| stackrt_cli_noisy_linear  | fft_hybrid  | tracking   |           451.362 |
-| stackrt_cli_noisy_linear  | local       | absolute   |           411.161 |
-| stackrt_cli_noisy_linear  | local       | tracking   |           362.171 |
-| stackrt_cli_noisy_linear  | sobol       | absolute   |          1204.87  |
-| stackrt_cli_noisy_linear  | sobol       | tracking   |          1208.21  |
-| stackrt_cli_noisy_soft_l1 | cmaes       | absolute   |           745.86  |
-| stackrt_cli_noisy_soft_l1 | cmaes       | tracking   |           749.971 |
-| stackrt_cli_noisy_soft_l1 | de_best1bin | absolute   |           866.531 |
-| stackrt_cli_noisy_soft_l1 | de_best1bin | tracking   |           873.222 |
-| stackrt_cli_noisy_soft_l1 | de_rand1bin | absolute   |           851.968 |
-| stackrt_cli_noisy_soft_l1 | de_rand1bin | tracking   |           860.288 |
-| stackrt_cli_noisy_soft_l1 | direct      | absolute   |           791.822 |
-| stackrt_cli_noisy_soft_l1 | direct      | tracking   |           810.465 |
-| stackrt_cli_noisy_soft_l1 | fft_hybrid  | absolute   |           520.404 |
-| stackrt_cli_noisy_soft_l1 | fft_hybrid  | tracking   |           527.116 |
-| stackrt_cli_noisy_soft_l1 | local       | absolute   |           373.004 |
-| stackrt_cli_noisy_soft_l1 | local       | tracking   |           325.57  |
-| stackrt_cli_noisy_soft_l1 | sobol       | absolute   |          1077.5   |
-| stackrt_cli_noisy_soft_l1 | sobol       | tracking   |           956.733 |
+| stackrt_cli_ideal_linear  | cmaes       | absolute   |          1763.83  |
+| stackrt_cli_ideal_linear  | de_best1bin | absolute   |          2105.28  |
+| stackrt_cli_ideal_linear  | de_rand1bin | absolute   |          2158.14  |
+| stackrt_cli_ideal_linear  | direct      | absolute   |          1810.85  |
+| stackrt_cli_ideal_linear  | fft_hybrid  | absolute   |           550.527 |
+| stackrt_cli_ideal_linear  | local       | absolute   |           412.985 |
+| stackrt_cli_ideal_linear  | sobol       | absolute   |          3007.53  |
+| stackrt_cli_noisy_linear  | cmaes       | absolute   |          1779.92  |
+| stackrt_cli_noisy_linear  | cmaes       | tracking   |          1616.82  |
+| stackrt_cli_noisy_linear  | de_best1bin | absolute   |          1928.28  |
+| stackrt_cli_noisy_linear  | de_best1bin | tracking   |          1955.08  |
+| stackrt_cli_noisy_linear  | de_rand1bin | absolute   |          2046.75  |
+| stackrt_cli_noisy_linear  | de_rand1bin | tracking   |          2088.3   |
+| stackrt_cli_noisy_linear  | direct      | absolute   |          1951.37  |
+| stackrt_cli_noisy_linear  | direct      | tracking   |          1851.23  |
+| stackrt_cli_noisy_linear  | fft_hybrid  | absolute   |           453.82  |
+| stackrt_cli_noisy_linear  | fft_hybrid  | tracking   |           466.541 |
+| stackrt_cli_noisy_linear  | local       | absolute   |           381.175 |
+| stackrt_cli_noisy_linear  | local       | tracking   |           376.883 |
+| stackrt_cli_noisy_linear  | sobol       | absolute   |          2869.56  |
+| stackrt_cli_noisy_linear  | sobol       | tracking   |          2736.66  |
+| stackrt_cli_noisy_soft_l1 | cmaes       | absolute   |          2061.82  |
+| stackrt_cli_noisy_soft_l1 | cmaes       | tracking   |          2829.56  |
+| stackrt_cli_noisy_soft_l1 | de_best1bin | absolute   |          2172.11  |
+| stackrt_cli_noisy_soft_l1 | de_best1bin | tracking   |          2461.04  |
+| stackrt_cli_noisy_soft_l1 | de_rand1bin | absolute   |          2313.1   |
+| stackrt_cli_noisy_soft_l1 | de_rand1bin | tracking   |          2262.96  |
+| stackrt_cli_noisy_soft_l1 | direct      | absolute   |          1761.09  |
+| stackrt_cli_noisy_soft_l1 | direct      | tracking   |          2073.28  |
+| stackrt_cli_noisy_soft_l1 | fft_hybrid  | absolute   |           340.951 |
+| stackrt_cli_noisy_soft_l1 | fft_hybrid  | tracking   |          1056.36  |
+| stackrt_cli_noisy_soft_l1 | local       | absolute   |           388.649 |
+| stackrt_cli_noisy_soft_l1 | local       | tracking   |           298.893 |
+| stackrt_cli_noisy_soft_l1 | sobol       | absolute   |          3318.33  |
+| stackrt_cli_noisy_soft_l1 | sobol       | tracking   |          2809.02  |
 
 ## 14. 连续跟踪时间
 
 | condition                 | algorithm   |   tracking_p50_ms |   tracking_p95_ms |
 |:--------------------------|:------------|------------------:|------------------:|
-| stackrt_cli_ideal_linear  | cmaes       |           456.463 |           690.744 |
-| stackrt_cli_ideal_linear  | de_best1bin |           493.084 |           762.1   |
-| stackrt_cli_ideal_linear  | de_rand1bin |           896.051 |           921.973 |
-| stackrt_cli_ideal_linear  | direct      |           624.024 |           886.72  |
-| stackrt_cli_ideal_linear  | fft_hybrid  |           713.813 |          1025.8   |
-| stackrt_cli_ideal_linear  | local       |           368.008 |           393.405 |
-| stackrt_cli_ideal_linear  | sobol       |           852.08  |           954.76  |
-| stackrt_cli_noisy_linear  | cmaes       |           478.519 |           710.591 |
-| stackrt_cli_noisy_linear  | de_best1bin |           506.497 |           764.67  |
-| stackrt_cli_noisy_linear  | de_rand1bin |           950.556 |          1008.65  |
-| stackrt_cli_noisy_linear  | direct      |           635.312 |           876.179 |
-| stackrt_cli_noisy_linear  | fft_hybrid  |           657.19  |           923.203 |
-| stackrt_cli_noisy_linear  | local       |           321.907 |           331.17  |
-| stackrt_cli_noisy_linear  | sobol       |           840.816 |           945.925 |
-| stackrt_cli_noisy_soft_l1 | cmaes       |           482.21  |           706.083 |
-| stackrt_cli_noisy_soft_l1 | de_best1bin |           533.847 |           834.164 |
-| stackrt_cli_noisy_soft_l1 | de_rand1bin |           517.478 |           801.952 |
-| stackrt_cli_noisy_soft_l1 | direct      |           321.389 |           337.339 |
-| stackrt_cli_noisy_soft_l1 | fft_hybrid  |           492.52  |           692.572 |
-| stackrt_cli_noisy_soft_l1 | local       |           354.835 |           364.142 |
-| stackrt_cli_noisy_soft_l1 | sobol       |           174.844 |           213.809 |
+| stackrt_cli_noisy_linear  | cmaes       |           326.983 |           438.544 |
+| stackrt_cli_noisy_linear  | de_best1bin |           316.946 |           429.349 |
+| stackrt_cli_noisy_linear  | de_rand1bin |           323.627 |           431.81  |
+| stackrt_cli_noisy_linear  | direct      |           266.807 |           381.978 |
+| stackrt_cli_noisy_linear  | fft_hybrid  |           313.124 |           821.375 |
+| stackrt_cli_noisy_linear  | local       |           256.836 |           376.834 |
+| stackrt_cli_noisy_linear  | sobol       |           235.508 |           419.235 |
+| stackrt_cli_noisy_soft_l1 | cmaes       |           293.263 |           747.948 |
+| stackrt_cli_noisy_soft_l1 | de_best1bin |           537.801 |           803.374 |
+| stackrt_cli_noisy_soft_l1 | de_rand1bin |           538.09  |           815.723 |
+| stackrt_cli_noisy_soft_l1 | direct      |           203.012 |           368.642 |
+| stackrt_cli_noisy_soft_l1 | fft_hybrid  |           181.797 |           779.456 |
+| stackrt_cli_noisy_soft_l1 | local       |           198.677 |           399.499 |
+| stackrt_cli_noisy_soft_l1 | sobol       |           180.74  |           329.145 |
 
 ## 15. 单核、多核和批量前向
 
@@ -175,10 +154,10 @@
 
 | backend                          |   elapsed_ms |   candidates_per_second |   max_abs_vs_reference |
 |:---------------------------------|-------------:|------------------------:|-----------------------:|
-| numpy_vectorized_batch           |     257.813  |                 124.299 |                      0 |
-| scipy_workers_style_thread_map_4 |      58.0597 |                 556.478 |                      0 |
-| single_thread_loop               |     117.783  |                 275.432 |                      0 |
-| uncached_model_per_candidate     |     124.359  |                 258.956 |                      0 |
+| numpy_vectorized_batch           |     228.424  |                 140.837 |                      0 |
+| scipy_workers_style_thread_map_4 |      44.4815 |                 721.91  |                      0 |
+| single_thread_loop               |     102.399  |                 312.696 |                      0 |
+| uncached_model_per_candidate     |     115.676  |                 279.386 |                      0 |
 
 ## 16. 速度优化前后
 
@@ -192,34 +171,39 @@
 - 首帧绝对盲反演达到 100 Hz：否。
 - 连续跟踪达到 100 Hz：否。
 
-当前距离 100 Hz 约 30 倍以上。后续需要解析/自动微分 Jacobian、编译型 TMM 内核、减少每帧拟合维数，以及将全局重捕获与常规跟踪分离。
+The lowest P50 is 18.0 times the 100 Hz frame budget; accurate global reacquisition is slower. Further work requires analytic/automatic-differentiation Jacobians, a compiled TMM kernel, fewer per-frame fit variables, and separate reacquisition/tracking paths.
 
 ## 18. 推荐部署路线
 
-当前 smoke 证据支持两级方案：失锁时先用 DE `rand1bin` 重捕获，锁定后只使用上一帧局部跟踪。FFT 多候选是有物理依据的后续优化方向，但本次命中率不足，尚不能替代 DE。下一步优先修正 FFT 候选评分，并实现解析 Jacobian 或 Numba/JAX 内核，再在真实 StackRT final 数据集上验证。
+当前 final 证据支持两级方案：失锁时先用 `de_best1bin` 重捕获，锁定后只使用上一帧局部跟踪。FFT 多候选是有物理依据的后续优化方向，但本次命中率不足，尚不能替代 DE。下一步优先修正 FFT 候选评分，并实现解析 Jacobian 或 Numba/JAX 内核，再在真实 StackRT final 数据集上验证。
 
 ## 19. 已知限制
 
-- 当前只有3条、单随机种子的真实StackRT smoke，不能替代至少100条、多种子的正式评估。
+- Current real StackRT final data: 100 spectra per set and 2 random seeds. This satisfies the configured 100-sample final scale; broader random seeds and noise models remain future validation work.
 - 本机本地Python Interop仍受QProcess IPC限制，因此真实数据通过官方CLI/LSF路径生成。
-- smoke 全局预算过低，部分算法失败或错误阶次是预期的流程测试现象。
+- final 全局预算过低，部分算法失败或错误阶次是预期的流程测试现象。
 - 四线程 map 不是进程池部署结论，仍需在目标硬件复测。
 
 ## 20. 运行与文件
 
-| condition                 | run_dir                                                                                                                                                      |   npz_read_ms |   cold_start_ms |   disk_output_ms | dataset                                                                                                                                                                   | generator   |
-|:--------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------:|----------------:|-----------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
-| stackrt_cli_ideal_linear  | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260717_180917 |        3.9197 |          1.277  |          115.252 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_ideal_smoke.npz | StackRT_CLI |
-| stackrt_cli_noisy_linear  | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260717_180954 |        4.9654 |          0.7596 |          115.754 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_smoke.npz | StackRT_CLI |
-| stackrt_cli_noisy_soft_l1 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260717_181025 |        4.7147 |          1.4263 |          116.815 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_smoke.npz | StackRT_CLI |
+| condition                 | run_dir                                                                                                                                                      |   npz_read_ms |   cold_start_ms |   disk_output_ms | dataset                                                                                                                                                                            | generator   |
+|:--------------------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------:|----------------:|-----------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------|
+| stackrt_cli_ideal_linear  | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260722_000340 |       29.1695 |          0.5427 |          3200.29 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_ideal_final.npz          | StackRT_CLI |
+| stackrt_cli_noisy_linear  | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260722_004420 |       26.9481 |          0.4917 |          3206.97 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_final.npz          | StackRT_CLI |
+| stackrt_cli_noisy_soft_l1 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260722_012747 |       30.7606 |          0.6004 |          3232.64 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_final.npz          | StackRT_CLI |
+| stackrt_cli_noisy_linear  | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260722_013512 |       26.6064 |          0.6846 |          3103.56 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_tracking_final.npz | StackRT_CLI |
+| stackrt_cli_noisy_soft_l1 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\benchmark_runs\20260722_014342 |       26.4871 |          0.5768 |          3241.64 | D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\04_results_and_datasets\high_speed_static_spectral_inversion_v1\datasets\static_stackrt_cli_noisy_tracking_final.npz | StackRT_CLI |
 
 ## 21. 完整命令
 
 ```powershell
-python src\validate_project.py --stackrt --stackrt-count 3
-python src\generate_static_dataset.py --backend stackrt-cli --noise-level ideal
-python src\generate_static_dataset.py --backend stackrt-cli --noise-level noisy
-python src\run_all_benchmarks.py --dataset datasets\static_stackrt_cli_ideal.npz
-python src\run_all_benchmarks.py --dataset datasets\static_stackrt_cli_noisy.npz --loss linear
-python src\run_all_benchmarks.py --dataset datasets\static_stackrt_cli_noisy.npz --loss soft_l1
+python src\validate_project.py --config config_final.json --stackrt --stackrt-count 10
+python src\generate_static_dataset.py --config config_final.json --backend stackrt-cli --noise-level ideal --trajectory random --output datasets\static_stackrt_cli_ideal_final.npz
+python src\generate_static_dataset.py --config config_final.json --backend stackrt-cli --noise-level noisy --trajectory random --output datasets\static_stackrt_cli_noisy_final.npz
+python src\generate_static_dataset.py --config config_final.json --backend stackrt-cli --noise-level noisy --trajectory tracking --output datasets\static_stackrt_cli_noisy_tracking_final.npz
+python src\run_all_benchmarks.py --config config_final.json --dataset datasets\static_stackrt_cli_ideal_final.npz --loss linear --modes absolute
+python src\run_all_benchmarks.py --config config_final.json --dataset datasets\static_stackrt_cli_noisy_final.npz --loss linear --modes absolute
+python src\run_all_benchmarks.py --config config_final.json --dataset datasets\static_stackrt_cli_noisy_final.npz --loss soft_l1 --modes absolute
+python src\run_all_benchmarks.py --config config_final.json --dataset datasets\static_stackrt_cli_noisy_tracking_final.npz --loss linear --modes tracking
+python src\run_all_benchmarks.py --config config_final.json --dataset datasets\static_stackrt_cli_noisy_tracking_final.npz --loss soft_l1 --modes tracking
 ```

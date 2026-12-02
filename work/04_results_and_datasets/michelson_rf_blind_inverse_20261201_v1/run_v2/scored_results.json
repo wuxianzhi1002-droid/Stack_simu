@@ -1,0 +1,75 @@
+{
+  "truth_source": "geometry_alignment.json case (read after all sealed hashes)",
+  "truth_parameters": [
+    100.0,
+    0.008,
+    0.006,
+    30.0,
+    10.0,
+    40.0,
+    40.0
+  ],
+  "scoring": "L_error_nm=(L_fit_um-gap_um)*1000; not experimental accuracy",
+  "rows": [
+    {
+      "case": "wedge_full",
+      "L_fit_um": 100.0015822891483,
+      "L_error_nm": 1.582289148302607,
+      "beta_x_fit_deg": 0.007809682853377652,
+      "beta_y_fit_deg": 0.005896911154886675,
+      "film_nm": [
+        37.26731360667922,
+        1.0000000000000002,
+        42.638935001541974,
+        38.907884243116996
+      ],
+      "native_weighted_objective": 0.00010443187000541278,
+      "n_local_candidates": 12,
+      "nfev_final": 4,
+      "success": true,
+      "full_native_points_per_roi": 53334,
+      "FFT_residual_abs_rms": 4.871569464019767e-06,
+      "relative_residual_L2": 0.01655902590043563
+    },
+    {
+      "case": "parallel_full",
+      "L_fit_um": 100.00149388052607,
+      "L_error_nm": 1.4938805260698018,
+      "beta_x_fit_deg": 0.00781321210525692,
+      "beta_y_fit_deg": 0.005899159363371957,
+      "film_nm": [
+        29.818398589800218,
+        9.966174976956037,
+        40.25497213363256,
+        39.89664191781588
+      ],
+      "native_weighted_objective": 2.7026039189941123e-05,
+      "n_local_candidates": 12,
+      "nfev_final": 4,
+      "success": true,
+      "full_native_points_per_roi": 53334,
+      "FFT_residual_abs_rms": 2.5068038869594755e-06,
+      "relative_residual_L2": 0.008423323668474673
+    },
+    {
+      "case": "wedge_cut",
+      "L_fit_um": 100.00144086259944,
+      "L_error_nm": 1.4408625994377644,
+      "beta_x_fit_deg": 0.007819097191135889,
+      "beta_y_fit_deg": 0.005900868920757466,
+      "film_nm": [
+        37.415077301512255,
+        1.0000000000000002,
+        42.59031813167579,
+        38.89859661334525
+      ],
+      "native_weighted_objective": 0.00011148904007230351,
+      "n_local_candidates": 12,
+      "nfev_final": 4,
+      "success": true,
+      "full_native_points_per_roi": 45141,
+      "FFT_residual_abs_rms": 5.0325963792257914e-06,
+      "relative_residual_L2": 0.016726081376475476
+    }
+  ]
+}

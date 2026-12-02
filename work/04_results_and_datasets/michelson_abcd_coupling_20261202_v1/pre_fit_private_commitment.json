@@ -1,0 +1,20 @@
+{
+  "sha256": "14c69542b5adab48d5eade183896979cfe3e5cdf94e25b2be579535a3db1f2c0",
+  "truth_access": "private generator and post-seal score only; never calibration or fit",
+  "n_cases": 3,
+  "L_strata_um": [
+    [
+      95.5,
+      97.5
+    ],
+    [
+      99.5,
+      100.5
+    ],
+    [
+      103.2,
+      104.8
+    ]
+  ],
+  "independent_film_measurement_seed": 2026120202
+}

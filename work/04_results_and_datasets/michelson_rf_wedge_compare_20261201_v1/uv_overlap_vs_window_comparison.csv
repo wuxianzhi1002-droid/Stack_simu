@@ -1,0 +1,5 @@
+case,roi,zero_shift_overlap_min_nm,zero_shift_overlap_min,finite_window_fft_min_nm,finite_window_fft_min,qualification
+wedge,1,207.37745288643492,8.93972496253058e-09,207.383865615927,1.8871044249584156e-09,206-207nm source response interpolated
+wedge,2,206.2187852424682,5.7973727916033696e-08,206.22646130050913,1.3637895324060786e-08,206-207nm source response interpolated
+parallel_aligned,1,200.0,7.60423432459786e-05,200.00600015000376,1.4666224923007379e-05,206-207nm source response interpolated
+parallel_aligned,2,200.0,7.253739097916816e-05,200.00600015000376,1.40046866757276e-05,206-207nm source response interpolated

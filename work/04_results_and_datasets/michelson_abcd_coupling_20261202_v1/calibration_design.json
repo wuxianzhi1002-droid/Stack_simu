@@ -1,0 +1,148 @@
+{
+  "status": "initial sparse grid: assess independent holdouts before use",
+  "calibration": [
+    {
+      "id": "L95_zero",
+      "L_um": 95.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_xm",
+      "L_um": 95.0,
+      "beta_x_deg": -0.015,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_xp",
+      "L_um": 95.0,
+      "beta_x_deg": 0.015,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_ym",
+      "L_um": 95.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": -0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_yp",
+      "L_um": 95.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": 0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_mm",
+      "L_um": 95.0,
+      "beta_x_deg": -0.015,
+      "beta_y_deg": -0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L95_pp",
+      "L_um": 95.0,
+      "beta_x_deg": 0.015,
+      "beta_y_deg": 0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_zero",
+      "L_um": 105.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_xm",
+      "L_um": 105.0,
+      "beta_x_deg": -0.015,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_xp",
+      "L_um": 105.0,
+      "beta_x_deg": 0.015,
+      "beta_y_deg": 0,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_ym",
+      "L_um": 105.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": -0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_yp",
+      "L_um": 105.0,
+      "beta_x_deg": 0,
+      "beta_y_deg": 0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_mm",
+      "L_um": 105.0,
+      "beta_x_deg": -0.015,
+      "beta_y_deg": -0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L105_pp",
+      "L_um": 105.0,
+      "beta_x_deg": 0.015,
+      "beta_y_deg": 0.015,
+      "role": "calibration"
+    },
+    {
+      "id": "L99_zero",
+      "L_um": 99.0,
+      "beta_x_deg": 0.0,
+      "beta_y_deg": 0.0,
+      "role": "calibration"
+    },
+    {
+      "id": "L103_zero",
+      "L_um": 103.0,
+      "beta_x_deg": 0.0,
+      "beta_y_deg": 0.0,
+      "role": "calibration"
+    }
+  ],
+  "holdouts": [
+    {
+      "id": "hold_A",
+      "L_um": 96.5,
+      "beta_x_deg": 0.006,
+      "beta_y_deg": -0.004,
+      "role": "independent_holdout"
+    },
+    {
+      "id": "hold_B",
+      "L_um": 101.5,
+      "beta_x_deg": -0.009,
+      "beta_y_deg": 0.01,
+      "role": "independent_holdout"
+    },
+    {
+      "id": "hold_C",
+      "L_um": 104.5,
+      "beta_x_deg": 0.011,
+      "beta_y_deg": 0.009,
+      "role": "independent_holdout"
+    }
+  ],
+  "first_wavelengths_nm": [
+    200,
+    400,
+    600
+  ],
+  "initial_propagation": "full GH5 50 modes; reference, mouth, first return; no target sample data or TMM",
+  "reference_mode": "parallel window with fixed 400nm alignment",
+  "notes": "95\u2013105 um, \u00b10.015deg anchors; interpolation and high-order treatment not yet validated"
+}

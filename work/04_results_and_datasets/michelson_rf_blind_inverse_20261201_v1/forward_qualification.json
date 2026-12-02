@@ -1,0 +1,29 @@
+{
+  "candidate_nontruth_test": [
+    98.37,
+    -0.009,
+    0.004,
+    27.0,
+    15.0,
+    36.0,
+    46.0
+  ],
+  "synthetic_source": "smooth independent analytic complex standard; no target sample propagation, no generated sample truth arrays",
+  "sample_model": "13-return disk coherent complex sum, direct -standard multiplication",
+  "scan": "\u00b18 mm OPD, 80 nm OPD, 200001 points; quadrature step 1/32 per mm; no Gaussian ILS",
+  "model_vs_itself_relative": 0.0,
+  "jac_relative_errors": [
+    5.0886993587714995e-09,
+    1.4398518128186484e-08,
+    1.222796216907196e-08,
+    2.7159946580596196e-11,
+    2.5576472860706947e-11,
+    5.092114055597288e-11,
+    5.3558109177672735e-11
+  ],
+  "correct_sign_full_relative_residual": 0.00010145148613583752,
+  "correct_sign_interior_relative_residual": 1.6808009823445275e-05,
+  "wrong_sign_interior_relative_residual": 1.349557813056207,
+  "gap_plus_0p037um_interior_relative_residual": 1.1958932383534757,
+  "warning": "finite-window effect evaluated for one independent synthetic proxy only; no spatial-coupling qualification"
+}

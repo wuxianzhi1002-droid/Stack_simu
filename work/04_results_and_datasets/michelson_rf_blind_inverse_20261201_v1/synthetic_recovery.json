@@ -1,0 +1,43 @@
+{
+  "synthetic_known_only_for_validation": [
+    98.37,
+    -0.009,
+    0.004,
+    27.0,
+    15.0,
+    36.0,
+    46.0
+  ],
+  "initial_nontruth": [
+    98.35,
+    -0.006,
+    0.001,
+    24.0,
+    12.0,
+    42.0,
+    42.0
+  ],
+  "recovered": [
+    98.37,
+    -0.008999999999998771,
+    0.003999999999999949,
+    26.999999999997883,
+    15.000000000004672,
+    35.99999999999745,
+    45.99999999999996
+  ],
+  "absolute_parameter_difference": [
+    0.0,
+    1.2281842209915794e-15,
+    5.117434254131581e-17,
+    2.1174173525650986e-12,
+    4.671818487622659e-12,
+    2.5508484213787597e-12,
+    4.263256414560601e-14
+  ],
+  "residual_rms": 1.9174731246781008e-17,
+  "success": true,
+  "message": "`gtol` termination condition is satisfied.",
+  "nfev": 10,
+  "note": "independent same-proxy synthetic closure; not used to initialize observational fits; not model-discrepancy or hardware qualification"
+}

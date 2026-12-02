@@ -1,0 +1,61 @@
+{
+  "peak_positions_mm": [
+    0.029480000000000003,
+    0.12968000000000002
+  ],
+  "same_mirror_points": 500,
+  "per_point_s": 0.01,
+  "assumed_common_T_for_50000e_upper": 3.515236933215226e-05,
+  "per_case_lower_T": {
+    "wedge": 6.421922513758871e-07,
+    "parallel_aligned": 6.357393409524035e-07
+  },
+  "per_case_50000e_upper_T": {
+    "wedge": 3.516853444173733e-05,
+    "parallel_aligned": 3.515236933215226e-05
+  },
+  "spectral_noise_limitation": "linearized complex ratio noise fails near weak or noise-dominated standard denominators; conditional diagnostic, not validated nonlinear detection",
+  "note": "both cases use same positions and source, maximum across all sample/two-path/standard scans; assumed 50ke linear readout, not measured",
+  "wedge_spectral_points_SNR5": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "wedge_spectral_points_at_own_cap": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "wedge_min_T_per_roi": [
+    8.919547813854222e-05,
+    8.233043797369334e-05,
+    8.366496966769118e-05,
+    8.588221537126171e-05,
+    7.660268183653032e-05
+  ],
+  "parallel_aligned_spectral_points_SNR5": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "parallel_aligned_spectral_points_at_own_cap": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "parallel_aligned_min_T_per_roi": [
+    8.696517867761332e-05,
+    7.978720278229779e-05,
+    8.186923304893213e-05,
+    8.328682421986376e-05,
+    7.499845906895574e-05
+  ]
+}

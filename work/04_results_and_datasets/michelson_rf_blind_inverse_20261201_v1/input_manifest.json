@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "wedge": {
+      "sample_and_standard_fft_sha256": "43a4470c63886f8410df595435f1a45899b768337038711a7f61fe5ac53cfef2",
+      "intensity_scan_sha256": "45299f370c165f2975120e84c6dd0229ca9b31c28ac1680b7965dfa2ed0cec2f",
+      "num_points": 53334,
+      "sigma_fixed": [
+        0.00031828692436700745,
+        0.0003485980074938251,
+        0.00034309727401555666,
+        0.00033391510960509416,
+        0.00033481906277589227
+      ]
+    },
+    "parallel_aligned": {
+      "sample_and_standard_fft_sha256": "3268737c903dd7e5f3c7fd32b39fd1565fcecbec2fe1fcc01c9df8620affeb4a",
+      "intensity_scan_sha256": "b2ef691df436bbf67f117706428e7c1581678aea7e5528f3e2677a7c46f1185f",
+      "num_points": 53334,
+      "sigma_fixed": [
+        0.0003182867370777772,
+        0.0003485980788531888,
+        0.0003430972079692789,
+        0.0003339323338544145,
+        0.00033480166094996096
+      ]
+    }
+  },
+  "band_cut": "wedge 220\u2013580nm uses the same saved 200\u2013600nm scan, filtered by FFT frequency only; no new illumination",
+  "weight": "fixed complex quadrature sigma computed from sample + standard integrated shot/dark/read variance at a common T; unit candidate standard amplitude",
+  "sample_path_truth_access": "none; only sample and standard measured/simulated intensity/FFT products",
+  "common_T": 3.515236933215226e-05,
+  "qe": 0.8,
+  "read_noise_e": 3.0,
+  "dark_e_s": 0.02,
+  "sample_time_s": 0.01
+}

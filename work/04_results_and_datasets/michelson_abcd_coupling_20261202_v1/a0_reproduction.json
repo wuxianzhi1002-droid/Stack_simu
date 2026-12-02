@@ -1,0 +1,23 @@
+{
+  "purpose": "A0 reproduction only, NOT a blind evaluation or independent sample",
+  "old_sealed_sha256": "53b9cd66ceb928f568c53a160600f0b838fdb4c415c72817a67513f764575199",
+  "observation_sha256": "3c71d531d4a342f9966b72efec19a9da535ad61bb9ec562d68197d6012934348",
+  "old_L_um": 100.00149388052607,
+  "reproduced_L_um": 100.00149388052607,
+  "delta_nm": 0.0,
+  "old_objective": 2.7026039189941123e-05,
+  "objective_at_saved": 2.7026039189941123e-05,
+  "objective_reoptimized": 2.7026039189941123e-05,
+  "delta_all_parameters": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nfev": 2,
+  "elapsed_s": 4.947708600004262,
+  "criterion": "numerical closure to old sealed result; sample only used for qualification"
+}
