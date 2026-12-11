@@ -1,0 +1,1737 @@
+{
+  "scope": "S0 only",
+  "primary_reference": "theta_true",
+  "scored_observations": 10,
+  "checkpoint_count": 40,
+  "csv_rows": 80,
+  "parameter_order": [
+    "gap_um",
+    "beta_x_deg",
+    "beta_y_deg",
+    "HSQ_nm",
+    "PSS_nm",
+    "SOC_nm",
+    "TiO2_nm"
+  ],
+  "error_units": [
+    "nm",
+    "deg",
+    "deg",
+    "nm",
+    "nm",
+    "nm",
+    "nm"
+  ],
+  "acceptance": [
+    1.0,
+    0.002,
+    0.002,
+    0.5,
+    0.5,
+    0.5,
+    0.5
+  ],
+  "groups": [
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "orig",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        67.57951116749439,
+        0.04783140794604889,
+        0.03966690892762965,
+        9.999999999999993,
+        9.999999999999996,
+        7.944398550141457,
+        9.999999999999993
+      ],
+      "abs_error_q95": [
+        296.3841452485297,
+        0.053206529431981425,
+        0.05300005965480851,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999993
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "orig",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        67.55966673719627,
+        0.04804089165841864,
+        0.03976886892377721,
+        10.043184628276684,
+        10.046323864224409,
+        7.8822477622559575,
+        9.999709899862133
+      ],
+      "abs_error_q95": [
+        296.3960519067086,
+        0.05341601314435117,
+        0.05289809965866094,
+        10.043184628276684,
+        10.046323864224409,
+        10.062150787885496,
+        9.999709899862133
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "orig",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        8.183830482906274,
+        0.03361893900662441,
+        0.000546803940910342,
+        3.3963623404320984,
+        6.2340078593216415,
+        6.69035553486863,
+        4.950159626822298
+      ],
+      "abs_error_q95": [
+        324.4798739950027,
+        0.056174377578242014,
+        0.05119499558644458,
+        8.790813317818708,
+        9.374457377182493,
+        9.579920307389497,
+        8.642185697754408
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "orig",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        8.203674913204395,
+        0.03340945529425467,
+        0.0004448439447627718,
+        3.4395469687087896,
+        6.187683995097229,
+        6.62820474698313,
+        4.950449726960159
+      ],
+      "abs_error_q95": [
+        324.46796733682385,
+        0.056383861290611764,
+        0.05113381958875604,
+        8.816724094784723,
+        9.40225169571714,
+        9.517769519503997,
+        8.642475797892269
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "mask",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.961211342082606,
+        0.00022324151426168434,
+        0.000247965201943757,
+        3.776615697045699,
+        9.999999554202603,
+        2.29474127496502,
+        4.86349364804974
+      ],
+      "abs_error_q95": [
+        10.34705816978203,
+        0.00043433014791750786,
+        0.0003927543920919502,
+        6.851429705795111,
+        9.99999999997922,
+        4.744737872469079,
+        9.093850297893761
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "mask",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.981055772380728,
+        0.00025206712546448594,
+        0.00018275436585947578,
+        3.7334310687690078,
+        10.046323418427015,
+        2.3568920628505197,
+        4.8637837481876005
+      ],
+      "abs_error_q95": [
+        10.366902600080152,
+        0.0004897284032584346,
+        0.00033426888153799893,
+        6.8773404827611255,
+        10.046323864203632,
+        4.806888660354579,
+        9.094140398031621
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "mask",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.578700435535211,
+        0.00025453298134619443,
+        0.00026937012281400517,
+        3.3938373606283605,
+        6.22266628728142,
+        7.8938434985657295,
+        4.949757087352225
+      ],
+      "abs_error_q95": [
+        10.35282136308524,
+        0.00036132741716021245,
+        0.000320917012774901,
+        8.988800677479157,
+        9.279205761660936,
+        9.583896958115846,
+        9.082422580931741
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "mask",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.5985448658333326,
+        0.00016890358302035745,
+        0.0001723185088280772,
+        3.4370219889050517,
+        6.176342423057008,
+        7.83169271068023,
+        4.950047187490085
+      ],
+      "abs_error_q95": [
+        10.372665793383362,
+        0.00044289414726459623,
+        0.00033828517202228424,
+        9.014711454445171,
+        9.307000080195582,
+        9.521746170230346,
+        9.082712681069602
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "rerank",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 1.0
+      },
+      "abs_error_median": [
+        70.93027375036343,
+        0.04783622512652945,
+        0.03966690892762965,
+        9.999999999999993,
+        9.999999999999996,
+        7.948225207260087,
+        9.999999999999993
+      ],
+      "abs_error_q95": [
+        431.23699107044047,
+        0.053187639936236444,
+        0.05298085572635431,
+        9.999999999999996,
+        9.999999999999996,
+        9.66347985347676,
+        9.999999999999993
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "rerank",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 1.0
+      },
+      "abs_error_median": [
+        70.9104293200653,
+        0.04804570883889919,
+        0.03976886892377721,
+        10.043184628276684,
+        10.046323864224409,
+        7.886074419374587,
+        9.999709899862133
+      ],
+      "abs_error_q95": [
+        431.2250844122616,
+        0.05339712364860619,
+        0.052878895730206744,
+        10.043184628276684,
+        10.046323864224409,
+        9.70077032620806,
+        9.999709899862133
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "rerank",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.4,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.6
+      },
+      "abs_error_median": [
+        8.183829714752733,
+        0.05537643840131405,
+        0.03303090829772818,
+        3.396783589492415,
+        6.703662397454831,
+        5.644794441653133,
+        4.614153414562523
+      ],
+      "abs_error_q95": [
+        324.3836736881007,
+        0.05621721609119089,
+        0.05569117441562825,
+        7.834653840459999,
+        9.374458102083148,
+        9.580193769088044,
+        8.4923535699307
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "rerank",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.4,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.6
+      },
+      "abs_error_median": [
+        8.203674145050854,
+        0.055585922113683794,
+        0.033132868293875746,
+        3.439968217769106,
+        6.749986261679243,
+        5.582643653767633,
+        4.614443514700383
+      ],
+      "abs_error_q95": [
+        324.37176702992184,
+        0.05642669980356063,
+        0.055589214419480684,
+        7.8605646174260135,
+        9.402252420617796,
+        9.518042981202544,
+        8.49264367006856
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "both",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.961211342082606,
+        0.00022324151426168434,
+        0.000247965201943757,
+        3.776615697045699,
+        9.999999554202603,
+        2.29474127496502,
+        4.86349364804974
+      ],
+      "abs_error_q95": [
+        10.34705816978203,
+        0.00043433014791750786,
+        0.0003927543920919502,
+        6.851429705795111,
+        9.99999999997922,
+        4.744737872469079,
+        9.093850297893761
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "both",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.981055772380728,
+        0.00025206712546448594,
+        0.00018275436585947578,
+        3.7334310687690078,
+        10.046323418427015,
+        2.3568920628505197,
+        4.8637837481876005
+      ],
+      "abs_error_q95": [
+        10.366902600080152,
+        0.0004897284032584346,
+        0.00033426888153799893,
+        6.8773404827611255,
+        10.046323864203632,
+        4.806888660354579,
+        9.094140398031621
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "both",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.579028606220504,
+        0.000254518783649447,
+        0.00026935383511801723,
+        3.3995897792653835,
+        6.24853119057588,
+        7.913074575628784,
+        4.949875365283319
+      ],
+      "abs_error_q95": [
+        10.352765930039709,
+        0.0003613327501717028,
+        0.00032090825009364486,
+        8.988798376327567,
+        9.279163046303795,
+        9.583899113880648,
+        9.082427616320043
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc2_main_tier1_drift",
+      "route": "both",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 0.8,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        5.598873036518626,
+        0.00016890891278360277,
+        0.00017231920150483082,
+        3.4427744075420748,
+        6.202207326351468,
+        7.850923787743284,
+        4.950165465421179
+      ],
+      "abs_error_q95": [
+        10.37261036033783,
+        0.00044288263546860966,
+        0.0003382855392283265,
+        9.014709153293582,
+        9.306957364838443,
+        9.521748325995148,
+        9.082717716457903
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 103638,
+        "1": 104413,
+        "2": 103397,
+        "3": 104130,
+        "4": 103701
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 163032,
+        "1": 162257,
+        "2": 163273,
+        "3": 162540,
+        "4": 162969
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "orig",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        7.413833802161207,
+        0.041999999999999996,
+        0.0020334653764763778,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999993
+      ],
+      "abs_error_q95": [
+        319.92239868362725,
+        0.047767359455472426,
+        0.043663667891500335,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999993
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "orig",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        7.393989371863086,
+        0.04179051628763025,
+        0.002135425372623948,
+        9.956815371723305,
+        10.046323864224409,
+        10.062150787885496,
+        9.999709899862133
+      ],
+      "abs_error_q95": [
+        319.9343053418061,
+        0.04797684316784217,
+        0.0437656278876479,
+        10.043184628276684,
+        10.046323864224409,
+        10.062150787885496,
+        9.999709899862133
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "orig",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        4.8962932509653,
+        0.00014855003422984368,
+        0.0002585828660779804,
+        4.94925754479755,
+        9.999999798835631,
+        2.486846690619487,
+        4.539262718225551
+      ],
+      "abs_error_q95": [
+        8.72309005449381,
+        0.04458805505021449,
+        0.035264480527376685,
+        9.256682705764023,
+        9.99999998766406,
+        6.479522288674226,
+        8.63057469781124
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "orig",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        4.916137681263422,
+        0.0003580337465995901,
+        0.00015662286993041018,
+        4.906072916520859,
+        10.046323663060043,
+        2.5489974785049867,
+        4.539552818363411
+      ],
+      "abs_error_q95": [
+        8.742934484791931,
+        0.04479753876258424,
+        0.035325656525065224,
+        9.282593482730038,
+        10.046323851888472,
+        6.442231815942926,
+        8.6308647979491
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "mask",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        7.731084526611198,
+        0.0001573146865370828,
+        0.0001800326120578316,
+        4.932591581387268,
+        9.999999724171811,
+        2.8724370134310675,
+        5.654521833052257
+      ],
+      "abs_error_q95": [
+        11.212148786830767,
+        0.0004878601097872113,
+        0.00035772477695712317,
+        6.136733846448786,
+        9.999999999983732,
+        4.1516064697009885,
+        9.215877972623359
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "mask",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        7.75092895690932,
+        0.00027215978778144,
+        0.0002154715443511623,
+        4.889406953110576,
+        10.046323588396223,
+        2.9345878013165674,
+        5.654811933190118
+      ],
+      "abs_error_q95": [
+        11.231993217128888,
+        0.0006181165185176411,
+        0.00025977528222933133,
+        6.110823069482771,
+        10.046323864208144,
+        4.213757257586488,
+        9.216168072761219
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "mask",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        4.896635807810412,
+        0.00026589984900169707,
+        0.00025859641063850913,
+        4.949467844311695,
+        9.999963447709945,
+        2.413632651324505,
+        4.539358477518988
+      ],
+      "abs_error_q95": [
+        10.004719010018448,
+        0.00036826459756384377,
+        0.0003145359011961739,
+        9.256694191828636,
+        9.999999990113746,
+        6.915172324470121,
+        8.967387143560616
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "mask",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.0
+      },
+      "abs_error_median": [
+        4.916480238108534,
+        0.00018105669417082387,
+        0.0001810620870691705,
+        4.906283216035003,
+        10.046287311934357,
+        2.475783439210005,
+        4.539648577656848
+      ],
+      "abs_error_q95": [
+        10.02456344031657,
+        0.0004625217336520059,
+        0.0003255533378992743,
+        9.28260496879465,
+        10.046323854338159,
+        6.877881851738821,
+        8.967677243698477
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "rerank",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 1.0
+      },
+      "abs_error_median": [
+        70.76401374996522,
+        0.04704484897079683,
+        0.0006888259143099634,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999993
+      ],
+      "abs_error_q95": [
+        355.99377872052855,
+        0.055260856536222806,
+        0.04366372916213996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999996,
+        9.999999999999993
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "rerank",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 1.0
+      },
+      "abs_error_median": [
+        70.7441693196671,
+        0.047254332683166575,
+        0.0005868659181623931,
+        9.956815371723305,
+        10.046323864224409,
+        10.062150787885496,
+        9.999709899862133
+      ],
+      "abs_error_q95": [
+        356.0056853787074,
+        0.05547034024859255,
+        0.043765689158287525,
+        10.043184628276684,
+        10.046323864224409,
+        10.062150787885496,
+        9.999709899862133
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 266670,
+        "1": 266670,
+        "2": 266670,
+        "3": 266670,
+        "4": 266670
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "rerank",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.6
+      },
+      "abs_error_median": [
+        5.848137317869373,
+        0.033489903270814754,
+        0.0005363641833868423,
+        4.949399531763664,
+        6.898509910661861,
+        2.486846690619487,
+        4.539319464048688
+      ],
+      "abs_error_q95": [
+        329.048492643821,
+        0.056174457900270036,
+        0.04180570446271563,
+        9.375536955970144,
+        9.999999959763787,
+        8.733388084851615,
+        8.620537799015581
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "rerank",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.6,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.6
+      },
+      "abs_error_median": [
+        5.8679817481674945,
+        0.033280419558445004,
+        0.00043440418723927204,
+        4.906214903486973,
+        6.944833774886273,
+        2.5489974785049867,
+        4.539609564186549
+      ],
+      "abs_error_q95": [
+        329.06833707411914,
+        0.056383941612639786,
+        0.041907664458863195,
+        9.401447732936159,
+        10.0463238239882,
+        8.671237296966115,
+        8.620827899153442
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "both",
+      "method": "ols",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.4
+      },
+      "abs_error_median": [
+        7.731084526611198,
+        0.0001573146865370828,
+        0.0001800326120578316,
+        4.932591581387268,
+        9.999999724171811,
+        2.8724370134310675,
+        5.654521833052257
+      ],
+      "abs_error_q95": [
+        11.212148786830767,
+        0.0004878601097872113,
+        0.00035772477695712317,
+        6.136733846448786,
+        9.999999999983732,
+        4.1516064697009885,
+        9.215877972623359
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "both",
+      "method": "ols",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 1.0,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.4
+      },
+      "abs_error_median": [
+        7.75092895690932,
+        0.00027215978778144,
+        0.0002154715443511623,
+        4.889406953110576,
+        10.046323588396223,
+        2.9345878013165674,
+        5.654811933190118
+      ],
+      "abs_error_q95": [
+        11.231993217128888,
+        0.0006181165185176411,
+        0.00025977528222933133,
+        6.110823069482771,
+        10.046323864208144,
+        4.213757257586488,
+        9.216168072761219
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "both",
+      "method": "wls",
+      "reference": "theta_true",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.2
+      },
+      "abs_error_median": [
+        4.8966358186390835,
+        0.00026592545563510275,
+        0.0002585907389583931,
+        4.949467641743123,
+        9.999889399815011,
+        2.41355266862044,
+        4.539358484742031
+      ],
+      "abs_error_q95": [
+        10.003351729196197,
+        0.00036826417723193945,
+        0.0003145264767804816,
+        9.256685926062556,
+        9.999992570592585,
+        6.915176555564461,
+        8.966763581758576
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    },
+    {
+      "chain": "mc3_simultaneous_power_monitor",
+      "route": "both",
+      "method": "wls",
+      "reference": "theta_opt",
+      "n": 5,
+      "joint_accuracy_pass_count": 0,
+      "joint_accuracy_pass_rate": 0.0,
+      "blind_quality_pass_count": 0,
+      "blind_quality_pass_rate": 0.0,
+      "joint_accept_count": 0,
+      "joint_accept_rate": 0.0,
+      "reason_rates": {
+        "nonconvergence": 0.0,
+        "film_near_boundary": 0.8,
+        "seven_parameter_disagreement": 1.0,
+        "competing_fringe": 0.2
+      },
+      "abs_error_median": [
+        4.916480248937205,
+        0.00018105669417082387,
+        0.0001810620870691705,
+        4.906283013466432,
+        10.046213264039423,
+        2.47570345650594,
+        4.539648584879892
+      ],
+      "abs_error_q95": [
+        10.023196159494319,
+        0.0004625197558477137,
+        0.0003255643955626731,
+        9.28259670302857,
+        10.046316434816998,
+        6.877886082833161,
+        8.967053681896436
+      ],
+      "mask_retained_points_by_seed": {
+        "0": 107949,
+        "1": 108379,
+        "2": 108321,
+        "3": 107152,
+        "4": 107983
+      },
+      "mask_discarded_points_by_seed": {
+        "0": 158721,
+        "1": 158291,
+        "2": 158349,
+        "3": 159518,
+        "4": 158687
+      },
+      "joint_accept_gains_vs_orig": 0,
+      "joint_accept_losses_vs_orig": 0
+    }
+  ],
+  "limitations": [
+    "Five paired seeds per chain. Q95 is a descriptive linear sample quantile.",
+    "orig and mask have one refined candidate per method, limiting competing fringe detection.",
+    "The legacy routes retain their original WLS effective-point selection; mask and both share the OLS/WLS low-SNR mask."
+  ]
+}

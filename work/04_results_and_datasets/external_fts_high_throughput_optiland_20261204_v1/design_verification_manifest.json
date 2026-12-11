@@ -1,0 +1,28 @@
+{
+  "python_noise_env": "3.12.4",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "pandas": "2.2.2",
+  "matplotlib": "3.8.4",
+  "code_sha256": {
+    "kohler_illuminator_optiland.py": "6e20d56ab75b62e2a5273f3e06be1b4cf4197c87f6e1fe6f0ad4850d009f9980",
+    "optiland_primitives.py": "62f32f755086f6b200392ad461fdc29d8f3ade971483e41e1ef5b8201e831f72",
+    "radiometric_noise_bridge.py": "e62af029cede04184c3959620faeabbb3f68ded6af268eb2a71b70de169db275",
+    "return_fts_relay_optiland.py": "3210ffc50fc7f08aedd93c0a84929bb85e5019cbdd35538f134ebdbb4fbca8f3"
+  },
+  "output_sha256": {
+    "kohler_sample_rays_400nm.npz": "d7b527a6b9d1a48a122a099dda51a5304907d81c16e342cd0afea1fe173ba487",
+    "kohler_verification.json": "fe5b12328720d4b11474d8903ced53280b59a4ce7019b111f40454da9e5933b8",
+    "radiometric_stage2_workpoint.csv": "3cd113f17202a323e50945157be801e48d6ec56ccae381492d350c52db7b7016",
+    "radiometric_stage2_workpoint.json": "809be2bbbf4aaebd745be1fdd31f8e29188e4329a96071800dcbc5817f14be2c",
+    "return_fts_verification.json": "9ebde796c195bd4c536a5bfae30150e69dccf903e6939ab2d6ea744ecd9555fd",
+    "return_spot_data.npz": "71c2933703ce402a920c6aab2bf446c1caaf6e7f15aa5123c4b9802ef8329785"
+  },
+  "figure_sha256": {
+    "kohler_sample_irradiance_and_na.png": "c37c33e5769eceb4a430e1622ef806a630870f401df9cee62f8c5a30348a0ad0",
+    "optical_layout_3d_2d.png": "efe6483dbde2377257662cbddc7de1341210c2f412302d226e4c6f6b86fcfc37",
+    "power_waterfall_and_stage2_workpoint.png": "94645efb94e58861efc7bdf51e1b91d56978e0053c5a4b5b72d7f8e6a0482f23",
+    "relay_spots_crosstalk_visibility.png": "aff2c35f520f58407db9281801a771e1528ac9ce87314f0c9204add9949ccf39"
+  }
+}

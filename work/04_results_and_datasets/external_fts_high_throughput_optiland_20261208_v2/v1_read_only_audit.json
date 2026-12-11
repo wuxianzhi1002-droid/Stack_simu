@@ -1,0 +1,32 @@
+{
+  "OAP2": {
+    "center_mm": [
+      -89.7701529566121,
+      -382.4,
+      -15.10738828296963
+    ],
+    "z_max_clear_mm": 7.486298284772121,
+    "z_max_outer_mm": 9.963829701896731
+  },
+  "M_illum": {
+    "trace_radius_mm": 12.7,
+    "v1_clearance_table_radius_mm": 6.35,
+    "z_max_trace_mm": -4.108865654907261,
+    "z_max_table_mm": -9.608126968938446
+  },
+  "crossing": {
+    "distance_mm": 0.0,
+    "point_detector_leg_mm": [
+      5.605050633883337,
+      98.99494936611666,
+      -48.757359312880716
+    ],
+    "point_oap4_leg_mm": [
+      5.605050633883337,
+      98.99494936611666,
+      -48.757359312880716
+    ],
+    "detector_to_oap4_axis_mm": 7.763073452829843,
+    "crossing_to_detector_mm": 10.978643762690496
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "case_id": "mc1_main_1_E1_delayed_drift_00",
+  "signature": "4b70d5d63f300da27728d83ca63c995a7e418d9b8d23e2e5e83997ad20f3b315",
+  "checkpoint_sha256": "5e05cde6f48e0bc217c73992e35369e98112d3768e45737618bbf2792e980f73",
+  "estimators": {
+    "real_proj": {
+      "old_projection8_archive_closure": {
+        "ac": 5.0942260750267535e-16,
+        "complex_spectrum": 2.4125580504461505e-14
+      },
+      "point_and_finite_use_same_noisy_ratio": true,
+      "fits": {
+        "ols": {
+          "point_parameters": [
+            99.99997858054867,
+            0.008223625009335423,
+            0.005889478428781108,
+            29.78536721652634,
+            9.992211863093182,
+            40.13135484081477,
+            40.022662119398234
+          ],
+          "finite_parameters": [
+            99.99997861335132,
+            0.00822356301713988,
+            0.005889449614254569,
+            29.78538725573025,
+            9.992300109738279,
+            40.13120222369061,
+            40.02258320928579
+          ],
+          "parameter_delta": [
+            3.2802645932861196e-05,
+            -6.199219554359203e-08,
+            -2.881452653910599e-08,
+            2.0039203910471315e-05,
+            8.82466450971009e-05,
+            -0.00015261712416503315,
+            -7.891011244254287e-05
+          ],
+          "within_joint_limits": true,
+          "point_weighted_rms": 0.09593851816413254,
+          "finite_rms_at_point": 0.09593847430555331,
+          "finite_refit_rms": 0.09593847428752159,
+          "finite_converged": true,
+          "optimizer_status": 2,
+          "optimizer_evaluations": 2,
+          "old_point_jacobian_step_rejected": false,
+          "old_line_search_rms": {
+            "1.0": 0.09593847428763176,
+            "0.5": 0.09593847429232642,
+            "0.25": 0.09593847429787442,
+            "0.125": 0.09593847430144643
+          },
+          "old_effective_scaled_step": {
+            "1.0": 4.3516824401734766e-05,
+            "0.5": 2.1758412200867383e-05,
+            "0.25": 1.0879206099545513e-05,
+            "0.125": 5.439603050660935e-06
+          },
+          "old_condition": 39.18319309990057,
+          "prediction_rmse_between_models_at_point": 2.445347145909999e-05,
+          "direction_derivative_finite_along_old_step": -9.029439662596232e-07,
+          "direction_derivative_point_along_old_step": -8.699545746389886e-07,
+          "gradient_cosine": 0.9994762186365674,
+          "active_mask": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "finite_budget_nfev": 12
+        },
+        "wls": {
+          "point_parameters": [
+            99.99997631869527,
+            0.0082107312949558,
+            0.005899759189915275,
+            29.94426918678581,
+            10.01122929360232,
+            40.015605499284774,
+            40.0030841103857
+          ],
+          "finite_parameters": [
+            99.99997635640922,
+            0.008210707803054119,
+            0.005899742485575336,
+            29.94424525734553,
+            10.011309584764131,
+            40.01546767914918,
+            40.00301955123662
+          ],
+          "parameter_delta": [
+            3.771394574414444e-05,
+            -2.349190168088322e-08,
+            -1.67043399390554e-08,
+            -2.3929440281733605e-05,
+            8.029116181162976e-05,
+            -0.0001378201355919373,
+            -6.455914908087834e-05
+          ],
+          "within_joint_limits": true,
+          "point_weighted_rms": 0.017150531552392753,
+          "finite_rms_at_point": 0.017150542812236134,
+          "finite_refit_rms": 0.01715054274015186,
+          "finite_converged": true,
+          "optimizer_status": 2,
+          "optimizer_evaluations": 2,
+          "old_point_jacobian_step_rejected": false,
+          "old_line_search_rms": {
+            "1.0": 0.017150542740152007,
+            "0.5": 0.017150542758171086,
+            "0.25": 0.017150542780697872,
+            "0.125": 0.017150542795340593
+          },
+          "old_effective_scaled_step": {
+            "1.0": 2.3251545993474565e-05,
+            "0.5": 1.1625772996737282e-05,
+            "0.25": 5.81288649925682e-06,
+            "0.125": 2.90644324962841e-06
+          },
+          "old_condition": 46.386147839367716,
+          "prediction_rmse_between_models_at_point": 1.582889593319153e-05,
+          "direction_derivative_finite_along_old_step": -6.595736191572245e-07,
+          "direction_derivative_point_along_old_step": -6.593703702725302e-07,
+          "gradient_cosine": 0.9999999907635437,
+          "active_mask": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "finite_budget_nfev": 12
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "matplotlib": "3.8.4",
+  "pandas": "2.2.2",
+  "code_sha256": {
+    "generate_stage1_report.py": "1649b98d9d8e902dff118cf44d4e8e64b9da3d9418dd0801320afc397eadb159",
+    "physics_chain.py": "602183b21d460c9595ebca56e8828c2531030dc43946c403d1c9bf3a696a8263",
+    "stage1_bias_sweep.py": "61b390b3bbb0f3805cc4fbf723a6044dac4e33574100ff1b283cc102e8b2fa99",
+    "stage1_random_covariance.py": "36098668e45a4b1e496477074f066c0fdddfc1f0194b92be8ba45a53abd24436"
+  },
+  "output_sha256": {
+    "stage1_bias_sweep.csv": "4daf8edc9f51a67f2aa4b80abe2f35e72ea103569b1d011f8b94cb98f1f8407d",
+    "stage1_bias_sweep.json": "47aec193070e944d9f9e5cb9d0becba40f23b7c47d6a12b496d7ee65a5e493cc",
+    "stage1_covariance_audit.json": "bb26eaa4f90820cd624d03c6159c7b256d3d3a51031252cfaac155eea5026103",
+    "stage1_cross_scheme_50ke.json": "1422c664a9ab66c625748e1e51bcdd2133356469a0447ddef7d97df23c15b016",
+    "stage1_detector_grid.csv": "6610e08ff8d361b25b6c7d9cc595089e5b476d7ff89320e579e778b30799e021",
+    "stage1_random_ranking.csv": "8788a0eec6ce39f069a5d3376eeac96a5d1922e9d3e5c87e481d38055aedffc7",
+    "stage1_unit_sensitivity.csv": "3da197cd4ac92deeb37f5261207e5ec5fcf40ae425a4ecaa25e7502a77b4ba09",
+    "stage1_zero_injection.json": "5d37e222488cdd27ecd8ce0a5b217c463293c3ed9da269509a4dba09a267c814",
+    "stage1_zpd_estimators.csv": "6d47cbac3f191805c3c0e8c62d9c61e3042c76bba625a3a89bb720742a92720b"
+  },
+  "figures": [
+    "detector_throughput_scan.png",
+    "pareto_error_budget.png",
+    "zero_injection_dc_control.png",
+    "zpd_three_estimators.png"
+  ]
+}

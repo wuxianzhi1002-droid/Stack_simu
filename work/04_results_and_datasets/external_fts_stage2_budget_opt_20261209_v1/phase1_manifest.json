@@ -1,0 +1,35 @@
+{
+  "frozen_files_before": 26090,
+  "frozen_files_after": 26090,
+  "difference": {},
+  "critical_inputs": {
+    "external_fts_high_throughput_optiland_20261208_v3/spectral_transfer_v3.npz": "6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e",
+    "external_fts_stage2_mc_20261208_v2/instrument_frequency_calibration.npz": "59280878876a55d12f1086e304968a05b0d006513dce9612aba7562453893560"
+  },
+  "artifacts": {
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/acquisition_phase1.py": "3bb323c4ccea743bcbbaf82a5779e1b8f8fe79392810398f516d797d5aef1061",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/audit.py": "0b0b5e9edf1970e99323f98784870a4e474706d8fac4ea0430329287710d2066",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/benchmark.py": "c207d777b4042a0c58844c41df9fd8ec9930036da62b0331afe8305abe711b54",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/design.py": "a507be8cedf5703ecc6752f12c432f1aa32d86bcbeddfee79ef22e1663462721",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/formal.py": "a8268b727f8c275bd4b28639fc05c036f732895772dbfeef8569a1eba422b05d",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/gate.py": "10ff429b258441478cb65e7840cbb6c47e9b5bd4a1ec64dde80ae5a515331d8c",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/inversion.py": "bc215b9415442ba0af49cea92905a5dda16354ebbdebc5cc49f502ba62e5b8a1",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/monitor_phase1.py": "4c91f270acf58cce8eec219def086402d8622bad7342467ffe9a9d081ad9b640",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/REPRODUCE.md": "e101843ee4ceb5befa148f1965d42ed9be3f8bd55f42d0a79a29c7df3959b758",
+    "work/02_analysis_code/external_fts_stage2_budget_opt_20261209_v1/TASK_STATE.md": "f5a9720369de8b8bea31f013a8504c4e1df636164cafd3e56a5bc2011ae09060",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/benchmark.json": "c35d2fbeea137fe7e229591d1bbd81e6e0c27a210cb432068c447efd5887e760",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_both.json": "f92c959f9faedbc12c0dffb896e8c05a7cbfaadc85250e56a7581f43ce18ce54",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_complex.json": "8a46b01d43e974e974bb7f446d59321eb75c50de707119c2c1b9c17d0c108523",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_map.json": "3073f8a41161d2ecb2935d39cf8013db0af870f7c9d286b9a583feb7a9061b71",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_mask.json": "62cb574aaea3b75cee68d675b9bdf1f24cedbf6f3b2edbb9966e8bc53d88e99f",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_orig.json": "030f9af8bd6e7d32ca2ff5245eaa5ddaa41df3586cf3f8c18c258b2966e60453",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_parallel_rerank.json": "36885db25905a7833e1dd9cc10cc9315147452f8ed22173d7b51bc6a67cebd71",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/benchmark_single_both.json": "0fee0bbd7f4f3ae8f0c8759bb9e890cc24dfc522498943576a9258a634e38d78",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/zero_complex.json": "c6a9b4ecc21f562f7ad60ecae909496785271a359f56174fb264066feb37e50a",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/checkpoints/zero_real_proj.json": "04aedbea402d24146ee07d6d5deaee587e1dba26851567506e8a635e187e70a4",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/frozen_after.json": "dbdc05688e15304d09be6177b564644162fa6f335cbf557cb98a16a1dcef6ea0",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/frozen_before.json": "dbdc05688e15304d09be6177b564644162fa6f335cbf557cb98a16a1dcef6ea0",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/zero.json": "140c0319162ffa4d4ed4eceb7ce5b2cdc5fdcb72476244ffa2f3befe34feba65",
+    "work/04_results_and_datasets/external_fts_stage2_budget_opt_20261209_v1/zero_blind_seal.json": "d85401c49b3fd0e817199af2f691956901b5a8af95d7fc47d479fa6f81a3af3e"
+  }
+}

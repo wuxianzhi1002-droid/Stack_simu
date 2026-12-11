@@ -1,0 +1,98 @@
+{
+  "scope": "S0 only",
+  "completed_fit_pairs": 40,
+  "completed_observations": 10,
+  "actual_execution_wall_seconds": 6506.995453400072,
+  "actual_fitting_pool_wall_seconds": 6476.224659599946,
+  "actual_first_to_last_fit_wall_seconds": 6466.759365081787,
+  "worker_seconds": 36753.30705022812,
+  "peak_fit_concurrency": 6,
+  "distinct_fit_pids": 6,
+  "mean_fit_concurrency": 5.683419619521174,
+  "route_single_case_timing": {
+    "orig": {
+      "n": 10,
+      "mean_s": 342.29680783997753,
+      "median_s": 314.18053010001313,
+      "min_s": 223.4958649999462,
+      "max_s": 578.4828228999395
+    },
+    "mask": {
+      "n": 10,
+      "mean_s": 210.81790343999165,
+      "median_s": 210.05028634995688,
+      "min_s": 164.46096820000093,
+      "max_s": 271.8681704000337
+    },
+    "rerank": {
+      "n": 10,
+      "mean_s": 1547.050286579982,
+      "median_s": 1617.5910945499782,
+      "min_s": 789.647310399916,
+      "max_s": 2465.428691499983
+    },
+    "both": {
+      "n": 10,
+      "mean_s": 1575.1657181599876,
+      "median_s": 1401.124817600008,
+      "min_s": 1047.2575788999675,
+      "max_s": 2381.5987159999786
+    }
+  },
+  "future_cost_seconds": {
+    "both": 1575.1657181599876,
+    "complex": 938.7521968000801,
+    "map": 1098.429120200104
+  },
+  "future_cost_origins": {
+    "both": "this S0 run, mean over all ten observations",
+    "complex": "earlier six-process qualification, one noisy complex witness",
+    "map": "earlier six-process qualification, one noisy MAP all-four calibration witness"
+  },
+  "future_stages": {
+    "S1": {
+      "paired_fit_count": 45,
+      "group_counts": {
+        "M1": 10,
+        "M2": 10,
+        "center": 25
+      },
+      "cost_class_counts": {
+        "both": 45,
+        "complex": 0,
+        "map": 0
+      },
+      "predicted_wall_s": 12610.772504579742,
+      "balanced_work_over_six_s": 11813.742886199907
+    },
+    "S2": {
+      "paired_fit_count": 120,
+      "group_counts": {
+        "zpd_dispersion": 120
+      },
+      "cost_class_counts": {
+        "both": 80,
+        "complex": 40,
+        "map": 0
+      },
+      "predicted_wall_s": 27694.279994340148,
+      "balanced_work_over_six_s": 27260.557554133702
+    },
+    "S3": {
+      "paired_fit_count": 30,
+      "group_counts": {
+        "all4": 15,
+        "pss_only": 15
+      },
+      "cost_class_counts": {
+        "both": 0,
+        "complex": 0,
+        "map": 30
+      },
+      "predicted_wall_s": 5501.592360300361,
+      "balanced_work_over_six_s": 5492.14560100052
+    }
+  },
+  "timing_assumption": "Six reusable concurrent slots, greedily scheduled longest estimate first, plus original mixed-wave startup/tail. S1 has center+M1/M2 only. Reference-estimator and MAP costs extrapolate proxies. Generation, variation in iteration counts and pairing placement can shift real time.",
+  "reused_checkpoints_in_latest_session": 0
+}

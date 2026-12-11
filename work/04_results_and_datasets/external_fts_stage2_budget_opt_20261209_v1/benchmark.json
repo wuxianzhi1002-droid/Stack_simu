@@ -1,0 +1,6074 @@
+{
+  "gate_passed": false,
+  "limit_seconds": 3600.0,
+  "projected_seconds": 45514.71464290109,
+  "balanced_lower_bound_same_cost_samples_seconds": 45460.72939780118,
+  "without_conditional_release_same_cost_samples_seconds": 37043.59360780105,
+  "if_scheduled_by_homogeneous_route_seconds": 46453.46683970117,
+  "single_setup_seconds": 2.610901499981992,
+  "single_wall_seconds": 539.5230230999878,
+  "parallel_wave_wall_seconds": 1107.8758794999449,
+  "parallel_worker_occupancy": 0.6892573554611684,
+  "parallel_case_seconds": {
+    "orig": 287.1821914999746,
+    "mask": 211.46373779990245,
+    "rerank": 1035.786052200012,
+    "both": 1010.0562948000152,
+    "complex": 938.7521968000801,
+    "map": 1098.429120200104
+  },
+  "parallel_startup_and_tail_seconds": 9.446759299840778,
+  "benchmark_wall_seconds": 1650.026408799924,
+  "matrix_fit_pairs": 285,
+  "matrix_by_route": {
+    "orig": 10,
+    "mask": 10,
+    "rerank": 10,
+    "both": 185,
+    "complex": 40,
+    "map": 30
+  },
+  "matrix_by_stage": {
+    "S0": {
+      "orig": 10,
+      "mask": 10,
+      "rerank": 10,
+      "both": 10
+    },
+    "S1": {
+      "both": 95
+    },
+    "S2": {
+      "both": 80,
+      "complex": 40
+    },
+    "S3": {
+      "map": 30
+    }
+  },
+  "matrix": [
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc2_main_tier1_drift",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc2_main_tier1_drift",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc2_main_tier1_drift",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc2_main_tier1_drift",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc2_main_tier1_drift",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc2_main_tier1_drift",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc2_main_tier1_drift",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc2_main_tier1_drift",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc2_main_tier1_drift",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc2_main_tier1_drift",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc2_main_tier1_drift",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc2_main_tier1_drift",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc2_main_tier1_drift",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc2_main_tier1_drift",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc2_main_tier1_drift",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc2_main_tier1_drift",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc2_main_tier1_drift",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc2_main_tier1_drift",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc2_main_tier1_drift",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc2_main_tier1_drift",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "orig",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "mask",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "rerank",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 0,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 1,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 2,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 3,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S0",
+      "route": "both",
+      "group": "mc3_simultaneous_power_monitor",
+      "seed": 4,
+      "mode": "real_proj"
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 0.5,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 0.5,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 0.5,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 0.5,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 0.5,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 2.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 2.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 2.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 2.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 2.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.15
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.15
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.15
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.15
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.15
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.3
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.3
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.3
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.3
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "center",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.3
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "C3": 1.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "C3": 1.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "C3": 1.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "C3": 1.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "C3": 1.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "C3": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "C3": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "C3": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "C3": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "C3": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.002
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.002
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.002
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.002
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "E2": 0.002
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.003,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.003,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.003,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.003,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.003,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.005,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.005,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.005,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.005,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "B1b": [
+          0.005,
+          2e-05
+        ]
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "C1": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "C1": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "C1": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "C1": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "C1": 2.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "C1": 5.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "C1": 5.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "C1": 5.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "C1": 5.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "C1": 5.0
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.001
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 0,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.003
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 1,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.003
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 2,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.003
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 3,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.003
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "conditional_release",
+      "seed": 4,
+      "mode": "real_proj",
+      "change": {
+        "A2b": 0.003
+      },
+      "requires_passing_center": true
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M1",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 0,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 1,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 2,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 3,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S1",
+      "route": "both",
+      "group": "M2",
+      "seed": 4,
+      "mode": "real_proj",
+      "values": {
+        "C3": 0.5,
+        "E2": 0.0005,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0002,
+        "C5": 1.0,
+        "C2a": 0.1
+      }
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": -5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": -2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": 2.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": false
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 0,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 1,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 2,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 3,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "real_proj",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "phase_corr_cal",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S2",
+      "route": "both",
+      "group": "zpd_dispersion",
+      "seed": 4,
+      "mode": "complex",
+      "zpd": 5.0,
+      "middle_interference": true
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": 0.0,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": -0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "pss_only",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 0,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 1,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 2,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 3,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    },
+    {
+      "stage": "S3",
+      "route": "both",
+      "group": "all4",
+      "seed": 4,
+      "mode": "map",
+      "bias_nm": 0.15,
+      "sigma_cal_nm": 0.22,
+      "values": {
+        "C3": 2.0,
+        "E2": 0.002,
+        "B1b": [
+          0.001,
+          2e-05
+        ],
+        "A2b": 0.0005,
+        "C1": 1.5,
+        "B3": 0.5,
+        "B2a": [
+          0.1,
+          0.05
+        ],
+        "D1": [
+          0.5,
+          0.0005,
+          0.05
+        ],
+        "C2b": 0.2,
+        "C4c": [
+          0.005,
+          5e-05
+        ],
+        "B1a": 0.0001,
+        "B4": 0.05,
+        "B2b": [
+          0.0002,
+          0.0001
+        ],
+        "D2a": 0.001,
+        "D2b": 0.0005,
+        "A2a": 0.005,
+        "A3": 0.001,
+        "B5": 1e-05,
+        "D3": 0.001,
+        "C4a": 5e-05,
+        "C4b": 1e-06,
+        "ENV_COMMON": [
+          0.0,
+          0.0
+        ],
+        "A1": 0.0005,
+        "C2a": 0.3,
+        "C5": 2.0
+      }
+    }
+  ],
+  "estimated_worker_seconds_by_cost": {
+    "orig": 2871.821914999746,
+    "mask": 2114.6373779990245,
+    "rerank": 10357.860522000119,
+    "both": 186860.4145380028,
+    "complex": 37550.087872003205,
+    "map": 32952.87360600312
+  },
+  "dominant_cost_class": "both",
+  "checkpoints": {
+    "benchmark_single_both.json": "0fee0bbd7f4f3ae8f0c8759bb9e890cc24dfc522498943576a9258a634e38d78",
+    "benchmark_parallel_orig.json": "030f9af8bd6e7d32ca2ff5245eaa5ddaa41df3586cf3f8c18c258b2966e60453",
+    "benchmark_parallel_mask.json": "62cb574aaea3b75cee68d675b9bdf1f24cedbf6f3b2edbb9966e8bc53d88e99f",
+    "benchmark_parallel_rerank.json": "36885db25905a7833e1dd9cc10cc9315147452f8ed22173d7b51bc6a67cebd71",
+    "benchmark_parallel_both.json": "f92c959f9faedbc12c0dffb896e8c05a7cbfaadc85250e56a7581f43ce18ce54",
+    "benchmark_parallel_complex.json": "8a46b01d43e974e974bb7f446d59321eb75c50de707119c2c1b9c17d0c108523",
+    "benchmark_parallel_map.json": "3073f8a41161d2ecb2935d39cf8013db0af870f7c9d286b9a583feb7a9061b71"
+  },
+  "source_fingerprints": {
+    "acquisition_phase1.py": "3bb323c4ccea743bcbbaf82a5779e1b8f8fe79392810398f516d797d5aef1061",
+    "audit.py": "0b0b5e9edf1970e99323f98784870a4e474706d8fac4ea0430329287710d2066",
+    "benchmark.py": "c207d777b4042a0c58844c41df9fd8ec9930036da62b0331afe8305abe711b54",
+    "design.py": "a507be8cedf5703ecc6752f12c432f1aa32d86bcbeddfee79ef22e1663462721",
+    "formal.py": "a8268b727f8c275bd4b28639fc05c036f732895772dbfeef8569a1eba422b05d",
+    "gate.py": "10ff429b258441478cb65e7840cbb6c47e9b5bd4a1ec64dde80ae5a515331d8c",
+    "inversion.py": "bc215b9415442ba0af49cea92905a5dda16354ebbdebc5cc49f502ba62e5b8a1",
+    "monitor_phase1.py": "4c91f270acf58cce8eec219def086402d8622bad7342467ffe9a9d081ad9b640"
+  },
+  "environment": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "limitations": [
+    "One mixed wave samples execution on this host once; concurrent contention and solver iteration counts vary with observations.",
+    "Generation and fit timing measured together; formal paired acquisition caching may avoid repeated generation.",
+    "MAP witness measures cost only. The calibration witness is independently specified for the benchmark.",
+    "Complex candidate search uses the real projection at reduced resolution and joint complex native refinement."
+  ],
+  "optional_reductions_requiring_approval": [
+    "Preserve five paired seeds and first run S0 only; stage S1 center, S2 and S3 separately based on remaining budget.",
+    "For S1 and S3 compare K=2 with K=4 against identical observations in a new benchmark before reducing candidate count.",
+    "Retain all S2 signs and noise pairings, but qualify the two legacy estimators in a separate budget if needed."
+  ]
+}

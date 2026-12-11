@@ -1,0 +1,1500 @@
+{
+  "schema_version": 3,
+  "spectral_transfer": {
+    "filename": "spectral_transfer_v3.npz",
+    "sha256": "6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e",
+    "axes": {
+      "scenario": [
+        "Metal_5050",
+        "Diel_5050",
+        "Uncoated_Control"
+      ],
+      "port": [
+        "Port_1",
+        "Port_2"
+      ],
+      "arm": [
+        "A_fixed",
+        "B_scan"
+      ],
+      "pol": [
+        "s",
+        "p"
+      ],
+      "interface": [
+        "BS1_back_T_in",
+        "BS1_front_T_out",
+        "RF_T_in",
+        "RF_T_out",
+        "BS1_front_R_air",
+        "BS2_front_R_air",
+        "BS2_front_R_glass",
+        "BS2_front_T_in",
+        "BS2_front_T_out",
+        "BS2_back_T_in",
+        "BS2_back_T_out",
+        "Comp_T_in",
+        "Comp_T_out",
+        "arm_mirror",
+        "OAP5"
+      ],
+      "na": "na_sample",
+      "scan": "opd_nominal_mm",
+      "geom_wave": "geometry_wavelength_nm",
+      "wavelength": "wavelength_nm",
+      "stage1_bin": "stage1_valid_wavenumber_m_inv",
+      "roi": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "detector_roi": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "xy": [
+        "x",
+        "y"
+      ],
+      "capture": [
+        "A_fixed",
+        "B_scan",
+        "joint",
+        "midpoint"
+      ],
+      "survival": [
+        "A_fixed",
+        "B_scan",
+        "joint"
+      ]
+    },
+    "fields": {
+      "wavelength_nm": {
+        "axes": [
+          "wavelength"
+        ],
+        "shape": [
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "nm",
+        "description": "Strictly ascending union of full 200\u2013600 nm rFFT band, source and geometry knots."
+      },
+      "stage1_valid_wavelength_index": {
+        "axes": [
+          "stage1_bin"
+        ],
+        "shape": [
+          53334
+        ],
+        "dtype": "int64",
+        "unit": "index",
+        "description": "Index into wavelength_nm in frozen Stage 1 order (53,334 ascending wavenumbers)."
+      },
+      "stage1_valid_wavenumber_m_inv": {
+        "axes": [
+          "stage1_bin"
+        ],
+        "shape": [
+          53334
+        ],
+        "dtype": "float64",
+        "unit": "m^-1",
+        "description": "Frozen ascending wavenumbers."
+      },
+      "na_sample": {
+        "axes": [
+          "na"
+        ],
+        "shape": [
+          3
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "Sample numerical aperture."
+      },
+      "opd_nominal_mm": {
+        "axes": [
+          "scan"
+        ],
+        "shape": [
+          3
+        ],
+        "dtype": "float64",
+        "unit": "mm",
+        "description": "Nominal B minus A scan OPD, equal to twice mirror displacement."
+      },
+      "geometry_wavelength_nm": {
+        "axes": [
+          "geom_wave"
+        ],
+        "shape": [
+          3
+        ],
+        "dtype": "float64",
+        "unit": "nm",
+        "description": "V2 sampling wavelengths for Kohler and relay."
+      },
+      "roi_centers_mm": {
+        "axes": [
+          "roi",
+          "xy"
+        ],
+        "shape": [
+          5,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "mm",
+        "description": "Sample ROI centers in v2 order."
+      },
+      "port1_detector_centers_mm": {
+        "axes": [
+          "roi",
+          "xy"
+        ],
+        "shape": [
+          5,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "mm",
+        "description": "Calibrated detector ROI centers in local axes."
+      },
+      "kohler_lossless_anchor_uW": {
+        "axes": [
+          "na",
+          "geom_wave",
+          "roi"
+        ],
+        "shape": [
+          3,
+          3,
+          5
+        ],
+        "dtype": "float64",
+        "unit": "uW",
+        "description": "V2 total source-band power if the anchor geometry applied at all wavelengths."
+      },
+      "kohler_lossless_uW_per_nm": {
+        "axes": [
+          "na",
+          "roi",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          5,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "uW/nm",
+        "description": "Lossless geometry interpolated in wavelength times normalized EQ-99X source spectrum. Unpolarized total."
+      },
+      "port1_core_count_matrix": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "capture",
+          "detector_roi"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          4,
+          5
+        ],
+        "dtype": "int32",
+        "unit": "rays",
+        "description": "Paired v2 counts. The detector axis includes all five fiber cores."
+      },
+      "port1_core_capture": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "capture"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          4
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "Same-ROI diagonal fraction of port1_core_count_matrix."
+      },
+      "port1_midpoint_fringe_visibility": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "Magnitude of the mean phasor conditioned on midpoint capture; legacy geometric metric."
+      },
+      "port2_plane_survival_count": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "survival"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          3
+        ],
+        "dtype": "int32",
+        "unit": "rays",
+        "description": "Rays reaching the complementary free-beam plane after existing apertures."
+      },
+      "port2_plane_survival": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "survival"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          3
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "Port 2 plane survival fraction. No Port 2 fiber receiver is specified."
+      },
+      "arm_opd_residual_nm": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "port",
+          "arm"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          2,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "nm",
+        "description": "Arm means on paired survivors (Port 1 joint-core, Port 2 joint-plane). Subtract common A-arm mean piston and B nominal scan."
+      },
+      "arm_phase_residual_rad": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "port",
+          "arm"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          2,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "rad",
+        "description": "2*pi*arm_opd_residual_nm/geometry_wavelength_nm."
+      },
+      "differential_opd_std_nm": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "port"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "nm",
+        "description": "Population standard deviation of paired B minus A OPD residual."
+      },
+      "geometry_centered_coherence": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "port"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          2
+        ],
+        "dtype": "complex128",
+        "unit": "1",
+        "description": "Mean exp(+2*pi*j*(B-A residual minus mean)/lambda), conditional on joint survival."
+      },
+      "geometry_fringe_visibility": {
+        "axes": [
+          "na",
+          "scan",
+          "geom_wave",
+          "roi",
+          "port"
+        ],
+        "shape": [
+          3,
+          3,
+          3,
+          5,
+          2
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "Magnitude of geometry_centered_coherence on the joint population."
+      },
+      "interface_field": {
+        "axes": [
+          "scenario",
+          "interface",
+          "pol",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          15,
+          2,
+          53410
+        ],
+        "dtype": "complex128",
+        "unit": "1",
+        "description": "Complex flux-normalized interface coefficients, local s/p. No bulk phase."
+      },
+      "interface_power": {
+        "axes": [
+          "scenario",
+          "interface",
+          "pol",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          15,
+          2,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "abs(interface_field)^2."
+      },
+      "bs2_launch_field": {
+        "axes": [
+          "scenario",
+          "pol",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          2,
+          53410
+        ],
+        "dtype": "complex128",
+        "unit": "1",
+        "description": "Field from the lossless Kohler reference to BS2 incident, in corresponding BS2 polarization order."
+      },
+      "system_arm_field": {
+        "axes": [
+          "scenario",
+          "port",
+          "arm",
+          "pol",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          2,
+          2,
+          2,
+          53410
+        ],
+        "dtype": "complex128",
+        "unit": "1",
+        "description": "Product of bs2_launch_field and listed port-arm path, excluding geometry and sample/reference response."
+      },
+      "system_arm_power": {
+        "axes": [
+          "scenario",
+          "port",
+          "arm",
+          "pol",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          2,
+          2,
+          2,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "1",
+        "description": "abs(system_arm_field)^2. Apply unpolarized input factor 0.5 per polarization."
+      },
+      "port_arm_dc_uW_per_nm": {
+        "axes": [
+          "na",
+          "roi",
+          "scenario",
+          "port",
+          "arm",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          5,
+          3,
+          2,
+          2,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "uW/nm",
+        "description": "ZPD snapshot. Sum over incident s/p; Port 1 includes fiber capture, Port 2 includes plane survival."
+      },
+      "port_dc_uW_per_nm": {
+        "axes": [
+          "na",
+          "roi",
+          "scenario",
+          "port",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          5,
+          3,
+          2,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "uW/nm",
+        "description": "Sum of both arm DC spectra at ZPD."
+      },
+      "port_modulation_2sqrt_uW_per_nm": {
+        "axes": [
+          "na",
+          "roi",
+          "scenario",
+          "port",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          5,
+          3,
+          2,
+          53410
+        ],
+        "dtype": "float64",
+        "unit": "uW/nm",
+        "description": "2*sqrt(P_A*P_B) envelope at ZPD, computed after summing s/p."
+      },
+      "port_interference_cross_uW_per_nm": {
+        "axes": [
+          "na",
+          "roi",
+          "scenario",
+          "port",
+          "wavelength"
+        ],
+        "shape": [
+          3,
+          5,
+          3,
+          2,
+          53410
+        ],
+        "dtype": "complex128",
+        "unit": "uW/nm",
+        "description": "Signed complex cross coefficient at ZPD. Modulus includes polarization, joint capture and geometry. At any other scan, recompute from the corresponding geometry."
+      }
+    },
+    "port_arm_interface_sequences": {
+      "Port_1": {
+        "A_fixed": [
+          "BS2_front_R_air",
+          "Comp_T_in",
+          "Comp_T_out",
+          "arm_mirror",
+          "Comp_T_in",
+          "Comp_T_out",
+          "BS2_front_T_in",
+          "BS2_back_T_out",
+          "OAP5"
+        ],
+        "B_scan": [
+          "BS2_front_T_in",
+          "BS2_back_T_out",
+          "arm_mirror",
+          "BS2_back_T_in",
+          "BS2_front_R_glass",
+          "BS2_back_T_out",
+          "OAP5"
+        ]
+      },
+      "Port_2": {
+        "A_fixed": [
+          "BS2_front_R_air",
+          "Comp_T_in",
+          "Comp_T_out",
+          "arm_mirror",
+          "Comp_T_in",
+          "Comp_T_out",
+          "BS2_front_R_air"
+        ],
+        "B_scan": [
+          "BS2_front_T_in",
+          "BS2_back_T_out",
+          "arm_mirror",
+          "BS2_back_T_in",
+          "BS2_front_T_out"
+        ]
+      }
+    },
+    "port_reference_planes": {
+      "Port_1": "Calibrated five-core detector plane after OAP5",
+      "Port_2": "Virtual plane 50 mm from BS2 along reverse OAP4-to-BS2 chief ray"
+    },
+    "illumination": {
+      "common_oap_or_mirror_bounces": 5,
+      "RF_transmitting_interfaces": 4,
+      "source_modes": "Incoherent, unpolarized. Half the incident density per source polarization."
+    },
+    "ray_sampling": {
+      "per_roi_per_case": 20000,
+      "seed_rule": "20261204 + roi"
+    },
+    "interpolation": {
+      "wavelength": "Linear interpolation of each geometric quantity on geometry_wavelength_nm. Interpolate centered coherence real/imaginary parts and OPD residual separately.",
+      "angles": "Fresnel uses the verified 3D chief-ray incidence and signed BS1\u2013BS2 polarization map. Pupil variation in Fresnel coefficients is unmodeled.",
+      "scan": "Three trace samples at -8/0/+8 mm. Arbitrary intermediate scan reconstruction requires an explicit interpolation model and validation."
+    },
+    "power_and_phase": {
+      "DC": "P_arm = incident * capture_arm * sum(abs(system_arm_field)^2 over pol)/2.",
+      "cross": "C = incident * joint_capture * centered_coherence * exp(+2*pi*j*mean(B-A residual)/lambda) * sum(H_B*conj(H_A) over pol).",
+      "interferogram": "P_A + P_B + Re(C * exp(+2*pi*j*nominal_OPD/lambda)). Supply sample/reference response separately.",
+      "RF_and_substrates": "Bulk refraction/propagation is carried by geometric OPD, and assumed lossless. Interface coefficients carry flux-normalized Fresnel or nominal coating loss and phase. Never apply bulk OPD twice.",
+      "coating_assumptions": "Metal R=T=0.38, AR T=0.99. Dielectric R=T=0.47, AR T=0.995. Effective reciprocal phase signs, scalar Al reflectance, and no measured complex coating data."
+    }
+  },
+  "stage1_comparison": {
+    "filename": "radiometric_stage2_workpoint_v3.csv",
+    "sha256": "337b53e669600120c77fe0222633e06775f0ddcb92f33bc744113fe1ff6dae11",
+    "method": "Frozen Stage 1 adjoint DFT and original AC/DC spectral shapes. Each comparison uses v3 Port 1 mean DC to rescale the frozen throughput. Stage 2 should consume the NPZ, not this scalar comparison."
+  },
+  "stage2_acquisition": {
+    "na_sample": 0.0125,
+    "scan_mode": "continuous",
+    "dt_int_s": 0.0001,
+    "scan_wall_s": 20.0,
+    "adc_bits": 24,
+    "detector_port": "Port_1",
+    "suggested_scenarios": {
+      "main": "Diel_5050",
+      "coated_comparison": "Metal_5050",
+      "bare_control": "Uncoated_Control"
+    }
+  },
+  "old_baseline_single_core_dc_uW": 0.0004153777475257948,
+  "uncoated_chief_ray_audit_200_600_uW": {
+    "legacy_same_basis_symmetric": 0.1806895632977774,
+    "bs1_bs2_swap_only": 0.03876590449752018,
+    "swap_and_interface_order": 0.035387558328949235,
+    "basis": "NA=0.0125, v2 5 nm quadrature, +8 mm midpoint capture, two RF transmission factors for comparability. Production spectra count four RF interface crossings and use per-arm capture."
+  },
+  "polarization_transport": {
+    "basis_bs1_exit_sp_xyz": [
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "basis_bs2_incident_sp_xyz": [
+      [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        0.7071067811865476,
+        0.7071067811865476,
+        0.0
+      ]
+    ],
+    "oap4_chief_normal_xyz": [
+      0.9238795325112867,
+      -0.3826834323650898,
+      0.0
+    ],
+    "bs1_exit_to_bs2_incident_sp": [
+      [
+        0.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        0.0
+      ]
+    ],
+    "cos_incidence_bs1_air": 0.7071067811865476,
+    "cos_incidence_bs2_air": 0.7071067811865476
+  },
+  "joint_core_capture": {
+    "count": 135,
+    "fraction_range": [
+      0.98575,
+      0.99845
+    ],
+    "max_off_diagonal_count": 0,
+    "source": "Joint same-fiber entry of both rays. Exact replay of v2 joint_count_matrix_5x5."
+  },
+  "midpoint_capture": {
+    "fraction_range": [
+      0.98575,
+      0.99845
+    ],
+    "source": "Midpoint of the two rays falls within the core while both rays survive."
+  },
+  "midpoint_fringe_visibility": {
+    "minimum_200nm_plus_8mm_across_na_roi": 0.9907017003096613,
+    "source": "Conditional on the midpoint capture criterion, matching v2."
+  },
+  "power_records_at_zero_nominal_opd": [
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Metal_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.5592839950638073,
+          0.5706397256033131
+        ],
+        [
+          0.56339936158166,
+          0.5748386507312111
+        ],
+        [
+          0.5807598719444441,
+          0.5925516497749659
+        ],
+        [
+          0.5731032949231257,
+          0.5847396132263296
+        ],
+        [
+          0.5555521695236338,
+          0.5668321288885153
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.1299237206671204,
+        1.138238012312871,
+        1.1733115217194099,
+        1.1578429081494552,
+        1.122384298412149
+      ],
+      "mean_dc_uW": 1.144340092252201,
+      "mean_A_fixed_dc_uW": 0.5664197386073342,
+      "mean_B_scan_dc_uW": 0.577920353644867,
+      "mean_integrated_2sqrt_envelope_uW": 1.1442823002168367,
+      "mean_integrated_modulation_uW": 1.1442823002168367,
+      "mean_modulation_over_dc": 0.9999494975001264,
+      "mean_zpd_signed_ac_uW": -1.1442823002168367,
+      "detector_relative_dc_vs_frozen_old_baseline": 2754.938364099867
+    },
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Metal_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.6287402708409418,
+          0.6415062451188059
+        ],
+        [
+          0.6336261688344269,
+          0.646491346632412
+        ],
+        [
+          0.6531160553703792,
+          0.6663769568109164
+        ],
+        [
+          0.6482268601824139,
+          0.6613884911564268
+        ],
+        [
+          0.622397786127841,
+          0.6350349822751158
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.2702465159597476,
+        1.280117515466839,
+        1.3194930121812956,
+        1.3096153513388407,
+        1.257432768402957
+      ],
+      "mean_dc_uW": 1.287381032669936,
+      "mean_A_fixed_dc_uW": 0.6372214282712005,
+      "mean_B_scan_dc_uW": 0.6501596043987353,
+      "mean_integrated_2sqrt_envelope_uW": 1.2873160167094961,
+      "mean_integrated_modulation_uW": 1.2873160167094961,
+      "mean_modulation_over_dc": 0.9999494975001262,
+      "mean_zpd_signed_ac_uW": 1.2873160167094961
+    },
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Diel_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          1.3764749053349932,
+          1.3903435825711405
+        ],
+        [
+          1.3866033888747982,
+          1.4005741156786933
+        ],
+        [
+          1.4293299948014604,
+          1.4437312136576959
+        ],
+        [
+          1.410486104714087,
+          1.4246974618965047
+        ],
+        [
+          1.367290368941187,
+          1.3810665073520236
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        2.766818487906134,
+        2.7871775045534912,
+        2.8730612084591565,
+        2.835183566610592,
+        2.7483568762932107
+      ],
+      "mean_dc_uW": 2.802119528764517,
+      "mean_A_fixed_dc_uW": 1.394036952533305,
+      "mean_B_scan_dc_uW": 1.4080825762312117,
+      "mean_integrated_2sqrt_envelope_uW": 2.802084326700111,
+      "mean_integrated_modulation_uW": 2.802084326700111,
+      "mean_modulation_over_dc": 0.9999874373437517,
+      "mean_zpd_signed_ac_uW": -2.802084326700111,
+      "detector_relative_dc_vs_frozen_old_baseline": 6745.954845812982
+    },
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Diel_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          1.5396404000610122,
+          1.5551530517522407
+        ],
+        [
+          1.5516048411668528,
+          1.5672380406220578
+        ],
+        [
+          1.5993310933173983,
+          1.615445158776191
+        ],
+        [
+          1.5873585781401744,
+          1.6033520144846591
+        ],
+        [
+          1.5241091128921493,
+          1.5394652790506798
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        3.0947934518132527,
+        3.1188428817889107,
+        3.214776252093589,
+        3.190710592624834,
+        3.0635743919428293
+      ],
+      "mean_dc_uW": 3.136539514052683,
+      "mean_A_fixed_dc_uW": 1.5604088051155176,
+      "mean_B_scan_dc_uW": 1.576130708937166,
+      "mean_integrated_2sqrt_envelope_uW": 3.13650011078496,
+      "mean_integrated_modulation_uW": 3.13650011078496,
+      "mean_modulation_over_dc": 0.999987437343752,
+      "mean_zpd_signed_ac_uW": 3.13650011078496
+    },
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.01162132600204007,
+          0.012708983644315306
+        ],
+        [
+          0.011707038253652447,
+          0.012802736931095814
+        ],
+        [
+          0.01207270157403501,
+          0.013202793210394316
+        ],
+        [
+          0.011904654494625048,
+          0.013018678658978133
+        ],
+        [
+          0.011553273021549187,
+          0.012635037067162555
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        0.024330309646355377,
+        0.024509775184748263,
+        0.025275494784429326,
+        0.02492333315360318,
+        0.024188310088711744
+      ],
+      "mean_dc_uW": 0.024645444571569575,
+      "mean_A_fixed_dc_uW": 0.011771798669180353,
+      "mean_B_scan_dc_uW": 0.012873645902389225,
+      "mean_integrated_2sqrt_envelope_uW": 0.024620686763294288,
+      "mean_integrated_modulation_uW": 0.02459900717537483,
+      "mean_modulation_over_dc": 0.9981157776417531,
+      "mean_zpd_signed_ac_uW": -0.02459900717537483,
+      "detector_relative_dc_vs_frozen_old_baseline": 59.332606809995525
+    },
+    {
+      "na_sample": 0.01,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.0006322603545513364,
+          1.071864933309422
+        ],
+        [
+          0.0006372181064849288,
+          1.080201554712219
+        ],
+        [
+          0.0006572046695623415,
+          1.1135600132166328
+        ],
+        [
+          0.0006515460898919235,
+          1.1049895425342815
+        ],
+        [
+          0.0006267349376446788,
+          1.0612637059176193
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.0724971936639733,
+        1.0808387728187039,
+        1.114217217886195,
+        1.1056410886241734,
+        1.061890440855264
+      ],
+      "mean_dc_uW": 1.087016942769662,
+      "mean_A_fixed_dc_uW": 0.0006409928316270418,
+      "mean_B_scan_dc_uW": 1.086375949938035,
+      "mean_integrated_2sqrt_envelope_uW": 0.05255148431939989,
+      "mean_integrated_modulation_uW": 0.02872242787827345,
+      "mean_modulation_over_dc": 0.02642322960518651,
+      "mean_zpd_signed_ac_uW": 0.02872242787827345
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Metal_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.75236579016762,
+          0.7676418632462197
+        ],
+        [
+          0.7435064213480305,
+          0.7586026133537704
+        ],
+        [
+          0.7711013137404004,
+          0.7867577938377721
+        ],
+        [
+          0.7637972785797097,
+          0.7793054571775428
+        ],
+        [
+          0.7334937649156549,
+          0.7483866594384805
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.5200076534138396,
+        1.502109034701801,
+        1.5578591075781725,
+        1.5431027357572527,
+        1.4818804243541353
+      ],
+      "mean_dc_uW": 1.5209917911610402,
+      "mean_A_fixed_dc_uW": 0.7528529137502831,
+      "mean_B_scan_dc_uW": 0.7681388774107571,
+      "mean_integrated_2sqrt_envelope_uW": 1.5209149772732993,
+      "mean_integrated_modulation_uW": 1.5209149772732993,
+      "mean_modulation_over_dc": 0.9999494975001262,
+      "mean_zpd_signed_ac_uW": -1.5209149772732993,
+      "detector_relative_dc_vs_frozen_old_baseline": 3661.707446344576
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Metal_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.8459345007737906,
+          0.8631103976877774
+        ],
+        [
+          0.8363515308321967,
+          0.8533328546395231
+        ],
+        [
+          0.8673384582606476,
+          0.8849489422106394
+        ],
+        [
+          0.8639496705191987,
+          0.8814913483513914
+        ],
+        [
+          0.8219497987034752,
+          0.8386387090128306
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.709044898461568,
+        1.6896843854717198,
+        1.752287400471287,
+        1.74544101887059,
+        1.6605885077163056
+      ],
+      "mean_dc_uW": 1.7114092421982943,
+      "mean_A_fixed_dc_uW": 0.8471047918178618,
+      "mean_B_scan_dc_uW": 0.8643044503804325,
+      "mean_integrated_2sqrt_envelope_uW": 1.7113228117532562,
+      "mean_integrated_modulation_uW": 1.7113228117532562,
+      "mean_modulation_over_dc": 0.9999494975001264,
+      "mean_zpd_signed_ac_uW": 1.7113228117532562
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Diel_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          1.8516757835705846,
+          1.8703323487493595
+        ],
+        [
+          1.8298716572860816,
+          1.8483085349219281
+        ],
+        [
+          1.8977864862973848,
+          1.9169076400064493
+        ],
+        [
+          1.879810250261472,
+          1.8987502843478419
+        ],
+        [
+          1.8052291314198916,
+          1.8234177232089004
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        3.722008132319944,
+        3.6781801922080097,
+        3.8146941263038343,
+        3.778560534609314,
+        3.628646854628792
+      ],
+      "mean_dc_uW": 3.7244179680139786,
+      "mean_A_fixed_dc_uW": 1.8528746617670826,
+      "mean_B_scan_dc_uW": 1.871543306246896,
+      "mean_integrated_2sqrt_envelope_uW": 3.724371179431323,
+      "mean_integrated_modulation_uW": 3.724371179431323,
+      "mean_modulation_over_dc": 0.999987437343752,
+      "mean_zpd_signed_ac_uW": -3.724371179431323,
+      "detector_relative_dc_vs_frozen_old_baseline": 8966.339651554621
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Diel_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          2.0714991445589472,
+          2.092370540702454
+        ],
+        [
+          2.0480326539285403,
+          2.0686676133719253
+        ],
+        [
+          2.1239125164968966,
+          2.145312003734145
+        ],
+        [
+          2.1156141542701734,
+          2.1369300313327173
+        ],
+        [
+          2.0127661223501203,
+          2.0330457537437145
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        4.163869685261401,
+        4.116700267300466,
+        4.269224520231042,
+        4.252544185602891,
+        4.045811876093834
+      ],
+      "mean_dc_uW": 4.169630106897927,
+      "mean_A_fixed_dc_uW": 2.074364918320936,
+      "mean_B_scan_dc_uW": 2.095265188576991,
+      "mean_integrated_2sqrt_envelope_uW": 4.169577725268213,
+      "mean_integrated_modulation_uW": 4.169577725268213,
+      "mean_modulation_over_dc": 0.9999874373437521,
+      "mean_zpd_signed_ac_uW": 4.169577725268213
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.015636615011845805,
+          0.01710021214080138
+        ],
+        [
+          0.015447422644119791,
+          0.01689313280846597
+        ],
+        [
+          0.016024823326312564,
+          0.017524668014063872
+        ],
+        [
+          0.01585598033153373,
+          0.017339312160833235
+        ],
+        [
+          0.015248034548975276,
+          0.016675477498043347
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        0.03273682715264718,
+        0.03234055545258576,
+        0.033549491340376436,
+        0.03319529249236697,
+        0.031923512047018626
+      ],
+      "mean_dc_uW": 0.03274913569699899,
+      "mean_A_fixed_dc_uW": 0.015642575172557432,
+      "mean_B_scan_dc_uW": 0.01710656052444156,
+      "mean_integrated_2sqrt_envelope_uW": 0.03271624455881658,
+      "mean_integrated_modulation_uW": 0.03268744233013472,
+      "mean_modulation_over_dc": 0.998116175313835,
+      "mean_zpd_signed_ac_uW": -0.03268744233013472,
+      "detector_relative_dc_vs_frozen_old_baseline": 78.84181541276541
+    },
+    {
+      "na_sample": 0.0125,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.000850997531647633,
+          1.4422250420686118
+        ],
+        [
+          0.0008409883548469605,
+          1.4257607845827123
+        ],
+        [
+          0.0008724454799913542,
+          1.478710271931758
+        ],
+        [
+          0.0008675751201495199,
+          1.4725020215972635
+        ],
+        [
+          0.0008272728280891639,
+          1.4014181017137481
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.4430760396002593,
+        1.4266017729375593,
+        1.4795827174117493,
+        1.473369596717413,
+        1.4022453745418373
+      ],
+      "mean_dc_uW": 1.4449751002417637,
+      "mean_A_fixed_dc_uW": 0.0008518558629449262,
+      "mean_B_scan_dc_uW": 1.4441232443788188,
+      "mean_integrated_2sqrt_envelope_uW": 0.06984800417698218,
+      "mean_integrated_modulation_uW": 0.0381745421864246,
+      "mean_modulation_over_dc": 0.02641895148932271,
+      "mean_zpd_signed_ac_uW": 0.0381745421864246
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Metal_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.9085083223471931,
+          0.9269547213010846
+        ],
+        [
+          0.8942442804254951,
+          0.912401061550347
+        ],
+        [
+          0.9364417449111149,
+          0.9554553054903732
+        ],
+        [
+          0.9232847171636234,
+          0.942031136785658
+        ],
+        [
+          0.8857600749741972,
+          0.9037445923622051
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.8354630436482777,
+        1.806645341975842,
+        1.891897050401488,
+        1.8653158539492813,
+        1.7895046673364021
+      ],
+      "mean_dc_uW": 1.8377651914622581,
+      "mean_A_fixed_dc_uW": 0.9096478279643246,
+      "mean_B_scan_dc_uW": 0.9281173634979336,
+      "mean_integrated_2sqrt_envelope_uW": 1.8376723797259082,
+      "mean_integrated_modulation_uW": 1.8376723797259082,
+      "mean_modulation_over_dc": 0.9999494975001264,
+      "mean_zpd_signed_ac_uW": -1.8376723797259082,
+      "detector_relative_dc_vs_frozen_old_baseline": 4424.322685577021
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Metal_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          1.0216975162056232,
+          1.0424421142797913
+        ],
+        [
+          1.0060884743441025,
+          1.0265161456423861
+        ],
+        [
+          1.0534426564966335,
+          1.074831809505799
+        ],
+        [
+          1.0444122827143425,
+          1.0656180825572314
+        ],
+        [
+          0.9927227595087431,
+          1.0128790526566098
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        2.0641396304854145,
+        2.032604619986489,
+        2.1282744660024324,
+        2.110030365271574,
+        2.005601812165353
+      ],
+      "mean_dc_uW": 2.0681301787822526,
+      "mean_A_fixed_dc_uW": 1.0236727378538888,
+      "mean_B_scan_dc_uW": 1.0444574409283636,
+      "mean_integrated_2sqrt_envelope_uW": 2.0680257330381595,
+      "mean_integrated_modulation_uW": 2.0680257330381595,
+      "mean_modulation_over_dc": 0.9999494975001262,
+      "mean_zpd_signed_ac_uW": 2.0680257330381595
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Diel_5050",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          2.23596405052899,
+          2.258492513349653
+        ],
+        [
+          2.200858279709241,
+          2.223033034225642
+        ],
+        [
+          2.304712048896027,
+          2.327933182390371
+        ],
+        [
+          2.2723307923554175,
+          2.2952256683976846
+        ],
+        [
+          2.179977482120736,
+          2.2019418520953877
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        4.494456563878643,
+        4.423891313934883,
+        4.632645231286398,
+        4.567556460753102,
+        4.381919334216123
+      ],
+      "mean_dc_uW": 4.50009378081383,
+      "mean_A_fixed_dc_uW": 2.238768530722082,
+      "mean_B_scan_dc_uW": 2.2613252500917476,
+      "mean_integrated_2sqrt_envelope_uW": 4.500037247682577,
+      "mean_integrated_modulation_uW": 4.500037247682577,
+      "mean_modulation_over_dc": 0.999987437343752,
+      "mean_zpd_signed_ac_uW": -4.500037247682577,
+      "detector_relative_dc_vs_frozen_old_baseline": 10833.738224107385
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Diel_5050",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          2.501902368188082,
+          2.527110293364392
+        ],
+        [
+          2.4636794125881525,
+          2.488502222255148
+        ],
+        [
+          2.5796389197728438,
+          2.6056300798190386
+        ],
+        [
+          2.557525610115947,
+          2.583293967441173
+        ],
+        [
+          2.4309498492206107,
+          2.455442892068999
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        5.029012661552474,
+        4.952181634843301,
+        5.185268999591882,
+        5.14081957755712,
+        4.88639274128961
+      ],
+      "mean_dc_uW": 5.038735122966877,
+      "mean_A_fixed_dc_uW": 2.5067392319771273,
+      "mean_B_scan_dc_uW": 2.53199589098975,
+      "mean_integrated_2sqrt_envelope_uW": 5.038671823069602,
+      "mean_integrated_modulation_uW": 5.038671823069602,
+      "mean_modulation_over_dc": 0.999987437343752,
+      "mean_zpd_signed_ac_uW": 5.038671823069602
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_1",
+      "observation_plane": "five_core_detector",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.018883313378459676,
+          0.020650894062871166
+        ],
+        [
+          0.018579598471234877,
+          0.020318481715194497
+        ],
+        [
+          0.01945424593962222,
+          0.021274763085291443
+        ],
+        [
+          0.019175053480802152,
+          0.020969250661272497
+        ],
+        [
+          0.018408694246572436,
+          0.02013179720849047
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        0.03953420744133084,
+        0.038898080186429373,
+        0.040729009024913665,
+        0.04014430414207465,
+        0.03854049145506291
+      ],
+      "mean_dc_uW": 0.03956921844996229,
+      "mean_A_fixed_dc_uW": 0.01890018110333827,
+      "mean_B_scan_dc_uW": 0.020669037346624015,
+      "mean_integrated_2sqrt_envelope_uW": 0.039529477960474554,
+      "mean_integrated_modulation_uW": 0.03949467785243917,
+      "mean_modulation_over_dc": 0.9981161897610409,
+      "mean_zpd_signed_ac_uW": -0.03949467785243917,
+      "detector_relative_dc_vs_frozen_old_baseline": 95.26080461858409
+    },
+    {
+      "na_sample": 0.015,
+      "scenario_id": "Uncoated_Control",
+      "port": "Port_2",
+      "observation_plane": "complementary_free_beam",
+      "dc_uW_by_roi_and_arm": [
+        [
+          0.0010280353381589991,
+          1.741931508567614
+        ],
+        [
+          0.0010117977097589062,
+          1.7151436736645413
+        ],
+        [
+          0.0010591573907786074,
+          1.7958628430167805
+        ],
+        [
+          0.0010495119003203074,
+          1.780279419258583
+        ],
+        [
+          0.0009988210489733302,
+          1.6924990158098592
+        ]
+      ],
+      "detector_or_plane_dc_uW_by_roi": [
+        1.742959543905773,
+        1.7161554713743004,
+        1.796922000407559,
+        1.7813289311589031,
+        1.6934978368588325
+      ],
+      "mean_dc_uW": 1.7461727567410736,
+      "mean_A_fixed_dc_uW": 0.00102946467759803,
+      "mean_B_scan_dc_uW": 1.7451432920634755,
+      "mean_integrated_2sqrt_envelope_uW": 0.08440909212318715,
+      "mean_integrated_modulation_uW": 0.04613301270979927,
+      "mean_modulation_over_dc": 0.026419605950913878,
+      "mean_zpd_signed_ac_uW": 0.04613301270979927
+    }
+  ],
+  "python_environment": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "optiland": "0.6.1"
+  },
+  "self_checks": {
+    "chief_ray_polarization_swap_and_orthogonality": true,
+    "legacy_three_step_power_closure": true,
+    "v2_all_27_capture_matrices_and_135_midpoint_visibility_replay": true,
+    "zero_scan_arm_pair_mean_opd_closure_both_ports": true,
+    "passivity_and_complementary_phase_signs": true,
+    "modulation_vs_port_dc_bounds": true,
+    "stage1_exact_53334_bin_mapping": true,
+    "stage1_finite_adjoint_dft_rows": 40
+  }
+}

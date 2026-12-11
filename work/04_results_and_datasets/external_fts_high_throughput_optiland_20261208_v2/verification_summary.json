@@ -1,0 +1,1299 @@
+{
+  "geometry_gates": {
+    "optics_z_max_mm_le_minus_15": true,
+    "fixtures_z_max_mm_le_minus_3": true,
+    "beams_disjoint": true,
+    "solid_pairs_disjoint": true,
+    "blanks_to_beams_at_least_10mm": true,
+    "holders_to_beams_disjoint": true,
+    "all_sampled_hits_inside_envelopes": true
+  },
+  "numerical_gates": {
+    "native_oap_direction_lt_1e_13": true,
+    "native_oap_focus_error_lt_1e_13_mm": true,
+    "uniformity_ge_0_92": true,
+    "chief_tilt_le_0_2_mrad": true,
+    "mean_incident_within_approximate_power_band": true,
+    "rms_400nm_le_0_1_um": true,
+    "zero_opd_residual_rounds_to_0_000_nm": true,
+    "200nm_plus_8mm_visibility_ge_0_99": true,
+    "both_arms_capture_ge_98_5_pct": true,
+    "no_geometric_off_diagonal_hits": true,
+    "full_opd_grid": true
+  },
+  "v1": {
+    "mean_incident_uW_400nm_na_0125": 82.01023236114011,
+    "roi_incident_uW_400nm_na_0125": [
+      82.280558631799,
+      80.43896091293534,
+      84.89934437880699,
+      83.26049136293747,
+      79.17180651922179
+    ],
+    "uniformity_400nm_na_0125": 0.9325373134328357,
+    "chief_tilt_400nm_na_0125_mrad": 0.14712596439124292,
+    "convergence": {
+      "launch_overfill_fs_rel_diff": 0.0013799771593334743,
+      "max_roi_rel_diff": 0.019063406547865706,
+      "roi_200k_uW": [
+        83.404102194225,
+        83.04929896398521,
+        82.7198388216197,
+        82.56778029437407,
+        79.98278533119846
+      ],
+      "roi_600k_uW": [
+        82.94792661248813,
+        81.57939986727752,
+        82.26366323988282,
+        83.64908537700961,
+        81.53716138748706
+      ],
+      "c600_summary": {
+        "wave_nm": 400.0,
+        "n_glass": 1.470127387399971,
+        "na_sample": 0.0125,
+        "d_as_mm": 2.54,
+        "n_rays": 600000,
+        "p_launch_uW": 5068.617574854155,
+        "stage_powers_lossless_uW": {
+          "after_oap1": 5068.617574854155,
+          "after_fs": 3471.3694615782347,
+          "after_oap2": 3471.3694615782347,
+          "after_m_illum": 3471.3694615782347,
+          "after_as": 2061.685541659799,
+          "after_oap3": 2061.685541659799,
+          "after_bs1": 2061.685541659799,
+          "at_sample_cavity": 2061.685541659799
+        },
+        "spot_centroid_mm": [
+          0.0052709050856078795,
+          -0.0016827757617283434
+        ],
+        "spot_d95_mm": 0.9744219364817942,
+        "roi_stats": [
+          {
+            "roi": 0,
+            "xy_mm": [
+              0.0,
+              0.0
+            ],
+            "rays": 9819,
+            "p_lossless_uW": 82.94792661248813,
+            "chief_tilt_air_mrad": 0.08571485748519658,
+            "na_air_rms": 0.008048215415465881,
+            "na_air_95pct": 0.011953581887574564
+          },
+          {
+            "roi": 1,
+            "xy_mm": [
+              -0.25,
+              0.0
+            ],
+            "rays": 9657,
+            "p_lossless_uW": 81.57939986727752,
+            "chief_tilt_air_mrad": 0.12591907069530095,
+            "na_air_rms": 0.008065104149262118,
+            "na_air_95pct": 0.011939284880352643
+          },
+          {
+            "roi": 2,
+            "xy_mm": [
+              0.25,
+              0.0
+            ],
+            "rays": 9738,
+            "p_lossless_uW": 82.26366323988282,
+            "chief_tilt_air_mrad": 0.052777865940691136,
+            "na_air_rms": 0.008093425167859726,
+            "na_air_95pct": 0.011969468537939282
+          },
+          {
+            "roi": 3,
+            "xy_mm": [
+              0.0,
+              -0.25
+            ],
+            "rays": 9902,
+            "p_lossless_uW": 83.64908537700961,
+            "chief_tilt_air_mrad": 0.11003273906027719,
+            "na_air_rms": 0.008077569600781353,
+            "na_air_95pct": 0.011960762698576778
+          },
+          {
+            "roi": 4,
+            "xy_mm": [
+              0.0,
+              0.25
+            ],
+            "rays": 9652,
+            "p_lossless_uW": 81.53716138748706,
+            "chief_tilt_air_mrad": 0.01047348952192103,
+            "na_air_rms": 0.00807043800137357,
+            "na_air_95pct": 0.011976499092846805
+          }
+        ],
+        "roi_mean_lossless_uW": 82.39544729682902,
+        "roi_min_lossless_uW": 81.53716138748706,
+        "roi_max_lossless_uW": 83.64908537700961,
+        "roi_uniformity_min_over_max": 0.974752575237326,
+        "etendue_bound_lossless_uW": 135.2137948992939,
+        "roi_fill_factor_vs_etendue": 0.6093716055983522,
+        "roi_mean_coated_metal_uW": 21.043732414924413,
+        "roi_mean_coated_diel_uW": 26.291345019896475
+      }
+    },
+    "u_rms_um_400nm_zero_opd": 0.03855878148766178,
+    "z_rms_um_400nm_zero_opd": 1.824820882091162,
+    "u_rms_um_400nm_all_opd": 0.03872665962237815,
+    "absolute_max_mean_residual_at_zero_opd_nm": {
+      "200": 2.3139798828293527e-08,
+      "400": 1.4085094938961278e-08,
+      "600": 2.3139798828293527e-08
+    },
+    "min_200nm_plus_8mm_disk_visibility": 0.9907189279145511,
+    "max_off_diagonal_counts_per_case": 0,
+    "single_port_dc_uW_at_na_0125": {
+      "Metal_5050": 1.5369369265698707,
+      "Diel_5050": 3.7446926612300095,
+      "Uncoated_Control": 0.18075162861742602
+    },
+    "v1_common_90_cores": {
+      "cases": 18,
+      "cores": 90,
+      "worst_per_case_range": [
+        0.9868000000000003,
+        0.9904500000000003
+      ],
+      "all_cores_range": [
+        0.9868000000000003,
+        0.9982500000000003
+      ],
+      "both_arms_worst_per_case_range": null,
+      "both_arm_all_cores_range": null
+    },
+    "all_cores": {
+      "cases": 18,
+      "cores": 90,
+      "worst_per_case_range": [
+        0.9868000000000003,
+        0.9904500000000003
+      ],
+      "all_cores_range": [
+        0.9868000000000003,
+        0.9982500000000003
+      ],
+      "both_arms_worst_per_case_range": null,
+      "both_arm_all_cores_range": null
+    },
+    "case_rows": [
+      {
+        "na": 0.01,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9925500000000003,
+          0.9918500000000003,
+          0.9914500000000004,
+          0.9882000000000003,
+          0.9943500000000003
+        ],
+        "worst_midpoint_capture": 0.9882000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9925000000000004,
+          0.9919000000000003,
+          0.9914500000000004,
+          0.9881500000000003,
+          0.9944000000000003
+        ],
+        "worst_midpoint_capture": 0.9881500000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907189279145511
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9946000000000004,
+          0.9946500000000003,
+          0.9902000000000003,
+          0.9982500000000003
+        ],
+        "worst_midpoint_capture": 0.9902000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9999999999999999
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9946500000000003,
+          0.9946500000000003,
+          0.9902000000000003,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9902000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976712324653066
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9949500000000003,
+          0.9948000000000004,
+          0.9903000000000003,
+          0.9981500000000003
+        ],
+        "worst_midpoint_capture": 0.9903000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9949500000000003,
+          0.9948500000000002,
+          0.9902500000000003,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9902500000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989643019744923
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9912500000000003,
+          0.9907000000000004,
+          0.9904000000000004,
+          0.9874000000000003,
+          0.9933000000000003
+        ],
+        "worst_midpoint_capture": 0.9874000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9999999999999999
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9913000000000003,
+          0.9907500000000004,
+          0.9903000000000003,
+          0.9874000000000003,
+          0.9933000000000003
+        ],
+        "worst_midpoint_capture": 0.9874000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907231894646839
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9946000000000004,
+          0.9947000000000004,
+          0.9903500000000003,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9903500000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9946000000000004,
+          0.9946500000000003,
+          0.9904000000000004,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9904000000000004,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976703866007393
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9945500000000003,
+          0.9947500000000002,
+          0.9948000000000004,
+          0.9904000000000004,
+          0.9981000000000003
+        ],
+        "worst_midpoint_capture": 0.9904000000000004,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9945500000000003,
+          0.9947500000000002,
+          0.9948500000000002,
+          0.9903500000000003,
+          0.9981500000000003
+        ],
+        "worst_midpoint_capture": 0.9903500000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.998964162021222
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9902500000000003,
+          0.9894500000000004,
+          0.9893000000000003,
+          0.9868000000000003,
+          0.9921000000000003
+        ],
+        "worst_midpoint_capture": 0.9868000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9902500000000003,
+          0.9894500000000004,
+          0.9893000000000003,
+          0.9868000000000003,
+          0.9921500000000003
+        ],
+        "worst_midpoint_capture": 0.9868000000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907260540810715
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9946000000000004,
+          0.9946500000000003,
+          0.9904000000000004,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9904000000000004,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9945500000000003,
+          0.9945500000000003,
+          0.9904000000000004,
+          0.9982000000000003
+        ],
+        "worst_midpoint_capture": 0.9904000000000004,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.997670298610734
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9947000000000004,
+          0.9948500000000002,
+          0.9904500000000003,
+          0.9980500000000003
+        ],
+        "worst_midpoint_capture": 0.9904500000000003,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9946500000000003,
+          0.9947500000000002,
+          0.9904000000000004,
+          0.9980500000000003
+        ],
+        "worst_midpoint_capture": 0.9904000000000004,
+        "both_arms_worst_capture": null,
+        "both_arm_self_capture_by_core": null,
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989639923312075
+      }
+    ]
+  },
+  "v2": {
+    "mean_incident_uW_400nm_na_0125": 82.01023236114011,
+    "roi_incident_uW_400nm_na_0125": [
+      82.280558631799,
+      80.43896091293534,
+      84.89934437880699,
+      83.26049136293747,
+      79.17180651922179
+    ],
+    "uniformity_400nm_na_0125": 0.9325373134328357,
+    "chief_tilt_400nm_na_0125_mrad": 0.14712596439084102,
+    "convergence": {
+      "launch_overfill_fs_rel_diff": 0.0013799771593334743,
+      "max_roi_rel_diff": 0.019063406547865706,
+      "roi_200k_uW": [
+        83.404102194225,
+        83.04929896398521,
+        82.7198388216197,
+        82.56778029437407,
+        79.98278533119846
+      ],
+      "roi_600k_uW": [
+        82.94792661248813,
+        81.57939986727752,
+        82.26366323988282,
+        83.64908537700961,
+        81.53716138748706
+      ],
+      "c600_summary": {
+        "wave_nm": 400.0,
+        "n_glass": 1.470127387399971,
+        "na_sample": 0.0125,
+        "d_as_mm": 2.54,
+        "n_rays": 600000,
+        "p_launch_uW": 5068.617574854155,
+        "stage_powers_lossless_uW": {
+          "after_oap1": 5068.617574854155,
+          "after_fs": 3471.3694615782347,
+          "after_oap2": 3471.3694615782347,
+          "after_as": 2061.685541659799,
+          "after_m_illum": 2061.685541659799,
+          "after_oap3": 2061.685541659799,
+          "after_bs1": 2061.685541659799,
+          "at_sample_cavity": 2061.685541659799
+        },
+        "spot_centroid_mm": [
+          0.005270905085609805,
+          -0.0016827757617300595
+        ],
+        "spot_d95_mm": 0.9744219364817541,
+        "roi_stats": [
+          {
+            "roi": 0,
+            "xy_mm": [
+              0.0,
+              0.0
+            ],
+            "rays": 9819,
+            "p_lossless_uW": 82.94792661248813,
+            "chief_tilt_air_mrad": 0.08571485748523557,
+            "na_air_rms": 0.00804821541546588,
+            "na_air_95pct": 0.011953581887574605
+          },
+          {
+            "roi": 1,
+            "xy_mm": [
+              -0.25,
+              0.0
+            ],
+            "rays": 9657,
+            "p_lossless_uW": 81.57939986727752,
+            "chief_tilt_air_mrad": 0.1259190706948861,
+            "na_air_rms": 0.008065104149262106,
+            "na_air_95pct": 0.011939284880353283
+          },
+          {
+            "roi": 2,
+            "xy_mm": [
+              0.25,
+              0.0
+            ],
+            "rays": 9738,
+            "p_lossless_uW": 82.26366323988282,
+            "chief_tilt_air_mrad": 0.05277786594041621,
+            "na_air_rms": 0.008093425167859727,
+            "na_air_95pct": 0.011969468537939969
+          },
+          {
+            "roi": 3,
+            "xy_mm": [
+              0.0,
+              -0.25
+            ],
+            "rays": 9902,
+            "p_lossless_uW": 83.64908537700961,
+            "chief_tilt_air_mrad": 0.11003273906013766,
+            "na_air_rms": 0.008077569600781353,
+            "na_air_95pct": 0.011960762698577241
+          },
+          {
+            "roi": 4,
+            "xy_mm": [
+              0.0,
+              0.25
+            ],
+            "rays": 9652,
+            "p_lossless_uW": 81.53716138748706,
+            "chief_tilt_air_mrad": 0.010473489521940804,
+            "na_air_rms": 0.008070438001373557,
+            "na_air_95pct": 0.011976499092846487
+          }
+        ],
+        "roi_mean_lossless_uW": 82.39544729682902,
+        "roi_min_lossless_uW": 81.53716138748706,
+        "roi_max_lossless_uW": 83.64908537700961,
+        "roi_uniformity_min_over_max": 0.974752575237326,
+        "etendue_bound_lossless_uW": 135.2137948992939,
+        "roi_fill_factor_vs_etendue": 0.6093716055983522,
+        "roi_mean_coated_metal_uW": 21.043732414924413,
+        "roi_mean_coated_diel_uW": 26.291345019896475
+      }
+    },
+    "u_rms_um_400nm_zero_opd": 0.041945568521052384,
+    "z_rms_um_400nm_zero_opd": 1.8277657091161998,
+    "u_rms_um_400nm_all_opd": 0.04211425475419593,
+    "absolute_max_mean_residual_at_zero_opd_nm": {
+      "200": 3.6218815557329004e-08,
+      "400": 1.8109407778664502e-08,
+      "600": 2.4145877038219335e-08
+    },
+    "min_200nm_plus_8mm_disk_visibility": 0.9907017003096614,
+    "max_off_diagonal_counts_per_case": 0,
+    "single_port_dc_uW_at_na_0125": {
+      "Metal_5050": 1.5364002271952413,
+      "Diel_5050": 3.7433850121165575,
+      "Uncoated_Control": 0.1806895632977774
+    },
+    "v1_common_90_cores": {
+      "cases": 18,
+      "cores": 90,
+      "worst_per_case_range": [
+        0.9857500000000003,
+        0.9889000000000003
+      ],
+      "all_cores_range": [
+        0.9857500000000003,
+        0.9984500000000003
+      ],
+      "both_arms_worst_per_case_range": [
+        0.98575,
+        0.9889
+      ],
+      "both_arm_all_cores_range": [
+        0.98575,
+        0.99845
+      ]
+    },
+    "all_cores": {
+      "cases": 27,
+      "cores": 135,
+      "worst_per_case_range": [
+        0.9857500000000003,
+        0.9889500000000003
+      ],
+      "all_cores_range": [
+        0.9857500000000003,
+        0.9984500000000003
+      ],
+      "both_arms_worst_per_case_range": [
+        0.98575,
+        0.9889
+      ],
+      "both_arm_all_cores_range": [
+        0.98575,
+        0.99845
+      ]
+    },
+    "case_rows": [
+      {
+        "na": 0.01,
+        "wave_nm": 200.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9925500000000003,
+          0.9918500000000003,
+          0.9914000000000003,
+          0.9868000000000003,
+          0.9952000000000003
+        ],
+        "worst_midpoint_capture": 0.9868000000000003,
+        "both_arms_worst_capture": 0.9868,
+        "both_arm_self_capture_by_core": [
+          0.9925,
+          0.9918,
+          0.9914,
+          0.9868,
+          0.9952
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907049426502967
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9925000000000004,
+          0.9918000000000003,
+          0.9914000000000003,
+          0.9868500000000002,
+          0.9952000000000003
+        ],
+        "worst_midpoint_capture": 0.9868500000000002,
+        "both_arms_worst_capture": 0.98685,
+        "both_arm_self_capture_by_core": [
+          0.9925,
+          0.9918,
+          0.9914,
+          0.98685,
+          0.9952
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9925000000000004,
+          0.9918500000000003,
+          0.9914000000000003,
+          0.9868500000000002,
+          0.9952500000000003
+        ],
+        "worst_midpoint_capture": 0.9868500000000002,
+        "both_arms_worst_capture": 0.9867,
+        "both_arm_self_capture_by_core": [
+          0.9925,
+          0.99175,
+          0.9914,
+          0.9867,
+          0.9952
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907017003096614
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 400.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9943000000000003,
+          0.9945500000000003,
+          0.9885000000000004,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9885000000000004,
+        "both_arms_worst_capture": 0.98845,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9943,
+          0.9944,
+          0.98845,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976680944779748
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9943000000000003,
+          0.9944000000000003,
+          0.9884500000000003,
+          0.9984500000000003
+        ],
+        "worst_midpoint_capture": 0.9884500000000003,
+        "both_arms_worst_capture": 0.98845,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9943,
+          0.9944,
+          0.98845,
+          0.99845
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9999999999999999
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9943000000000003,
+          0.9944000000000003,
+          0.9884500000000003,
+          0.9984500000000003
+        ],
+        "worst_midpoint_capture": 0.9884500000000003,
+        "both_arms_worst_capture": 0.98845,
+        "both_arm_self_capture_by_core": [
+          0.9947,
+          0.99425,
+          0.9944,
+          0.98845,
+          0.99845
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976678355805834
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 600.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9946000000000004,
+          0.9947000000000004,
+          0.9889500000000003,
+          0.9983000000000003
+        ],
+        "worst_midpoint_capture": 0.9889500000000003,
+        "both_arms_worst_capture": 0.9889,
+        "both_arm_self_capture_by_core": [
+          0.9947,
+          0.9946,
+          0.9947,
+          0.9889,
+          0.99825
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989626628507755
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9946000000000004,
+          0.9947500000000002,
+          0.9889000000000003,
+          0.9983000000000003
+        ],
+        "worst_midpoint_capture": 0.9889000000000003,
+        "both_arms_worst_capture": 0.9889,
+        "both_arm_self_capture_by_core": [
+          0.9947,
+          0.9946,
+          0.99475,
+          0.9889,
+          0.9983
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9999999999999999
+      },
+      {
+        "na": 0.01,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9947000000000004,
+          0.9946000000000004,
+          0.9947000000000004,
+          0.9888000000000003,
+          0.9983000000000003
+        ],
+        "worst_midpoint_capture": 0.9888000000000003,
+        "both_arms_worst_capture": 0.9888,
+        "both_arm_self_capture_by_core": [
+          0.99465,
+          0.9945,
+          0.9947,
+          0.9888,
+          0.9983
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989628973923964
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 200.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9914000000000003,
+          0.9908500000000003,
+          0.9902500000000003,
+          0.9864000000000003,
+          0.9937000000000002
+        ],
+        "worst_midpoint_capture": 0.9864000000000003,
+        "both_arms_worst_capture": 0.98635,
+        "both_arm_self_capture_by_core": [
+          0.9913,
+          0.99085,
+          0.9902,
+          0.98635,
+          0.9937
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907012873648772
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9913500000000004,
+          0.9908500000000003,
+          0.9903000000000003,
+          0.9863500000000003,
+          0.9937000000000002
+        ],
+        "worst_midpoint_capture": 0.9863500000000003,
+        "both_arms_worst_capture": 0.98635,
+        "both_arm_self_capture_by_core": [
+          0.99135,
+          0.99085,
+          0.9903,
+          0.98635,
+          0.9937
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9913500000000004,
+          0.9909000000000003,
+          0.9903000000000003,
+          0.9863000000000003,
+          0.9937500000000004
+        ],
+        "worst_midpoint_capture": 0.9863000000000003,
+        "both_arms_worst_capture": 0.98625,
+        "both_arm_self_capture_by_core": [
+          0.9913,
+          0.9908,
+          0.9903,
+          0.98625,
+          0.9937
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.990701980452929
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 400.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9943000000000003,
+          0.9945500000000003,
+          0.9885500000000003,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9885500000000003,
+        "both_arms_worst_capture": 0.9885,
+        "both_arm_self_capture_by_core": [
+          0.9948,
+          0.9943,
+          0.9945,
+          0.9885,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.997668488893297
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9943000000000003,
+          0.9945000000000004,
+          0.9885000000000004,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9885000000000004,
+        "both_arms_worst_capture": 0.9885,
+        "both_arm_self_capture_by_core": [
+          0.9948,
+          0.9943,
+          0.9945,
+          0.9885,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948000000000004,
+          0.9943500000000003,
+          0.9944500000000003,
+          0.9884500000000003,
+          0.9984500000000003
+        ],
+        "worst_midpoint_capture": 0.9884500000000003,
+        "both_arms_worst_capture": 0.98845,
+        "both_arm_self_capture_by_core": [
+          0.9948,
+          0.9943,
+          0.99435,
+          0.98845,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976682734253834
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 600.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9945500000000003,
+          0.9944500000000003,
+          0.9888500000000003,
+          0.9983500000000003
+        ],
+        "worst_midpoint_capture": 0.9888500000000003,
+        "both_arms_worst_capture": 0.9888,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9945,
+          0.99435,
+          0.9888,
+          0.99835
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989628249330195
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9945000000000004,
+          0.9945000000000004,
+          0.9888500000000003,
+          0.9983500000000003
+        ],
+        "worst_midpoint_capture": 0.9888500000000003,
+        "both_arms_worst_capture": 0.98885,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9945,
+          0.9945,
+          0.98885,
+          0.99835
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.0125,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9945500000000003,
+          0.9945000000000004,
+          0.9888000000000003,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9888000000000003,
+        "both_arms_worst_capture": 0.9888,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9945,
+          0.9945,
+          0.9888,
+          0.99835
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989628119688997
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 200.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9901000000000003,
+          0.9895000000000003,
+          0.9893500000000004,
+          0.9858000000000003,
+          0.9926500000000003
+        ],
+        "worst_midpoint_capture": 0.9858000000000003,
+        "both_arms_worst_capture": 0.98575,
+        "both_arm_self_capture_by_core": [
+          0.9901,
+          0.9895,
+          0.9893,
+          0.98575,
+          0.99265
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.990705522295953
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 200.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9901000000000003,
+          0.9895500000000004,
+          0.9893000000000003,
+          0.9857500000000003,
+          0.9926500000000003
+        ],
+        "worst_midpoint_capture": 0.9857500000000003,
+        "both_arms_worst_capture": 0.98575,
+        "both_arm_self_capture_by_core": [
+          0.9901,
+          0.98955,
+          0.9893,
+          0.98575,
+          0.99265
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9999999999999999
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 200.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9900500000000003,
+          0.9894500000000004,
+          0.9893000000000003,
+          0.9857500000000003,
+          0.9926500000000003
+        ],
+        "worst_midpoint_capture": 0.9857500000000003,
+        "both_arms_worst_capture": 0.98575,
+        "both_arm_self_capture_by_core": [
+          0.99005,
+          0.9894,
+          0.9893,
+          0.98575,
+          0.99265
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9907050731701194
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 400.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9943500000000003,
+          0.9946000000000004,
+          0.9887500000000004,
+          0.9984500000000003
+        ],
+        "worst_midpoint_capture": 0.9887500000000004,
+        "both_arms_worst_capture": 0.9886,
+        "both_arm_self_capture_by_core": [
+          0.99485,
+          0.9943,
+          0.99455,
+          0.9886,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976685780716807
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 400.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9943500000000003,
+          0.9945500000000003,
+          0.9886000000000004,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9886000000000004,
+        "both_arms_worst_capture": 0.9886,
+        "both_arm_self_capture_by_core": [
+          0.99485,
+          0.99435,
+          0.99455,
+          0.9886,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 400.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9948500000000002,
+          0.9943500000000003,
+          0.9944500000000003,
+          0.9885500000000003,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9885500000000003,
+        "both_arms_worst_capture": 0.98855,
+        "both_arm_self_capture_by_core": [
+          0.99485,
+          0.99435,
+          0.99445,
+          0.98855,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9976683662827921
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 600.0,
+        "opd_mm": -8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9946000000000004,
+          0.9945000000000004,
+          0.9889500000000003,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9889500000000003,
+        "both_arms_worst_capture": 0.98885,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9946,
+          0.9945,
+          0.98885,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989627619155476
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 600.0,
+        "opd_mm": 0.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9946000000000004,
+          0.9945000000000004,
+          0.9888500000000003,
+          0.9984000000000003
+        ],
+        "worst_midpoint_capture": 0.9888500000000003,
+        "both_arms_worst_capture": 0.98885,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.9946,
+          0.9945,
+          0.98885,
+          0.9984
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 1.0
+      },
+      {
+        "na": 0.015,
+        "wave_nm": 600.0,
+        "opd_mm": 8.0,
+        "self_capture_by_core": [
+          0.9947500000000002,
+          0.9945500000000003,
+          0.9944500000000003,
+          0.9888500000000003,
+          0.9983500000000003
+        ],
+        "worst_midpoint_capture": 0.9888500000000003,
+        "both_arms_worst_capture": 0.98885,
+        "both_arm_self_capture_by_core": [
+          0.99475,
+          0.99445,
+          0.99445,
+          0.98885,
+          0.99835
+        ],
+        "max_off_diagonal_count": 0,
+        "worst_disk_visibility": 0.9989627541505107
+      }
+    ]
+  }
+}

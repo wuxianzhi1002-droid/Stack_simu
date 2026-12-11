@@ -1,0 +1,21 @@
+{
+  "illumination/EQ99X": 0.3037963104249287,
+  "illumination/OAP1": 2.9546870116581117,
+  "illumination/FS": 1.999999136160328,
+  "illumination/OAP2": 7.014627559582749,
+  "illumination/AS": 1.5239899597592264,
+  "illumination/M_illum": 2.4228019609629268,
+  "illumination/OAP3": 2.1859079300553352,
+  "illumination/BS1_front": 3.062296729703901,
+  "illumination/BS1_rear": 1.8638500561047622,
+  "illumination/RF_Sample": 3.0658793106693603,
+  "return/RF_Sample": 3.0237826007184854,
+  "return/BS1": 1.5120064965285909,
+  "return/OAP4": 2.838070661179591,
+  "return/BS2": 6.704731958332339,
+  "return/Comp": 11.794890304422779,
+  "return/M_fixed": 3.824936101875141,
+  "return/OAP5": 4.874006277481764,
+  "return/Detector": 0.3538320968461451,
+  "return/M_scan": 3.833971521410044
+}
