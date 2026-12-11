@@ -2,7 +2,7 @@
 type: code_note
 status: reviewed
 created: 2026-10-14
-updated: 2026-11-02
+updated: 2026-12-09
 sources:
   - ../../work/02_analysis_code/
   - ../组会汇报/notes.md
@@ -10,6 +10,96 @@ tags: [code-index, simulation, inverse, GPU, maintenance]
 ---
 
 # analysis_code 完整代码功能索引
+
+## 2026-12-09 外置五路 FTS 第二阶段非线性盲反演重算（`_v2`，接入 `_v2` 无碰撞光路与 `_v3` 谱域契约）
+
+仅属第二批第二阶段盲反演重算任务（`_20261208_v2`，`_v1`、光路 `_v2` 与辐射 `_v3` 均零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/`；正式报告见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告_v2.md`。运行环境为本机 Python `3.12.4`（单线程 BLAS、`--workers 6 --resume`），当前验证等级为 **L2**（零噪声闭合、318 项断点/审计封存、1,020 次求解终值精确复核、12 组 `8×` 有限窗口同条件收敛；尚未接入实机标定与 Tier-2 全波场样本，未建立 L3 科学有效性）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_stage2_mc_20261208_v2/instrument_calibration.py` | 源码 SHA-256 为 `381bb30a90282b3237a127bbf3b554c888f15ce53e011ec9604e1c9526370d81`。仅读取 `_v3` 空机 PEC 单位复交叉项的 `9` 个扫描 OPD 节点相位斜率，反演各芯独立有效波数偏移（中心芯 $+0.1075\ \mathrm{ppm}$、离轴四芯 $+1.4534	ext{–}+1.4654\ \mathrm{ppm}$）；输出 `instrument_frequency_calibration.npz`（SHA-256 `59280878876a55d12f1086e304968a05b0d006513dce9612aba7562453893560`）；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/spectral_acquisition.py` | 源码 SHA-256 为 `23bbd3a8a9cef69299b84062fb6b4b7e0fc7e91d4d5a5236dd4492f88d4ac155`。强校验 `_v3` `spectral_transfer_v3.npz`（SHA-256 `6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e`），通过半扫描 `5` 节点 Chebyshev–Lobatto 插值与 rFFT 构建逐芯逐臂功率与条纹模型（插值误差 $< 3.55	imes 10^{-8}$，FFT 闭合 $< 1.96	imes 10^{-12}$）；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/monitor.py` | 源码 SHA-256 为 `8d3f7388daaed67360442034f62abe433e96231e3b9f10e9b540cacf0d4802f6`。提供 `tap_fraction`、`colored_lamp`、`acquire_monitor`，建模 `0.25%` 抽样、$12\%$ 色倾、$350\ \mathrm{Hz}$ 带宽、$150\ \mu\mathrm{s}$ 时延、`16-bit` ADC 与 `0.2%` 增益误差的独立物理监测通道（实测监测相对灰度 RMS 中位数 $0.0015712$）；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/stage2_noise_generator.py` | 源码 SHA-256 为 `0e69ba777a7d96f5abf448d6ed021f85971b41d1dc1dd83ba251060e8d11c8d0`。定义 `310` 个正式工况（`MC-1` `120`、`MC-2` `60` 含 `C4a/C4b` 消融、`MC-3` `30`、`MC-4` `100` 双向 ZPD）与 `smoke`/`finite_audit` 各 `4` 工况，生成 `53,334` 有效频点盲观测比与参考 SNR；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/stage2_blind_solver.py` | 源码 SHA-256 为 `731db9cd08b3877aed42376f974a6a4a9fa1d3eda347606e3f7e773c89e625f5`。实现 `CalibratedPointModel`、`HybridPointModel`（`1D` 膜系 + 逐芯校准相位）、`fit_weights`（`51` 点平滑）、`compare_residuals` 与 `solve`（终值全部经精确模型复核，最大混合/精确加权 RMS 差 $2.798	imes 10^{-6}$）；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/stage2_runner.py` | 源码 SHA-256 为 `56c324899e91c0bab9c30113ee2c9f5d76b4f06367c074a322aa007ac62664dd`。调度 `zero`、`benchmark`、`smoke`、`mc1`–`mc4` 与 `finite_audit`，执行指纹一致性校验与原子 JSON 断点 `--resume`；全部批次正常完成。 |
+| `external_fts_stage2_mc_20261208_v2/finite_audit.py` | 源码 SHA-256 为 `58fcb2e3ba2e3bcf4c5d34489207bb2a8540c86d7cfeb4910df1b74dc813bf06`。在同观测同权重下对比点模型与 `8×` `PecFilon` 有限口径局部重拟合，并输出旧点雅可比试步诊断与有限差分精确收敛结果（`12/12` 收敛，最大腔长差 $0.00939\ \mathrm{nm}$）；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/stage2_score_and_report.py` | 源码 SHA-256 为 `1f717237eba7fb843095dfd001c001eb61a763b0235d6a28800d3131b5b82ef1`。封存 `318` 项检查点/审计哈希至 `pre_score_sealed_hashes.json`，生成 `2,040` 行 `stage2_all_cases.csv`、含 Wilson $95\%$ 区间的 `stage2_summary.json`、`stage2_manifest.json` 及 `4` 幅 PNG 图件；L2 校验通过。 |
+| `external_fts_stage2_mc_20261208_v2/verify_inputs.py` | 源码 SHA-256 为 `18a95f73f8f760b1262bed98ea66318e092ab93c130506e5b6600e357c35b693`。执行 `25,728` 项跨阶段冻结文件（含 `_v1`、光路 `_v2` 与辐射 `_v3`）快照与前后一致校验。 |
+| `external_fts_stage2_mc_20261208_v2/REPRODUCE.md` | SHA-256 为 `7e870e6de29fa84c9b519243292d760ada3f538a4f3269e81726a86dab322669`。记录环境、执行命令、参数/监测口径、前序未标定/基准记录、实际壁钟耗时与 L2 边界。 |
+| `external_fts_stage2_mc_20261208_v2/plot_figures_ols_by_tier.py` | 源码 SHA-256 为 `8cd52b47a77055c2690a40bbc214d912a97fd0cd47eb55841f253819e3c6d57f`（Python 3.12.4、NumPy 1.26.4、Matplotlib 3.8.4）。只读读取 `stage2_summary.json`，筛选 `reference == "theta_opt"` 且 `solver == "ols"`，按批次与扰动档位（`tier`）完全拆分重绘至 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/figures/ols_by_tier/` 下 `7` 幅独立 PNG（不覆盖原封存图件与 `stage2_score_and_report.py`）；L1 执行与图像核验通过。 |
+| `external_fts_stage2_mc_20261208_v2/REPRODUCE_ols_by_tier.md` | 记录 `plot_figures_ols_by_tier.py` 的环境依赖、筛选/分档口径、执行命令、`7` 幅输出图像 SHA-256 及 L1 验证状态。 |
+
+## 2026-12-08 高通量外置 FTS 辐射桥偏振/界面口径修正与分端口谱域接口（v3）
+
+仅属第一批高通量光路辐射口径勘误与 Stage 2 逐芯/逐臂/逐端口谱域传递契约导出任务（`_v3`，`_v1`/`_v2` 保持零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v3/`；勘误同步见 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`。在默认 Python `3.12.4` + 隔离 `optiland==0.6.1` 运行；当前验证等级为 **L2**（偏振正交转换、裸石英三步核对、27 工况计数矩阵重放、无源性与调制上界闭合均通过；尚待 Stage 2 接入重算与实测镀膜相位）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_high_throughput_optiland_20261208_v3/polarized_paths.py` | 源码 SHA-256 为 `fb1abc42bcec2df7cb74ea7be2583e031b5d8b2fcdf8650c6d0ba72848488247`。实现 `polarization_transfer`（校验 `BS1` 至 `BS2` 经 `OAP4` 正交 $s\leftrightarrow p$ 转换）、`fresnel`、`solve_paths`（按 `Port_1`/`Port_2` 与 `A_fixed`/`B_scan` 真实界面序列输出 `interface_field`、`bs2_launch_field`、`system_arm_field`）与 `historical_uncoated`（复现 $0.180690 \to 0.038766 \to 0.035388\ \mu\mathrm{W}$ 三步审计闭合）；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v3/relay_transfer.py` | 源码 SHA-256 为 `6229e0c5d2513aee7afa2746d7a35e145a308d669a096ecd95c11d4a7e6bf5d9`。实现 `trace_port2`（追踪 `BS2` 互补方向 $50\ \mathrm{mm}$ 参考面）、`captures`（严格区分 `A_fixed`/`B_scan`/`joint`/`midpoint`）、`residual_statistics`、`geometry_transfer`（精确重放 `_v2` 全部 27 工况计数矩阵与 135 项中点可见度）与 `wavelength_interp`；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v3/spectral_contract.py` | 源码 SHA-256 为 `385adbce505bbe2f98e6db7f9ce4066b58034ec073bcf1ab0d88ff4270b8c651`。提供 `spectrum_grid`（构造 `53,410` 点升序网格并精确对齐 Stage 1 `53,334` 频点）、`port_geometry`、`spectral_powers`、`assemble` 与 `field_contract`（定义 `spectral_transfer_v3.npz` 全部字段轴序、单位与符号约定）；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v3/radiometric_noise_bridge_v3.py` | 源码 SHA-256 为 `9b772e6238e0aca18818006a98fed40532df3af5a4ff6a214fa494dc20bf4ae7`。统筹生成 `spectral_transfer_v3.npz`（SHA-256 `6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e`）、`radiometric_stage2_workpoint_v3.json`、`radiometric_stage2_workpoint_v3.csv`（40 行 `Port 1` 重标定 Stage 1 伴随 DFT 对照）及 `figures/` 下 2 幅 `_v3` 图件；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v3/verify_v3.py` | 源码 SHA-256 为 `48018d3d580d651f28933a9f5ef509489c2b34361f1140ab3c55d40a4bcc5111`。提供 `snapshot`、`seal`、`verify` 三模式，核验 25,715 个冻结目录文件前后零变化、`_v2` 已公布 30 项文件、11 个 `_v3` 文件 SHA-256 及 NPZ 契约与调制上界；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v3/REPRODUCE.md` | SHA-256 为 `4aa174e93c31511c6a1bafda6131cf578d0eb42cc886645c7ea15a66d4d3e3d6`。记录 `_v3` 环境、执行顺序、物理口径与 L2 验证边界。 |
+
+## 2026-12-08 高通量外置 FTS 无碰撞三维光路重构与实体审计（v2）
+
+仅属高通量外置五路 FTS 无碰撞三维光路重构与实体审计任务（`_v2`，保留 `_v1` 零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v2/`；报告见 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`。Optiland 追迹通过 `run_optics.py` 将本地缓存 `optiland==0.6.1` wheel 隔离解包至产物目录 `runtime/` 运行（基于 `work/06_environment/open_optics_validation_20261001/Scripts/python.exe`，不修改共享环境），辐射衔接与最终清单核验在默认 Anaconda Python `3.12.4` 运行。当前验证等级为 **L2**（局部几何追迹、凸包实体分离审计与标量辐射情景；尚未执行 POP 矢量衍射及逐臂逐端口谱域接口下的第二阶段盲反演，亦未建立 L3 科学有效性）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_high_throughput_optiland_20261208_v2/audit_v1.py` | 源码 SHA-256 为 `61e338550a1604a30c8958e67ad612c7e9fcc0b0d3ca4f09e6e431cef07afad8`。不导入 `_v1` 代码，直接读取 `_v1` 冻结 JSON 并独立重建抛物面方程与线段距离；提供 `unit`、`segment_closest`、`calculate`；输出 `v1_read_only_audit.json`（证实 `OAP2` 有效口径 $Z_{\max}=+7.486\ \mathrm{mm}$、外径 $+9.964\ \mathrm{mm}$ 及探测腿与 `OAP4`→`BS2` 光束 $0.000\ \mathrm{mm}$ 交叉）；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/optiland_primitives.py` | 源码 SHA-256 为 `b895abd3749c78e2d812b717be5e07f6c75750cf8b93594aa0ba661b335ed09e`。封装基于 Optiland `0.6.1` 的三维 $45^\circ$ OAP、平面镜、色散平板与光阑刚体追迹基元，加载冻结 C79-80 折射率与 EQ-99X 谱；内置双向闭合（方向误差 $9.49\times 10^{-16}$、焦斑误差 $2.04\times 10^{-14}\ \mathrm{mm}$）、U/Z 对比与平板解析自测，输出 `optiland_primitives_verification.json`；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/kohler_illuminator_optiland.py` | 源码 SHA-256 为 `7554358c2ad55c4cfe296f643330a0ea261e2740ac767ba07198d71f97a2567e`。实现照明链折叠重构：将 `M_illum`（统一 1-inch，$R_{\mathrm{outer}}=12.70\ \mathrm{mm}$、$R_{\mathrm{CA}}=11.43\ \mathrm{mm}$）移至 `AS` 后 $41.6\ \mathrm{mm}$、`OAP3` 前 $60.0\ \mathrm{mm}$（保持折叠光程 $101.6\ \mathrm{mm}$），将 `OAP2` 下沉至 $Z=-61.494\ \mathrm{mm}$；输出 `kohler_verification.json` 与 `kohler_sample_rays_400nm.npz`；L2 校验通过（$400\ \mathrm{nm}$ $\mathrm{NA}=0.0125$ 单芯功率 $82.010\ \mu\mathrm{W}$、均匀性 $0.9325$、200k vs 600k 最大差 $1.9063\%$）。 |
+| `external_fts_high_throughput_optiland_20261208_v2/return_fts_relay_optiland.py` | 源码 SHA-256 为 `fdf251d1f7cd7696615f5bd292c265817bcb1e8679259ebb10e4a88b4a72a90c`。实现返回中继与 FTS 重构：`OAP4`→`BS2` 增至 $282\ \mathrm{mm}$、`BS2`→`OAP5` 增至 $175\ \mathrm{mm}$、双臂各 $112\ \mathrm{mm}$、补偿板距 `BS2` $56\ \mathrm{mm}$，U 型探测腿全程位于 `-X` 侧；覆盖 27 工况（135 芯）与每芯 $20{,}000$ 射线，输出 `return_fts_verification.json` 与 `return_spot_data.npz`；L2 校验通过（U 型最大 RMS $0.04195\ \mu\mathrm{m}$、$200\ \mathrm{nm}$ $+8\ \mathrm{mm}$ OPD 可见度 $0.990702$、双臂自接收 $98.575\%\text{–}99.845\%$、零非对角几何计数）。 |
+| `external_fts_high_throughput_optiland_20261208_v2/geometry_solids.py` | 源码 SHA-256 为 `0b27b5521a794f6355ed2bae0bbaa9560ace1b568ddc28ffd0b4dee0e19bd4c6`。实现有限凸包与原对偶支撑函数间隙求解库，含 `Cylinder`、`Box`、`OAP`（真实负矢高抛物面支撑与边缘采样）、`Capsule`、`closest_simplex` 与 `clearance`（$2\times 10^{-6}\ \mathrm{mm}$ 容差）；被 `mechanical_audit.py` 与 `plot_layout.py` 调用；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/mechanical_audit.py` | 源码 SHA-256 为 `4ba4213c0c1a0d72196401f96caaf9750a739308d0a5286f9cfb4f9e9168051d`。构建全系统 16 组件真实光学面、镜坯与保守商用镜座（含 `M_scan` $\pm 4\ \mathrm{mm}$ 扫掠及位移台、探测器 $40\ \mathrm{mm}$ 架、$\mathrm{NA}=0.015$ 最宽光束包络）并执行空气侧与四类零碰撞检查；输出 `mechanical_clearance_audit.json`（全部 7 项几何门禁 `true`）；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/verify_beam_envelopes.py` | 源码 SHA-256 为 `fa35e6031ebea8bb603e357b4280f9c986d59e56ebf6cdc58923594404f9c439`。提供 `bounds_check`，以照明 $600{,}000$ 射线/波长与返回 $\mathrm{NA}=0.015$ 九个扫描位置每芯 $20{,}000$ 射线的 Optiland 命中极值独立复核全部解析光束胶囊包络；输出 `beam_envelope_trace_hits.json`；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/plot_layout.py` | 源码 SHA-256 为 `2ec8d33b55aa7139917dae4719d29139440c91fd661ef75492bbf53528b58121`。读取几何与实体包络，绘制含 `X–Y` 俯视、`Y–Z` 侧视、3D 视图及晶圆近景侧视放大的 `figures/optical_layout_3d_2d.png`；L1/L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/run_optics.py` | 源码 SHA-256 为 `f098e70d6d4a0d148fa2ec24dadd171974732ee01325e1a0c4d6e391647eb345`。统一追迹入口，将缓存 `optiland==0.6.1` wheel 解包至产物 `runtime/` 并严格校验版本，依次调度 `primitives`、`kohler`、`return`、`beam`、`audit`、`layout` 六阶段执行。 |
+| `external_fts_high_throughput_optiland_20261208_v2/radiometric_noise_bridge.py` | 源码 SHA-256 为 `1e5e5f5edf3e2fc883ca663b4b75e98d56fff06310d6a58ba225030ff37bb3d6`。计算 `_v2` 标量膜系单芯功率（`Metal_5050` $1.536\ \mu\mathrm{W}$、双端口代理 $3.073\ \mu\mathrm{W}$、`Diel_5050` $3.743\ \mu\mathrm{W}$），并调用冻结第一阶段伴随 DFT 算子评估线性 OLS/Fisher $1\sigma_L$；输出 `radiometric_stage2_workpoint.json/csv` 与其余 3 幅验证图；L2 标量口径校验通过。 |
+| `external_fts_high_throughput_optiland_20261208_v2/finalize_verification.py` | 源码 SHA-256 为 `04dcfe92a2be16cc9bd83ba3d2663a2337c32d169484845fd446693c5642cd7b`。汇总 7 项几何门禁与 11 项数值门禁生成 `verification_summary.json`，封存 30 个本版文件与 115 个冻结输入至 `design_verification_manifest.json`，并支持 `--verify` 独立重算校验。 |
+| `external_fts_high_throughput_optiland_20261208_v2/REPRODUCE.md` | SHA-256 为 `8e0bf2fee4ed55ffecf20bf7c954746778ffc4ff1fd533d3e6c1efe7975f2ffd`。记录隔离 `optiland==0.6.1` 运行方式、逐阶段执行命令、参数约定、产物清单与 L2 边界。 |
+| `external_fts_high_throughput_optiland_20261208_v2/TASK_STATE.md` | SHA-256 为 `7bcdf42aeead60bd2f2c601922fc2cc6f3ee0a9ab34e3ba8e487969fb5896d45`。记录 `_v2` 阶段执行状态、关键指标与验证边界。 |
+
+## 2026-12-05 外置五路 FTS 全链路含噪误差预算第二阶段非线性盲反演
+
+仅属外置五路 FTS 全链路含噪误差分析任务第二阶段非线性蒙特卡洛盲反演。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_stage2_mc_20261204_v1/`；报告见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告.md`。运行环境为 Windows 11 本机 CPU（Python 3.12.4、NumPy 1.26.4、SciPy 1.13.1、Matplotlib 3.8.4，`OPENBLAS_NUM_THREADS=1`、`OMP_NUM_THREADS=1`、`MKL_NUM_THREADS=1`），锚定高通量工作点 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261204_v1/radiometric_stage2_workpoint.json`（$3.745 / 3.074 / 1.537\ \mu\mathrm{W}$）与冻结基线 `work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/fit.json`、`score.json`。当前验证等级为 L2（尚未包含 Tier-2 三维精细波场采样重仿真、POP 衍射及实机硬件标定）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_stage2_mc_20261204_v1/stage2_noise_generator.py` | 源码 SHA-256 为 `eabba5ee5718c5b2098f6193ce1fafabd27f4953b795ff754bd10c7bf7ccf2fb`。按工况随机种子合成全链路时域干涉读数与参考谱：含 24-bit ADC 量化、$10\ \mathrm{Hz}$ $1/f$ 转角光源起伏 $A_1$、$C_{4a}/C_{4b}$ 扫描间漂移 $0.01\times$ 缩尺、$B_{1b}$ 消光系数非负截断及 4 阶多项式去直流；按 `real_proj`、`mag_ratio`、`phase_corr_cal`（扣除每通道固有斜率）生成盲观测字典；L2 零噪声与 smoke 校验通过。 |
+| `external_fts_stage2_mc_20261204_v1/stage2_blind_solver.py` | 源码 SHA-256 为 `8f4e72f231126e53ad78c4d7c0242c78aa3a4e935f24c6bea862ccf247446975`。实现无真值盲反演求解器：遵循 `fit_seven_de_v3` 超参（种群 56、40 代、24 倍降采样、500 格剖面、12 路局部候选），先做全谱 $53{,}334$ 频点有界等权最小二乘 `OLS`，再以每路 51 频点均匀平滑参考 SNR（$\mathrm{SNR}\ge 2.0$ 掩膜）构造加权目标 `WLS` 并择优精细求解；51 频点平滑消除了原始单频点 SNR 权重与分母共噪引起的约 $-0.25\ \mathrm{nm}$ 腔长偏差；L2 校验通过。 |
+| `external_fts_stage2_mc_20261204_v1/stage2_runner.py` | 源码 SHA-256 为 `bbd6c0f437268c8667a3fe3bdbbbda5bcdb10b8e79068e4fbfa4136188267b65`。基于 `ProcessPoolExecutor` 执行 `zero`、`benchmark`、`smoke`、`mc1`（120 工况）、`mc2`（100 工况）、`mc3`（40 工况）、`mc4`（30 工况）与 `finite_audit`（4 个 $8\times 8$ 高保真复核工况），支持源码与输入指纹校验及原子检查点 `--resume`；全部生产批次已以退出码 `0` 完成。 |
+| `external_fts_stage2_mc_20261204_v1/stage2_score_and_report.py` | 源码 SHA-256 为 `6deaab1793e6d9d74eb279760e91fddca1a6b3370843eef029c66ae13e8d3f7a`。先将 294 个普通检查点（290 正式 MC 加 4 smoke）与 4 个 `finite_audit` 文件 SHA-256 封存至 `pre_score_sealed_hashes.json`，再读取双评分基准（$\theta_{\mathrm{opt}}$ 与 $\theta_{\mathrm{true}}$）计算 1,424 条评分记录、跳纹率与触边率；输出 `stage2_all_cases.csv`、`stage2_summary.json`、`stage2_manifest.json` 及 `figures/` 下 4 幅汇总图；L2 校验通过。 |
+| `external_fts_stage2_mc_20261204_v1/REPRODUCE.md` | SHA-256 为 `05a90b7ef0b6d8dc01eb9f42d4338a98cf80bd22daeac98a49ca217a80dba239`。记录各批次执行命令、单线程 BLAS 环境变量、依赖版本、输入基准路径、全部清单 SHA-256 及 L2 校验范围。 |
+
+## 2026-12-04 高通量外置 FTS 柯勒照明与共轭迈克尔逊光路设计验证
+
+仅属高通量外置五路 FTS 光路设计验证任务。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261204_v1/`；报告见 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告.md`。Optiland 追迹在本地 `open_optics_validation_20261001` 环境（Optiland `0.6.1`、NumPy `1.26.4`、SciPy `1.13.1`、Matplotlib `3.8.4`）运行，辐射与噪声衔接在默认 Anaconda Python `3.12.4` 运行；只读复用 EQ-99X 辐亮度表、C79-80 节点折射率与第一阶段伴随 DFT 模块。当前验证等级为 L2（尚未包含 POP 矢量衍射传播及第二阶段非线性盲反演）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_high_throughput_optiland_20261204_v1/optiland_primitives.py` | 源码 SHA-256 为 `62f32f755086f6b200392ad461fdc29d8f3ade971483e41e1ef5b8201e831f72`。封装基于原生 Optiland `0.6.1` 的三维 $45^\circ$ OAP、平面反射镜、色散介质平板与圆孔光阑全局刚体追迹基元，并加载 C79-80 折射率与 EQ-99X 谱；内置 L2 自测（OAP45 双向方向差 $9.49\times 10^{-16}$、焦斑差 $2.04\times 10^{-14}\ \mathrm{mm}$、U/Z 慧差对比与 $45^\circ$ 平板解析差 $1.78\times 10^{-15}\ \mathrm{mm}$）全部通过。 |
+| `external_fts_high_throughput_optiland_20261204_v1/kohler_illuminator_optiland.py` | 源码 SHA-256 为 `6e20d56ab75b62e2a5273f3e06be1b4cf4197c87f6e1fe6f0ad4850d009f9980`。追迹全反射 $45^\circ$ OAP 柯勒照明链（$\mathrm{EFL}_1/\mathrm{EFL}_2/\mathrm{EFL}_3=25.4/406.4/101.6\ \mathrm{mm}$、$D_{\mathrm{FS}}=4.0\ \mathrm{mm}$、三档 `AS`），固定种子 `20261204`；输出 `kohler_verification.json` 与 `kohler_sample_rays_400nm.npz`；L2 检验通过（200k vs 600k 射线收敛最大相对差 $1.91\%$、五芯均匀性 $0.933\text{–}0.969$、空气远心度 $< 0.13\ \mathrm{mrad}$）。 |
+| `external_fts_high_throughput_optiland_20261204_v1/return_fts_relay_optiland.py` | 源码 SHA-256 为 `3210ffc50fc7f08aedd93c0a84929bb85e5019cbdd35538f134ebdbb4fbca8f3`。追迹样品返回光束经 BS1 空气侧表面反射、OAP4 准直、补偿板匹配外置迈克尔逊及共侧 U 型 OAP5 五芯 `1:1` 成像；输出 `return_fts_verification.json` 与 `return_spot_data.npz`；L2 核验通过（U 型最大 RMS 像斑 $0.0386\ \mu\mathrm{m}$、自接收 $\ge 98.7\%$、相邻串扰严格 $0.000$、$200\ \mathrm{nm}$ $+8\ \mathrm{mm}$ OPD 最低可见度 $0.9907$、全系统 16 组件最小边缘净空 $+10.7\ \mathrm{mm}$）。 |
+| `external_fts_high_throughput_optiland_20261204_v1/radiometric_noise_bridge.py` | 源码 SHA-256 为 `e62af029cede04184c3959620faeabbb3f68ded6af268eb2a71b70de169db275`。综合 7 面 DUV-Al 反射与 `Metal_5050` / `Diel_5050` / 裸石英对照，计算端到端 $200\text{–}600\ \mathrm{nm}$ 单芯接收功率（$1.54\text{–}4.52\ \mu\mathrm{W}$），并调用第一阶段伴随 DFT 算子计算精确工作点腔长精度；输出 `radiometric_stage2_workpoint.json/csv`、4 幅汇总图及 `design_verification_manifest.json`；L2 校验通过。 |
+| `external_fts_high_throughput_optiland_20261204_v1/REPRODUCE.md` | SHA-256 为 `a063cc78a489c85ebfa948f5494626738ea10e98244cbb2ae3ab1797760f340a`。记录双 Python 环境执行顺序、只读输入、种子 `20261204`、产物清单与 L2 边界。 |
+
+## 2026-12-04 外置五路 FTS 全链路含噪误差预算第一阶段
+
+仅属外置五路 FTS 全链路含噪误差分析任务第一阶段。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/`；报告见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第一阶段误差预算报告.md`。运行环境为 Windows 11 本机 CPU（Python 3.12.4、NumPy 1.26.4、SciPy 1.13.1、Pandas 2.2.2、Matplotlib 3.8.4），只读复用冻结输入 `work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/collected_01/output/guard_filon_correction_01/data.npz` 与 `wiki/02_Literature/Materials/EQ-99X_datasheet_digitized_220_580nm_5nm.csv`。当前验证等级为 L2（第二阶段非线性盲反演尚未执行）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `external_fts_noise_budget_20261203_v1/physics_chain.py` | 源码 SHA-256 为 `602183b21d460c9595ebca56e8828c2531030dc43946c403d1c9bf3a696a8263`。读取并校验冻结 `data.npz`，剥离名义 `electron_weight`，构建 EQ-99X 与 UV-Si PD + TIA + ADC 自洽探测电路模型（最小寄生反馈电容 $C_{f,\min} = 0.2\ \mathrm{pF}$，暗电流 $I_{\mathrm{dark}} = 10\ \mathrm{pA}$），计算七参数中心差分 Jacobian（步长减半列范数最大相对差 $4.16\times 10^{-8}$，缩放条件数 $39.18$）；L2 数值校验通过。 |
+| `external_fts_noise_budget_20261203_v1/stage1_bias_sweep.py` | 源码 SHA-256 为 `61b390b3bbb0f3805cc4fbf723a6044dac4e33574100ff1b283cc102e8b2fa99`。执行 Step 0 零注入去直流对照（0/2/4/8 阶多项式；4 阶残差 RMS 为 $7.19\times 10^{-10}$）与 Step 1 全部 24 项系统误差单因素扫描（低/中/高三档、单位灵敏度、共因温压场景 `ENV_COMMON` 与 ZPD 三类估计量扫描）；输出 `stage1_zero_injection.json`、`stage1_bias_sweep.csv`、`stage1_bias_sweep.json`、`stage1_unit_sensitivity.csv` 与 `stage1_zpd_estimators.csv`；L2 数值校验通过。 |
+| `external_fts_noise_budget_20261203_v1/stage1_random_covariance.py` | 源码 SHA-256 为 `36098668e45a4b1e496477074f066c0fdddfc1f0194b92be8ba45a53abd24436`。实现精确 $O(N\log N)$ 伴随 DFT 隐式 OLS 三明治协方差与加权 Fisher 下界（固定随机种子 `20261203`），计算连续扫描与停稳采样探测链网格、A1/C2a/D3 随机噪声排名及 $50{,}000\ \mathrm{e}^-$ 同口径横向对照；输出 `stage1_covariance_audit.json`、`stage1_detector_grid.csv`、`stage1_cross_scheme_50ke.json` 与 `stage1_random_ranking.csv`；L2 校验通过（伴随恒等式误差 $3.01\times 10^{-14}$，200 次线性 MC 最大相对差 $3.45\%$）。 |
+| `external_fts_noise_budget_20261203_v1/generate_stage1_report.py` | 源码 SHA-256 为 `1649b98d9d8e902dff118cf44d4e8e64b9da3d9418dd0801320afc397eadb159`。汇总第一阶段 CSV/JSON 产物，生成 `figures/` 下 4 幅汇总图（`zero_injection_dc_control.png`、`pareto_error_budget.png`、`zpd_three_estimators.png`、`detector_throughput_scan.png`）与含环境版本及全部源码/输出 SHA-256 的 `stage1_manifest.json`；L1/L2 校验通过。 |
+| `external_fts_noise_budget_20261203_v1/REPRODUCE.md` | 记录第一阶段独立复现命令、环境依赖、只读冻结输入、随机种子 `20261203`、输出目录及 L2 验证边界。 |
+| `external_fts_noise_budget_20261203_v1/plot_pareto_vertical.py` | 源码 SHA-256 为 `a6b2776fbfad95dd781bb7fa2ebfca08698c17d49dee391d23ea1d5ece8e6262`（Python 3.12.4、NumPy 1.26.4、Pandas 2.2.2、Matplotlib 3.8.4）。只读读取 `stage1_bias_sweep.csv`、`stage1_random_ranking.csv` 与 `stage1_detector_grid.csv`，输出 `2×1` 竖版对数帕累托图 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/figures/pareto_error_budget_vertical.png`（SHA-256 `ec2424d184d93ec834ff3ac041b1e23b7c140f50ff54ef5fcc7343c33c44cab6`），横轴仅标短编号（去除 `| ...` 解释后缀），保留原图 `pareto_error_budget.png` 未覆盖；L1 执行与出图核验通过。 |
+| `external_fts_noise_budget_20261203_v1/REPRODUCE_pareto_vertical.md` | 记录 `plot_pareto_vertical.py` 的环境依赖、只读输入、短标签映射口径、执行命令、输出哈希及 L1 验证状态。 |
 
 ## 2026-11-02 Echelle恢复：已有v41逐文件补登
 

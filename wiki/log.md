@@ -1,5 +1,49 @@
 # Log
 
+- 2026-12-09（第二阶段 `_20261208_v2` 诊断图按仅 OLS 与分档位拆分重绘）：按用户要求新建 `work/02_analysis_code/external_fts_stage2_mc_20261208_v2/plot_figures_ols_by_tier.py` 与 `REPRODUCE_ols_by_tier.md`，基于只读 `stage2_summary.json` 在 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/figures/ols_by_tier/` 生成 `7` 幅仅含 `OLS`（`OLS median` 与 `OLS q95`）且按 `tier` 彻底拆分的诊断图（`MC-1` 拆为 `tier 1`/`tier 2`，`MC-2` 拆为 `tier 0`/`tier 1`/`tier 2`，`MC-3` 与 `MC-4` 为各自独立 `tier 1` 图）；原始封存 `4` 幅图与 `stage2_score_and_report.py` 均未修改，L1 执行与图像核验通过，并同步 `Analysis_Code_Function_Index.md` 与 `sources.md`。
+
+- 2026-12-09（第二阶段 `_v2` 报告联合通过率按严苛工程限值重划定）：按用户批注基于已封存 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/stage2_all_cases.csv` 重算联合通过率并更新 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告_v2.md`（更新后 SHA-256 `71669f386418a72e92c0e760bc7d3f6787b169cd26c9ee9b2707a36d4b76e189`）：将七参数验收限值由 `[100 nm, 0.002°, 0.002°, 1 nm, 1 nm, 1 nm, 1 nm]` 收紧为腔长 $< 1\ \mathrm{nm}$、四层膜厚均 $< 0.5\ \mathrm{nm}$、倾角 $< 0.002^\circ$（七参数分歧判据同步按新限值缩放）。重算后，`MC-1` 中 `C1` 第 2 档（$15\ \mathrm{ppm}$，$1.500\ \mathrm{nm}$）由 $100\%$ 降至 $0\%$、`C5_B1b_E2` 第 1 档由 $60\%/60\%$ 降至 $0\%/0\%$（`OLS` 单解自身达标 $60\%$）；`MC-4` 中 `real_proj` 在 $\pm 0.5$ 与 $\pm 2\ \mathrm{nm}$ 保持 $100\%$、$\pm 5\ \mathrm{nm}$ 降至 $0\%$，`phase_corr_cal` 在 $\pm 30\ \mathrm{nm}$ 由 $50\%\text{–}60\%$ 降至 $10\%\text{–}40\%$；`MC-2` 与 `MC-3` 保持 $0\%$。`work/` 下已封存文件与原始清单保持零改动。
+
+- 2026-12-09（第一阶段帕累托误差预算图竖版与简化标签重绘）：按用户要求新建 `work/02_analysis_code/external_fts_noise_budget_20261203_v1/plot_pareto_vertical.py` 与 `REPRODUCE_pareto_vertical.md`，基于只读 `stage1_bias_sweep.csv`、`stage1_random_ranking.csv` 与 `stage1_detector_grid.csv` 生成 `2×1` 竖版对数柱状图 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/figures/pareto_error_budget_vertical.png`（SHA-256 `ec2424d184d93ec834ff3ac041b1e23b7c140f50ff54ef5fcc7343c33c44cab6`），将各柱标签精简为短编号（去除说明后缀）并添加图例；原始 `generate_stage1_report.py` 与 `pareto_error_budget.png` 均未改动，L1 执行与图像核验通过，并同步 `Analysis_Code_Function_Index.md` 与 `sources.md`。
+
+- 2026-12-09（光路 `_v2` 报告主光线倾角口径澄清与 `OAP4` 出口准直度补充）：按用户批注修订 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`（更新后 SHA-256 `a2c77d9493dc952b4f10a38e5267bd4617fd3ca78436a6c5c77d3de2f976287d`），将第 3.1 节表格倾角明确为“样品空气腔照明主光线倾角（远心度，$\mathrm{mrad}$）”并加注与返回准直段的区分说明；在第 3.2 节补充基于冻结 `_v2` Optiland `0.6.1` 追迹器只读复算的 `OAP4` 出口准直段单点发散角与离轴四芯主光线倾角（`1.639–1.642 mrad`、全圆斑最大 `2.306 mrad`，远低于 $200\ \mathrm{nm}$ Jacquinot 限 $5.00\ \mathrm{mrad}$），并交叉链接专题方法页 `wiki/03_Methods/FTS_Collimation_Jacquinot_Limit_20261208.md`；`work/` 全部目录零改动。
+
+- 2026-12-09（第二批完成：外置五路 FTS `_20261208_v2` 接入 `_v3` 谱域契约并完成第二阶段含噪闭环重算）：在隔离目录 `work/02_analysis_code/external_fts_stage2_mc_20261208_v2/` 与 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/` 完成全部重算与盲评封存（`25,728` 项冻结文件前后 SHA-256 完全一致，`318` 项检查点与审计哈希封存通过）。主要结果：基于空机 `_v3` 单位 PEC 相位斜率推得逐芯有效波数标定后，`zero` 零噪声闭合腔长绝对误差达 $0.00003742 / 0.00002529\ \mathrm{nm}$（OLS / WLS）；全量 `310` 正式工况（`510` 次拟合、`1,020` 次求解，含 `HybridPointModel` 加速与终值精确复核，最大混合/精确差 $2.798\times 10^{-6}$）中 `1,009/1,020` 收敛；`MC-2` 验证 `C4a/C4b` $0\%$ vs $1\%$ 热漂中位误差相近（`WLS` $10.134$ vs $10.567\ \mathrm{nm}$）而 $100\%$ 差分触发 $100\%$ 跳纹，但各复合组 `PSS` 触边率仍为 $100\%$、七参数联合通过率 $0\%$；`MC-3` 在独立物理监测通道（相对灰度 RMS 中位数 $0.0015712$）下 `WLS` 中位腔长误差降至 $7.666\ \mathrm{nm}$（跳纹 $20\%$）；`MC-4` 正负双向 $10$ 种子显示 `real_proj` 在 $\lvert\Delta\delta_{\mathrm{ZPD}}\rvert\le 2\ \mathrm{nm}$ 联合通过率 $100\%$（Wilson 下界 $0.722$），`phase_corr_cal` 在 $\pm 30\ \mathrm{nm}$ 保持 $0\%$ 触边与 $0.129\text{–}0.191\ \mathrm{nm}$ 中位精度；`finite_audit` 全部 `12/12` 组 $8\times 8$ 有限窗口同条件重拟合收敛且最大腔长差 $0.00939\ \mathrm{nm}$。已交付正式报告 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告_v2.md`（SHA-256 `b08cbad1ebc7993dc0133757d66f58100913fe9d89e46197463127f72008d0a1`），在 `_v1` 报告文首补充非破坏性更新提示并同步 `Analysis_Code_Function_Index.md` 与 `sources.md`；当前仍属 **L2 数值验证**，现正式转交 `光学仿真审核专家`（`item:7`）开展独立复审。
+
+- 2026-12-08（FTS 准直判据与 OAP4 出口准直度方法页沉淀）：新增方法文档 `wiki/03_Methods/FTS_Collimation_Jacquinot_Limit_20261208.md`（SHA-256 `dc78d6dcf71d3f235494fd505c7bda3f656ea4e236ca062a26990a3d00bb00e8`）与五子图对比配图 `wiki/03_Methods/FTS_Collimation_Jacquinot_Limit_20261208.png`（SHA-256 `6c7edcf213044391d13f27c360fd367b63804086db00134afa926833f44c606b`），系统整理 FTS 经典 Jacquinot 发散半角判据 $\theta_J = \sqrt{\lambda/L} = 5.00\ \mathrm{mrad}$（$\lambda = 200\ \mathrm{nm},\ \mathrm{OPD}_{\max} = 8\ \mathrm{mm}$）及首次归零点 $\sqrt{2\lambda/L} = 7.07\ \mathrm{mrad}$ 的解析推导、发散半角内/外在等倾干涉环、光程域自切趾包络与频域仪器线型（ILS）上的物理对比，并补录基于冻结 `_v2` Optiland `0.6.1` 追迹器只读复算的 OAP4 出口逐芯/逐波长准直度统计（单点像差/色焦移 $0.1\text{–}17\ \mu\mathrm{rad}$、ROI 0 圆斑 $0.66\ \mathrm{mrad}$、ROI 1–4 含离轴总倾角最大 $2.31\ \mathrm{mrad}$、$200\ \mathrm{nm}$ $+8\ \mathrm{mm}$ 解析可见度与实测 `0.99988` / `0.99070–0.99082` 闭环对照、离轴余弦频移与第二阶段空机 PEC 波数标定衔接及 L2/L3 装调边界）。同步登记 `wiki/sources.md`，`work/` 冻结目录零改动。
+
+- 2026-12-08（第一批完成：高通量外置 FTS `_v3` 辐射口径修正与分端口谱域接口导出）：在隔离目录 `work/02_analysis_code/external_fts_high_throughput_optiland_20261208_v3/` 与 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v3/` 完成独立修正（`_v1`、`_v2` 零改动）。验证 `BS1`（$X\text{–}Z$）至 `BS2`（$X\text{–}Y$）正交偏振转换与 `A_fixed`/`B_scan` 真实界面次序后，裸石英 `Uncoated_Control` 三步复核精确闭合（$0.180690 \to 0.038766 \to 0.035388\ \mu\mathrm{W}$），正式口径含样品窗 4 次界面与独立截获后为 `Port 1` $0.032749\ \mu\mathrm{W}$（`Port 2` $1.444975\ \mu\mathrm{W}$、调制度仅 $2.64\%$）；`Metal_5050` / `Diel_5050` 在 `Port 1` 总直流为 $1.520992 / 3.724418\ \mu\mathrm{W}$（已取消 $2\times$ 双端口标量代理），并导出覆盖 `53,410` 波长点（对齐 Stage 1 `53,334` 频点）的 `spectral_transfer_v3.npz`（SHA-256 `6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e`），同时严格拆分双臂同时入芯（$98.575\%\text{–}99.845\%$）与中点判据（$0.990702$）。已同步更新 `高通量外置FTS光路设计验证报告_v2.md`、`Analysis_Code_Function_Index.md` 与 `sources.md`。
+
+- 2026-12-08（高通量外置五路 FTS 无碰撞三维光路重构 v2 与知识库同步）：经独立只读审计确认 `_v1` 存在 `OAP2` 有效口径越过晶圆空气侧边界（中心 $Z=-15.107\ \mathrm{mm}$、有效口径 $Z_{\max}=+7.486\ \mathrm{mm}$、物理外径 $+9.964\ \mathrm{mm}$）、`M_illum` 追迹与净空表半径口径不一致（$12.7\ \mathrm{mm}$ vs $6.35\ \mathrm{mm}$）及 `OAP5`→`Detector` 光束与 `OAP4`→`BS2` 光束空间交叉（$0.000\ \mathrm{mm}$ 交叉、`Detector` 距光轴 $7.763\ \mathrm{mm}$）后，在隔离目录 `work/02_analysis_code/external_fts_high_throughput_optiland_20261208_v2/` 与 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v2/` 完成 `_v2` 重构（保持 `_v1` 14 项冻结文件零改动）。重构将统一为 1-inch 的 `M_illum` 移至 `AS` 后 $41.6\ \mathrm{mm}$、`OAP3` 前 $60.0\ \mathrm{mm}$（保持折叠光程 $101.600\ \mathrm{mm}$）使 `OAP2` 下沉至 $Z=-61.494\ \mathrm{mm}$，并将 `OAP4`→`BS2` 延至 $282\ \mathrm{mm}$、`BS2`→`OAP5` 延至 $175\ \mathrm{mm}$ 使 U 型探测腿全程位于 `-X` 侧。经主控独立复核，30 个本版文件与 115 个冻结输入 SHA-256 全部一致（清单 SHA-256 `1bf89266f1f2e68890572c93d594fd8ca4f5e5e7aabce7394921a3c368cc5e48`），全部 7 项三维凸包几何门禁（15 件非样品组件最高光学面 $Z_{\max}=-36.057\ \mathrm{mm}$、保守镜座 $Z_{\max}=-15.288\ \mathrm{mm}$、非共端点光束最小净空 $12.152\ \mathrm{mm}$、实体间含 $\pm 4\ \mathrm{mm}$ 扫掠最小净空 $3.815\ \mathrm{mm}$、光学坯对光束 $13.623\ \mathrm{mm}$、镜座对光束 $2.568\ \mathrm{mm}$、探测器架对 `OAP4`→`BS2` $15.554\ \mathrm{mm}$）与 11 项 Optiland `0.6.1` L2 数值门禁全部通过（$400\ \mathrm{nm}$ U 型最大 RMS $0.04195\ \mu\mathrm{m}$、$200\ \mathrm{nm}$ $+8\ \mathrm{mm}$ OPD 可见度 $0.990702$、全 135 芯自接收 $98.575\%\text{–}99.845\%$、零非对角几何计数、`Diel_5050`/`Metal_5050` 单端口标量功率 $3.743 / 1.536\ \mu\mathrm{W}$）。已新增 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`、在 `_v1` 报告文首补充非破坏性更新提示并同步 `wiki/05_CodeNotes/Analysis_Code_Function_Index.md` 与 `wiki/sources.md`。当前仍为 L2 验证等级，采购装调前需按实物图纸复核 `M_illum`↔`BS1`（$3.815\ \mathrm{mm}$）、`EQ-99X` 灯头前距（$2.568\ \mathrm{mm}$）及探测器 $40\ \mathrm{mm}$ 外尾纤走线。
+
+- 2026-12-05（外置五路 FTS 第二阶段非线性盲反演完成）：基于高通量光路工作点（`main` $3.745\ \mu\mathrm{W}$、`mid` $3.074\ \mu\mathrm{W}$、`low` $1.537\ \mu\mathrm{W}$），在 `work/02_analysis_code/external_fts_stage2_mc_20261204_v1/` 与 `work/04_results_and_datasets/external_fts_stage2_mc_20261204_v1/` 完成全套第二阶段蒙特卡洛盲反演（`zero` 零噪声闭合；`MC-1` 120 工况；`MC-2` 100 工况；`MC-3` 40 工况；`MC-4` 30 工况共 90 次反演；`smoke` 4 工况；以及 `finite_audit` 4 个 $8\times 8$ 有限窗口分层复核，全部退出码 `0`）。评分前将 294 个普通检查点与 4 个审计文件 SHA-256 封存至 `pre_score_sealed_hashes.json`，生成 1,424 条双基准评分记录与 4 幅图。主要发现：51 频点平滑参考 SNR 加权消除原始权重-分母相关性导致的约 $-0.25\ \mathrm{nm}$ 腔长系统偏差（E1 主功率第 1 档 WLS RMSE $0.0149\ \mathrm{nm}$、有符号中位数 $-0.0058\ \mathrm{nm}$）；无监测 `A1` 与延时复合误差导致 $20\%$ 跳纹，采用同步功率监测参考后 `OLS` 跳纹率降至 $0\%$（腔长中位数 $2.071\ \mathrm{nm}$）；ZPD 偏移 $\le 2\ \mathrm{nm}$ 时 `real_proj` 最优，而在 $30\ \mathrm{nm}$ 处 `phase_corr_cal` 仍保持 $0\%$ 触边与 $0.23\text{–}0.26\ \mathrm{nm}$ 有符号中位数。详见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告.md`，并已同步 `REPRODUCE.md`、`wiki/05_CodeNotes/Analysis_Code_Function_Index.md` 与 `wiki/sources.md`。当前验证等级为 L2。
+
+- 2026-12-04（高通量外置五路 FTS 光路设计验证）：在 `work/02_analysis_code/external_fts_high_throughput_optiland_20261204_v1/` 与 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261204_v1/` 完成全反射 $45^\circ$ OAP 柯勒照明、BS1 空气面反射取光、色散补偿外置迈克尔逊与共侧 U 型 `1:1` 五芯中继的 Optiland `0.6.1` 三维追迹验证（L2）。在不更换 EQ-99X 光源前提下，单芯接收功率从旧冻结基线 $0.415\ \mathrm{nW}$ 提升至裸石英对照 $0.181\ \mu\mathrm{W}$（$435\times$）、保守金属 $50{:}50$ 膜单端口 $1.537\ \mu\mathrm{W}$（双端口平衡 $3.074\ \mu\mathrm{W}$）及低损耗介电膜单端口 $3.745\ \mu\mathrm{W}$（$\mathrm{NA}=0.015$ 达 $4.524\ \mu\mathrm{W}$）；全系统 16 组件均在晶圆空气侧（$Z \le -15.11\ \mathrm{mm}$），最小边缘净空 $+10.7\ \mathrm{mm}$，五芯自接收 $\ge 98.7\%$、串扰严格 $0.000$、$200\ \mathrm{nm}$ $+8\ \mathrm{mm}$ OPD 可见度 $0.9907$；精确伴随 DFT 衔接显示连续 $20\ \mathrm{s}$ 扫描下加权腔长 $1\sigma_L = 0.0105\text{–}0.0148\ \mathrm{nm}$（等权 $0.0457\text{–}0.0639\ \mathrm{nm}$）。详见 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告.md`；POP 衍射传播与第二阶段非线性盲反演尚未执行。
+
+- 2026-12-04（外置五路 FTS 第一阶段完成）：在 `work/02_analysis_code/external_fts_noise_budget_20261203_v1/` 与 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/` 完成第一阶段本机 CPU 全链路误差预算计算与汇总。L2 数值核验全部通过：7 参数 Jacobian 步长减半最大列差 $4.16\times 10^{-8}$、伴随 DFT 恒等式误差 $3.01\times 10^{-14}$、200 次高信噪比线性 MC 闭合最大相对差 $3.45\%$、零注入 4 阶多项式去直流光谱残差 RMS $7.19\times 10^{-10}$。已生成 4 幅汇总图、`REPRODUCE.md` 与 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第一阶段误差预算报告.md`，并同步 `wiki/05_CodeNotes/Analysis_Code_Function_Index.md`。第二阶段非线性 Monte Carlo（MC-1 至 MC-4）尚未执行。
+
+- 2026-12-03（v2 修订）：根据用户批注与独立审核意见修订 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/规划方案.md`，全面补全 Obsidian 行内 `$...$` 数学公式，确立连续扫描为主（保留停稳采样切换）的自洽光电探测链，区分系统偏差与 $O(N\log N)$ 隐式三明治协方差，新增零注入去背景对照、ZPD 压力工况与三类估计量对比，并校准 Tier-2 三维入口与 269.85 s/次任务预算。仍处于规划待审状态，未修改 `work/`。
+
+- 2026-12-03：完成外置五路 FTS 全链路含噪误差分析规划方案，删除旧色散光谱仪波长轴假设并覆盖新增光学元件、UV-Si PD+TIA+ADC 工程主模型、50,000 e⁻ 同口径横向对照及两阶段混合评估矩阵。仅保存规划文档，尚未编写代码或运行仿真。见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/规划方案.md`。
+
+- 2026-12-02：当前结构暂冻结为「多光纤FTS复合光谱仪」，以已装调的 0° 平行 RF 窗固定样品臂和五路接收为基线。结构范围与来源见 `wiki/01_Projects/Michelson_ABCD_Coupling_20261202/TASK_STATE.md`。
+
+- 2026-12-02：ABCD_Coupling_20261202 复现 A0，发现并保留 249 nm 稀疏谱及第二返回初版失配；独立补点和盲样本波场运行中，暂无盲评分。
+
+- 2026-12-01：完成两结构及同扫描截带的三组无噪复FFT盲腔长比较；三组先封存再事后评分，楔窗膜厚贴界，代理/空间失配及未验证含噪条件已记录。
+
+- 2026-12-01：完成新腔角楔窗/平行窗双结构 25 节点直接13路径、五镜位包络及全带后处理；加入外顶点不动的纯旋转廉价控制。平行窗模型中短波标准镜谷明显减弱，共同50ke情景下两组逐谱元线性化SNR5均无达标点。
+
+- 2026-12-01：启动 0.5° 楔窗和 0° 平行窗的新双向腔角对照；正式计算采用 13 路直接复场和参考多镜位包络，全带仍进行中。
+
+- 2026-12-01：补算 204 nm 独立留出并保留，新增节点的独立后处理与原版对照显示两阶段判定不变，紫外标准镜深谷仍为插值敏感区域；报告分别链接当前光路接口示意及此前 Optiland 几何追迹。
+
+- 2026-12-01：固定样品臂 13 路采用修正二维传播核 v4，完成共同源五芯条件检出和离散线型；全带复谱受紫外标准镜深谷与单谱元噪声限制，未判通过。旧 frame_v3 结果作废但保留。
+
+- 2026-12-01：按用户指定将差分进化与有界最小二乘纳入五路 FTS 反演。40 代达到预算上限，两组粗扫候选进入相同低残差解，全带与波段对照复算一致。更新 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md，并创建腔长与角度联合解算 skill。
+
+- 2026-12-01：针对原版初值含一个恰与生成值相等的角度分量，用固定规则生成 64 组初值重做全带拟合。第 35 组到达低残差解并复现原全带参数，其余 63 组残差更高。报告 wiki/04_Experiments/Michelson_FTS_Tilt001_Multistart_Check_20261201.md。
+
 ## 2026-11-09 光刻胶表面绝对测高与掠入射调平专项报告
 
 - 按已确认计划新建`02_Literature/Photoresist_Absolute_Height_Grazing_Incidence_Review_20261109.md`，评价曝光前独立测量，不预设替代扫描机内传感器；膜厚定位为辅助提高高度可靠性的量。覆盖17项核心证据及七问卡，明确ASML/Nikon已有UV、光谱/偏振、气压及工艺标定路线，区分RF间隙、物理顶面、光学等效面、台面和最佳曝光焦面。
@@ -2503,27 +2547,9 @@ P601 checkpoint update UTC 06:40: PIDs 407447/407449 active; 27/37 complete. Che
 
 - 2026-11-30：按用户澄清完成 0.01° 五路全谱七参数联合解算、封存评分与裁剪敏感性分析，报告 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md。
 
-- 2026-12-01：针对原版初值含一个恰与生成值相等的角度分量，用固定规则生成 64 组初值重做全带拟合。第 35 组到达低残差解并复现原全带参数，其余 63 组残差更高。报告 wiki/04_Experiments/Michelson_FTS_Tilt001_Multistart_Check_20261201.md。
-
-- 2026-12-01：按用户指定将差分进化与有界最小二乘纳入五路 FTS 反演。40 代达到预算上限，两组粗扫候选进入相同低残差解，全带与波段对照复算一致。更新 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md，并创建腔长与角度联合解算 skill。
-
 - 2026-11-30 在 `wiki/01_Projects/Michelson_Five_ROI_Fringe_20261130/报告.md` 加入单色四对照折线图，逐项核对四波长的五芯极值与表中 ROI。
 
 - 2026-11-30 修订固定样品臂五 ROI 的报告、图注和阶段验收记录。样品条纹、回波 SNR、复谱与噪声预算限于腔口和背板首返两路径。单色线宽及双线检查由标准单反射器独立给出。见 `wiki/01_Projects/Michelson_Sample_Arm_Optiland_20261128/验证规划.md`。
 
 
 - 2026-11-30：13路径新固定臂第一阶段名义受控门槛通过并经主审确认；上游未收敛状态不变，第二阶段启动。
-
-- 2026-12-01：固定样品臂 13 路采用修正二维传播核 v4，完成共同源五芯条件检出和离散线型；全带复谱受紫外标准镜深谷与单谱元噪声限制，未判通过。旧 frame_v3 结果作废但保留。
-
-- 2026-12-01：补算 204 nm 独立留出并保留，新增节点的独立后处理与原版对照显示两阶段判定不变，紫外标准镜深谷仍为插值敏感区域；报告分别链接当前光路接口示意及此前 Optiland 几何追迹。
-
-- 2026-12-01：启动 0.5° 楔窗和 0° 平行窗的新双向腔角对照；正式计算采用 13 路直接复场和参考多镜位包络，全带仍进行中。
-
-- 2026-12-01：完成新腔角楔窗/平行窗双结构 25 节点直接13路径、五镜位包络及全带后处理；加入外顶点不动的纯旋转廉价控制。平行窗模型中短波标准镜谷明显减弱，共同50ke情景下两组逐谱元线性化SNR5均无达标点。
-
-- 2026-12-01：完成两结构及同扫描截带的三组无噪复FFT盲腔长比较；三组先封存再事后评分，楔窗膜厚贴界，代理/空间失配及未验证含噪条件已记录。
-
-- 2026-12-02：ABCD_Coupling_20261202 复现 A0，发现并保留 249 nm 稀疏谱及第二返回初版失配；独立补点和盲样本波场运行中，暂无盲评分。
-
-- 2026-12-02：当前结构暂冻结为「多光纤FTS复合光谱仪」，以已装调的 0° 平行 RF 窗固定样品臂和五路接收为基线。结构范围与来源见 `wiki/01_Projects/Michelson_ABCD_Coupling_20261202/TASK_STATE.md`。

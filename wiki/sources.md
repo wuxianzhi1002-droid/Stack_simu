@@ -1,5 +1,41 @@
 # Sources
 
+- 外置五路 FTS 第二阶段（`_20261208_v2`）OLS 分档位独立重绘图（2026-12-09）：`work/02_analysis_code/external_fts_stage2_mc_20261208_v2/plot_figures_ols_by_tier.py`（SHA-256 `8cd52b47a77055c2690a40bbc214d912a97fd0cd47eb55841f253819e3c6d57f`）与 `REPRODUCE_ols_by_tier.md`；只读复用 `stage2_summary.json`，输出至 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/figures/ols_by_tier/` 下 `7` 幅 PNG（`mc1_top6_errors_ols_tier1/2.png`、`mc2_combined_power_ols_tier0/1/2.png`、`mc3_reference_strategy_ols_tier1.png`、`mc4_zpd_estimators_ols_tier1.png`），保留原封存 `4` 幅图与 `stage2_score_and_report.py` 未改动。
+
+- 外置五路 FTS 第一阶段竖版帕累托图重绘（2026-12-09）：`work/02_analysis_code/external_fts_noise_budget_20261203_v1/plot_pareto_vertical.py`（SHA-256 `a6b2776fbfad95dd781bb7fa2ebfca08698c17d49dee391d23ea1d5ece8e6262`）与 `REPRODUCE_pareto_vertical.md`；只读复用 `stage1_bias_sweep.csv`、`stage1_random_ranking.csv` 与 `stage1_detector_grid.csv`，输出 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/figures/pareto_error_budget_vertical.png`（SHA-256 `ec2424d184d93ec834ff3ac041b1e23b7c140f50ff54ef5fcc7343c33c44cab6`），保留原始 `pareto_error_budget.png` 与 `generate_stage1_report.py` 未覆盖。
+
+- 外置五路 FTS 第二阶段非线性盲反演重算（`_20261208_v2`）：`work/02_analysis_code/external_fts_stage2_mc_20261208_v2/`（`instrument_calibration.py`、`spectral_acquisition.py`、`monitor.py`、`stage2_noise_generator.py`、`stage2_blind_solver.py`、`stage2_runner.py`、`finite_audit.py`、`stage2_score_and_report.py`、`verify_inputs.py`、`REPRODUCE.md`），只读引用 `_v3` 谱域契约 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v3/spectral_transfer_v3.npz`（SHA-256 `6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e`）、`_v3` 工作点 JSON 及冻结基线 `fit.json`/`score.json`；产物目录 `work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/` 含 `pre_score_sealed_hashes.json`（SHA-256 `aca442e6a0afdeb271d5f377ac726ed600b4e3ed80735a59f0ce6ba3d1595f85`）、`stage2_summary.json`（SHA-256 `ca3f07f0d5421c81bad7707f93ec84ff6a62f9286a0a6e381a148aab7e38a87d`）、`stage2_manifest.json`（SHA-256 `d5601f36e8e604026a6db8d51df98d7048507b004370321f3463ea9a03ca12b1`）、`stage2_all_cases.csv`、`instrument_frequency_calibration.npz`、`zero.json`、`benchmark.json`、`smoke.json`、`checkpoints/`（314 项）、`finite_audit/`（4 项）与 `figures/` 下 4 幅 PNG；正式报告见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告_v2.md`（SHA-256 `b08cbad1ebc7993dc0133757d66f58100913fe9d89e46197463127f72008d0a1`）。
+
+- FTS 入射准直判据（Jacquinot 发散半角）与 OAP4 出口准直度方法页：`wiki/03_Methods/FTS_Collimation_Jacquinot_Limit_20261208.md`（SHA-256 `dc78d6dcf71d3f235494fd505c7bda3f656ea4e236ca062a26990a3d00bb00e8`）与配图 `wiki/03_Methods/FTS_Collimation_Jacquinot_Limit_20261208.png`（SHA-256 `6c7edcf213044391d13f27c360fd367b63804086db00134afa926833f44c606b`）；基于冻结 `_v2` 追迹脚本与实测汇总 `work/02_analysis_code/external_fts_high_throughput_optiland_20261208_v2/return_fts_relay_optiland.py`、`work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v2/return_fts_verification.json` 只读复算，并关联第二阶段波数标定脚本 `work/02_analysis_code/external_fts_stage2_mc_20261208_v2/instrument_calibration.py` 与 `_v2` 报告 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`。
+
+- 高通量外置五路 FTS 辐射桥偏振/界面口径修正与分端口谱域接口（v3）：`work/02_analysis_code/external_fts_high_throughput_optiland_20261208_v3/`（`polarized_paths.py`、`relay_transfer.py`、`spectral_contract.py`、`radiometric_noise_bridge_v3.py`、`verify_v3.py`、`REPRODUCE.md`），只读复用 `_v2` 几何与射线记录；产物目录 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v3/` 含 `spectral_transfer_v3.npz`（SHA-256 `6c45b86e4904c374c9b25f76c91e6346bb2e3a0f4d62c9c9b47f206200f41e8e`）、`radiometric_stage2_workpoint_v3.json/csv`、`v3_verification_manifest.json` 与 `figures/` 下 2 幅 PNG；勘误已同步至 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`。
+
+- 高通量外置五路 FTS 无碰撞三维光路重构（v2）：`work/02_analysis_code/external_fts_high_throughput_optiland_20261208_v2/`（13 个文件：`audit_v1.py`、`optiland_primitives.py`、`kohler_illuminator_optiland.py`、`return_fts_relay_optiland.py`、`geometry_solids.py`、`mechanical_audit.py`、`verify_beam_envelopes.py`、`plot_layout.py`、`run_optics.py`、`radiometric_noise_bridge.py`、`finalize_verification.py`、`REPRODUCE.md`、`TASK_STATE.md`）；只读复用冻结 `_v1` JSON、EQ-99X 辐亮度表、C79-80 折射率节点及第一阶段伴随 DFT 模块；结果目录 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261208_v2/` 含 `v1_read_only_audit.json`、`mechanical_clearance_audit.json`、`beam_envelope_trace_hits.json`、`verification_summary.json`、`kohler_verification.json`、`return_fts_verification.json`、`radiometric_stage2_workpoint.json/csv`、`figures/` 下 4 幅 PNG、`REPRODUCE.md` 及校验清单 `design_verification_manifest.json`（SHA-256 `1bf89266f1f2e68890572c93d594fd8ca4f5e5e7aabce7394921a3c368cc5e48`，覆盖 30 个本版文件与 115 个冻结输入）；正式报告见 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告_v2.md`。
+
+- 外置五路 FTS 第二阶段非线性盲反演：`work/02_analysis_code/external_fts_stage2_mc_20261204_v1/`（`stage2_noise_generator.py`、`stage2_blind_solver.py`、`stage2_runner.py`、`stage2_score_and_report.py`、`REPRODUCE.md`），只读引用 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261204_v1/radiometric_stage2_workpoint.json` 与 `work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/fit.json`、`score.json`；产出、封存哈希与 4 幅汇总图见 `work/04_results_and_datasets/external_fts_stage2_mc_20261204_v1/stage2_manifest.json`、`pre_score_sealed_hashes.json`、`stage2_summary.json`、`stage2_all_cases.csv`、`finite_audit/` 与 `figures/`；正式报告见 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第二阶段非线性盲反演报告.md`。
+
+- 高通量外置五路 FTS 光路设计验证：`work/02_analysis_code/external_fts_high_throughput_optiland_20261204_v1/`（`optiland_primitives.py`、`kohler_illuminator_optiland.py`、`return_fts_relay_optiland.py`、`radiometric_noise_bridge.py`、`REPRODUCE.md`）、结果与校验清单 `work/04_results_and_datasets/external_fts_high_throughput_optiland_20261204_v1/design_verification_manifest.json`（含 `kohler_verification.json`、`kohler_sample_rays_400nm.npz`、`return_fts_verification.json`、`return_spot_data.npz`、`radiometric_stage2_workpoint.json/csv` 与 `figures/` 下 4 幅 PNG 及其 SHA-256），以及正式报告 `wiki/01_Projects/External_FTS_HighThroughput_Design_20261204/高通量外置FTS光路设计验证报告.md`。
+
+- 外置五路 FTS 全链路含噪误差预算第一阶段：`work/02_analysis_code/external_fts_noise_budget_20261203_v1/`（`physics_chain.py`、`stage1_bias_sweep.py`、`stage1_random_covariance.py`、`generate_stage1_report.py`、`REPRODUCE.md`）、结果与校验清单 `work/04_results_and_datasets/external_fts_noise_budget_20261203_v1/stage1_manifest.json`（含 `stage1_zero_injection.json`、`stage1_covariance_audit.json`、`stage1_bias_sweep.csv`、`stage1_bias_sweep.json`、`stage1_unit_sensitivity.csv`、`stage1_zpd_estimators.csv`、`stage1_detector_grid.csv`、`stage1_cross_scheme_50ke.json`、`stage1_random_ranking.csv` 与 `figures/` 下 4 幅 PNG 及其 SHA-256），以及第一阶段报告 `wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/第一阶段误差预算报告.md`。
+
+- 外置五路 FTS 全链路含噪误差分析规划（v2 补充来源）：补充核验 `work/02_analysis_code/michelson_5roi_gpu_20261125_v1/guard_filon_correction_v1.py`、`work/02_analysis_code/michelson_5roi_tilt001_20261129_v1/REPRODUCE_DE_v3.md`、`work/02_analysis_code/michelson_5roi_gpu_20261125_v1/p0_operator_gpu_v2.py`、`work/02_analysis_code/michelson_5roi_gpu_20261125_v1/fast_relay_operator_gpu_v4.py`、`work/02_analysis_code/michelson_5roi_20261124_v1/optiland_reflective_relay_v3.py` 及 `work/02_analysis_code/oap_corrected_fullband_inverse_20261021_v1/`；核实 `EQ-99X_datasheet_digitized_220_580nm_5nm.csv` 实际波长覆盖为 200–800 nm。
+
+- 外置五路 FTS 全链路含噪误差分析规划：`wiki/01_Projects/External_FTS_FullChain_Noise_Plan_20261203/规划方案.md`；复用冻结数据 `work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/collected_01/output/guard_filon_correction_01/data.npz`、反演基线 `work/02_analysis_code/michelson_5roi_tilt001_20261129_v1/fit_seven_de_v3.py`、FTS 矢量传递脚本 `work/02_analysis_code/michelson_5roi_20261124_v1/vector_fts_transfer_multi_v2.py`、EQ-99X 光源表 `wiki/02_Literature/Materials/EQ-99X_datasheet_digitized_220_580nm_5nm.csv`、复合方案对比摘要 `work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1/common_workpoint_summary.json`，并参考既有误差规范 `V10_V17_Noise_Level_Definitions_20260907.md`、`physical_spectral_noise_pipeline_v7.md`、`MultiROI_Stage3_Blind_Perturbations_20261011.md` 与 `OAP_Fisher_20261122.md`。
+
+- ABCD_Coupling_20261202：`work/04_results_and_datasets/michelson_abcd_coupling_20261202_v1/source_hashes.json` 保存固定几何、源谱、原生复场元数据和参考臂来源；状态与限制见 `wiki/01_Projects/Michelson_ABCD_Coupling_20261202/进展.md`。
+
+- 三组RF复FFT盲反演：`work/04_results_and_datasets/michelson_rf_blind_inverse_20261201_v1/`；输入与代码哈希见 `provenance.json` 和 `input_manifest.json`，评分前封存哈希位于 `run_v2/pre_score_sealed_hashes.json`。
+
+- RF窗对照正式报告：`wiki/01_Projects/Michelson_RF_Wedge_Compare_20261201/RF窗对照仿真报告.md`；源、代码和几何哈希见新结果目录的 `provenance_final.json`。
+
+- RF 窗对照任务：`work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1/`，共同源和新腔角几何，状态为进行中。
+
+- EQ-99X 固定样品臂 13 路 v4：`work/04_results_and_datasets/michelson_eq99x_13paths_20261130_v1/corrected_v4/` 保存修正传播核、统一源强度/复场、离散线型及噪声诊断；`wiki/01_Projects/Michelson_EQ99X_13Paths_20261130/两阶段验收报告_v4.md` 记录适用边界。
+
+- 0.01° 五路七参数差分进化及局部最小二乘的正式复算与仪器响应见 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md，种群演化、局部候选、谱线和评分保存在 work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/。
+
+- 0.01° 五路七参数初值独立性复核见 wiki/04_Experiments/Michelson_FTS_Tilt001_Multistart_Check_20261201.md，64 组起点、全带拟合、评分和新版图见 work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_multistart_02/。
+
 ## 2026-11-09 光刻胶绝对测高与掠入射调平专项调研
 
 - `wiki/02_Literature/Photoresist_Absolute_Height_Grazing_Incidence_Review_20261109.md`：曝光前独立测量，胶顶面相对RF下表面的距离/姿态；17项核心证据（8项论文/研究、3项厂商资料、6个专利族），七问卡、补偿前后口径、需求分档、成本/时间及参考传递比较。建议继续但收窄主张；非新仿真/实验或工业领先资格。
@@ -2230,21 +2266,7 @@ P601 checkpoint update UTC 06:40: PIDs 407447/407449 active; 27/37 complete. Che
 
 - 原版 0.01° 五路七参数结果、输入与验证见 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md 和 work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_01/fit.json。
 
-- 0.01° 五路七参数初值独立性复核见 wiki/04_Experiments/Michelson_FTS_Tilt001_Multistart_Check_20261201.md，64 组起点、全带拟合、评分和新版图见 work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_multistart_02/。
-
-- 0.01° 五路七参数差分进化及局部最小二乘的正式复算与仪器响应见 wiki/04_Experiments/Michelson_FTS_Tilt001_Joint_Inversion_20261130.md，种群演化、局部候选、谱线和评分保存在 work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/。
-
 - 固定样品臂单色对照图 `work/04_results_and_datasets/michelson_five_roi_fringe_20261130_v1/snr_v2/monochromatic_controls.png` 的可见度和光子数分别取自同目录 `monochromatic_results.csv` 和 `snr_photons.csv`，对应 `wiki/01_Projects/Michelson_Five_ROI_Fringe_20261130/报告.md` 的单色结果。
 
 
 - 13路固定臂第一阶段来源：`wiki/01_Projects/Michelson_Sample_Arm_13Paths_20261130/第一阶段报告.md`，文件哈希在结果 `source_sha256.json`。
-
-- EQ-99X 固定样品臂 13 路 v4：`work/04_results_and_datasets/michelson_eq99x_13paths_20261130_v1/corrected_v4/` 保存修正传播核、统一源强度/复场、离散线型及噪声诊断；`wiki/01_Projects/Michelson_EQ99X_13Paths_20261130/两阶段验收报告_v4.md` 记录适用边界。
-
-- RF 窗对照任务：`work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1/`，共同源和新腔角几何，状态为进行中。
-
-- RF窗对照正式报告：`wiki/01_Projects/Michelson_RF_Wedge_Compare_20261201/RF窗对照仿真报告.md`；源、代码和几何哈希见新结果目录的 `provenance_final.json`。
-
-- 三组RF复FFT盲反演：`work/04_results_and_datasets/michelson_rf_blind_inverse_20261201_v1/`；输入与代码哈希见 `provenance.json` 和 `input_manifest.json`，评分前封存哈希位于 `run_v2/pre_score_sealed_hashes.json`。
-
-- ABCD_Coupling_20261202：`work/04_results_and_datasets/michelson_abcd_coupling_20261202_v1/source_hashes.json` 保存固定几何、源谱、原生复场元数据和参考臂来源；状态与限制见 `wiki/01_Projects/Michelson_ABCD_Coupling_20261202/进展.md`。
