@@ -1,0 +1,2812 @@
+{
+  "elapsed_s": 851.3711496000178,
+  "total_tasks": 476,
+  "audit": {
+    "fwhm_checks": {
+      "Gaussian": {
+        "n_pts_400nm_200um": 113,
+        "integral_area": 1.0,
+        "measured_fwhm_nm": 0.05002741870259797
+      },
+      "Triangular": {
+        "n_pts_400nm_200um": 201,
+        "integral_area": 1.0,
+        "measured_fwhm_nm": 0.049999999999954525
+      },
+      "SuperGaussian_n4": {
+        "n_pts_400nm_200um": 201,
+        "integral_area": 1.0,
+        "measured_fwhm_nm": 0.049999999999954525
+      },
+      "Lorentzian": {
+        "n_pts_400nm_200um": 1601,
+        "integral_area": 1.0,
+        "measured_fwhm_nm": 0.049999999999954525
+      },
+      "Voigt_80L": {
+        "n_pts_400nm_200um": 1601,
+        "integral_area": 1.0000000000000002,
+        "measured_fwhm_nm": 0.049999999886722435
+      }
+    },
+    "grid_refinement_2x_checks": [
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "Gaussian",
+        "max_abs_r_hat_diff_1x_vs_2x": 4.0209047693325395e-13
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "Triangular",
+        "max_abs_r_hat_diff_1x_vs_2x": 7.315005547244746e-07
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "SuperGaussian_n4",
+        "max_abs_r_hat_diff_1x_vs_2x": 3.643476060286132e-13
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "Lorentzian",
+        "max_abs_r_hat_diff_1x_vs_2x": 6.555692163759822e-14
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "Gaussian",
+        "max_abs_r_hat_diff_1x_vs_2x": 1.373040272481839e-13
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "Triangular",
+        "max_abs_r_hat_diff_1x_vs_2x": 4.896443966472075e-07
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "SuperGaussian_n4",
+        "max_abs_r_hat_diff_1x_vs_2x": 1.2057706013841836e-13
+      },
+      {
+        "wl_nm": 200.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "Lorentzian",
+        "max_abs_r_hat_diff_1x_vs_2x": 3.5139032829128367e-14
+      },
+      {
+        "wl_nm": 597.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "Gaussian",
+        "max_abs_r_hat_diff_1x_vs_2x": 1.197365366551595e-13
+      },
+      {
+        "wl_nm": 597.0,
+        "r_top_mode": "uncoated_fresnel",
+        "lineshape": "Lorentzian",
+        "max_abs_r_hat_diff_1x_vs_2x": 3.612750175627776e-13
+      },
+      {
+        "wl_nm": 597.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "Gaussian",
+        "max_abs_r_hat_diff_1x_vs_2x": 5.3611616872735926e-14
+      },
+      {
+        "wl_nm": 597.0,
+        "r_top_mode": "diel_ar_0p5pct",
+        "lineshape": "Lorentzian",
+        "max_abs_r_hat_diff_1x_vs_2x": 1.8731128385107423e-13
+      }
+    ],
+    "max_grid_refinement_diff": 7.315005547244746e-07,
+    "lorentzian_truncation_audit": [
+      {
+        "wl_nm": 200.0,
+        "rf_opd_g_mm": 10.925240901143724,
+        "v_analytical": 2.329831796718156e-19,
+        "v_hard_25fwhm": 2.1652416010678093e-06,
+        "v_taper_25fwhm": 2.5895544700530437e-10,
+        "v_taper_50fwhm": 1.2589936506251893e-11,
+        "v_taper_100fwhm": 7.122459152033662e-13
+      },
+      {
+        "wl_nm": 300.0,
+        "rf_opd_g_mm": 9.435176596051265,
+        "v_analytical": 7.051152179108629e-08,
+        "v_hard_25fwhm": 4.434848425099415e-06,
+        "v_taper_25fwhm": 6.941975601759369e-08,
+        "v_taper_50fwhm": 7.086010655186927e-08,
+        "v_taper_100fwhm": 7.076502984512954e-08
+      },
+      {
+        "wl_nm": 436.0,
+        "rf_opd_g_mm": 9.018610772912824,
+        "v_analytical": 0.0005801435323879156,
+        "v_hard_25fwhm": 0.0006028976251816521,
+        "v_taper_25fwhm": 0.0005884599193166731,
+        "v_taper_50fwhm": 0.0005842839265073501,
+        "v_taper_100fwhm": 0.0005822075129081411
+      },
+      {
+        "wl_nm": 597.0,
+        "rf_opd_g_mm": 8.869786764809131,
+        "v_analytical": 0.02005717104658909,
+        "v_hard_25fwhm": 0.020352994599965497,
+        "v_taper_25fwhm": 0.02034573498336754,
+        "v_taper_50fwhm": 0.020200400931666706,
+        "v_taper_100fwhm": 0.020128527483673983
+      }
+    ]
+  },
+  "wavelength_redlines_pm": {
+    "wl_sys|FullUV_Eopt_K10|zero_coupled": {
+      "pm_for_dL_0p1nm": 0.4097360047974411,
+      "pm_for_dL_0p5nm": 2.109536799693563
+    },
+    "wl_sys|Opt250_Dopt_K10|zero_coupled": {
+      "pm_for_dL_0p1nm": 0.39951052230044115,
+      "pm_for_dL_0p5nm": 1.9656583528111597
+    },
+    "wl_rand|FullUV_Eopt_K10|zero_coupled": {
+      "pm_for_dL_0p1nm": 0.0,
+      "pm_for_dL_0p5nm": 1.2210498075628258
+    },
+    "wl_rand|Opt250_Dopt_K10|zero_coupled": {
+      "pm_for_dL_0p1nm": 0.6546441258971583,
+      "pm_for_dL_0p5nm": 3.2184927341398275
+    }
+  },
+  "groups": [
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0pm",
+      "param_value": 0.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0003932083245672402,
+      "gap_abs_max_nm": 0.0003932083245672402,
+      "PSS_abs_median_nm": 0.03907758026702979,
+      "max_film_median_nm": 0.03988026453919602,
+      "dz_arm_abs_median_nm": 0.000654045643644352,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.5pm",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.12194317038449753,
+      "gap_abs_max_nm": 0.12194317038449753,
+      "PSS_abs_median_nm": 0.09210488872062861,
+      "max_film_median_nm": 0.19242042098478152,
+      "dz_arm_abs_median_nm": 0.0012713518775520072,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.5pm",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.3105925641833096,
+      "gap_abs_max_nm": 0.9227473733375291,
+      "PSS_abs_median_nm": 1.1822651834659386,
+      "max_film_median_nm": 1.1822651834659386,
+      "dz_arm_abs_median_nm": 0.1119594206732688,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "2pm",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.4762040348964547,
+      "gap_abs_max_nm": 0.4762040348964547,
+      "PSS_abs_median_nm": 0.26311344054098207,
+      "max_film_median_nm": 0.7722941394708087,
+      "dz_arm_abs_median_nm": 0.0030564684549982957,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "2pm",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.5101449321145424,
+      "gap_abs_max_nm": 1.281643387599729,
+      "PSS_abs_median_nm": 1.14604337150959,
+      "max_film_median_nm": 1.3136119715534482,
+      "dz_arm_abs_median_nm": 0.10586958124178536,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "5pm",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 1.1279292588426415,
+      "gap_abs_max_nm": 1.1279292588426415,
+      "PSS_abs_median_nm": 0.6824184491452439,
+      "max_film_median_nm": 2.0712693127154225,
+      "dz_arm_abs_median_nm": 0.005091021675562857,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "5pm",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.1660875941146287,
+      "gap_abs_max_nm": 1.948272990190958,
+      "PSS_abs_median_nm": 0.9994179908359673,
+      "max_film_median_nm": 2.1136728250631585,
+      "dz_arm_abs_median_nm": 0.11313961125763994,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "10pm",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 1.9108506511003043,
+      "gap_abs_max_nm": 1.9108506511003043,
+      "PSS_abs_median_nm": 1.9595639154207127,
+      "max_film_median_nm": 5.200297300194293,
+      "dz_arm_abs_median_nm": 0.01310841937840479,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "10pm",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 2.103660507451366,
+      "gap_abs_max_nm": 2.816934259669779,
+      "PSS_abs_median_nm": 0.25491018955279987,
+      "max_film_median_nm": 4.529985110456828,
+      "dz_arm_abs_median_nm": 0.14101290305001957,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "20pm",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 3.599290002242128,
+      "gap_abs_max_nm": 3.599290002242128,
+      "PSS_abs_median_nm": 3.844605126006506,
+      "max_film_median_nm": 10.062150787885496,
+      "dz_arm_abs_median_nm": 0.04941365376898155,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "20pm",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 3.548449573138157,
+      "gap_abs_max_nm": 4.117446455637719,
+      "PSS_abs_median_nm": 3.037471295573087,
+      "max_film_median_nm": 10.06215078788543,
+      "dz_arm_abs_median_nm": 0.22726508176290627,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.5pm_rms",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.20382412467512268,
+      "gap_abs_max_nm": 0.4564428250830588,
+      "PSS_abs_median_nm": 0.1811911457928419,
+      "max_film_median_nm": 0.30722840052381883,
+      "dz_arm_abs_median_nm": 0.005270110610133827,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.5pm_rms",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.2692031260309591,
+      "gap_abs_max_nm": 1.2537118741278164,
+      "PSS_abs_median_nm": 1.2813835116693957,
+      "max_film_median_nm": 1.2813835116693957,
+      "dz_arm_abs_median_nm": 0.11491510273581307,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "2pm_rms",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.8199588331621044,
+      "gap_abs_max_nm": 1.8784213281008988,
+      "PSS_abs_median_nm": 0.6822553651843801,
+      "max_film_median_nm": 1.2778109484242446,
+      "dz_arm_abs_median_nm": 0.021963866773777596,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "2pm_rms",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.0311566755021317,
+      "gap_abs_max_nm": 2.546465110881968,
+      "PSS_abs_median_nm": 1.2602699162869584,
+      "max_film_median_nm": 1.9425690735339254,
+      "dz_arm_abs_median_nm": 0.12584826017408846,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "5pm_rms",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 2.071166415738901,
+      "gap_abs_max_nm": 5.179926093759946,
+      "PSS_abs_median_nm": 1.5624650384495888,
+      "max_film_median_nm": 3.2134685669392127,
+      "dz_arm_abs_median_nm": 0.06711100532552638,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "5pm_rms",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 2.3286155130080033,
+      "gap_abs_max_nm": 4.847473869787677,
+      "PSS_abs_median_nm": 1.695667969523778,
+      "max_film_median_nm": 3.933782914824995,
+      "dz_arm_abs_median_nm": 0.16192657749532213,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "10pm_rms",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 4.1829154239252375,
+      "gap_abs_max_nm": 10.333113648457015,
+      "PSS_abs_median_nm": 3.427080985223543,
+      "max_film_median_nm": 8.999316301010705,
+      "dz_arm_abs_median_nm": 0.054986725030459205,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "10pm_rms",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 4.465683499290662,
+      "gap_abs_max_nm": 10.086167572438853,
+      "PSS_abs_median_nm": 3.2270596739675046,
+      "max_film_median_nm": 7.877214347733672,
+      "dz_arm_abs_median_nm": 0.17407975389988062,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.1,
+      "geom_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "20pm_rms",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 8.82714013417285,
+      "gap_abs_max_nm": 24.908423474855113,
+      "PSS_abs_median_nm": 5.274707261763198,
+      "max_film_median_nm": 10.062150787405253,
+      "dz_arm_abs_median_nm": 0.2693546525512902,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.1,
+      "geom_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "20pm_rms",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 8.489164934161408,
+      "gap_abs_max_nm": 24.427778693308255,
+      "PSS_abs_median_nm": 4.384683588639373,
+      "max_film_median_nm": 10.062150787459334,
+      "dz_arm_abs_median_nm": 0.30380748949498937,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.1,
+      "geom_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.035nm",
+      "param_value": 0.035,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 7621.078948654897,
+      "gap_abs_max_nm": 7621.078948654897,
+      "PSS_abs_median_nm": 0.7769511463792966,
+      "max_film_median_nm": 9.228291239497473,
+      "dz_arm_abs_median_nm": 7612.116722210412,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.035nm",
+      "param_value": 0.035,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 83.72091252091707,
+      "gap_abs_max_nm": 7620.918984199122,
+      "PSS_abs_median_nm": 3.899890165296195,
+      "max_film_median_nm": 8.317382504142813,
+      "dz_arm_abs_median_nm": 86.60260387460595,
+      "fringe_skip_rate": 0.5,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.045nm",
+      "param_value": 0.045,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.02336972222849454,
+      "gap_abs_max_nm": 0.02336972222849454,
+      "PSS_abs_median_nm": 2.079721164150418,
+      "max_film_median_nm": 2.079721164150418,
+      "dz_arm_abs_median_nm": 0.005861668035178624,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.045nm",
+      "param_value": 0.045,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.3150312625734841,
+      "gap_abs_max_nm": 0.7990876471950514,
+      "PSS_abs_median_nm": 3.340141278149048,
+      "max_film_median_nm": 3.340141278149048,
+      "dz_arm_abs_median_nm": 0.1155635042842107,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.050nm",
+      "param_value": 0.05,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0003932083245672402,
+      "gap_abs_max_nm": 0.0003932083245672402,
+      "PSS_abs_median_nm": 0.03907758026702979,
+      "max_film_median_nm": 0.03988026453919602,
+      "dz_arm_abs_median_nm": 0.000654045643644352,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.050nm",
+      "param_value": 0.05,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.3045162769126364,
+      "gap_abs_max_nm": 0.7998665264636884,
+      "PSS_abs_median_nm": 1.2245860971947922,
+      "max_film_median_nm": 1.2245860971947922,
+      "dz_arm_abs_median_nm": 0.11410425971343507,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.055nm",
+      "param_value": 0.055,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.06330438291968221,
+      "gap_abs_max_nm": 0.06330438291968221,
+      "PSS_abs_median_nm": 2.4112270654712127,
+      "max_film_median_nm": 2.4112270654712127,
+      "dz_arm_abs_median_nm": 0.004857931783286418,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.055nm",
+      "param_value": 0.055,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.31256789027622744,
+      "gap_abs_max_nm": 0.75947557974132,
+      "PSS_abs_median_nm": 1.1429252054433574,
+      "max_film_median_nm": 1.5513407847704013,
+      "dz_arm_abs_median_nm": 0.11494350976461176,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.065nm",
+      "param_value": 0.065,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 172.23988067453888,
+      "gap_abs_max_nm": 172.23988067453888,
+      "PSS_abs_median_nm": 3.630079539357684,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 169.12835352866628,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.065nm",
+      "param_value": 0.065,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 172.10836044129252,
+      "gap_abs_max_nm": 173.10782957893878,
+      "PSS_abs_median_nm": 3.9483366728055884,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 168.97176331994612,
+      "fringe_skip_rate": 0.8,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.080nm",
+      "param_value": 0.08,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 171.62160809584748,
+      "gap_abs_max_nm": 171.62160809584748,
+      "PSS_abs_median_nm": 4.88833761611205,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 168.72155484556427,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.080nm",
+      "param_value": 0.08,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 171.650928329953,
+      "gap_abs_max_nm": 4472.666173827904,
+      "PSS_abs_median_nm": 5.253435874899767,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 168.87822411902107,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0005696962119827731,
+      "gap_abs_max_nm": 0.0005696962119827731,
+      "PSS_abs_median_nm": 0.03882282079079147,
+      "max_film_median_nm": 0.03957068693722832,
+      "dz_arm_abs_median_nm": 0.0006968883456970332,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.000569695515650892,
+      "gap_abs_max_nm": 0.000569695515650892,
+      "PSS_abs_median_nm": 0.03882282081339028,
+      "max_film_median_nm": 0.03957068634211325,
+      "dz_arm_abs_median_nm": 0.0006968878749624707,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0005696834506352388,
+      "gap_abs_max_nm": 0.0005696834506352388,
+      "PSS_abs_median_nm": 0.03882282980267249,
+      "max_film_median_nm": 0.03957066132735321,
+      "dz_arm_abs_median_nm": 0.0006968896388848123,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.05686234761981268,
+      "gap_abs_max_nm": 0.05686234761981268,
+      "PSS_abs_median_nm": 0.75197384203938,
+      "max_film_median_nm": 0.75197384203938,
+      "dz_arm_abs_median_nm": 0.009430226902917838,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.05839010773911468,
+      "gap_abs_max_nm": 0.05839010773911468,
+      "PSS_abs_median_nm": 0.750075773240404,
+      "max_film_median_nm": 0.750075773240404,
+      "dz_arm_abs_median_nm": 0.005618292714615336,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.05572361448002994,
+      "gap_abs_max_nm": 0.05572361448002994,
+      "PSS_abs_median_nm": 0.7467091589151718,
+      "max_film_median_nm": 0.7467091589151718,
+      "dz_arm_abs_median_nm": 0.0018001989192661938,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.25|Triangular",
+      "param_value": 0.25,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Triangular",
+      "n": 1,
+      "gap_abs_median_nm": 0.07220197352353352,
+      "gap_abs_max_nm": 0.07220197352353352,
+      "PSS_abs_median_nm": 0.026102601335644238,
+      "max_film_median_nm": 0.09435900938395747,
+      "dz_arm_abs_median_nm": 0.0061077269570830595,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 7620.9758564333615,
+      "gap_abs_max_nm": 7620.9758564333615,
+      "PSS_abs_median_nm": 1.63902811536067,
+      "max_film_median_nm": 8.725325916756674,
+      "dz_arm_abs_median_nm": 7612.09543295994,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 7620.96786843307,
+      "gap_abs_max_nm": 7620.96786843307,
+      "PSS_abs_median_nm": 1.6375703949828093,
+      "max_film_median_nm": 8.724058208398134,
+      "dz_arm_abs_median_nm": 7612.090864099415,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 7620.96184706553,
+      "gap_abs_max_nm": 7620.96184706553,
+      "PSS_abs_median_nm": 1.6352507777455951,
+      "max_film_median_nm": 8.72599014632003,
+      "dz_arm_abs_median_nm": 7612.087770853894,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.25|SuperGaussian_n4",
+      "param_value": 0.25,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "SuperGaussian_n4",
+      "n": 1,
+      "gap_abs_median_nm": 0.05072335891043167,
+      "gap_abs_max_nm": 0.05072335891043167,
+      "PSS_abs_median_nm": 0.03351673099458097,
+      "max_film_median_nm": 0.07551731324374344,
+      "dz_arm_abs_median_nm": 0.015106796569241965,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 14.862876005295789,
+      "gap_abs_max_nm": 14.862876005295789,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062150787885496,
+      "dz_arm_abs_median_nm": 1.1859530837852184,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 14.863133911717341,
+      "gap_abs_max_nm": 14.863133911717341,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062150787885496,
+      "dz_arm_abs_median_nm": 1.1858783409230966,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 14.863269173858384,
+      "gap_abs_max_nm": 14.863269173858384,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062150787885496,
+      "dz_arm_abs_median_nm": 1.185788776050689,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25|Lorentzian",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Lorentzian",
+      "n": 1,
+      "gap_abs_median_nm": 170.57235274414495,
+      "gap_abs_max_nm": 170.57235274414495,
+      "PSS_abs_median_nm": 8.953676135775588,
+      "max_film_median_nm": 9.937849212114493,
+      "dz_arm_abs_median_nm": 167.78894804697364,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "FullUV_Eopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25|Lorentzian_win25",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Lorentzian_win25",
+      "n": 1,
+      "gap_abs_median_nm": 170.61983251068114,
+      "gap_abs_max_nm": 170.61983251068114,
+      "PSS_abs_median_nm": 8.39749972118396,
+      "max_film_median_nm": 10.043184628276684,
+      "dz_arm_abs_median_nm": 167.76270001030812,
+      "fringe_skip_rate": 1.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0pm",
+      "param_value": 0.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0048294131431703136,
+      "gap_abs_max_nm": 0.0048294131431703136,
+      "PSS_abs_median_nm": 0.04704861543650374,
+      "max_film_median_nm": 0.04704861543650374,
+      "dz_arm_abs_median_nm": 0.0025478371581399983,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.5pm",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.12393839969604414,
+      "gap_abs_max_nm": 0.12393839969604414,
+      "PSS_abs_median_nm": 0.19931881856260958,
+      "max_film_median_nm": 0.20644432538960444,
+      "dz_arm_abs_median_nm": 0.005698802855835794,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.5pm",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.6465912524618034,
+      "gap_abs_max_nm": 1.3832364985688628,
+      "PSS_abs_median_nm": 1.4006975425080084,
+      "max_film_median_nm": 1.5003139069138633,
+      "dz_arm_abs_median_nm": 0.12488409137867418,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "2pm",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.5088114496629714,
+      "gap_abs_max_nm": 0.5088114496629714,
+      "PSS_abs_median_nm": 0.6614459279785123,
+      "max_film_median_nm": 0.7727941657743926,
+      "dz_arm_abs_median_nm": 0.01541611372357643,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "2pm",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.8741555936424561,
+      "gap_abs_max_nm": 1.7792953532307365,
+      "PSS_abs_median_nm": 1.2367484930305208,
+      "max_film_median_nm": 1.2367484930305208,
+      "dz_arm_abs_median_nm": 0.12646257702031427,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "5pm",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 1.2723553529525589,
+      "gap_abs_max_nm": 1.2723553529525589,
+      "PSS_abs_median_nm": 1.612414465967806,
+      "max_film_median_nm": 1.9251908763928185,
+      "dz_arm_abs_median_nm": 0.03613203115548913,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "5pm",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.6569112179993795,
+      "gap_abs_max_nm": 2.564350766490975,
+      "PSS_abs_median_nm": 0.3716499825839801,
+      "max_film_median_nm": 0.459495670249467,
+      "dz_arm_abs_median_nm": 0.11651237731949426,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "10pm",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 2.5275563673545776,
+      "gap_abs_max_nm": 2.5275563673545776,
+      "PSS_abs_median_nm": 3.2944764666807203,
+      "max_film_median_nm": 3.9136372721779225,
+      "dz_arm_abs_median_nm": 0.07517175860027869,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "10pm",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 2.942783743229427,
+      "gap_abs_max_nm": 3.8524121569167846,
+      "PSS_abs_median_nm": 1.5209277372687513,
+      "max_film_median_nm": 2.2655568292307784,
+      "dz_arm_abs_median_nm": 0.11765607840003023,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "20pm",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 4.972234201844117,
+      "gap_abs_max_nm": 4.972234201844117,
+      "PSS_abs_median_nm": 7.202097939927906,
+      "max_film_median_nm": 8.26804375918966,
+      "dz_arm_abs_median_nm": 0.1743786793209079,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_sys",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "20pm",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 5.440236266423426,
+      "gap_abs_max_nm": 6.350047166350237,
+      "PSS_abs_median_nm": 5.103128280268521,
+      "max_film_median_nm": 6.385942785555418,
+      "dz_arm_abs_median_nm": 0.28586133327151986,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.5pm_rms",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.07614245672726838,
+      "gap_abs_max_nm": 0.2191899860548574,
+      "PSS_abs_median_nm": 0.2137029765469709,
+      "max_film_median_nm": 0.3182349531444473,
+      "dz_arm_abs_median_nm": 0.007038391365954411,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.5pm_rms",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.5563839864777265,
+      "gap_abs_max_nm": 1.3337214449080648,
+      "PSS_abs_median_nm": 1.6731228225858557,
+      "max_film_median_nm": 1.8283198558601015,
+      "dz_arm_abs_median_nm": 0.1313032781491419,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "2pm_rms",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.3075532180574214,
+      "gap_abs_max_nm": 0.8593491226491778,
+      "PSS_abs_median_nm": 0.7506175211862214,
+      "max_film_median_nm": 1.223734857205617,
+      "dz_arm_abs_median_nm": 0.027589868633492998,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.2,
+      "strict_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "2pm_rms",
+      "param_value": 2.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.5686194625482699,
+      "gap_abs_max_nm": 1.582337771623088,
+      "PSS_abs_median_nm": 2.2672412795563925,
+      "max_film_median_nm": 2.5242853588123495,
+      "dz_arm_abs_median_nm": 0.13692850057167583,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "5pm_rms",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.781368391223225,
+      "gap_abs_max_nm": 2.130722421540554,
+      "PSS_abs_median_nm": 2.0083912674789683,
+      "max_film_median_nm": 3.1642167166072923,
+      "dz_arm_abs_median_nm": 0.06322519930324066,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.6,
+      "geom_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "5pm_rms",
+      "param_value": 5.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.1431483445960566,
+      "gap_abs_max_nm": 2.1943635423724572,
+      "PSS_abs_median_nm": 2.9723638434645525,
+      "max_film_median_nm": 4.3845238312737855,
+      "dz_arm_abs_median_nm": 0.1640252308233725,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.4,
+      "geom_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "10pm_rms",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.5862948571196966,
+      "gap_abs_max_nm": 4.250571980179529,
+      "PSS_abs_median_nm": 3.475490479182003,
+      "max_film_median_nm": 6.166849621176947,
+      "dz_arm_abs_median_nm": 0.11686008001732251,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "10pm_rms",
+      "param_value": 10.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.4163168800820358,
+      "gap_abs_max_nm": 4.4763445361439835,
+      "PSS_abs_median_nm": 3.2657781570851956,
+      "max_film_median_nm": 7.382449115831799,
+      "dz_arm_abs_median_nm": 0.2124036880474245,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.1,
+      "geom_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "20pm_rms",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 3.251659238308946,
+      "gap_abs_max_nm": 8.621759696055165,
+      "PSS_abs_median_nm": 7.50215769778117,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 0.3898234998390704,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.1,
+      "geom_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "wl_rand",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "20pm_rms",
+      "param_value": 20.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 3.180229361646525,
+      "gap_abs_max_nm": 8.99760714661113,
+      "PSS_abs_median_nm": 6.546943795270122,
+      "max_film_median_nm": 9.956815371723305,
+      "dz_arm_abs_median_nm": 0.42291335133798347,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.035nm",
+      "param_value": 0.035,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.19255276441754177,
+      "gap_abs_max_nm": 0.19255276441754177,
+      "PSS_abs_median_nm": 5.4217725534763845,
+      "max_film_median_nm": 5.4217725534763845,
+      "dz_arm_abs_median_nm": 0.07970803962553674,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.035nm",
+      "param_value": 0.035,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.6097431675371467,
+      "gap_abs_max_nm": 1.4013788886160228,
+      "PSS_abs_median_nm": 6.709514305976068,
+      "max_film_median_nm": 6.709514305976068,
+      "dz_arm_abs_median_nm": 0.09401883642778941,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.045nm",
+      "param_value": 0.045,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.08658066981581669,
+      "gap_abs_max_nm": 0.08658066981581669,
+      "PSS_abs_median_nm": 2.068063464799133,
+      "max_film_median_nm": 2.068063464799133,
+      "dz_arm_abs_median_nm": 0.023720753111078352,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.045nm",
+      "param_value": 0.045,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.6374139916545118,
+      "gap_abs_max_nm": 1.3316122920912221,
+      "PSS_abs_median_nm": 3.5633711767725056,
+      "max_film_median_nm": 3.5633711767725056,
+      "dz_arm_abs_median_nm": 0.12341120953207607,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.050nm",
+      "param_value": 0.05,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0048294131431703136,
+      "gap_abs_max_nm": 0.0048294131431703136,
+      "PSS_abs_median_nm": 0.04704861543650374,
+      "max_film_median_nm": 0.04704861543650374,
+      "dz_arm_abs_median_nm": 0.0025478371581399983,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.050nm",
+      "param_value": 0.05,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.6219618651215342,
+      "gap_abs_max_nm": 1.2506754800654107,
+      "PSS_abs_median_nm": 1.5090291021047886,
+      "max_film_median_nm": 1.609891680249678,
+      "dz_arm_abs_median_nm": 0.12435994852189047,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.055nm",
+      "param_value": 0.055,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.13084524807993603,
+      "gap_abs_max_nm": 0.13084524807993603,
+      "PSS_abs_median_nm": 2.4644996354419018,
+      "max_film_median_nm": 2.4644996354419018,
+      "dz_arm_abs_median_nm": 0.016608046361721307,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.055nm",
+      "param_value": 0.055,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.6174942816770113,
+      "gap_abs_max_nm": 1.1308609330740182,
+      "PSS_abs_median_nm": 0.8740336391406762,
+      "max_film_median_nm": 1.2336571885927068,
+      "dz_arm_abs_median_nm": 0.12532686281988004,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.065nm",
+      "param_value": 0.065,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.5050198235494463,
+      "gap_abs_max_nm": 0.5050198235494463,
+      "PSS_abs_median_nm": 8.32262969172871,
+      "max_film_median_nm": 8.32262969172871,
+      "dz_arm_abs_median_nm": 0.05311672461205674,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.065nm",
+      "param_value": 0.065,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 0.36697108767214104,
+      "gap_abs_max_nm": 1.2445197557582333,
+      "PSS_abs_median_nm": 6.6521337660782365,
+      "max_film_median_nm": 6.6521337660782365,
+      "dz_arm_abs_median_nm": 0.15329260110222287,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.7,
+      "geom_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "0.080nm",
+      "param_value": 0.08,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 1.4456264463973412,
+      "gap_abs_max_nm": 1.4456264463973412,
+      "PSS_abs_median_nm": 10.046323864224355,
+      "max_film_median_nm": 10.046323864224355,
+      "dz_arm_abs_median_nm": 0.12985176722191127,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lw_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "C3_free_closedPZT",
+      "param_label": "0.080nm",
+      "param_value": 0.08,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 10,
+      "gap_abs_median_nm": 1.0112448197716617,
+      "gap_abs_max_nm": 2.197646603988801,
+      "PSS_abs_median_nm": 10.046323864223547,
+      "max_film_median_nm": 10.046323864223547,
+      "dz_arm_abs_median_nm": 0.10409330240535031,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.0057288749530926,
+      "gap_abs_max_nm": 0.0057288749530926,
+      "PSS_abs_median_nm": 0.04661990042193942,
+      "max_film_median_nm": 0.04661990042193942,
+      "dz_arm_abs_median_nm": 0.0023945319820306565,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.004795108949906535,
+      "gap_abs_max_nm": 0.004795108949906535,
+      "PSS_abs_median_nm": 0.04702735853777895,
+      "max_film_median_nm": 0.04702735853777895,
+      "dz_arm_abs_median_nm": 0.0026587727468552202,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Gaussian|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Gaussian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.003781049983331286,
+      "gap_abs_max_nm": 0.003781049983331286,
+      "PSS_abs_median_nm": 0.04721906109048035,
+      "max_film_median_nm": 0.04721906109048035,
+      "dz_arm_abs_median_nm": 0.002846903555120406,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.08910946566231814,
+      "gap_abs_max_nm": 0.08910946566231814,
+      "PSS_abs_median_nm": 0.6508817181261115,
+      "max_film_median_nm": 0.6508817181261115,
+      "dz_arm_abs_median_nm": 4.937969588780788e-06,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.09140656604245123,
+      "gap_abs_max_nm": 0.09140656604245123,
+      "PSS_abs_median_nm": 0.65507207070881,
+      "max_film_median_nm": 0.65507207070881,
+      "dz_arm_abs_median_nm": 0.0025225858553135083,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.09186185506848688,
+      "gap_abs_max_nm": 0.09186185506848688,
+      "PSS_abs_median_nm": 0.6634699508189481,
+      "max_film_median_nm": 0.6634699508189481,
+      "dz_arm_abs_median_nm": 0.004802331253994652,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Triangular|dT0.25|Triangular",
+      "param_value": 0.25,
+      "true_lineshape": "Triangular",
+      "solver_lineshape": "Triangular",
+      "n": 1,
+      "gap_abs_median_nm": 0.05133589982619924,
+      "gap_abs_max_nm": 0.05133589982619924,
+      "PSS_abs_median_nm": 0.12421398119853322,
+      "max_film_median_nm": 0.23890569417802254,
+      "dz_arm_abs_median_nm": 0.002156512302065039,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.11622484666418131,
+      "gap_abs_max_nm": 0.11622484666418131,
+      "PSS_abs_median_nm": 4.8962190766110005,
+      "max_film_median_nm": 4.8962190766110005,
+      "dz_arm_abs_median_nm": 0.02919261334444201,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.09798487370460407,
+      "gap_abs_max_nm": 0.09798487370460407,
+      "PSS_abs_median_nm": 4.903514635846909,
+      "max_film_median_nm": 4.903514635846909,
+      "dz_arm_abs_median_nm": 0.033779727319327435,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 0.08340225257086331,
+      "gap_abs_max_nm": 0.08340225257086331,
+      "PSS_abs_median_nm": 4.9038579469786505,
+      "max_film_median_nm": 4.9038579469786505,
+      "dz_arm_abs_median_nm": 0.03809584699299151,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "SuperGaussian_n4|dT0.25|SuperGaussian_n4",
+      "param_value": 0.25,
+      "true_lineshape": "SuperGaussian_n4",
+      "solver_lineshape": "SuperGaussian_n4",
+      "n": 1,
+      "gap_abs_median_nm": 0.08026275344263922,
+      "gap_abs_max_nm": 0.08026275344263922,
+      "PSS_abs_median_nm": 0.15997495610457158,
+      "max_film_median_nm": 0.48457019257437395,
+      "dz_arm_abs_median_nm": 0.0033147518614384808,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.00",
+      "param_value": 0.0,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 12.762078744728456,
+      "gap_abs_max_nm": 12.762078744728456,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062149988980988,
+      "dz_arm_abs_median_nm": 2.0178210905346106,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 12.758979689223793,
+      "gap_abs_max_nm": 12.758979689223793,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062149834143938,
+      "dz_arm_abs_median_nm": 2.0173543834509644,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_mismatch",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.50",
+      "param_value": 0.5,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Gaussian",
+      "n": 1,
+      "gap_abs_median_nm": 12.75571364145378,
+      "gap_abs_max_nm": 12.75571364145378,
+      "PSS_abs_median_nm": 10.046323864224409,
+      "max_film_median_nm": 10.062149635847181,
+      "dz_arm_abs_median_nm": 2.0168348025428884,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25|Lorentzian",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Lorentzian",
+      "n": 1,
+      "gap_abs_median_nm": 0.8675333304069,
+      "gap_abs_max_nm": 0.8675333304069,
+      "PSS_abs_median_nm": 3.297306831392218,
+      "max_film_median_nm": 3.605489941695666,
+      "dz_arm_abs_median_nm": 0.021684145809608424,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    },
+    {
+      "study": "lineshape_adapted",
+      "config": "Opt250_Dopt_K10",
+      "pert_mode": "zero_coupled",
+      "param_label": "Lorentzian|dT0.25|Lorentzian_win25",
+      "param_value": 0.25,
+      "true_lineshape": "Lorentzian",
+      "solver_lineshape": "Lorentzian_win25",
+      "n": 1,
+      "gap_abs_median_nm": 0.023098158393963786,
+      "gap_abs_max_nm": 0.023098158393963786,
+      "PSS_abs_median_nm": 0.28233566849489655,
+      "max_film_median_nm": 0.28233566849489655,
+      "dz_arm_abs_median_nm": 0.005811164278668457,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "wls_converged_rate": 1.0
+    }
+  ]
+}

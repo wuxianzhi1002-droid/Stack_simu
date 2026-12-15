@@ -1,0 +1,1779 @@
+{
+  "elapsed_s": 751.738488700008,
+  "configs": {
+    "FullUV_Eopt_K10": [
+      200.0,
+      201.0,
+      289.0,
+      298.0,
+      310.0,
+      323.0,
+      324.0,
+      332.0,
+      370.0,
+      436.0
+    ],
+    "Opt250_Dopt_K10": [
+      289.0,
+      298.0,
+      302.0,
+      362.0,
+      364.0,
+      368.0,
+      473.0,
+      488.0,
+      532.0,
+      597.0
+    ],
+    "FullUV_8P_Eopt_K15": [
+      201.0,
+      258.0,
+      266.0,
+      302.0,
+      310.0,
+      311.0,
+      324.0,
+      325.0,
+      337.0,
+      341.0,
+      377.0,
+      382.0,
+      394.0,
+      595.0,
+      597.0
+    ]
+  },
+  "n_seeds": 20,
+  "total_tasks": 480,
+  "max_saturation_count": 0,
+  "groups": [
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C1_E1_1s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.0004889303255595223,
+      "gap_abs_q95_nm": 0.0009197506777525177,
+      "PSS_abs_median_nm": 0.03988038381449854,
+      "PSS_abs_q95_nm": 0.04117928922272505,
+      "dz_arm_abs_median_nm": 0.000640207275082183,
+      "dz_arm_abs_q95_nm": 0.0009957152643846892,
+      "HSQ_abs_median_nm": 0.0404902399867364,
+      "beta_max_median_deg": 1.3818481141378985e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C1_E1_1s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.002773004894152109,
+      "gap_abs_q95_nm": 0.003217969428703782,
+      "PSS_abs_median_nm": 0.024218520143260314,
+      "PSS_abs_q95_nm": 0.02570054248299405,
+      "dz_arm_abs_median_nm": 0.002419336643244563,
+      "dz_arm_abs_q95_nm": 0.0027905332669941885,
+      "HSQ_abs_median_nm": 0.0870902331389285,
+      "beta_max_median_deg": 1.5795064045066864e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C1_E1_filt20s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.0034778226591924977,
+      "gap_abs_q95_nm": 0.008016520358467007,
+      "PSS_abs_median_nm": 0.03984998924141703,
+      "PSS_abs_q95_nm": 0.05173948579816701,
+      "dz_arm_abs_median_nm": 0.0017646222523204358,
+      "dz_arm_abs_q95_nm": 0.004571044967338622,
+      "HSQ_abs_median_nm": 0.03168061942518108,
+      "beta_max_median_deg": 3.187000557442962e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C1_E1_filt20s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.00807760868326568,
+      "gap_abs_q95_nm": 0.020401861960550605,
+      "PSS_abs_median_nm": 0.02511047645401021,
+      "PSS_abs_q95_nm": 0.03842518955129686,
+      "dz_arm_abs_median_nm": 0.007035211705863631,
+      "dz_arm_abs_q95_nm": 0.01726628141295733,
+      "HSQ_abs_median_nm": 0.0867678105627494,
+      "beta_max_median_deg": 7.358743593327381e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.055071045082399905,
+      "gap_abs_q95_nm": 0.0563709578266014,
+      "PSS_abs_median_nm": 1.653695064049769,
+      "PSS_abs_q95_nm": 1.6565840380821437,
+      "dz_arm_abs_median_nm": 0.01624471945921302,
+      "dz_arm_abs_q95_nm": 0.01717078960739027,
+      "HSQ_abs_median_nm": 0.18036686926349077,
+      "beta_max_median_deg": 3.888437434584717e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 9,
+      "strict_pass_rate": 0.45,
+      "strict_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.022062546669587846,
+      "gap_abs_q95_nm": 0.11098835376373017,
+      "PSS_abs_median_nm": 1.4339520447264391,
+      "PSS_abs_q95_nm": 1.4371812909866035,
+      "dz_arm_abs_median_nm": 0.028144531404372675,
+      "dz_arm_abs_q95_nm": 0.029106686990432173,
+      "HSQ_abs_median_nm": 0.8099873905075636,
+      "beta_max_median_deg": 2.8396298357331873e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 9,
+      "strict_pass_rate": 0.45,
+      "strict_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.08168138915465306,
+      "gap_abs_q95_nm": 0.08295964557376578,
+      "PSS_abs_median_nm": 6.344932510553974,
+      "PSS_abs_q95_nm": 6.3476115975468055,
+      "dz_arm_abs_median_nm": 0.07110290340972547,
+      "dz_arm_abs_q95_nm": 0.07451053829488075,
+      "HSQ_abs_median_nm": 0.27655925409214177,
+      "beta_max_median_deg": 1.0453408642155382e-05,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.01006109655321552,
+      "gap_abs_q95_nm": 0.5126021394723068,
+      "PSS_abs_median_nm": 5.366667443812305,
+      "PSS_abs_q95_nm": 5.3892082416049325,
+      "dz_arm_abs_median_nm": 0.1265810100765652,
+      "dz_arm_abs_q95_nm": 0.13143159897757162,
+      "HSQ_abs_median_nm": 3.333536032547439,
+      "beta_max_median_deg": 7.294908457901057e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.30381756530317716,
+      "gap_abs_q95_nm": 1.207330144568175,
+      "PSS_abs_median_nm": 1.3099433200000554,
+      "PSS_abs_q95_nm": 2.4929034187949277,
+      "dz_arm_abs_median_nm": 0.5221449614483398,
+      "dz_arm_abs_q95_nm": 0.8987504115385958,
+      "HSQ_abs_median_nm": 0.5600408183426602,
+      "beta_max_median_deg": 0.00027919368443342623,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 4,
+      "legacy_pass_rate": 0.2,
+      "legacy_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.3874078680041748,
+      "gap_abs_q95_nm": 1.2679709717048127,
+      "PSS_abs_median_nm": 1.1356759260339775,
+      "PSS_abs_q95_nm": 1.959731734881176,
+      "dz_arm_abs_median_nm": 0.44677505587600863,
+      "dz_arm_abs_q95_nm": 0.6562847579970166,
+      "HSQ_abs_median_nm": 0.643950954256276,
+      "beta_max_median_deg": 0.00027850244228093575,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 7,
+      "legacy_pass_rate": 0.35,
+      "legacy_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.32185899065240164,
+      "gap_abs_q95_nm": 0.9234072697076101,
+      "PSS_abs_median_nm": 1.174802813353522,
+      "PSS_abs_q95_nm": 1.603088384703064,
+      "dz_arm_abs_median_nm": 0.11410447044184202,
+      "dz_arm_abs_q95_nm": 0.18846554269309482,
+      "HSQ_abs_median_nm": 0.11292652443912665,
+      "beta_max_median_deg": 0.0002786506340447638,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.31647105363674655,
+      "gap_abs_q95_nm": 0.9945840859849397,
+      "PSS_abs_median_nm": 0.9680422274549159,
+      "PSS_abs_q95_nm": 1.4166816689664155,
+      "dz_arm_abs_median_nm": 0.09583708320073936,
+      "dz_arm_abs_q95_nm": 0.14985578568649238,
+      "HSQ_abs_median_nm": 0.5236331633926667,
+      "beta_max_median_deg": 0.0002776588884051204,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.2,
+      "strict_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.95,
+      "geom_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "legacy_pass_count": 10,
+      "legacy_pass_rate": 0.5,
+      "legacy_wilson_95": [
+        0.2992980081982123,
+        0.7007019918017877
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.41831654702662036,
+      "gap_abs_q95_nm": 1.1275765432856135,
+      "PSS_abs_median_nm": 0.3652165080861014,
+      "PSS_abs_q95_nm": 0.7523451074326875,
+      "dz_arm_abs_median_nm": 0.4406421961839213,
+      "dz_arm_abs_q95_nm": 0.6556136281342495,
+      "HSQ_abs_median_nm": 0.19119929609888153,
+      "beta_max_median_deg": 0.0002770965631161042,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 12,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.3874078680041748,
+      "gap_abs_q95_nm": 1.2679709717048127,
+      "PSS_abs_median_nm": 1.1356759260339775,
+      "PSS_abs_q95_nm": 1.959731734881176,
+      "dz_arm_abs_median_nm": 0.44677505587600863,
+      "dz_arm_abs_q95_nm": 0.6562847579970166,
+      "HSQ_abs_median_nm": 0.643950954256276,
+      "beta_max_median_deg": 0.00027850244228093575,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 7,
+      "legacy_pass_rate": 0.35,
+      "legacy_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.36513792719006233,
+      "gap_abs_q95_nm": 0.9285368954870422,
+      "PSS_abs_median_nm": 0.2583137081731941,
+      "PSS_abs_q95_nm": 0.5933177155883833,
+      "dz_arm_abs_median_nm": 0.09574479968835203,
+      "dz_arm_abs_q95_nm": 0.1440102408866495,
+      "HSQ_abs_median_nm": 0.18703736621228018,
+      "beta_max_median_deg": 0.0002767981319311075,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 13,
+      "strict_pass_rate": 0.65,
+      "strict_wilson_95": [
+        0.43285427668523624,
+        0.818808175898918
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.95,
+      "geom_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.31647105363674655,
+      "gap_abs_q95_nm": 0.9945840859849397,
+      "PSS_abs_median_nm": 0.9680422274549159,
+      "PSS_abs_q95_nm": 1.4166816689664155,
+      "dz_arm_abs_median_nm": 0.09583708320073936,
+      "dz_arm_abs_q95_nm": 0.14985578568649238,
+      "HSQ_abs_median_nm": 0.5236331633926667,
+      "beta_max_median_deg": 0.0002776588884051204,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.2,
+      "strict_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.95,
+      "geom_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "legacy_pass_count": 10,
+      "legacy_pass_rate": 0.5,
+      "legacy_wilson_95": [
+        0.2992980081982123,
+        0.7007019918017877
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C1_E1_1s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.006018583036393466,
+      "gap_abs_q95_nm": 0.007025324706688707,
+      "PSS_abs_median_nm": 0.04683752189360213,
+      "PSS_abs_q95_nm": 0.04884935185894461,
+      "dz_arm_abs_median_nm": 0.0022503434971010705,
+      "dz_arm_abs_q95_nm": 0.002874185542389718,
+      "HSQ_abs_median_nm": 0.02845545858782117,
+      "beta_max_median_deg": 4.734727320539894e-08,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C1_E1_1s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.004350089689353354,
+      "gap_abs_q95_nm": 0.005599722681637331,
+      "PSS_abs_median_nm": 0.04416653603154064,
+      "PSS_abs_q95_nm": 0.04604567495273315,
+      "dz_arm_abs_median_nm": 0.0009927737433246264,
+      "dz_arm_abs_q95_nm": 0.0013735674168374736,
+      "HSQ_abs_median_nm": 0.02704320049063824,
+      "beta_max_median_deg": 9.098382404339883e-08,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C1_E1_filt20s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.007580610649426944,
+      "gap_abs_q95_nm": 0.011432871289684954,
+      "PSS_abs_median_nm": 0.04600401510672292,
+      "PSS_abs_q95_nm": 0.06227534362686367,
+      "dz_arm_abs_median_nm": 0.003982543713823561,
+      "dz_arm_abs_q95_nm": 0.007396891582855947,
+      "HSQ_abs_median_nm": 0.028463314462285894,
+      "beta_max_median_deg": 1.6140094389206078e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C1_E1_filt20s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.005282724394817251,
+      "gap_abs_q95_nm": 0.009314123546744216,
+      "PSS_abs_median_nm": 0.04239615807759467,
+      "PSS_abs_q95_nm": 0.06241640850022332,
+      "dz_arm_abs_median_nm": 0.0037538632862155197,
+      "dz_arm_abs_q95_nm": 0.007369652730027099,
+      "HSQ_abs_median_nm": 0.024809911332226875,
+      "beta_max_median_deg": 2.4822572816749627e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.4497570883685853,
+      "gap_abs_q95_nm": 0.45180503170811903,
+      "PSS_abs_median_nm": 1.8967817913090625,
+      "PSS_abs_q95_nm": 1.8989982389939823,
+      "dz_arm_abs_median_nm": 0.042698994667578205,
+      "dz_arm_abs_q95_nm": 0.04498633451242573,
+      "HSQ_abs_median_nm": 0.40119182796311037,
+      "beta_max_median_deg": 4.257639703122637e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 4,
+      "legacy_pass_rate": 0.2,
+      "legacy_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.39070528506357505,
+      "gap_abs_q95_nm": 0.3930567026962706,
+      "PSS_abs_median_nm": 1.6583614527306771,
+      "PSS_abs_q95_nm": 1.661083468793202,
+      "dz_arm_abs_median_nm": 0.03764837760467099,
+      "dz_arm_abs_q95_nm": 0.038229525879218684,
+      "HSQ_abs_median_nm": 0.4600312712536567,
+      "beta_max_median_deg": 4.939031660675629e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 1.8205076436572654,
+      "gap_abs_q95_nm": 2.0166591364294106,
+      "PSS_abs_median_nm": 7.124208257213224,
+      "PSS_abs_q95_nm": 7.134608175524091,
+      "dz_arm_abs_median_nm": 0.236720236550525,
+      "dz_arm_abs_q95_nm": 0.239467278748573,
+      "HSQ_abs_median_nm": 2.8852367961687797,
+      "beta_max_median_deg": 1.4511804076063582e-05,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 0,
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 1.547448574129362,
+      "gap_abs_q95_nm": 1.5865587898709066,
+      "PSS_abs_median_nm": 6.102747882258891,
+      "PSS_abs_q95_nm": 6.111301427217759,
+      "dz_arm_abs_median_nm": 0.2017851322444475,
+      "dz_arm_abs_q95_nm": 0.2035601461622294,
+      "HSQ_abs_median_nm": 2.9805411919018194,
+      "beta_max_median_deg": 1.699912962168336e-05,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 0,
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.5854617908767068,
+      "gap_abs_q95_nm": 1.369249664756467,
+      "PSS_abs_median_nm": 1.6791746790807718,
+      "PSS_abs_q95_nm": 2.470726318077803,
+      "dz_arm_abs_median_nm": 0.6393776024326003,
+      "dz_arm_abs_q95_nm": 0.8907020159180101,
+      "HSQ_abs_median_nm": 0.39205474931362794,
+      "beta_max_median_deg": 0.0002818765776682018,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "geom_pass_count": 14,
+      "geom_pass_rate": 0.7,
+      "geom_wilson_95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "legacy_pass_count": 5,
+      "legacy_pass_rate": 0.25,
+      "legacy_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.5146511030673651,
+      "gap_abs_q95_nm": 1.5397936392524514,
+      "PSS_abs_median_nm": 1.2045684066279785,
+      "PSS_abs_q95_nm": 2.3732062378126217,
+      "dz_arm_abs_median_nm": 0.5245119394690079,
+      "dz_arm_abs_q95_nm": 0.824279171098774,
+      "HSQ_abs_median_nm": 0.36426398333548704,
+      "beta_max_median_deg": 0.0002822533403907608,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 14,
+      "geom_pass_rate": 0.7,
+      "geom_wilson_95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "legacy_pass_count": 5,
+      "legacy_pass_rate": 0.25,
+      "legacy_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.6219617890721452,
+      "gap_abs_q95_nm": 1.253666721201796,
+      "PSS_abs_median_nm": 1.3344703694743147,
+      "PSS_abs_q95_nm": 1.9197930032345139,
+      "dz_arm_abs_median_nm": 0.12464741340778573,
+      "dz_arm_abs_q95_nm": 0.2150363110815512,
+      "HSQ_abs_median_nm": 0.4229086123469852,
+      "beta_max_median_deg": 0.00027882726501035886,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 3,
+      "legacy_pass_rate": 0.15,
+      "legacy_wilson_95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.5565897016595045,
+      "gap_abs_q95_nm": 1.1945621786054517,
+      "PSS_abs_median_nm": 1.172880139840636,
+      "PSS_abs_q95_nm": 1.6992545091789852,
+      "dz_arm_abs_median_nm": 0.10488633590299834,
+      "dz_arm_abs_q95_nm": 0.1863013567875882,
+      "HSQ_abs_median_nm": 0.49883270774255806,
+      "beta_max_median_deg": 0.0002792526458221213,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 4,
+      "legacy_pass_rate": 0.2,
+      "legacy_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.5381694628141531,
+      "gap_abs_q95_nm": 1.2250396798563656,
+      "PSS_abs_median_nm": 0.3239621742286074,
+      "PSS_abs_q95_nm": 0.6171649024182518,
+      "dz_arm_abs_median_nm": 0.487609611463255,
+      "dz_arm_abs_q95_nm": 0.8267689659456678,
+      "HSQ_abs_median_nm": 0.14570009769055225,
+      "beta_max_median_deg": 0.0002814770661317438,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 11,
+      "strict_pass_rate": 0.55,
+      "strict_wilson_95": [
+        0.34208534245034233,
+        0.7418021417443759
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.5146511030673651,
+      "gap_abs_q95_nm": 1.5397936392524514,
+      "PSS_abs_median_nm": 1.2045684066279785,
+      "PSS_abs_q95_nm": 2.3732062378126217,
+      "dz_arm_abs_median_nm": 0.5245119394690079,
+      "dz_arm_abs_q95_nm": 0.824279171098774,
+      "HSQ_abs_median_nm": 0.36426398333548704,
+      "beta_max_median_deg": 0.0002822533403907608,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 14,
+      "geom_pass_rate": 0.7,
+      "geom_wilson_95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "legacy_pass_count": 5,
+      "legacy_pass_rate": 0.25,
+      "legacy_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.483860621429244,
+      "gap_abs_q95_nm": 1.084775795654025,
+      "PSS_abs_median_nm": 0.2881160300924517,
+      "PSS_abs_q95_nm": 0.5563541373085388,
+      "dz_arm_abs_median_nm": 0.1320198841818776,
+      "dz_arm_abs_q95_nm": 0.2161840815637195,
+      "HSQ_abs_median_nm": 0.19507690890398344,
+      "beta_max_median_deg": 0.00027878024810213753,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 11,
+      "strict_pass_rate": 0.55,
+      "strict_wilson_95": [
+        0.34208534245034233,
+        0.7418021417443759
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.5565897016595045,
+      "gap_abs_q95_nm": 1.1945621786054517,
+      "PSS_abs_median_nm": 1.172880139840636,
+      "PSS_abs_q95_nm": 1.6992545091789852,
+      "dz_arm_abs_median_nm": 0.10488633590299834,
+      "dz_arm_abs_q95_nm": 0.1863013567875882,
+      "HSQ_abs_median_nm": 0.49883270774255806,
+      "beta_max_median_deg": 0.0002792526458221213,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 4,
+      "legacy_pass_rate": 0.2,
+      "legacy_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C1_E1_1s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.013827436809776827,
+      "gap_abs_q95_nm": 0.01579337678734305,
+      "PSS_abs_median_nm": 0.050868025211625145,
+      "PSS_abs_q95_nm": 0.052476128062837725,
+      "dz_arm_abs_median_nm": 0.002280515878028133,
+      "dz_arm_abs_q95_nm": 0.003163190133603777,
+      "HSQ_abs_median_nm": 0.030835656274755152,
+      "beta_max_median_deg": 8.395911869777187e-08,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C1_E1_1s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.0070659801778560904,
+      "gap_abs_q95_nm": 0.0076693182428755335,
+      "PSS_abs_median_nm": 0.04354698749615782,
+      "PSS_abs_q95_nm": 0.0454206576464065,
+      "dz_arm_abs_median_nm": 0.0022367624352703785,
+      "dz_arm_abs_q95_nm": 0.0025973482057184416,
+      "HSQ_abs_median_nm": 0.05520083672400489,
+      "beta_max_median_deg": 8.455015497498344e-08,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C1_E1_filt20s",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.01804916210801366,
+      "gap_abs_q95_nm": 0.026202675466890923,
+      "PSS_abs_median_nm": 0.05257686974017872,
+      "PSS_abs_q95_nm": 0.07011466851666014,
+      "dz_arm_abs_median_nm": 0.004422442672513682,
+      "dz_arm_abs_q95_nm": 0.007144106615530888,
+      "HSQ_abs_median_nm": 0.02866771514781341,
+      "beta_max_median_deg": 2.1763242287736045e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C1_E1_filt20s",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.00685346207518478,
+      "gap_abs_q95_nm": 0.02525106857262927,
+      "PSS_abs_median_nm": 0.04359551353668856,
+      "PSS_abs_q95_nm": 0.0710458228049272,
+      "dz_arm_abs_median_nm": 0.005126933854987525,
+      "dz_arm_abs_q95_nm": 0.015526881207139633,
+      "HSQ_abs_median_nm": 0.07399652834058479,
+      "beta_max_median_deg": 2.8245447158525144e-07,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 20,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.300939727083005,
+      "gap_abs_q95_nm": 0.3054599221449905,
+      "PSS_abs_median_nm": 1.8795231913587305,
+      "PSS_abs_q95_nm": 1.881240727299799,
+      "dz_arm_abs_median_nm": 0.0013943187224807474,
+      "dz_arm_abs_q95_nm": 0.0260847341039927,
+      "HSQ_abs_median_nm": 0.12667786013594196,
+      "beta_max_median_deg": 4.430941203935682e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C2_S3_B1bE2_T1",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.17463780946513907,
+      "gap_abs_q95_nm": 0.1768379709567114,
+      "PSS_abs_median_nm": 1.6884061712368377,
+      "PSS_abs_q95_nm": 1.6901161518224779,
+      "dz_arm_abs_median_nm": 0.016618256151179622,
+      "dz_arm_abs_q95_nm": 0.029511158827011386,
+      "HSQ_abs_median_nm": 0.4800502728012024,
+      "beta_max_median_deg": 3.1583193814375965e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 9,
+      "strict_pass_rate": 0.45,
+      "strict_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 1.2071716826795864,
+      "gap_abs_q95_nm": 1.3273793510009568,
+      "PSS_abs_median_nm": 7.329681060021716,
+      "PSS_abs_q95_nm": 7.333541684141565,
+      "dz_arm_abs_median_nm": 0.053828041833847706,
+      "dz_arm_abs_q95_nm": 0.08401129864608059,
+      "HSQ_abs_median_nm": 0.24588427326213846,
+      "beta_max_median_deg": 1.4287928220834377e-05,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 0,
+      "geom_pass_rate": 0.0,
+      "geom_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C2_S3_B1bE2_T2",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.6271156531383326,
+      "gap_abs_q95_nm": 0.6342137084075716,
+      "PSS_abs_median_nm": 6.425022813673155,
+      "PSS_abs_q95_nm": 6.441682087411319,
+      "dz_arm_abs_median_nm": 0.11308213354699337,
+      "dz_arm_abs_q95_nm": 0.11566004760124038,
+      "HSQ_abs_median_nm": 1.9258111666413171,
+      "beta_max_median_deg": 9.172693584973309e-06,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 0,
+      "legacy_pass_rate": 0.0,
+      "legacy_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.6035513155069339,
+      "gap_abs_q95_nm": 1.360903454871476,
+      "PSS_abs_median_nm": 1.5943654642816663,
+      "PSS_abs_q95_nm": 2.713394047869991,
+      "dz_arm_abs_median_nm": 0.5704740087767168,
+      "dz_arm_abs_q95_nm": 0.7621823957412621,
+      "HSQ_abs_median_nm": 0.36597705942423886,
+      "beta_max_median_deg": 0.0002781438301546731,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 6,
+      "legacy_pass_rate": 0.3,
+      "legacy_wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C3_S4_free_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.6644918257805443,
+      "gap_abs_q95_nm": 1.3215849543243507,
+      "PSS_abs_median_nm": 1.0810181983272908,
+      "PSS_abs_q95_nm": 2.054598458298137,
+      "dz_arm_abs_median_nm": 0.4564226367974322,
+      "dz_arm_abs_q95_nm": 0.7303298457827068,
+      "HSQ_abs_median_nm": 0.33044119014506457,
+      "beta_max_median_deg": 0.00027835679743993483,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 16,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "legacy_pass_count": 6,
+      "legacy_pass_rate": 0.3,
+      "legacy_wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.5338626648381251,
+      "gap_abs_q95_nm": 1.107732042023457,
+      "PSS_abs_median_nm": 1.3285052869563767,
+      "PSS_abs_q95_nm": 1.913381936678139,
+      "dz_arm_abs_median_nm": 0.10709997517910352,
+      "dz_arm_abs_q95_nm": 0.1556371795789602,
+      "HSQ_abs_median_nm": 0.08678141843904719,
+      "beta_max_median_deg": 0.00027775922850736086,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "geom_pass_count": 17,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_count": 4,
+      "legacy_pass_rate": 0.2,
+      "legacy_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C3_S4_free_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.4270434761437514,
+      "gap_abs_q95_nm": 1.005918548247564,
+      "PSS_abs_median_nm": 1.1501096151292822,
+      "PSS_abs_q95_nm": 1.6444105757464285,
+      "dz_arm_abs_median_nm": 0.08453443526168503,
+      "dz_arm_abs_q95_nm": 0.16139246288786602,
+      "HSQ_abs_median_nm": 0.21853052085134728,
+      "beta_max_median_deg": 0.0002775207926435418,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.5430511587292131,
+      "gap_abs_q95_nm": 1.2440553808524157,
+      "PSS_abs_median_nm": 0.3749312032253407,
+      "PSS_abs_q95_nm": 0.945299365091602,
+      "dz_arm_abs_median_nm": 0.44838118267279126,
+      "dz_arm_abs_q95_nm": 0.7357663009527893,
+      "HSQ_abs_median_nm": 0.15747794265631931,
+      "beta_max_median_deg": 0.00027717416635622636,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 9,
+      "strict_pass_rate": 0.45,
+      "strict_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ],
+      "geom_pass_count": 16,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C4_S4_prior_stdPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.6644918257805443,
+      "gap_abs_q95_nm": 1.3215849543243507,
+      "PSS_abs_median_nm": 1.0810181983272908,
+      "PSS_abs_q95_nm": 2.054598458298137,
+      "dz_arm_abs_median_nm": 0.4564226367974322,
+      "dz_arm_abs_q95_nm": 0.7303298457827068,
+      "HSQ_abs_median_nm": 0.33044119014506457,
+      "beta_max_median_deg": 0.00027835679743993483,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "geom_pass_count": 16,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "legacy_pass_count": 6,
+      "legacy_pass_rate": 0.3,
+      "legacy_wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "primary_wls_or_map",
+      "n": 20,
+      "gap_abs_median_nm": 0.35921155632223645,
+      "gap_abs_q95_nm": 0.9217674452763448,
+      "PSS_abs_median_nm": 0.3372955633907351,
+      "PSS_abs_q95_nm": 0.7255842581916848,
+      "dz_arm_abs_median_nm": 0.08537743397796227,
+      "dz_arm_abs_q95_nm": 0.16450535906468167,
+      "HSQ_abs_median_nm": 0.13578329802055933,
+      "beta_max_median_deg": 0.0002769168233149534,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 12,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "legacy_pass_count": 20,
+      "legacy_pass_rate": 1.0,
+      "legacy_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ]
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "regime": "C4_S4_prior_closedPZT",
+      "solver": "ols",
+      "n": 20,
+      "gap_abs_median_nm": 0.4270434761437514,
+      "gap_abs_q95_nm": 1.005918548247564,
+      "PSS_abs_median_nm": 1.1501096151292822,
+      "PSS_abs_q95_nm": 1.6444105757464285,
+      "dz_arm_abs_median_nm": 0.08453443526168503,
+      "dz_arm_abs_q95_nm": 0.16139246288786602,
+      "HSQ_abs_median_nm": 0.21853052085134728,
+      "beta_max_median_deg": 0.0002775207926435418,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "pss_bound_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "geom_pass_count": 18,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "legacy_pass_count": 9,
+      "legacy_pass_rate": 0.45,
+      "legacy_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    }
+  ]
+}

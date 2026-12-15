@@ -2,7 +2,7 @@
 type: code_note
 status: reviewed
 created: 2026-10-14
-updated: 2026-12-09
+updated: 2026-12-15
 sources:
   - ../../work/02_analysis_code/
   - ../组会汇报/notes.md
@@ -10,6 +10,114 @@ tags: [code-index, simulation, inverse, GPU, maintenance]
 ---
 
 # analysis_code 完整代码功能索引
+
+## 2026-12-15 · 验证 B v5 补算代码
+
+代码路径相对 `work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/`，输出路径相对 `work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/`。版本 v5 补算，Python 3.12.4、Optiland 0.6.1、NumPy、SciPy、pandas、Matplotlib。除注明禁用的调试版外，已通过脚本执行或入口导入，分项 L2 边界见报告。验证 B Opt250 双臂 v5 补充复核。改折返立方体 24 倍通过名义外包络及单管净空检查，16 倍单管干涉。平板旋转不变性反例最大 64.73 µm。600 nm 收紧 P95 下 24 倍最差接收 84.221%，邻道最大 0.258%。保留初版失败，整机未通过全部门禁。
+
+| 文件 | 功能 | 接口或输入 | 输出 |
+|---|---|---|---|
+| `supp_guard.py` | 预检和封存|before、seal|supp_before.json、manifest_sha256.json |
+| `supp_points.py` | 立方体独立点物|20000 或 60000|cube_points_*.csv |
+| `supp_optics.py` | 三维双模电场和介质面|Beam、光线、界面|状态与界面账本 |
+| `ray_power.py` | 端镜分芯逐射线通量|0 或 1、v3 谱|final_flux、final_rotation、final_bounds、final_interfaces 系列表 |
+| `supp_flux.py` | 通量调试版|0 或 1|仅留历史，窗面分芯错误 |
+| `supp_flux_valid.py` | 调试版存活掩码|0 或 1|supp_flux 系列表，分芯错误，禁用 |
+| `supp_balance.py` | 逐面能量与群延迟|正式通量和分支表|supp_balance.csv、supp_temporal.csv |
+| `supp_ghost.py` | 前后面与探测器四臂组合|0 或 1|supp_ghost、supp_ledger 系列表 |
+| `supp_return.py` | 芯片、保护窗后面与 BS 输出面回返|两构型、三波长|supp_return.csv、supp_return_ledger.csv |
+| `supp_mech.py` | 装配与单管复核|三维几何、封装|supp_mechanical.json |
+| `supp_diff.py` | 真实组合排序和角谱衍射|poses.json|supp_mc.csv、supp_p95.json、supp_diff.csv |
+| `supp_step.py` | 压电偏摆时序解调|14 波长、双 NA|supp_step.csv、supp_demod.csv |
+| `supp_pair.py` | 物理坐标与展开法交叉比较|双臂点物|supp_pair.csv |
+| `supp_figures.py` | 结果校验、最紧配对和补图|正式补算表|supp_top10.csv、图 5 和图 6 |
+
+## 2026-12-15 · Opt250 双臂 v5
+
+各文件均在 `work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/`，结果均在 `work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/`。表内文件名相对上述目录。版本 v5，Windows Python 3.12.4、Optiland 0.6.1、NumPy、SciPy、pandas、Matplotlib，参数与调用见同目录 REPRODUCE.md。各文件均已执行或经入口导入。验证 B Opt250 双臂 v5。初始平板与立方体装配均未通过。改折返立方体 B2 24 倍在 20k 条件面源下最低联合接收率 96.73%，实体最小净空 0.980 mm。原布局完成 20k 与 60k 对照、100 组装配抽样、热漂局部反演及衍射和显式鬼像分支检查。整机未达全部 L2 门禁，未做 L3。
+
+| 文件 | 功能 | 参数或输入 | 输出 |
+|---|---|---|---|
+| `base.py` | 依赖、输入审计与 K10|冻结 JSON、材料和源码|inputs_*.json |
+| `trace.py` | 两臂与中继追迹|波长、NA、几何|RayBundle、二维坐标 |
+| `nominal.py` | 初次名义追迹|0 或 1|nominal0.csv、nominal1.csv |
+| `fast.py` | 名义复核与初算比对|0 或 1|nominal0.csv、nominal1.csv |
+| `illum.py` | 照明旋转对照|柯勒参数与光源|illum.csv、geometry.json |
+| `mechanics.py` | 球形初筛|照明、布局|clearance.json |
+| `precise.py` | 抛物镜及方位扫描|照明和镜座|exact.json、azimuth.csv |
+| `envelopes.py` | 节点包络检查|初版凸包|coverage.csv、end_to_end.csv |
+| `tolerance.py` | 六自由度和偏摆|Sobol 射线及姿态|poses.json、tolerance.csv、visibility.csv |
+| `control.py` | 立方体分支和主光线|姿态表|chief.csv、cube_ghost.csv、cube_fine.csv |
+| `dispersion.py` | 八参局部映射|冻结模型、温度与板厚|dispersion.csv、jacobian.json |
+| `diffraction.py` | 有限瞳卷积|公差表、姿态|diffraction.csv |
+| `ghost.py` | 显式反射分支|倾角与反射率|ghost.csv |
+| `wedge.py` | 楔板折射和内部反射|楔角、倾角|wedge.csv |
+| `flux.py` | 主光线偏振和通量|v3 谱、名义结果|flux.csv |
+| `fold.py` | 改折返三维追迹|波长、NA、几何|RayBundle、二维坐标 |
+| `candidate.py` | 重新布局审计|改折返几何|candidate.json |
+| `fold_check.py` | 改折返 20k 验证|改折返几何|candidate.csv、candidate_hits.csv |
+| `geometry_model.py` | 候选凸包函数|倍率、构型|距离界与投影 |
+| `hit_model.py` | 记录命中|面坐标和束|节点半径记录 |
+| `source_check.py` | 照明重调焦复核|源、候选布局|refocused.json、source_check.csv、source_hits.csv |
+| `new_control.py` | 改折返收紧公差|姿态表|new_chief.csv、new_ghost.csv、new_fine.csv |
+| `review.py` | 汇总核验|各计算表|控制台指标 |
+| `plots.py` | 初版制图|初筛及性能表|四图初稿 |
+| `plots_final.py` | 交付制图|复核几何与性能表|fig1 至 fig4 PNG |
+| `certify.py` | 依赖发现与封存|discover 或 seal|preflight.json、冻结及产物指纹 |
+| `validate.py` | 正式复算|prepare、0、1、tools、final|预检表、verified_*.json |
+
+## 2026-12-15 验证 B（`_v1–_v4`）与外置 FTS（`_v2`）全工况误差矩阵优化模板 Excel 导出（`_20261215_v1`）
+
+仅属科研数据汇总与多 Sheet Excel 导出及一致性核验任务（`_20261215_v1`，全部上游冻结目录与参考模板保持零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/sparse_wavelength_error_matrix_export_20261215_v1/`。运行环境为本机 Anaconda Python `3.12.4`（`openpyxl==3.1.2`、`pandas==2.2.2`），当前数据工程汇总与一致性验证为 **L1/L2**（自动化回读 `.xlsx` 零 `NaN`/`Inf`/错误、`2,010` 项数值与原始 summary JSON 最大绝对差 $9.095\times 10^{-13} < 10^{-9}$、`30` 项只读冻结输入运行前后 SHA-256 一致；底层物理结论保持原仿真 L2 数值验证边界）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `sparse_wavelength_error_matrix_export_20261215_v1/export_error_matrix_workbook.py` | 源码 SHA-256 为 `e9fc7624a7dc3a084b8d48a52d99181100d012e04eaa6ffa9bc11b562c33e6c8`。只读汇总外置 FTS `_v2` 与验证 B `_v1–_v4` 共 `30` 项冻结输入（按 `2026-12-09` 严苛限值重算 FTS 联合接受率，统一输出中位数、$Q_{95}$、四膜层 $\mathrm{MAE}$、双轴倾角 $\max(\lvert\Delta\beta_x\rvert,\lvert\Delta\beta_y\rvert)$、$\lvert\Delta(\Delta Z_{\mathrm{arm}})\rvert$、跳纹率、触边率、仅几何/严苛七参通过率及 Wilson $95\%$ CI），使用 `openpyxl` 排版并导出 7-Sheet 工作簿 `VerificationB_and_FTS_Noise_Error_Matrix_20261215_v1.xlsx`（SHA-256 `3fb5dc99d1a8e37b005d727ca22b142fb7bab9c6f78df952ba69c891085d133d`），同时完成回读零错误与 `< 10^{-9}` 断言核验并生成 `frozen_input_hashes.json` 与 `manifest_sha256.json`；L1/L2 校验通过。 |
+| `sparse_wavelength_error_matrix_export_20261215_v1/REPRODUCE.md` | SHA-256 为 `da971a479c3f88eefd412cdba5a069346aa633a69f5cad0919af94a0e67782b2`。记录运行环境、执行命令、只读输入、双口径统计定义、输出路径与 L1/L2 验证状态。 |
+
+## 2026-12-11 验证 B `_v3`：`0.05 nm` 黄金线宽离散光源硬件可行性与波长/线型容差全耦合核算（`_20261211_v3`）
+
+仅属验证 B 硬件可行性与容差 L2 数值核算任务（`_20261211_v3`，`_v1`/`_v2` 及全部上游冻结基线零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/`；正式报告见 `wiki/04_Experiments/Sparse_Wavelength_Hardware_Feasibility_20261211_v3.md`。运行环境为本机 Anaconda Python `3.12.4`（单线程 BLAS、`--workers 5`），当前验证等级为 **L2**（8 参 Jacobian 步长减半、`2×` 光谱积分网格加密收敛、洛伦兹截断窗口审计、零倾角/DC 闭合及 `60` 项冻结输入与 `25` 项本版产物指纹封存均通过；尚未开展实机光源线型定标与 Tier-2 全波场样本测试）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `sparse_wavelength_phase_shift_20261211_v3/common_baseline.py` | 源码 SHA-256 为 `b3e0fe6da61a88c19962b93c1b040a8b960b18f608983b7eea5f3703d6984b80`。提供 60 项冻结输入快照与一致性核验、8 参复模型 `ComplexCavityModel8P`、多线型解析/数值相干包络 `coherence_envelope`（含 `Gaussian`、`Triangular`、`Lorentzian`、`Lorentzian_win25`、`SuperGaussian_n4`）、`rf_slab_effective_reflection`、含 `eta_mono` 的 `Port1Radiometry`、双口径 `score_params` 与 `wilson_ci_95`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/lineshape_and_forward_v3.py` | 源码 SHA-256 为 `58c4f5a237cfd8fb74dc5a0778dea8134fb841790c01d4798db0c88fbddc916c`。实现 5 线型归一化积分网格 `lineshape_quadrature_grid`（支持 `grid_refine=2`）、`measure_fwhm_nm`、全物理前向 `simulate_pzt_acquisition_v3`（支持 $\eta_{\mathrm{mono}}$、真实波长偏移 `wl_offset_nm`、非高斯线型、脉冲 `RIN` + 监测与光纤复散斑）及 8 参盲求解器 `solve_blind_sparse_8p_v3`（严格收敛筛选、`success/status/fallback` 记录及 `include_floor_reweight_control`）；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/m1_h1_eq99x_pareto.py` | 源码 SHA-256 为 `f3f6ba516e49a116abade462b64a92f44a0a95228b0d2654d6efa0e7db08d887`。完成路线 H1 $\eta_{\mathrm{mono}}\times T_{\mathrm{tot}}$ 线性 8 参 CRLB 扫描与读出噪声拐点定位，以及 160 组全耦合 8 参盲反演（含 `C3_floor001` 重加权拆解与 FTS 口径分歧统计），输出 `m1_h1_pareto_summary.json`、`m1_h1_crlb_grid.csv` 与 `m1_h1_mc_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_and_lineshape.py` | 源码 SHA-256 为 `0263ccef3ce02b9447259fd957f352d71e9fa15307f1b46c90bf8895720d06dd`。执行 `2×` 光谱积分网格加密检验（$\le 7.315\times 10^{-7}$）、洛伦兹截断窗审计、476 组波长系统/随机偏差与线宽失配容差扫描及 4 种 `0.05 nm` 线型 RF Etalon 泄漏与包络适配反演，输出 `m2_tolerance_summary.json`、`m2_tolerance_all_cases.csv` 与 `m2_rf_etalon_suppression.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/m3_h2_rin_speckle.py` | 源码 SHA-256 为 `0246333968353d5fd708ce17498c4b3e5bec2e48da8d66fa5e1d51159b4fb508`。计算 `Ø200 µm, NA=0.0125` 多模光纤模数 $M_1/M_2$ 与散斑对比度，并执行 400 组 H2 脉冲 `RIN`（无监测 vs 16-bit 监测）与多模光纤散斑 vs 自由空间方案 B 全耦合 MC，输出 `m3_h2_rin_speckle_summary.json`、`m3_h2_mc_cases.csv` 与 `m3_mmf_speckle_modes.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/m4_hardware_matrix.py` | 源码 SHA-256 为 `aa7c569588dad9578cd59eaf5e0f8a0ec34dfdf5eb1b343c8db6f135a78af5e0`。补充 `NUV300_Dopt_K10` 40 组 8 参全耦合基准并汇总 H1/H2/H3 `7` 条工程路线总决策矩阵，输出 `m4_hardware_decision_matrix.json`、`m4_hardware_decision_matrix.csv` 与 `m4_nuv300_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/generate_figures_and_manifest_v3.py` | 源码 SHA-256 为 `093f9d28a1e8eecec32129c2b0696094bb42d455a7efe50e65da79c5d2a5ea44`。绘制 `4` 幅硬件对比图，复核 `60` 项冻结输入并封存 `8` 项代码与 `17` 项产出 SHA-256 至 `manifest_sha256.json`；L1/L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v3/REPRODUCE.md` | SHA-256 为 `3557cd91ca57d3643f325118e50cc90afbcfbbc89b8e3d6ff2416e7e5342d6b6`。记录运行环境、执行命令、物理口径、随机种子与审稿门禁落实细节。 |
+
+## 2026-12-11 验证 B `_v2`：未知参考臂零位 8 参数与 `0.05 nm` 有限线宽 RF 窗全耦合压力测试（`_20261211_v2`）
+
+仅属验证 B 8 参数全耦合 L2 压力测试任务（`_20261211_v2`，`_v1` 及全部上游冻结基线零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/`；正式报告见 `wiki/04_Experiments/Sparse_Wavelength_PhaseShift_8Param_Coupled_20261211_v2.md`。运行环境为本机 Anaconda Python `3.12.4`（单线程 BLAS、`--workers 5`），当前验证等级为 **L2**（8 参 Jacobian 步长减半、零倾角/DC 闭合、无 RF 窗光谱积分一致性、`B3` 正负号审计、8 参零噪声宽窗全局闭合、`35` 项冻结输入与 `21` 项本版产物指纹封存均通过；尚未开展实机光源/PZT 标定与 Tier-2 全波场样本测试）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `sparse_wavelength_phase_shift_20261211_v2/common_baseline.py` | 源码 SHA-256 为 `6f76e3b8c73da86a16806febc5a41b83acee599077725653096e522fc1e3f133`。提供 35 项冻结输入快照与一致性核验、8 参数精确 13 路径模型 `ComplexCavityModel8P`（$j=0\dots 12$ 均计入 $\mathrm{OPD}_{c,j}=2jL_c\cos\theta_c-2\Delta Z_{\mathrm{arm}}$ 相位与高斯包络，零倾角闭合差 $6.66\times 10^{-16}$）、`rf_slab_effective_reflection`、`Port1Radiometry`、三口径评分 `score_params`（含 `strict`/`geom`/`legacy`）与 `wilson_ci_95`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/inversion_8p.py` | 源码 SHA-256 为 `082e6f8961b96a99c3dbb5dbad17840ab3d7cec69ab3f8e228b2ea537ff54a84`。实现第一性原理高斯光谱积分物理前向 `simulate_pzt_acquisition_8p`（耦合 `0.05 nm` 线宽、3 mm 平行 RF 窗温漂、未知 $\Delta Z_{\mathrm{arm}}$ 与 S1–S4 扰动/噪声链）、`7` 参硬拟合对照 `solve_7p_rigid` 与 8 参物理降维 2D 粗搜+`DE`+多起点最小二乘盲求解器 `solve_blind_sparse_8p`（`24` 组 LHS 原始+去直流中心化 $\lvert r \rvert^2$ 轮廓极小化与 `30 nm` 分箱去重）；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/m1_8p_crlb_band_selection.py` | 源码 SHA-256 为 `1492b813948d4ced852b4b0b349b8752e357b3b9988096954fd858efa9a29f4a`。执行 4 组 $(\Delta\lambda, \Delta Z_{\mathrm{arm}})$ 下 8 参 Jacobian 步长减半自检（最大列相对差 $\le 3.397\times 10^{-8}$），评估 `_v1` 四配置升级为 8 参的条件数与 CRLB 退化倍率，重选 `200–600 nm`/`250–600 nm` 8 参最优波段（`FullUV_8P_Eopt_K15` 等），输出 `m1_8p_band_selection.json` 与 `m1_8p_crlb_comparison.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/m2_dz_arm_ablation_and_check.py` | 源码 SHA-256 为 `08a0b3f201beb36ad88441407d19a620319f3e38ef9a15f061f48bbf08be0d56`。执行无 RF 窗光谱积分一致性自检、`B3` 共空气正负号校验、8 参零噪声宽窗全局盲闭合（$\le 2.84\times 10^{-11}\ \mathrm{nm}$）、`7P_rigid_zero` vs `8P_blind` 在 $0$ 至 $\pm 5\ \mu\mathrm{m}$ 消融对比与 `C0_zero_coupled` 残差量化，输出 `m2_consistency_and_ablation.json` 与 `m2_dz_arm_ablation.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/m3_8p_coupled_mc.py` | 源码 SHA-256 为 `525427b18c5bfeab0771d9c5ef42b34fb182bf4a769b3e97c3ba8e0a5a4624af`。对 3 组配置 $\times$ 8 档全耦合工况（含对齐 `0.05 nm` 的 `C1_E1_filt20s` 与 `stdPZT`/`closedPZT` 对照）$\times$ `n=20` 独立种子执行 480 项 8 参全盲压力测试并统计 Wilson $95\%$ CI，输出 `m3_8p_mc_summary.json` 与 `m3_8p_mc_all_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/m4_8p_multicavity.py` | 源码 SHA-256 为 `f70d2f7d83644d1581baab461189efc37cee659ea68a40a995409116dd4d1fb2`。在 `0.05 nm` + 3 mm RF 窗随机温漂 + 未知 $\Delta Z_{\mathrm{arm}}$ 下对 $L_0 \in \{50, 100, 500\}\ \mu\mathrm{m}$ 执行 66 组 `C0_zero_coupled` 与 `C2_S3_B1bE2_T1` 盲反演检验，输出 `m4_8p_multicavity_summary.json` 与 `m4_8p_multicavity_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/generate_figures_and_manifest.py` | 源码 SHA-256 为 `5458bbc20e8ab547c0b7bb468a3a6574057783842992be0c9699568a3e0db423`。绘制 4 幅科研对比图（`fig1`–`fig4`），复核 35 项冻结输入并封存全部 8 项代码与 13 项产出 SHA-256 至 `manifest_sha256.json`；L1/L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v2/REPRODUCE.md` | SHA-256 为 `47c5590c54e0fcc1913610391039964331edd94df3585e683d0387707f053310`。记录运行环境、执行命令、物理口径、随机种子、带宽对齐口径与 L2 验证边界。 |
+
+## 2026-12-11 验证 B：最优稀疏离散波段 + 四步压电相移含失配非线性盲反演预研（`_20261211_v1`）
+
+仅属验证 B 离散波长步进相移路线 L2 预研任务（`_20261211_v1`，全部历史冻结基线零改动）。路径前缀为 `work/02_analysis_code/`；结果目录为 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v1/`；正式报告见 `wiki/04_Experiments/Sparse_Wavelength_PhaseShift_Feasibility_20261211_v1.md`。运行环境为本机 Anaconda Python `3.12.4`（单线程 BLAS、`--workers 5`），当前验证等级为 **L2**（Jacobian 步长减半、光谱积分与解析可见度核验、零噪声四步/八步解调与 $\pm 50\ \mu\mathrm{m}$ 宽窗闭合、24 项冻结输入与 21 项产物指纹封存均通过；尚未开展实机光源/PZT 标定与 Tier-2 全波场样本测试）。
+
+| 文件 | 功能、输入输出、哈希与验证状态 |
+| --- | --- |
+| `sparse_wavelength_phase_shift_20261211_v1/common_baseline.py` | 源码 SHA-256 为 `d590064a897acd2d4c3233371ac52975ed64667cf2025103e10b0e1b9adc8ff8`。提供冻结输入快照与一致性核验（`snapshot_frozen_inputs`、`verify_frozen_inputs`）、精确 13 路径复反射振幅与功率反射率模型 `ComplexCavityModel`（零倾角闭合差 $6.66\times 10^{-16}$）、`_v3` `Port_1` 辐射封装 `Port1Radiometry` 与双口径评分 `score_seven_params`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/m1_band_selection_crlb.py` | 源码 SHA-256 为 `ca6d60076b56a884a54a1b099b53e2e16a87fc2c126d8370e2c677fd561fe9fb`。计算 `200–600 nm`（1 nm 步进，401 候选）7 参数中心差分 Jacobian（步长减半最大相对差 $3.397\times 10^{-8}$）、核查 `206–207 nm` 连续性、执行 `D-opt`/`E-opt`/`A-opt` 贪心加单交换波段选择并输出 `m1_band_selection_results.json` 与 `m1_crlb_comparison.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/m2_rf_etalon_coherence.py` | 源码 SHA-256 为 `248849b8a5c55ebcb164d722e79d4a054d163b941bd6084ae2657c8d86dff00a`。实现 `0°` 平行 `3 mm` C79-80 RF 窗严格 1D 膜片传输 + 13 路径空气腔光谱相干积分（与解析高斯可见度交叉核验误差 $7.397\times 10^{-10}$），量化 9 档线宽可见度及 $\Delta T \in [0, 0.5]\ \mathrm{K}$ 下的四步解调相位失真与腔长偏差，输出 `m2_coherence_sweep.csv` 与 `m2_thermal_drift_bias.json`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/m3_phase_shift_inversion.py` | 源码 SHA-256 为 `9f56a7120303f84cfa7f8f3b72764f6f5585cc32379af1a4c2745193c4134f85`。实现四步与共用八步 GLS 相移前向与解调（`demodulate_mstep_gls`）、全盲 DE + 多起点有界最小二乘求解器 `solve_blind_sparse`，完成 $\pm 10/50\ \mu\mathrm{m}$ 零噪声闭合（$\le 6.28\times 10^{-16}$）及 480 组 S1–S4 MC 压力测试，输出 `m3_zero_noise_closure.json`、`m3_mc_summary.json` 与 `m3_mc_all_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/m4_multi_cavity_adaptivity.py` | 源码 SHA-256 为 `f4a3307fd2a084884cf4363906c2a5da2a23dbeaa504ebe457d6ce5f1e330a5e`。对 $L_0 \in \{50, 100, 500\}\ \mu\mathrm{m}$ 与 $\Delta\lambda \in \{0, 0.05, 0.10\}\ \mathrm{nm}$ 执行 162 组零噪声与 `S3_B1b_E2_T1` 盲反演快检，输出 `m4_multi_cavity_summary.json` 与 `m4_multi_cavity_cases.csv`；L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/generate_figures_and_manifest.py` | 源码 SHA-256 为 `eafabd42cb0df97797d016636648328ae4c2c9fdeb1a20bb83ccf93859216895`。绘制 4 幅科研对比图（`fig1`–`fig4`），复核 24 项冻结输入并封存全部代码与产出 SHA-256 至 `manifest_sha256.json`；L1/L2 校验通过。 |
+| `sparse_wavelength_phase_shift_20261211_v1/REPRODUCE.md` | SHA-256 为 `db97285b0b06830c4c518b740674762c186821bdd82531b0a90e6a7116b030b9`。记录运行环境、执行命令、物理口径、随机种子与 L2 验证边界。 |
 
 ## 2026-12-09 外置五路 FTS 第二阶段非线性盲反演重算（`_v2`，接入 `_v2` 无碰撞光路与 `_v3` 谱域契约）
 
@@ -4203,3 +4311,9 @@ P601 checkpoint revision UTC 06:40: manifest SHA256 `93706FDA785099D9D9BF93BAC73
 | `work/02_analysis_code/michelson_abcd_coupling_20261202_v1/public_interface_check.py` | 校验公共独立标准镜 FFT、物理频率轴和固定噪声权重 | 盲样本 1 已验证；其余待检查 |
 
 | `work/02_analysis_code/michelson_abcd_coupling_20261202_v1/driver_second_299_head.py` | 提前分四区计算第二返 299 nm 前 16 个锚点，输入原设计与几何 | 运行中，原队列跳过完成输出 |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/common_baseline_v4.py` | 复用 `_v3` 物理基线并维护 `89` 项只读冻结输入（`_v1`–`_v3` 与 `Optiland_v2`）SHA-256 校验及 8 参边界命中评分；依赖 `numpy` 与冻结 `_v3` | L2 已验证（`89/89` 冻结校验通过） |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/blind_solver_v4.py` | 含二次滞回与对数蠕变的第一性原理 `simulate_pzt_acquisition_v4` 及基于 `ROI 0` 零倾角粗扫+可分离倾角+`8D DE`+`2×2` 消融的盲反演器 `solve_blind_sparse_8p_v4`；依赖 `scipy`/`numpy` | L2 已验证（`0%` 跳纹，`100%` 收敛） |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m1_blind_cross_regime.py` | 生成并先哈希封存 `30` 组跨 `50/100/500 µm` 非名义盲样本，执行 `60` 次盲反演与 `2×2`+偏置消融；输出 `m1_blind_summary.json` 与 `m1_blind_all_cases.csv` | L2 已验证（封存校验通过） |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep.py` | 在 `100 µm` 10 组非名义样本注入滞回、蠕变及 `±1–2 pm` 波长漂移并插值采购红线；输出 `m2_pzt_hysteresis_creep_summary.json` 与 CSV | L2 已验证（`460` 组完成） |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m3_optiland_schemeB.py` | 基于 `Optiland 0.6.1` 执行方案 B1（孔隙+角谱衍射+倾角防鬼像）与 B2（`12×/16×/24×` OAP 与熔石英单透镜）追迹及原对偶三维凸包净空审计；输出 `m3_optiland_schemeB_summary.json` 与 CSV | L2 已验证（凸包门禁 `6/6` 通过） |
+| `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/generate_figures_and_manifest_v4.py` | 绘制 `4` 幅对比 PNG、复核 `89` 项冻结 SHA-256 与盲封存哈希并生成 `manifest_sha256.json`；依赖 `matplotlib`/`pandas`/`scipy` | L2 已验证（清单 SHA 封存） |

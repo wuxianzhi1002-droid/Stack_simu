@@ -1,0 +1,281 @@
+{
+  "elapsed_s": 88.99670580006205,
+  "nuv300_groups": [
+    {
+      "route_tag": "H3_NUV300_H1_eta0p30_20s",
+      "config": "NUV300_Dopt_K10",
+      "regime": "C3_free_closedPZT",
+      "n": 20,
+      "solver_converged_rate": 1.0,
+      "gap_abs_median_nm": 0.7015522125044527,
+      "gap_abs_q95_nm": 1.2608170825807008,
+      "PSS_abs_median_nm": 1.4655139995937851,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_rate": 0.05,
+      "fts_accept_wls_vs_ols_rate": 0.0
+    },
+    {
+      "route_tag": "H3_NUV300_H1_eta0p30_20s",
+      "config": "NUV300_Dopt_K10",
+      "regime": "C4_prior_closedPZT",
+      "n": 20,
+      "solver_converged_rate": 1.0,
+      "gap_abs_median_nm": 0.5265025413905278,
+      "gap_abs_q95_nm": 1.132759060090649,
+      "PSS_abs_median_nm": 0.29119620031123805,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_wls_vs_ols_rate": 0.4
+    },
+    {
+      "route_tag": "H3_NUV300_H2_1s_RIN1p5_mon",
+      "config": "NUV300_Dopt_K10",
+      "regime": "C3_free_closedPZT",
+      "n": 20,
+      "solver_converged_rate": 1.0,
+      "gap_abs_median_nm": 0.6220450917098219,
+      "gap_abs_q95_nm": 1.1751542006905427,
+      "PSS_abs_median_nm": 1.3415309437792322,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_rate": 0.15,
+      "fts_accept_wls_vs_ols_rate": 0.0
+    },
+    {
+      "route_tag": "H3_NUV300_H2_1s_RIN1p5_mon",
+      "config": "NUV300_Dopt_K10",
+      "regime": "C4_prior_closedPZT",
+      "n": 20,
+      "solver_converged_rate": 1.0,
+      "gap_abs_median_nm": 0.548316498317547,
+      "gap_abs_q95_nm": 1.1190932090755723,
+      "PSS_abs_median_nm": 0.29655267046915856,
+      "fringe_skip_rate": 0.0,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_wls_vs_ols_rate": 0.6
+    }
+  ],
+  "decision_matrix": [
+    {
+      "route_id": "H1-FullUV-20s",
+      "hardware_architecture": "EQ-99X + 0.05 nm单色仪/滤波轮 (eta=0.30, 闭环PZT, 无散斑)",
+      "config": "FullUV_Eopt_K10",
+      "t_total_s": 20.0,
+      "c3_free_gap_median_nm": 0.4172323732376526,
+      "c3_free_gap_q95_nm": 0.8966405978164005,
+      "c3_free_geom_pass_rate": 1.0,
+      "c3_free_geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "c4_prior_gap_median_nm": 0.3662719778532164,
+      "c4_prior_gap_q95_nm": 0.98432586630679,
+      "c4_prior_strict_pass_rate": 0.65,
+      "c4_prior_strict_wilson_95": [
+        0.43285427668523624,
+        0.818808175898918
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.0,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "sys <= 2.11 pm (|dL0|<=0.5nm) / 0.41 pm (<=0.1nm); rand <= 1.22 pm RMS",
+      "linewidth_redline": "geom: +-10% (0.045-0.055 nm); strict film: <= 2% (+-1 pm)",
+      "key_l3_risks": "需200-201 nm DUV透射与<2 pm波长标定; 单色仪三角形狭缝需匹配sinc^2包络; 读出噪声占96.0%方差"
+    },
+    {
+      "route_id": "H1-FullUV-5s",
+      "hardware_architecture": "EQ-99X + 0.05 nm单色仪/滤波轮 (eta=0.30, T=5s快测)",
+      "config": "FullUV_Eopt_K10",
+      "t_total_s": 5.0,
+      "c3_free_gap_median_nm": 0.4260562937048462,
+      "c3_free_gap_q95_nm": 0.89301617963784,
+      "c3_free_geom_pass_rate": 1.0,
+      "c3_free_geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "c4_prior_gap_median_nm": 0.3662657824747839,
+      "c4_prior_gap_q95_nm": 0.9586464886041314,
+      "c4_prior_strict_pass_rate": 0.65,
+      "c4_prior_strict_wilson_95": [
+        0.43285427668523624,
+        0.818808175898918
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.0,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "同上 (CRLB 1sig_L0=0.0315 nm)",
+      "linewidth_redline": "同上",
+      "key_l3_risks": "200 nm步进单帧仅1.51e6 e-, 若eta降至0.15且1s则1sig_L0劣化至0.139 nm"
+    },
+    {
+      "route_id": "H2-FullUV-1s",
+      "hardware_architecture": "脉冲/可调窄带激光 (0.05 nm, 3.724 uW, RIN 1.5%+16-bit监测, 自由空间PD)",
+      "config": "FullUV_Eopt_K10",
+      "t_total_s": 1.0,
+      "c3_free_gap_median_nm": 0.33590406565764397,
+      "c3_free_gap_q95_nm": 0.8871579802530506,
+      "c3_free_geom_pass_rate": 1.0,
+      "c3_free_geom_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "c4_prior_gap_median_nm": 0.32011523223474114,
+      "c4_prior_gap_q95_nm": 0.9145479577036043,
+      "c4_prior_strict_pass_rate": 0.65,
+      "c4_prior_strict_wilson_95": [
+        0.43285427668523624,
+        0.818808175898918
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.15,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "sys <= 2.11 pm; rand <= 1.22 pm RMS",
+      "linewidth_redline": "geom: +-10%; strict film: <= 2% (且需真实线型包络定标)",
+      "key_l3_risks": "禁用未去散斑MMF(3%散斑几何率跌至80%); 须同步功率监测+自由空间PD或扰模; 须宽带脉冲谱展宽/OPO至0.05 nm"
+    },
+    {
+      "route_id": "H3a-Opt250-H1",
+      "hardware_architecture": "避DUV折中 Opt250 (>=289 nm) + EQ-99X单色仪 (eta=0.30, 20s)",
+      "config": "Opt250_Dopt_K10",
+      "t_total_s": 20.0,
+      "c3_free_gap_median_nm": 0.6750781917261861,
+      "c3_free_gap_q95_nm": 1.2823351831400487,
+      "c3_free_geom_pass_rate": 0.85,
+      "c3_free_geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "c4_prior_gap_median_nm": 0.4681128823875724,
+      "c4_prior_gap_q95_nm": 1.0954464160732869,
+      "c4_prior_strict_pass_rate": 0.55,
+      "c4_prior_strict_wilson_95": [
+        0.34208534245034233,
+        0.7418021417443759
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.3,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "sys <= 1.97 pm (|dL0|<=0.5nm) / 0.40 pm (<=0.1nm); rand <= 3.22 pm RMS",
+      "linewidth_redline": "geom: +-30% (0.035-0.065 nm); strict film: <= 2%",
+      "key_l3_risks": "避开200 nm DUV镀膜与弱通量瓶颈; 597 nm处RF Etalon可见度0.4%-9.7%(视线型), 抗B1b略弱(geom 85%)"
+    },
+    {
+      "route_id": "H3b-Opt250-H2",
+      "hardware_architecture": "避DUV折中 Opt250 (>=289 nm) + 脉冲源 (1s, RIN 1.5%+监测, 自由空间PD)",
+      "config": "Opt250_Dopt_K10",
+      "t_total_s": 1.0,
+      "c3_free_gap_median_nm": 0.5750111476885422,
+      "c3_free_gap_q95_nm": 1.2242959730208727,
+      "c3_free_geom_pass_rate": 0.85,
+      "c3_free_geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "c4_prior_gap_median_nm": 0.46294258715562364,
+      "c4_prior_gap_q95_nm": 1.0680210659046452,
+      "c4_prior_strict_pass_rate": 0.6,
+      "c4_prior_strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.5,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "同H3a",
+      "linewidth_redline": "同H3a",
+      "key_l3_risks": "无需200 nm激光倍频; FTS口径OLS/WLS分歧拒收后严格通过率仍达50%; 需自由空间PD防散斑"
+    },
+    {
+      "route_id": "H3c-NUV300-H1",
+      "hardware_architecture": "低成本近紫外 NUV300 (>=302 nm) + EQ-99X单色仪 (eta=0.30, 20s)",
+      "config": "NUV300_Dopt_K10",
+      "t_total_s": 20.0,
+      "c3_free_gap_median_nm": 0.7015522125044527,
+      "c3_free_gap_q95_nm": 1.2608170825807008,
+      "c3_free_geom_pass_rate": 0.85,
+      "c3_free_geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "c4_prior_gap_median_nm": 0.5265025413905278,
+      "c4_prior_gap_q95_nm": 1.132759060090649,
+      "c4_prior_strict_pass_rate": 0.6,
+      "c4_prior_strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.4,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "约 ~2 pm sys (按 dL0/L0 = dl/lam 比例外推)",
+      "linewidth_redline": "严苛膜厚需 <= 2% 线宽定标",
+      "key_l3_risks": "完全避开<300 nm UV光学件; 需核查无DUV锚点下的B1b膜厚先验依赖性"
+    },
+    {
+      "route_id": "H3d-NUV300-H2",
+      "hardware_architecture": "低成本近紫外 NUV300 (>=302 nm) + 脉冲源 (1s, RIN 1.5%+监测, 自由空间PD)",
+      "config": "NUV300_Dopt_K10",
+      "t_total_s": 1.0,
+      "c3_free_gap_median_nm": 0.6220450917098219,
+      "c3_free_gap_q95_nm": 1.1751542006905427,
+      "c3_free_geom_pass_rate": 0.85,
+      "c3_free_geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "c4_prior_gap_median_nm": 0.548316498317547,
+      "c4_prior_gap_q95_nm": 1.1190932090755723,
+      "c4_prior_strict_pass_rate": 0.6,
+      "c4_prior_strict_wilson_95": [
+        0.38658150076225317,
+        0.7811934676271829
+      ],
+      "c4_prior_fts_wls_accept_rate": 0.6,
+      "c4_prior_legacy_pass_rate": 1.0,
+      "fringe_skip_rate": 0.0,
+      "wl_sys_redline_pm": "约 ~2 pm sys",
+      "linewidth_redline": "严苛膜厚需 <= 2% 线宽定标",
+      "key_l3_risks": "可用商用Vis-NUV超连续谱/OPA覆盖; 须自由空间PD与同步监测"
+    }
+  ]
+}

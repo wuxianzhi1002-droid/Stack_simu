@@ -1,0 +1,125 @@
+{
+  "frozen_input_count": 30,
+  "files": {
+    "work/04_results_and_datasets/tmm_joint_inversion_lockin_v6_20260721_164459/noise_and_fit_error_matrix_5.xlsx": {
+      "sha256": "6a5cb9174c700f714d1c87a65769aa280a17766034feb2d941e6003b5a807b58",
+      "size_bytes": 12721
+    },
+    "work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/stage2_all_cases.csv": {
+      "sha256": "2895efe75ee9160d94a0a65ec15afd698254ed240ed3f54ceb7ae2524cfa0cba",
+      "size_bytes": 844693
+    },
+    "work/04_results_and_datasets/external_fts_stage2_mc_20261208_v2/stage2_summary.json": {
+      "sha256": "ca3f07f0d5421c81bad7707f93ec84ff6a62f9286a0a6e381a148aab7e38a87d",
+      "size_bytes": 883920
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v1/m3_mc_all_cases.csv": {
+      "sha256": "3ad413a03cb1f8d40a0ff1a74341b75a72f32eb713a561aefcc270c6724ef301",
+      "size_bytes": 348983
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v1/m3_mc_summary.json": {
+      "sha256": "2b12b3d9b55ee4999591729bcc911259d7d239f2e1f977aca90240ca13949924",
+      "size_bytes": 54879
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v1/m2_thermal_drift_bias.json": {
+      "sha256": "c9eef79bd45e072a8c41945cbf0e57d56588cd347fb6d49eb535c5eda1921527",
+      "size_bytes": 33949
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m3_8p_mc_all_cases.csv": {
+      "sha256": "31499c594595783f171d67df1bad35d12a92bc596083c2a606bdc930374d6af0",
+      "size_bytes": 443283
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m3_8p_mc_summary.json": {
+      "sha256": "6cdb5f94fede5338e4ed172e2f23fe37388dc4e5430ccb3288bdb5c99289c222",
+      "size_bytes": 52168
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m2_dz_arm_ablation.csv": {
+      "sha256": "0e48a70b7c16dc1a6f231613f2d9808c2506b3793874a0b4c86fa8d9fd853e47",
+      "size_bytes": 19790
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m2_consistency_and_ablation.json": {
+      "sha256": "e13fdf564a26ee4ecf5abf66a8be3668aa362fd873f154011d9e28d047e15cc4",
+      "size_bytes": 6824
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m4_8p_multicavity_cases.csv": {
+      "sha256": "df0e049b45988e02681d4f5e29a9a8b22e96ff91e2a6125bbb136e4d443bd1ec",
+      "size_bytes": 22379
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v2/m4_8p_multicavity_summary.json": {
+      "sha256": "c14a49783591438eee815ec63dd96edc13dc202ec76cf155ea1657ae260d388b",
+      "size_bytes": 9946
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m1_h1_mc_cases.csv": {
+      "sha256": "9e825c0787f53572e2379b33ccfe7e4899dfa60167b2cd5a2db32174df3b579c",
+      "size_bytes": 308882
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m1_h1_pareto_summary.json": {
+      "sha256": "a710b861f9c03a3b38d9ffe68424afb5df4c21a80e93d0b9d06ad0a7f6b0a0fd",
+      "size_bytes": 72695
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_all_cases.csv": {
+      "sha256": "c09255040948fe770bada74bbb6f88dbb881926efb3d6179b38f6fd6460215bd",
+      "size_bytes": 236016
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_summary.json": {
+      "sha256": "fd74f26055fdc5d1951f12538f97fe1e52ea953bc9449d23599c0d8a328748b4",
+      "size_bytes": 82121
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_h2_mc_cases.csv": {
+      "sha256": "a208fd107d62fe5cc3e3547c20df32d2eb7a9d11a902ef7921f851a17bb08982",
+      "size_bytes": 441304
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_h2_rin_speckle_summary.json": {
+      "sha256": "86fefb6805bdf60b9f0fe6339157adb57b46df9318cd4460b9cf3c78ef267eaf",
+      "size_bytes": 47996
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_mmf_speckle_modes.csv": {
+      "sha256": "d9045c8e801c0c13c8ddedc188343aa2aaf00227addb1030bc8b911eb7f3212d",
+      "size_bytes": 2674
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_nuv300_cases.csv": {
+      "sha256": "20522a58a626499e8b3584e8fe17ab6b5c04f90d70eb21558091242c58eaabc1",
+      "size_bytes": 22797
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_hardware_decision_matrix.csv": {
+      "sha256": "8cd8d5346255c7b46807ef54f69d4ad65d1f3043975de58fc09b28a32127fc7a",
+      "size_bytes": 3630
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_hardware_decision_matrix.json": {
+      "sha256": "99dd08a4ff7b299fc5513d0bb1178182a9de7cfe6948619381de9d450268a4d6",
+      "size_bytes": 10181
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m1_blind_all_cases.csv": {
+      "sha256": "de77e3bc876f944c3ef79dffe561f6ebc8e1a448d878408d948df3230ef55642",
+      "size_bytes": 364231
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m1_blind_summary.json": {
+      "sha256": "dfb147b06b971048057af9157f4e8daee7155616878931e0d2f21212579360e6",
+      "size_bytes": 61138
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep_cases.csv": {
+      "sha256": "97a6ade0c1f2f39875a66a74dd1e5e1e4fc14c8acfc9f258e40cc4c3003af47c",
+      "size_bytes": 380302
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep_summary.json": {
+      "sha256": "73c3783219342770b45119c364c7e5c5b835f6156e4c3c136f7f43ff1ca59015",
+      "size_bytes": 74124
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b2_relay_comparison.csv": {
+      "sha256": "1c571c120fdf587a2971cf7680dfe074a67ebd972ed5827107afae52b605240e",
+      "size_bytes": 1819
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b1_diffraction_gap.csv": {
+      "sha256": "42506bc09829cb8b40f44ad4b703eedbea807230ecae1e977bc9e091c3518f56",
+      "size_bytes": 2858
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b1_ghost_tilt.csv": {
+      "sha256": "fdb833b4f7d49f2fcac1dbd9b7bb27f0cd5cc7eafb9440fc6bf14bdce54a6f35",
+      "size_bytes": 2850
+    },
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_optiland_schemeB_summary.json": {
+      "sha256": "250d78e0d0d54eb5b6a30d33452f6eb2d21b46a93babfdb370e29fa1be8ad885",
+      "size_bytes": 57809
+    }
+  }
+}

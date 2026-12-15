@@ -1,0 +1,46 @@
+{
+  "frozen_inputs_verified": true,
+  "frozen_input_count": 60,
+  "python_environment": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4"
+  },
+  "code_files_sha256": {
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/common_baseline.py": "b3e0fe6da61a88c19962b93c1b040a8b960b18f608983b7eea5f3703d6984b80",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/generate_figures_and_manifest_v3.py": "093f9d28a1e8eecec32129c2b0696094bb42d455a7efe50e65da79c5d2a5ea44",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/lineshape_and_forward_v3.py": "58c4f5a237cfd8fb74dc5a0778dea8134fb841790c01d4798db0c88fbddc916c",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/m1_h1_eq99x_pareto.py": "f3f6ba516e49a116abade462b64a92f44a0a95228b0d2654d6efa0e7db08d887",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_and_lineshape.py": "0263ccef3ce02b9447259fd957f352d71e9fa15307f1b46c90bf8895720d06dd",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/m3_h2_rin_speckle.py": "0246333968353d5fd708ce17498c4b3e5bec2e48da8d66fa5e1d51159b4fb508",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/m4_hardware_matrix.py": "aa7c569588dad9578cd59eaf5e0f8a0ec34dfdf5eb1b343c8db6f135a78af5e0",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/REPRODUCE.md": "3557cd91ca57d3643f325118e50cc90afbcfbbc89b8e3d6ff2416e7e5342d6b6"
+  },
+  "output_files_sha256": {
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig1_h1_eq99x_monochromator_pareto.png": "672edff97e832e3153c598fb66e1f9db8678501ea4c1b4d8b890be374570ebbf",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig2_wavelength_linewidth_tolerance.png": "2192969af8b40bcfe3cd41816d363d23f39064398d0e1f739a5ce854a50cf92d",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig3_lineshape_rf_etalon_leakage.png": "657f74f26d851b3efce57e6e239b49b2670e9ff25b37d1c0da2ef92f0e0eb51d",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig4_h2_rin_speckle_hardware_matrix.png": "e6026b40211725136df8c52aaca064187c13c55b228c6c978946a69e41763806",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/frozen_input_hashes.json": "0e2ac98e3d2bd6898ffbac2c2c0c5e16c119af41ee33ce7dd04fb54bac73ad8e",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m1_h1_crlb_grid.csv": "b15c5f0a67d8fde73414dc114bbb162540761498f19fa6d85f6e69495c2b4601",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m1_h1_mc_cases.csv": "9e825c0787f53572e2379b33ccfe7e4899dfa60167b2cd5a2db32174df3b579c",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m1_h1_pareto_summary.json": "a710b861f9c03a3b38d9ffe68424afb5df4c21a80e93d0b9d06ad0a7f6b0a0fd",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m2_rf_etalon_suppression.csv": "675e9b5be546a3ded17d0e000afcfcf151136c765d7c5156fbee830d94b324bb",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_all_cases.csv": "c09255040948fe770bada74bbb6f88dbb881926efb3d6179b38f6fd6460215bd",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m2_tolerance_summary.json": "fd74f26055fdc5d1951f12538f97fe1e52ea953bc9449d23599c0d8a328748b4",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_h2_mc_cases.csv": "a208fd107d62fe5cc3e3547c20df32d2eb7a9d11a902ef7921f851a17bb08982",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_h2_rin_speckle_summary.json": "86fefb6805bdf60b9f0fe6339157adb57b46df9318cd4460b9cf3c78ef267eaf",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m3_mmf_speckle_modes.csv": "d9045c8e801c0c13c8ddedc188343aa2aaf00227addb1030bc8b911eb7f3212d",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_hardware_decision_matrix.csv": "8cd8d5346255c7b46807ef54f69d4ad65d1f3043975de58fc09b28a32127fc7a",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_hardware_decision_matrix.json": "99dd08a4ff7b299fc5513d0bb1178182a9de7cfe6948619381de9d450268a4d6",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/m4_nuv300_cases.csv": "20522a58a626499e8b3584e8fe17ab6b5c04f90d70eb21558091242c58eaabc1"
+  },
+  "figure_paths": [
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig1_h1_eq99x_monochromator_pareto.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig2_wavelength_linewidth_tolerance.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig3_lineshape_rf_etalon_leakage.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig4_h2_rin_speckle_hardware_matrix.png"
+  ]
+}

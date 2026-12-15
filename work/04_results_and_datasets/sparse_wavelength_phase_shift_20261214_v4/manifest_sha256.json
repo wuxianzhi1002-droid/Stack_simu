@@ -1,0 +1,47 @@
+{
+  "frozen_inputs_verified": true,
+  "frozen_input_count": 89,
+  "blind_truth_seal_verified": true,
+  "python_environment": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4"
+  },
+  "code_files_sha256": {
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/blind_solver_v4.py": "fa3843e94d5b00e71d53b3f7f2d85868143c1895b4b8d800c78d20f657a2f4f0",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/common_baseline_v4.py": "287e810801da3a9f3507232840750993907f873c388f33e20757316da59c8b94",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/generate_figures_and_manifest_v4.py": "faf7dd8d64093986d09934c820f80bb72c8158e145ee403b9c7b59993a2c05a6",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m1_blind_cross_regime.py": "41ed5947750cb6cc23a63be0e5278d77f619e6e78eb7d3b2338c947b7c8ef5db",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep.py": "e7cb2bd5e731a5fbd65613880e176a4cf7ffdbbded743bab9960c950df724bec",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/m3_optiland_schemeB.py": "4e4208bfddfe9471ec919fdd687376431d746cfcf466610d5d507844b3e04932",
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/REPRODUCE.md": "8eab08bede16ac56bbfb85d7a9a7901d91dc3e8d5025d3b1d0769e1cbb0b1355"
+  },
+  "output_files_sha256": {
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/blind_observations.npz": "ca7f577c821be90453f5014cca25d86a8170599cc05ae61fc38a2384d9e6a072",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/blind_truth_sealed_hashes.json": "92d70d9184f6da0f606db71f12e2f3fb29d6aba78f112d2b1624ccff7fd05c4b",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/blind_truth_table.json": "15ff775b26aa78b4466a44f952a7441284680eb0446c8700b3294fd44c590746",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig1_v4_blind_cross_regime_2x2.png": "02e1a129f2c44bf3626f99901f01e4a0a5bcce0946008b4a064162906980a456",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig2_v4_pzt_hysteresis_creep_redlines.png": "46612d32e83385c0056d074185412c266d967d83c0e32cfa6ddaeaa932453567",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig3_v4_schemeB_optiland_3d_layout.png": "321c8558e7fd0b0111ae2089f318833261033e9a0678bdcf9d65b85e59ef677f",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig4_v4_schemeB_crosstalk_gap_straylight.png": "50308ed9bb90c153e342b71ba33bd8aae8cc0d82beaaaca8ef294b17874d1380",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/frozen_input_hashes.json": "5e6a50ad2c684885e15ebe22d2240f41e62c53102a6047d256f4ced616c0393f",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m1_blind_all_cases.csv": "de77e3bc876f944c3ef79dffe561f6ebc8e1a448d878408d948df3230ef55642",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m1_blind_summary.json": "dfb147b06b971048057af9157f4e8daee7155616878931e0d2f21212579360e6",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep_cases.csv": "97a6ade0c1f2f39875a66a74dd1e5e1e4fc14c8acfc9f258e40cc4c3003af47c",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m2_pzt_hysteresis_creep_summary.json": "73c3783219342770b45119c364c7e5c5b835f6156e4c3c136f7f43ff1ca59015",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b1_diffraction_gap.csv": "42506bc09829cb8b40f44ad4b703eedbea807230ecae1e977bc9e091c3518f56",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b1_geom_gap.csv": "d2ffb653e1414ea7082d124e4f3b8606779536139ed0af271bb610ce2c6fb4e8",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b1_ghost_tilt.csv": "fdb833b4f7d49f2fcac1dbd9b7bb27f0cd5cc7eafb9440fc6bf14bdce54a6f35",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_b2_relay_comparison.csv": "1c571c120fdf587a2971cf7680dfe074a67ebd972ed5827107afae52b605240e",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_optiland_schemeB_summary.json": "250d78e0d0d54eb5b6a30d33452f6eb2d21b46a93babfdb370e29fa1be8ad885",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/m3_schemeB_spots.npz": "34e003032ca34a5447127a2f6e5b1604b1544f5884a62b125783ac446c495f04"
+  },
+  "figure_paths": [
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig1_v4_blind_cross_regime_2x2.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig2_v4_pzt_hysteresis_creep_redlines.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig3_v4_schemeB_optiland_3d_layout.png",
+    "work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/figures/fig4_v4_schemeB_crosstalk_gap_straylight.png"
+  ]
+}

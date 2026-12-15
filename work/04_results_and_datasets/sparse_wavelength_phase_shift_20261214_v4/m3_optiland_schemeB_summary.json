@@ -1,0 +1,1890 @@
+{
+  "elapsed_s": 193.90816279989667,
+  "optiland_version": "0.6.1",
+  "b1_z_gap_max_for_1e4_xt_600nm_mm": {
+    "pd_200um": 0.36278433941363447,
+    "pd_230um": 0.239814329945228
+  },
+  "b1_geom_gap_records": [
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.0,
+      "min_self_200um": 1.0,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 99.99908288330873
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.3,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.3,
+      "min_self_200um": 0.9801126274668966,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 105.93456936216667
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9664146923037897,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 110.59938015364808
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.0,
+      "min_self_200um": 0.9784384353914058,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 106.4572396089764
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.0,
+      "min_self_200um": 0.9283141393130739,
+      "min_self_230um": 0.9968038151286084,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 122.26142764800208
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9426208715945411,
+      "min_self_230um": 0.999492669068033,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 118.11927707447579
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 1.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.5,
+      "min_self_200um": 0.8926487747957993,
+      "min_self_230um": 0.9773730404342753,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 133.9234983252791
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.0,
+      "min_self_200um": 1.0,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 99.99941194567164
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.3,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.3,
+      "min_self_200um": 0.9782949658487224,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 106.22644882743782
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9651909941816342,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 110.66864503193487
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.0,
+      "min_self_200um": 0.9762205919554768,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 107.02637927967226
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.0,
+      "min_self_200um": 0.9271945357955983,
+      "min_self_230um": 0.9962054136099165,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 122.01343112782823
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9403996964330887,
+      "min_self_230um": 0.9993422716923855,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 118.28222480132784
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 1.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.5,
+      "min_self_200um": 0.8933468251960537,
+      "min_self_230um": 0.9774348596003035,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 133.41402207787468
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.0,
+      "min_self_200um": 1.0,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 99.9998019808244
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.3,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.3,
+      "min_self_200um": 0.9789569528048966,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 106.52789453417928
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9657544640598917,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 110.94588801502472
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.0,
+      "min_self_200um": 0.9768324143861602,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 107.41283556208037
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.0,
+      "min_self_200um": 0.9275633567707016,
+      "min_self_230um": 0.9962567656431787,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 122.24608623994439
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9406646770195761,
+      "min_self_230um": 0.9992918205270879,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 118.62578785584317
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 1.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.5,
+      "min_self_200um": 0.8940765845515707,
+      "min_self_230um": 0.9779452678435935,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 133.58724657923463
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.0,
+      "min_self_200um": 1.0,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 99.99976226656092
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.3,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.3,
+      "min_self_200um": 0.9792119771382327,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 106.65481938132719
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9660108239340448,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 111.14610003570847
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.5,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.0,
+      "min_self_200um": 0.9768347579788579,
+      "min_self_230um": 1.0,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 107.61697749788665
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.0,
+      "min_self_200um": 0.9276212634666936,
+      "min_self_230um": 0.9964088816954124,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 122.40755995350992
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 1.0,
+      "d_win_mm": 0.5,
+      "z_air_mm": 0.5,
+      "min_self_200um": 0.9410753123261343,
+      "min_self_230um": 0.9992918921652926,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 118.86412120237723
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 1.5,
+      "d_win_mm": 0.0,
+      "z_air_mm": 1.5,
+      "min_self_200um": 0.89474482828385,
+      "min_self_230um": 0.9783521319103737,
+      "max_geom_xt_200um": 0.0,
+      "max_geom_xt_230um": 0.0,
+      "max_spot_radius_um": 133.70692193317856
+    }
+  ],
+  "b1_ghost_tilt_records": [
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 0.0,
+      "fwd_tilt_max_spot_r_um": 103.84859660803188,
+      "geom_return_thru_pinhole": 0.9645074905882861,
+      "geom_return_thru_oap5": 0.9645074905882861,
+      "geom_return_to_oap4": 0.9645074905882861,
+      "bare_si_55pct_power_thru_oap5": 0.5304791198235574,
+      "ar_8pct_power_thru_oap5": 0.0771605992470629,
+      "bare_si_double_pass_cavity_ghost": 0.06630988997794468,
+      "ar_8pct_double_pass_cavity_ghost": 0.009645074905882862
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 0.5,
+      "fwd_tilt_max_spot_r_um": 103.84309083196639,
+      "geom_return_thru_pinhole": 0.9542380607416249,
+      "geom_return_thru_oap5": 0.9542380607416249,
+      "geom_return_to_oap4": 0.9542380607416249,
+      "bare_si_55pct_power_thru_oap5": 0.5248309334078938,
+      "ar_8pct_power_thru_oap5": 0.07633904485932999,
+      "bare_si_double_pass_cavity_ghost": 0.06560386667598672,
+      "ar_8pct_double_pass_cavity_ghost": 0.009542380607416249
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 1.0,
+      "fwd_tilt_max_spot_r_um": 103.84163441470459,
+      "geom_return_thru_pinhole": 0.930471172903464,
+      "geom_return_thru_oap5": 0.930471172903464,
+      "geom_return_to_oap4": 0.930471172903464,
+      "bare_si_55pct_power_thru_oap5": 0.5117591450969052,
+      "ar_8pct_power_thru_oap5": 0.07443769383227712,
+      "bare_si_double_pass_cavity_ghost": 0.06396989313711315,
+      "ar_8pct_double_pass_cavity_ghost": 0.00930471172903464
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 2.0,
+      "fwd_tilt_max_spot_r_um": 103.85087381045626,
+      "geom_return_thru_pinhole": 0.8678704235736026,
+      "geom_return_thru_oap5": 0.5986120425794885,
+      "geom_return_to_oap4": 0.44576250498696524,
+      "bare_si_55pct_power_thru_oap5": 0.32923662341871873,
+      "ar_8pct_power_thru_oap5": 0.047888963406359085,
+      "bare_si_double_pass_cavity_ghost": 0.030646172217853863,
+      "ar_8pct_double_pass_cavity_ghost": 0.0044576250498696525
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 3.0,
+      "fwd_tilt_max_spot_r_um": 103.87634306398482,
+      "geom_return_thru_pinhole": 0.8019870871892977,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 4.0,
+      "fwd_tilt_max_spot_r_um": 103.91810248824173,
+      "geom_return_thru_pinhole": 0.7352882531724818,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 0.3,
+      "pd_tilt_deg": 5.0,
+      "fwd_tilt_max_spot_r_um": 103.97624469121108,
+      "geom_return_thru_pinhole": 0.6689302673696089,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 0.0,
+      "fwd_tilt_max_spot_r_um": 106.4435232421614,
+      "geom_return_thru_pinhole": 0.9394423621747873,
+      "geom_return_thru_oap5": 0.9394423621747873,
+      "geom_return_to_oap4": 0.9394423621747873,
+      "bare_si_55pct_power_thru_oap5": 0.516693299196133,
+      "ar_8pct_power_thru_oap5": 0.07515538897398298,
+      "bare_si_double_pass_cavity_ghost": 0.06458666239951663,
+      "ar_8pct_double_pass_cavity_ghost": 0.009394423621747873
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 0.5,
+      "fwd_tilt_max_spot_r_um": 106.4379446067407,
+      "geom_return_thru_pinhole": 0.9239733131041283,
+      "geom_return_thru_oap5": 0.9239733131041283,
+      "geom_return_to_oap4": 0.9239733131041283,
+      "bare_si_55pct_power_thru_oap5": 0.5081853222072706,
+      "ar_8pct_power_thru_oap5": 0.07391786504833027,
+      "bare_si_double_pass_cavity_ghost": 0.06352316527590883,
+      "ar_8pct_double_pass_cavity_ghost": 0.009239733131041284
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 1.0,
+      "fwd_tilt_max_spot_r_um": 106.43653153175686,
+      "geom_return_thru_pinhole": 0.8835309583458091,
+      "geom_return_thru_oap5": 0.8835309583458091,
+      "geom_return_to_oap4": 0.8835309583458091,
+      "bare_si_55pct_power_thru_oap5": 0.485942027090195,
+      "ar_8pct_power_thru_oap5": 0.07068247666766472,
+      "bare_si_double_pass_cavity_ghost": 0.06074275338627438,
+      "ar_8pct_double_pass_cavity_ghost": 0.00883530958345809
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 2.0,
+      "fwd_tilt_max_spot_r_um": 106.4462064851737,
+      "geom_return_thru_pinhole": 0.7809383125831932,
+      "geom_return_thru_oap5": 0.5409837568878354,
+      "geom_return_to_oap4": 0.40824899982273727,
+      "bare_si_55pct_power_thru_oap5": 0.2975410662883095,
+      "ar_8pct_power_thru_oap5": 0.04327870055102683,
+      "bare_si_double_pass_cavity_ghost": 0.02806711873781319,
+      "ar_8pct_double_pass_cavity_ghost": 0.004082489998227373
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 3.0,
+      "fwd_tilt_max_spot_r_um": 106.47257746348367,
+      "geom_return_thru_pinhole": 0.6739527407966431,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 4.0,
+      "fwd_tilt_max_spot_r_um": 106.51570676527771,
+      "geom_return_thru_pinhole": 0.5792978081677352,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 0.5,
+      "pd_tilt_deg": 5.0,
+      "fwd_tilt_max_spot_r_um": 106.57568988545671,
+      "geom_return_thru_pinhole": 0.49729881604351356,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 0.0,
+      "fwd_tilt_max_spot_r_um": 112.93230338038472,
+      "geom_return_thru_pinhole": 0.8756616552914116,
+      "geom_return_thru_oap5": 0.8756616552914116,
+      "geom_return_to_oap4": 0.8756616552914116,
+      "bare_si_55pct_power_thru_oap5": 0.4816139104102764,
+      "ar_8pct_power_thru_oap5": 0.07005293242331292,
+      "bare_si_double_pass_cavity_ghost": 0.06020173880128455,
+      "ar_8pct_double_pass_cavity_ghost": 0.008756616552914116
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 0.5,
+      "fwd_tilt_max_spot_r_um": 112.92654375139271,
+      "geom_return_thru_pinhole": 0.844619685083621,
+      "geom_return_thru_oap5": 0.844619685083621,
+      "geom_return_to_oap4": 0.844619685083621,
+      "bare_si_55pct_power_thru_oap5": 0.46454082679599157,
+      "ar_8pct_power_thru_oap5": 0.06756957480668968,
+      "bare_si_double_pass_cavity_ghost": 0.058067603349498946,
+      "ar_8pct_double_pass_cavity_ghost": 0.00844619685083621
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 1.0,
+      "fwd_tilt_max_spot_r_um": 112.92524023853278,
+      "geom_return_thru_pinhole": 0.7653839393153065,
+      "geom_return_thru_oap5": 0.7653839393153065,
+      "geom_return_to_oap4": 0.7653839393153065,
+      "bare_si_55pct_power_thru_oap5": 0.4209611666234186,
+      "ar_8pct_power_thru_oap5": 0.06123071514522452,
+      "bare_si_double_pass_cavity_ghost": 0.052620145827927324,
+      "ar_8pct_double_pass_cavity_ghost": 0.007653839393153065
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 2.0,
+      "fwd_tilt_max_spot_r_um": 112.9360066548601,
+      "geom_return_thru_pinhole": 0.5790517032888551,
+      "geom_return_thru_oap5": 0.40548798841038536,
+      "geom_return_to_oap4": 0.3168542234888352,
+      "bare_si_55pct_power_thru_oap5": 0.22301839362571196,
+      "ar_8pct_power_thru_oap5": 0.03243903907283083,
+      "bare_si_double_pass_cavity_ghost": 0.02178372786485742,
+      "ar_8pct_double_pass_cavity_ghost": 0.0031685422348883517
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 3.0,
+      "fwd_tilt_max_spot_r_um": 112.96463472322694,
+      "geom_return_thru_pinhole": 0.42639463662597243,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 4.0,
+      "fwd_tilt_max_spot_r_um": 113.01119170778014,
+      "geom_return_thru_pinhole": 0.3196430564599521,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    },
+    {
+      "z_gap_mm": 1.0,
+      "pd_tilt_deg": 5.0,
+      "fwd_tilt_max_spot_r_um": 113.12494445743918,
+      "geom_return_thru_pinhole": 0.26772899509024184,
+      "geom_return_thru_oap5": 0.0,
+      "geom_return_to_oap4": 0.0,
+      "bare_si_55pct_power_thru_oap5": 0.0,
+      "ar_8pct_power_thru_oap5": 0.0,
+      "bare_si_double_pass_cavity_ghost": 0.0,
+      "ar_8pct_double_pass_cavity_ghost": 0.0
+    }
+  ],
+  "b1_diffraction_records": [
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.0,
+      "fresnel_number": Infinity,
+      "self_capture_200um": 1.0000000000000002,
+      "adj_xt_200um": 0.0,
+      "adj_xt_230um": 0.0
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.15,
+      "fresnel_number": 333.3333333333334,
+      "self_capture_200um": 0.9854436513622267,
+      "adj_xt_200um": 4.301808595002466e-08,
+      "adj_xt_230um": 1.1393392617344522e-07
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.3,
+      "fresnel_number": 166.6666666666667,
+      "self_capture_200um": 0.9763427278768247,
+      "adj_xt_200um": 1.9036447571232014e-07,
+      "adj_xt_230um": 5.726767791480202e-07
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.4,
+      "fresnel_number": 125.00000000000003,
+      "self_capture_200um": 0.9700792996994995,
+      "adj_xt_200um": 3.798954816677036e-07,
+      "adj_xt_230um": 1.3843179936382785e-06
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.5,
+      "fresnel_number": 100.00000000000003,
+      "self_capture_200um": 0.9635527549016059,
+      "adj_xt_200um": 7.071199614841249e-07,
+      "adj_xt_230um": 3.8028326592263783e-06
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 0.75,
+      "fresnel_number": 66.66666666666669,
+      "self_capture_200um": 0.9463102998150348,
+      "adj_xt_200um": 4.337491303964192e-06,
+      "adj_xt_230um": 7.961866877679781e-05
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 1.0,
+      "fresnel_number": 50.000000000000014,
+      "self_capture_200um": 0.9281756451751528,
+      "adj_xt_200um": 5.7809487408914493e-05,
+      "adj_xt_230um": 0.0002243754404555423
+    },
+    {
+      "wave_nm": 200.0,
+      "z_gap_mm": 1.5,
+      "fresnel_number": 33.33333333333334,
+      "self_capture_200um": 0.8918220322172488,
+      "adj_xt_200um": 0.00026547959656367346,
+      "adj_xt_230um": 0.0005087333326085874
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.0,
+      "fresnel_number": Infinity,
+      "self_capture_200um": 1.0000000000000002,
+      "adj_xt_200um": 0.0,
+      "adj_xt_230um": 0.0
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.15,
+      "fresnel_number": 222.22222222222229,
+      "self_capture_200um": 0.9832575216818673,
+      "adj_xt_200um": 9.680051190402259e-08,
+      "adj_xt_230um": 2.7162542748250886e-07
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.3,
+      "fresnel_number": 111.11111111111114,
+      "self_capture_200um": 0.9736704161560653,
+      "adj_xt_200um": 5.018376010814666e-07,
+      "adj_xt_230um": 2.1955355149270702e-06
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.4,
+      "fresnel_number": 83.33333333333336,
+      "self_capture_200um": 0.9675870198948021,
+      "adj_xt_200um": 1.2908334234331278e-06,
+      "adj_xt_230um": 1.3865329370318593e-05
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.5,
+      "fresnel_number": 66.66666666666669,
+      "self_capture_200um": 0.9613843433286151,
+      "adj_xt_200um": 4.283292265011736e-06,
+      "adj_xt_230um": 7.898289465689029e-05
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 0.75,
+      "fresnel_number": 44.44444444444446,
+      "self_capture_200um": 0.9453813902874849,
+      "adj_xt_200um": 0.0001100041576929046,
+      "adj_xt_230um": 0.00028604815058933886
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 1.0,
+      "fresnel_number": 33.33333333333334,
+      "self_capture_200um": 0.9284312878314658,
+      "adj_xt_200um": 0.0002558247644799656,
+      "adj_xt_230um": 0.0004731339696367435
+    },
+    {
+      "wave_nm": 300.0,
+      "z_gap_mm": 1.5,
+      "fresnel_number": 22.22222222222223,
+      "self_capture_200um": 0.8925417580210947,
+      "adj_xt_200um": 0.0005059599994523664,
+      "adj_xt_230um": 0.0008422462763098515
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.0,
+      "fresnel_number": Infinity,
+      "self_capture_200um": 1.0000000000000002,
+      "adj_xt_200um": 0.0,
+      "adj_xt_230um": 0.0
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.15,
+      "fresnel_number": 166.6666666666667,
+      "self_capture_200um": 0.9811872416125647,
+      "adj_xt_200um": 1.8647713925208276e-07,
+      "adj_xt_230um": 5.655200783829716e-07
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.3,
+      "fresnel_number": 83.33333333333336,
+      "self_capture_200um": 0.9711643094614121,
+      "adj_xt_200um": 1.3207466771913559e-06,
+      "adj_xt_230um": 1.4321266353381966e-05
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.4,
+      "fresnel_number": 62.500000000000014,
+      "self_capture_200um": 0.9649743462185663,
+      "adj_xt_200um": 7.389110845103079e-06,
+      "adj_xt_230um": 0.00010852219798905159
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.5,
+      "fresnel_number": 50.000000000000014,
+      "self_capture_200um": 0.958875090556102,
+      "adj_xt_200um": 5.89041386596329e-05,
+      "adj_xt_230um": 0.00021687807017120158
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 0.75,
+      "fresnel_number": 33.33333333333334,
+      "self_capture_200um": 0.9434118919224129,
+      "adj_xt_200um": 0.00025357896928284714,
+      "adj_xt_230um": 0.00046348615115236687
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 1.0,
+      "fresnel_number": 25.000000000000007,
+      "self_capture_200um": 0.9273350965934566,
+      "adj_xt_200um": 0.00042165153534652323,
+      "adj_xt_230um": 0.0006903926751124005
+    },
+    {
+      "wave_nm": 400.0,
+      "z_gap_mm": 1.5,
+      "fresnel_number": 16.66666666666667,
+      "self_capture_200um": 0.8928794462343765,
+      "adj_xt_200um": 0.0006850184762742279,
+      "adj_xt_230um": 0.0011279394085996575
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.0,
+      "fresnel_number": Infinity,
+      "self_capture_200um": 1.0000000000000002,
+      "adj_xt_200um": 0.0,
+      "adj_xt_230um": 0.0
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.15,
+      "fresnel_number": 111.11111111111114,
+      "self_capture_200um": 0.9775085087207833,
+      "adj_xt_200um": 5.311251853901676e-07,
+      "adj_xt_230um": 2.360306163226466e-06
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.3,
+      "fresnel_number": 55.55555555555557,
+      "self_capture_200um": 0.9665084945831691,
+      "adj_xt_200um": 2.495620308029649e-05,
+      "adj_xt_230um": 0.00016542954115554513
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.4,
+      "fresnel_number": 41.66666666666668,
+      "self_capture_200um": 0.9599746146735223,
+      "adj_xt_200um": 0.00014448250154989025,
+      "adj_xt_230um": 0.00032214507808288887
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.5,
+      "fresnel_number": 33.33333333333334,
+      "self_capture_200um": 0.953715645110009,
+      "adj_xt_200um": 0.0002547402977074929,
+      "adj_xt_230um": 0.000459420406462348
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 0.75,
+      "fresnel_number": 22.22222222222223,
+      "self_capture_200um": 0.9384552501223996,
+      "adj_xt_200um": 0.00048706348301932325,
+      "adj_xt_230um": 0.0007733590615950727
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 1.0,
+      "fresnel_number": 16.66666666666667,
+      "self_capture_200um": 0.9229402108299427,
+      "adj_xt_200um": 0.0006623661384645153,
+      "adj_xt_230um": 0.0010596637126765978
+    },
+    {
+      "wave_nm": 600.0,
+      "z_gap_mm": 1.5,
+      "fresnel_number": 11.111111111111114,
+      "self_capture_200um": 0.8905315927917721,
+      "adj_xt_200um": 0.0009432784833830821,
+      "adj_xt_230um": 0.001606159290357749
+    }
+  ],
+  "b2_geometries": {
+    "B2_OAP_12x": {
+      "efl_r1_mm": 25.4,
+      "efl_r2_mm": 304.8,
+      "s_col_mm": 80.0,
+      "mag": 12.000000000000002,
+      "r_ca1_mm": 4.0,
+      "r_ca2_mm": 6.0,
+      "r_pd_mm": 1.3,
+      "pitch_mm": 3.0073309013317955,
+      "p_det_mask": [
+        -66.14779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r1": [
+        -40.74779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r2": [
+        -97.31634149717604,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "p_det2": [
+        207.48365850282397,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "d_col_r": [
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865476
+      ],
+      "d_out_r": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "det2_centers_400_mm": [
+        [
+          -0.0007409231185454128,
+          0.0003691161659867513
+        ],
+        [
+          5.3593051733054615e-05,
+          -3.0022913203342827
+        ],
+        [
+          0.017366154130290124,
+          3.0127220403819988
+        ],
+        [
+          3.0162334986251373,
+          -0.0034533186327011804
+        ],
+        [
+          -2.9979916642098163,
+          0.013355973140271486
+        ]
+      ]
+    },
+    "B2_OAP_16x": {
+      "efl_r1_mm": 25.4,
+      "efl_r2_mm": 406.4,
+      "s_col_mm": 80.0,
+      "mag": 16.0,
+      "r_ca1_mm": 4.0,
+      "r_ca2_mm": 6.0,
+      "r_pd_mm": 1.75,
+      "pitch_mm": 4.0097964093037985,
+      "p_det_mask": [
+        -66.14779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r1": [
+        -40.74779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r2": [
+        -97.31634149717604,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "p_det2": [
+        309.08365850282394,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "d_col_r": [
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865476
+      ],
+      "d_out_r": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "det2_centers_400_mm": [
+        [
+          -0.0009881337780979851,
+          0.0005611014526096577
+        ],
+        [
+          0.00028781985142997777,
+          -4.002139176099606
+        ],
+        [
+          0.022936927256039213,
+          4.017931456381402
+        ],
+        [
+          4.021663242199178,
+          -0.003440977711888773
+        ],
+        [
+          -3.997337942487976,
+          0.018527327364419557
+        ]
+      ]
+    },
+    "B2_OAP_24x": {
+      "efl_r1_mm": 25.4,
+      "efl_r2_mm": 609.6,
+      "s_col_mm": 80.0,
+      "mag": 24.000000000000004,
+      "r_ca1_mm": 4.0,
+      "r_ca2_mm": 6.0,
+      "r_pd_mm": 2.5,
+      "pitch_mm": 6.014730858546916,
+      "p_det_mask": [
+        -66.14779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r1": [
+        -40.74779900225224,
+        75.6604255869606,
+        -48.757359312880716
+      ],
+      "p_r2": [
+        -97.31634149717604,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "p_det2": [
+        512.283658502824,
+        75.6604255869606,
+        -105.32590180780451
+      ],
+      "d_col_r": [
+        -0.7071067811865476,
+        0.0,
+        -0.7071067811865476
+      ],
+      "d_out_r": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "det2_centers_400_mm": [
+        [
+          -0.0014824955924246832,
+          0.0009450720754506317
+        ],
+        [
+          0.0007566719260400738,
+          -6.001838207310733
+        ],
+        [
+          0.034078891864296745,
+          6.028353739535005
+        ],
+        [
+          6.03252713488459,
+          -0.0034162763889764637
+        ],
+        [
+          -5.996032411947851,
+          0.028870060417454033
+        ]
+      ]
+    }
+  },
+  "b2_records": [
+    {
+      "design": "B2_OAP_12x",
+      "wave_nm": 200.0,
+      "mag": 12.000000000000002,
+      "pitch_mm": 3.0073309013317955,
+      "pd_radius_mm": 1.3,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.226108035420319,
+      "chrom_shift_from_400_mm": 0.001426804359988415
+    },
+    {
+      "design": "B2_OAP_12x",
+      "wave_nm": 300.0,
+      "mag": 12.000000000000002,
+      "pitch_mm": 3.0073309013317955,
+      "pd_radius_mm": 1.3,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.226297871443816,
+      "chrom_shift_from_400_mm": 0.0005825862874873984
+    },
+    {
+      "design": "B2_OAP_12x",
+      "wave_nm": 400.0,
+      "mag": 12.000000000000002,
+      "pitch_mm": 3.0073309013317955,
+      "pd_radius_mm": 1.3,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.2245122929805472,
+      "chrom_shift_from_400_mm": 0.0
+    },
+    {
+      "design": "B2_OAP_12x",
+      "wave_nm": 600.0,
+      "mag": 12.000000000000002,
+      "pitch_mm": 3.0073309013317955,
+      "pd_radius_mm": 1.3,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.225979660233905,
+      "chrom_shift_from_400_mm": 0.0008233185059028836
+    },
+    {
+      "design": "B2_OAP_16x",
+      "wave_nm": 200.0,
+      "mag": 16.0,
+      "pitch_mm": 4.0097964093037985,
+      "pd_radius_mm": 1.75,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.634466141409125,
+      "chrom_shift_from_400_mm": 0.0018941967723034461
+    },
+    {
+      "design": "B2_OAP_16x",
+      "wave_nm": 300.0,
+      "mag": 16.0,
+      "pitch_mm": 4.0097964093037985,
+      "pd_radius_mm": 1.75,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.6351581470123153,
+      "chrom_shift_from_400_mm": 0.0007732582269694023
+    },
+    {
+      "design": "B2_OAP_16x",
+      "wave_nm": 400.0,
+      "mag": 16.0,
+      "pitch_mm": 4.0097964093037985,
+      "pd_radius_mm": 1.75,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.6325245591410324,
+      "chrom_shift_from_400_mm": 0.0
+    },
+    {
+      "design": "B2_OAP_16x",
+      "wave_nm": 600.0,
+      "mag": 16.0,
+      "pitch_mm": 4.0097964093037985,
+      "pd_radius_mm": 1.75,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.634561637563686,
+      "chrom_shift_from_400_mm": 0.001095561844081609
+    },
+    {
+      "design": "B2_OAP_24x",
+      "wave_nm": 200.0,
+      "mag": 24.000000000000004,
+      "pitch_mm": 6.014730858546916,
+      "pd_radius_mm": 2.5,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 2.451187366043861,
+      "chrom_shift_from_400_mm": 0.002829079297413682
+    },
+    {
+      "design": "B2_OAP_24x",
+      "wave_nm": 300.0,
+      "mag": 24.000000000000004,
+      "pitch_mm": 6.014730858546916,
+      "pd_radius_mm": 2.5,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 2.452879260901636,
+      "chrom_shift_from_400_mm": 0.0011546051469810575
+    },
+    {
+      "design": "B2_OAP_24x",
+      "wave_nm": 400.0,
+      "mag": 24.000000000000004,
+      "pitch_mm": 6.014730858546916,
+      "pd_radius_mm": 2.5,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 2.4485513060361583,
+      "chrom_shift_from_400_mm": 0.0
+    },
+    {
+      "design": "B2_OAP_24x",
+      "wave_nm": 600.0,
+      "mag": 24.000000000000004,
+      "pitch_mm": 6.014730858546916,
+      "pd_radius_mm": 2.5,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 2.4517253385157303,
+      "chrom_shift_from_400_mm": 0.0016400487130338783
+    },
+    {
+      "design": "B2_C79_Singlet_15x",
+      "wave_nm": 200.0,
+      "mag": 15.0,
+      "pitch_mm": 3.7874654382101984,
+      "pd_radius_mm": 1.65,
+      "min_self_capture": 0.6398087569199798,
+      "max_offdiag_crosstalk": 0.011669613538772418,
+      "max_offdiag_ray_count": 231,
+      "max_spot_radius_mm": 3.214117731588249,
+      "chrom_shift_from_400_mm": 0.8299341644638739
+    },
+    {
+      "design": "B2_C79_Singlet_15x",
+      "wave_nm": 300.0,
+      "mag": 15.0,
+      "pitch_mm": 3.7874654382101984,
+      "pd_radius_mm": 1.65,
+      "min_self_capture": 0.9668854265818346,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.8902141205050413,
+      "chrom_shift_from_400_mm": 0.1783702430737941
+    },
+    {
+      "design": "B2_C79_Singlet_15x",
+      "wave_nm": 400.0,
+      "mag": 15.0,
+      "pitch_mm": 3.7874654382101984,
+      "pd_radius_mm": 1.65,
+      "min_self_capture": 1.0,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.5321531051367743,
+      "chrom_shift_from_400_mm": 0.0
+    },
+    {
+      "design": "B2_C79_Singlet_15x",
+      "wave_nm": 600.0,
+      "mag": 15.0,
+      "pitch_mm": 3.7874654382101984,
+      "pd_radius_mm": 1.65,
+      "min_self_capture": 0.9991484245854831,
+      "max_offdiag_crosstalk": 0.0,
+      "max_offdiag_ray_count": 0,
+      "max_spot_radius_mm": 1.6739335898252465,
+      "chrom_shift_from_400_mm": 0.12012651619602957
+    }
+  ],
+  "b3_control_summary": {
+    "fiber_core_um": 200.0,
+    "na": 0.0125,
+    "optiland_3d_layout_change": "None (0 mm)",
+    "mode_count_M1_200_to_597nm": [
+      192.8,
+      21.6
+    ],
+    "raw_speckle_contrast_M1_pct": [
+      7.2,
+      21.5
+    ],
+    "required_independent_speckle_states_for_0p5pct": [
+      208,
+      1849
+    ]
+  },
+  "convex_hull_audits": {
+    "scheme_b1": {
+      "variant": "Scheme_B1_20x20x15mm",
+      "gates": {
+        "optics_z_max_le_minus_15": true,
+        "fixtures_z_max_le_minus_3": true,
+        "beams_disjoint": true,
+        "solid_pairs_disjoint": true,
+        "blanks_to_beams_disjoint": true,
+        "holders_to_beams_disjoint": true
+      },
+      "all_gates_pass": true,
+      "min_beam_to_beam_top5": [
+        {
+          "first": "M_illum->OAP3",
+          "second": "BS1->RF_Sample",
+          "lower_mm": 12.152454865582705,
+          "upper_mm": 12.15245535328617,
+          "axis_dist_mm": 39.682961201793
+        },
+        {
+          "first": "M_illum->OAP3",
+          "second": "RF_Sample->BS1",
+          "lower_mm": 15.152455064258021,
+          "upper_mm": 15.152455350969632,
+          "axis_dist_mm": 39.682961201793
+        },
+        {
+          "first": "M_illum->OAP3",
+          "second": "BS1->OAP4",
+          "lower_mm": 15.152455091921338,
+          "upper_mm": 15.152455228390643,
+          "axis_dist_mm": 39.682961201793
+        },
+        {
+          "first": "AS->M_illum",
+          "second": "BS1->RF_Sample",
+          "lower_mm": 18.0848043616123,
+          "upper_mm": 18.084806353158413,
+          "axis_dist_mm": 45.21480515818163
+        },
+        {
+          "first": "AS->M_illum",
+          "second": "OAP3->BS1",
+          "lower_mm": 19.119086994879904,
+          "upper_mm": 19.11908812047351,
+          "axis_dist_mm": 43.216587179935374
+        }
+      ],
+      "min_solid_to_solid_top5": [
+        {
+          "first": "M_illum",
+          "second": "BS1",
+          "lower_mm": 3.8152133428682418,
+          "upper_mm": 3.8152140237096224
+        },
+        {
+          "first": "FS",
+          "second": "EQ99X",
+          "lower_mm": 10.284271247461954,
+          "upper_mm": 10.284271247461959
+        },
+        {
+          "first": "BS2",
+          "second": "Comp",
+          "lower_mm": 14.597979746446669,
+          "upper_mm": 14.597979746446669
+        },
+        {
+          "first": "OAP1",
+          "second": "EQ99X",
+          "lower_mm": 16.17417477194452,
+          "upper_mm": 16.174174771944525
+        },
+        {
+          "first": "AS",
+          "second": "M_illum",
+          "lower_mm": 20.336544032709398,
+          "upper_mm": 20.336544032709398
+        }
+      ],
+      "min_blank_to_beam_top5": [
+        {
+          "solid": "EQ99X",
+          "beam": "OAP1->FS",
+          "lower_mm": 13.622598717778843,
+          "upper_mm": 13.62259871878752
+        },
+        {
+          "solid": "M_illum",
+          "beam": "BS1->RF_Sample",
+          "lower_mm": 17.843710981385634,
+          "upper_mm": 17.843712739885216
+        },
+        {
+          "solid": "M_illum",
+          "beam": "OAP3->BS1",
+          "lower_mm": 19.978384954348165,
+          "upper_mm": 19.97838676554609
+        },
+        {
+          "solid": "M_illum",
+          "beam": "RF_Sample->BS1",
+          "lower_mm": 20.843710327333234,
+          "upper_mm": 20.843711853243846
+        },
+        {
+          "solid": "M_illum",
+          "beam": "BS1->OAP4",
+          "lower_mm": 20.84371095960197,
+          "upper_mm": 20.84371226402985
+        }
+      ],
+      "min_holder_to_beam_top5": [
+        {
+          "solid": "EQ99X",
+          "beam": "OAP1->FS",
+          "lower_mm": 2.5678477385954217,
+          "upper_mm": 2.567849437089784
+        },
+        {
+          "solid": "M_illum",
+          "beam": "BS1->RF_Sample",
+          "lower_mm": 9.34035319344592,
+          "upper_mm": 9.340353595075529
+        },
+        {
+          "solid": "M_illum",
+          "beam": "OAP3->BS1",
+          "lower_mm": 12.14233519201767,
+          "upper_mm": 12.142337140432453
+        },
+        {
+          "solid": "M_illum",
+          "beam": "BS1->OAP4",
+          "lower_mm": 12.34035316758256,
+          "upper_mm": 12.340354441299366
+        },
+        {
+          "solid": "M_illum",
+          "beam": "RF_Sample->BS1",
+          "lower_mm": 12.34035329619213,
+          "upper_mm": 12.340353337151075
+        }
+      ],
+      "air_side_new": {
+        "B1_PD_Module": {
+          "outer_surface_z_max_mm": -38.757359312880716,
+          "blank_z_max_mm": -38.757359312880716,
+          "holder_z_max_mm": -38.757359312880716
+        }
+      }
+    },
+    "scheme_b2": {
+      "B2_OAP_12x": {
+        "variant": "B2_OAP_12x",
+        "gates": {
+          "optics_z_max_le_minus_15": true,
+          "fixtures_z_max_le_minus_3": true,
+          "beams_disjoint": true,
+          "solid_pairs_disjoint": true,
+          "blanks_to_beams_disjoint": true,
+          "holders_to_beams_disjoint": true
+        },
+        "all_gates_pass": true,
+        "min_beam_to_beam_top5": [
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 12.152454865582705,
+            "upper_mm": 12.15245535328617,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "OAP5->B2_Mask",
+            "second": "OAP_R1->OAP_R2",
+            "lower_mm": 12.578418869966468,
+            "upper_mm": 12.578418869969411,
+            "axis_dist_mm": 17.960512242138304
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "RF_Sample->BS1",
+            "lower_mm": 15.152455064258021,
+            "upper_mm": 15.152455350969632,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->OAP4",
+            "lower_mm": 15.152455091921338,
+            "upper_mm": 15.152455228390643,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "AS->M_illum",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 18.0848043616123,
+            "upper_mm": 18.084806353158413,
+            "axis_dist_mm": 45.21480515818163
+          }
+        ],
+        "min_solid_to_solid_top5": [
+          {
+            "first": "M_illum",
+            "second": "BS1",
+            "lower_mm": 3.8152133428682418,
+            "upper_mm": 3.8152140237096224
+          },
+          {
+            "first": "FS",
+            "second": "EQ99X",
+            "lower_mm": 10.284271247461954,
+            "upper_mm": 10.284271247461959
+          },
+          {
+            "first": "BS2",
+            "second": "Comp",
+            "lower_mm": 14.597979746446669,
+            "upper_mm": 14.597979746446669
+          },
+          {
+            "first": "OAP1",
+            "second": "EQ99X",
+            "lower_mm": 16.17417477194452,
+            "upper_mm": 16.174174771944525
+          },
+          {
+            "first": "B2_Mask",
+            "second": "OAP_R1",
+            "lower_mm": 18.69852703130364,
+            "upper_mm": 18.69852703130364
+          }
+        ],
+        "min_blank_to_beam_top5": [
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 8.762851193882888,
+            "upper_mm": 8.762851533315906
+          },
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 13.622598717778843,
+            "upper_mm": 13.62259871878752
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 17.843710981385634,
+            "upper_mm": 17.843712739885216
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 19.978384954348165,
+            "upper_mm": 19.97838676554609
+          },
+          {
+            "solid": "M_illum",
+            "beam": "RF_Sample->BS1",
+            "lower_mm": 20.843710327333234,
+            "upper_mm": 20.843711853243846
+          }
+        ],
+        "min_holder_to_beam_top5": [
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 2.5678477385954217,
+            "upper_mm": 2.567849437089784
+          },
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 6.26093546122566,
+            "upper_mm": 6.260936180570928
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 9.34035319344592,
+            "upper_mm": 9.340353595075529
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 12.14233519201767,
+            "upper_mm": 12.142337140432453
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->OAP4",
+            "lower_mm": 12.34035316758256,
+            "upper_mm": 12.340354441299366
+          }
+        ],
+        "air_side_new": {
+          "B2_Mask": {
+            "outer_surface_z_max_mm": -43.757359312880716,
+            "blank_z_max_mm": -43.757359312880716,
+            "holder_z_max_mm": -41.257359312880716
+          },
+          "OAP_R1": {
+            "outer_surface_z_max_mm": -42.736141328014355,
+            "blank_z_max_mm": -40.440040733823814,
+            "holder_z_max_mm": -33.395629069926414
+          },
+          "OAP_R2": {
+            "outer_surface_z_max_mm": -92.51630780275997,
+            "blank_z_max_mm": -92.51630780275997,
+            "holder_z_max_mm": -88.31338679023627
+          },
+          "B2_DetArray": {
+            "outer_surface_z_max_mm": -91.32590180780451,
+            "blank_z_max_mm": -89.32590180780451,
+            "holder_z_max_mm": -87.32590180780451
+          }
+        }
+      },
+      "B2_OAP_16x": {
+        "variant": "B2_OAP_16x",
+        "gates": {
+          "optics_z_max_le_minus_15": true,
+          "fixtures_z_max_le_minus_3": true,
+          "beams_disjoint": true,
+          "solid_pairs_disjoint": true,
+          "blanks_to_beams_disjoint": true,
+          "holders_to_beams_disjoint": true
+        },
+        "all_gates_pass": true,
+        "min_beam_to_beam_top5": [
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 12.152454865582705,
+            "upper_mm": 12.15245535328617,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "OAP5->B2_Mask",
+            "second": "OAP_R1->OAP_R2",
+            "lower_mm": 12.579189338887677,
+            "upper_mm": 12.57918933889063,
+            "axis_dist_mm": 17.960512242138304
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "RF_Sample->BS1",
+            "lower_mm": 15.152455064258021,
+            "upper_mm": 15.152455350969632,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->OAP4",
+            "lower_mm": 15.152455091921338,
+            "upper_mm": 15.152455228390643,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "AS->M_illum",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 18.0848043616123,
+            "upper_mm": 18.084806353158413,
+            "axis_dist_mm": 45.21480515818163
+          }
+        ],
+        "min_solid_to_solid_top5": [
+          {
+            "first": "M_illum",
+            "second": "BS1",
+            "lower_mm": 3.8152133428682418,
+            "upper_mm": 3.8152140237096224
+          },
+          {
+            "first": "FS",
+            "second": "EQ99X",
+            "lower_mm": 10.284271247461954,
+            "upper_mm": 10.284271247461959
+          },
+          {
+            "first": "BS2",
+            "second": "Comp",
+            "lower_mm": 14.597979746446669,
+            "upper_mm": 14.597979746446669
+          },
+          {
+            "first": "OAP1",
+            "second": "EQ99X",
+            "lower_mm": 16.17417477194452,
+            "upper_mm": 16.174174771944525
+          },
+          {
+            "first": "B2_Mask",
+            "second": "OAP_R1",
+            "lower_mm": 18.69852703130364,
+            "upper_mm": 18.69852703130364
+          }
+        ],
+        "min_blank_to_beam_top5": [
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 8.763735226625826,
+            "upper_mm": 8.763735565119426
+          },
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 13.622598717778843,
+            "upper_mm": 13.62259871878752
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 17.843710981385634,
+            "upper_mm": 17.843712739885216
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 19.978384954348165,
+            "upper_mm": 19.97838676554609
+          },
+          {
+            "solid": "M_illum",
+            "beam": "RF_Sample->BS1",
+            "lower_mm": 20.843710327333234,
+            "upper_mm": 20.843711853243846
+          }
+        ],
+        "min_holder_to_beam_top5": [
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 2.5678477385954217,
+            "upper_mm": 2.567849437089784
+          },
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 6.261861109548878,
+            "upper_mm": 6.261861826934985
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 9.34035319344592,
+            "upper_mm": 9.340353595075529
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 12.14233519201767,
+            "upper_mm": 12.142337140432453
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->OAP4",
+            "lower_mm": 12.34035316758256,
+            "upper_mm": 12.340354441299366
+          }
+        ],
+        "air_side_new": {
+          "B2_Mask": {
+            "outer_surface_z_max_mm": -43.757359312880716,
+            "blank_z_max_mm": -43.757359312880716,
+            "holder_z_max_mm": -41.257359312880716
+          },
+          "OAP_R1": {
+            "outer_surface_z_max_mm": -42.736141328014355,
+            "blank_z_max_mm": -40.440040733823814,
+            "holder_z_max_mm": -33.395629069926414
+          },
+          "OAP_R2": {
+            "outer_surface_z_max_mm": -92.5437063040211,
+            "blank_z_max_mm": -92.5437063040211,
+            "holder_z_max_mm": -88.31338679023627
+          },
+          "B2_DetArray": {
+            "outer_surface_z_max_mm": -91.32590180780451,
+            "blank_z_max_mm": -89.32590180780451,
+            "holder_z_max_mm": -87.32590180780451
+          }
+        }
+      },
+      "B2_OAP_24x": {
+        "variant": "B2_OAP_24x",
+        "gates": {
+          "optics_z_max_le_minus_15": true,
+          "fixtures_z_max_le_minus_3": true,
+          "beams_disjoint": true,
+          "solid_pairs_disjoint": true,
+          "blanks_to_beams_disjoint": true,
+          "holders_to_beams_disjoint": true
+        },
+        "all_gates_pass": true,
+        "min_beam_to_beam_top5": [
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 12.152454865582705,
+            "upper_mm": 12.15245535328617,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "OAP5->B2_Mask",
+            "second": "OAP_R1->OAP_R2",
+            "lower_mm": 12.579957521940345,
+            "upper_mm": 12.579957521943333,
+            "axis_dist_mm": 17.960512242138304
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "RF_Sample->BS1",
+            "lower_mm": 15.152455064258021,
+            "upper_mm": 15.152455350969632,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "M_illum->OAP3",
+            "second": "BS1->OAP4",
+            "lower_mm": 15.152455091921338,
+            "upper_mm": 15.152455228390643,
+            "axis_dist_mm": 39.682961201793
+          },
+          {
+            "first": "AS->M_illum",
+            "second": "BS1->RF_Sample",
+            "lower_mm": 18.0848043616123,
+            "upper_mm": 18.084806353158413,
+            "axis_dist_mm": 45.21480515818163
+          }
+        ],
+        "min_solid_to_solid_top5": [
+          {
+            "first": "M_illum",
+            "second": "BS1",
+            "lower_mm": 3.8152133428682418,
+            "upper_mm": 3.8152140237096224
+          },
+          {
+            "first": "FS",
+            "second": "EQ99X",
+            "lower_mm": 10.284271247461954,
+            "upper_mm": 10.284271247461959
+          },
+          {
+            "first": "BS2",
+            "second": "Comp",
+            "lower_mm": 14.597979746446669,
+            "upper_mm": 14.597979746446669
+          },
+          {
+            "first": "OAP1",
+            "second": "EQ99X",
+            "lower_mm": 16.17417477194452,
+            "upper_mm": 16.174174771944525
+          },
+          {
+            "first": "B2_Mask",
+            "second": "OAP_R1",
+            "lower_mm": 18.69852703130364,
+            "upper_mm": 18.69852703130364
+          }
+        ],
+        "min_blank_to_beam_top5": [
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 8.76461664856889,
+            "upper_mm": 8.76461698612794
+          },
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 13.622598717778843,
+            "upper_mm": 13.62259871878752
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 17.843710981385634,
+            "upper_mm": 17.843712739885216
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 19.978384954348165,
+            "upper_mm": 19.97838676554609
+          },
+          {
+            "solid": "M_illum",
+            "beam": "RF_Sample->BS1",
+            "lower_mm": 20.843710327333234,
+            "upper_mm": 20.843711853243846
+          }
+        ],
+        "min_holder_to_beam_top5": [
+          {
+            "solid": "EQ99X",
+            "beam": "OAP1->FS",
+            "lower_mm": 2.5678477385954217,
+            "upper_mm": 2.567849437089784
+          },
+          {
+            "solid": "B2_Mask",
+            "beam": "OAP_R1->OAP_R2",
+            "lower_mm": 6.262784029601974,
+            "upper_mm": 6.262784745039064
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->RF_Sample",
+            "lower_mm": 9.34035319344592,
+            "upper_mm": 9.340353595075529
+          },
+          {
+            "solid": "M_illum",
+            "beam": "OAP3->BS1",
+            "lower_mm": 12.14233519201767,
+            "upper_mm": 12.142337140432453
+          },
+          {
+            "solid": "M_illum",
+            "beam": "BS1->OAP4",
+            "lower_mm": 12.34035316758256,
+            "upper_mm": 12.340354441299366
+          }
+        ],
+        "air_side_new": {
+          "B2_Mask": {
+            "outer_surface_z_max_mm": -43.757359312880716,
+            "blank_z_max_mm": -43.757359312880716,
+            "holder_z_max_mm": -41.257359312880716
+          },
+          "OAP_R1": {
+            "outer_surface_z_max_mm": -42.736141328014355,
+            "blank_z_max_mm": -40.440040733823814,
+            "holder_z_max_mm": -33.395629069926414
+          },
+          "OAP_R2": {
+            "outer_surface_z_max_mm": -92.57110480528223,
+            "blank_z_max_mm": -92.57110480528223,
+            "holder_z_max_mm": -88.31338679023627
+          },
+          "B2_DetArray": {
+            "outer_surface_z_max_mm": -91.32590180780451,
+            "blank_z_max_mm": -89.32590180780451,
+            "holder_z_max_mm": -87.32590180780451
+          }
+        }
+      }
+    },
+    "unfolded_straight_plusX_vs_oap4_bs2_clearance_mm": [
+      0.0,
+      5.4024539624119513e-14
+    ]
+  }
+}

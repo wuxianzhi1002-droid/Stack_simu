@@ -1,0 +1,334 @@
+{
+  "elapsed_s": 92.2622722000815,
+  "configs_tested": [
+    "FullUV_8P_Eopt_K15",
+    "FullUV_Eopt_K10"
+  ],
+  "total_tasks": 66,
+  "groups": [
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 50.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.9891098969575278,
+      "min_visibility": 0.9469378788599538,
+      "gap_abs_median_nm": 0.008054834438553371,
+      "gap_abs_q95_nm": 0.008054834438553371,
+      "gap_abs_max_nm": 0.008054834438553371,
+      "dz_arm_abs_median_nm": 0.007031968130455368,
+      "dz_arm_abs_max_nm": 0.007031968130455368,
+      "PSS_abs_median_nm": 0.022694056921761074,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 50.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.9891098969575278,
+      "min_visibility": 0.9469378788599538,
+      "gap_abs_median_nm": 0.2780880544897002,
+      "gap_abs_q95_nm": 0.2787915490046089,
+      "gap_abs_max_nm": 0.2788332836587415,
+      "dz_arm_abs_median_nm": 0.011182006205812112,
+      "dz_arm_abs_max_nm": 0.01215413795419007,
+      "PSS_abs_median_nm": 2.068432639213259,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.3
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 100.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.9580297422486204,
+      "min_visibility": 0.8040553707441332,
+      "gap_abs_median_nm": 0.014313930392972907,
+      "gap_abs_q95_nm": 0.014313930392972907,
+      "gap_abs_max_nm": 0.014313930392972907,
+      "dz_arm_abs_median_nm": 0.0022793189258241142,
+      "dz_arm_abs_max_nm": 0.0022793189258241142,
+      "PSS_abs_median_nm": 0.052422635912655835,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 100.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.9580297422486204,
+      "min_visibility": 0.8040553707441332,
+      "gap_abs_median_nm": 0.30177791376928553,
+      "gap_abs_q95_nm": 0.30538676372700024,
+      "gap_abs_max_nm": 0.3053909645842623,
+      "dz_arm_abs_median_nm": 0.0008564359597618143,
+      "dz_arm_abs_max_nm": 0.02607619855310439,
+      "PSS_abs_median_nm": 1.879694221153735,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.3
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 500.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.47941055449520403,
+      "min_visibility": 0.0042869550472742855,
+      "gap_abs_median_nm": 0.011229843778437498,
+      "gap_abs_q95_nm": 0.011229843778437498,
+      "gap_abs_max_nm": 0.011229843778437498,
+      "dz_arm_abs_median_nm": 0.005506377322328504,
+      "dz_arm_abs_max_nm": 0.005506377322328504,
+      "PSS_abs_median_nm": 0.19878105226542075,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_8P_Eopt_K15",
+      "gap_um": 500.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.47941055449520403,
+      "min_visibility": 0.0042869550472742855,
+      "gap_abs_median_nm": 0.631924660410732,
+      "gap_abs_q95_nm": 0.6360290372356303,
+      "gap_abs_max_nm": 0.6364286278426334,
+      "dz_arm_abs_median_nm": 0.004490179981608833,
+      "dz_arm_abs_max_nm": 0.012156293634824067,
+      "PSS_abs_median_nm": 2.018457178648383,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.0
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 50.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.9828667647617804,
+      "min_visibility": 0.9458981050920435,
+      "gap_abs_median_nm": 0.001537014519215063,
+      "gap_abs_q95_nm": 0.001537014519215063,
+      "gap_abs_max_nm": 0.001537014519215063,
+      "dz_arm_abs_median_nm": 0.0003128623298209732,
+      "dz_arm_abs_max_nm": 0.0003128623298209732,
+      "PSS_abs_median_nm": 0.01770468327145025,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 50.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.9828667647617804,
+      "min_visibility": 0.9458981050920435,
+      "gap_abs_median_nm": 0.022464350426076862,
+      "gap_abs_q95_nm": 0.04836847303728575,
+      "gap_abs_max_nm": 0.04848287792924566,
+      "dz_arm_abs_median_nm": 0.010538175924779125,
+      "dz_arm_abs_max_nm": 0.010872183137777824,
+      "PSS_abs_median_nm": 1.842051388344636,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.3
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 100.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.9351436066778198,
+      "min_visibility": 0.8005296497422069,
+      "gap_abs_median_nm": 0.0005081593741351753,
+      "gap_abs_q95_nm": 0.0005081593741351753,
+      "gap_abs_max_nm": 0.0005081593741351753,
+      "dz_arm_abs_median_nm": 0.00046547671916918887,
+      "dz_arm_abs_max_nm": 0.00046547671916918887,
+      "PSS_abs_median_nm": 0.039634364234917285,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 100.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.9351436066778198,
+      "min_visibility": 0.8005296497422069,
+      "gap_abs_median_nm": 0.05561102913986815,
+      "gap_abs_q95_nm": 0.05639946104167848,
+      "gap_abs_max_nm": 0.05650846259186437,
+      "dz_arm_abs_median_nm": 0.01655769775826821,
+      "dz_arm_abs_max_nm": 0.017113883847841294,
+      "PSS_abs_median_nm": 1.6546765625105886,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.3
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 500.0,
+      "regime": "C0_zero_coupled",
+      "n": 1,
+      "mean_visibility": 0.376422773635085,
+      "min_visibility": 0.003840922506859558,
+      "gap_abs_median_nm": 0.012095400734324357,
+      "gap_abs_q95_nm": 0.012095400734324357,
+      "gap_abs_max_nm": 0.012095400734324357,
+      "dz_arm_abs_median_nm": 6.1683049112915e-05,
+      "dz_arm_abs_max_nm": 6.1683049112915e-05,
+      "PSS_abs_median_nm": 0.17598462520097158,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 1.0,
+      "strict_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "legacy_pass_rate": 1.0
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "gap_um": 500.0,
+      "regime": "C2_S3_B1bE2_T1",
+      "n": 10,
+      "mean_visibility": 0.376422773635085,
+      "min_visibility": 0.003840922506859558,
+      "gap_abs_median_nm": 0.48069164006392384,
+      "gap_abs_q95_nm": 0.4832884438513929,
+      "gap_abs_max_nm": 0.48367390900239116,
+      "dz_arm_abs_median_nm": 0.0054014678190217325,
+      "dz_arm_abs_max_nm": 0.009001914295203584,
+      "PSS_abs_median_nm": 1.363294360878359,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.0
+    }
+  ]
+}

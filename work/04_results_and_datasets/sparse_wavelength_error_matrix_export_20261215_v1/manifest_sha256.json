@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-15T00:37:14",
+  "frozen_input_count": 30,
+  "frozen_inputs_verified_unchanged": true,
+  "audit": {
+    "sheets": {
+      "00_总对比汇总": {
+        "rows": 76,
+        "cols": 18
+      },
+      "01_外置FTS_v2误差矩阵": {
+        "rows": 108,
+        "cols": 27
+      },
+      "02_验证B_v1_7参理想零位": {
+        "rows": 98,
+        "cols": 31
+      },
+      "03_验证B_v2_8参全耦合": {
+        "rows": 100,
+        "cols": 22
+      },
+      "04_验证B_v3_硬件光源与容差": {
+        "rows": 186,
+        "cols": 22
+      },
+      "05_验证B_v4_跨工况盲评与PZT": {
+        "rows": 146,
+        "cols": 22
+      },
+      "06_口径说明与数据溯源": {
+        "rows": 56,
+        "cols": 4
+      }
+    },
+    "cross_check_assertions": 2010,
+    "max_abs_diff_vs_summary_json": 9.094947017729282e-13,
+    "zero_nan_inf_excel_errors": true
+  },
+  "artifacts": {
+    "work/02_analysis_code/sparse_wavelength_error_matrix_export_20261215_v1/export_error_matrix_workbook.py": {
+      "sha256": "e9fc7624a7dc3a084b8d48a52d99181100d012e04eaa6ffa9bc11b562c33e6c8",
+      "size_bytes": 124463
+    },
+    "work/02_analysis_code/sparse_wavelength_error_matrix_export_20261215_v1/REPRODUCE.md": {
+      "sha256": "da971a479c3f88eefd412cdba5a069346aa633a69f5cad0919af94a0e67782b2",
+      "size_bytes": 3656
+    },
+    "work/04_results_and_datasets/sparse_wavelength_error_matrix_export_20261215_v1/frozen_input_hashes.json": {
+      "sha256": "976aaedb45b0597e03d40c7c3d667d63c6098bb5df92c753ed788ed285182342",
+      "size_bytes": 6855
+    },
+    "work/04_results_and_datasets/sparse_wavelength_error_matrix_export_20261215_v1/VerificationB_and_FTS_Noise_Error_Matrix_20261215_v1.xlsx": {
+      "sha256": "3fb5dc99d1a8e37b005d727ca22b142fb7bab9c6f78df952ba69c891085d133d",
+      "size_bytes": 155214
+    }
+  }
+}

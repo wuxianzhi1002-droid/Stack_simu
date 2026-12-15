@@ -1,0 +1,10 @@
+{
+  "sealed_before_solve": true,
+  "blind_truth_seed": 2026121401,
+  "prior_unbiased_seed": 2026121402,
+  "prior_biased_seed": 2026121403,
+  "blind_truth_table_sha256": "15ff775b26aa78b4466a44f952a7441284680eb0446c8700b3294fd44c590746",
+  "blind_observations_npz_sha256": "ca7f577c821be90453f5014cca25d86a8170599cc05ae61fc38a2384d9e6a072",
+  "n_cases": 30,
+  "n_blind_observations": 60
+}

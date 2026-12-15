@@ -1,0 +1,2028 @@
+{
+  "elapsed_s": 104.12380419997498,
+  "frozen_input_count": 89,
+  "n_cases_total": 30,
+  "n_cases_per_band": 10,
+  "max_saturation_count": 0,
+  "blind_seal_verified": true,
+  "overall_groups": [
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "A00",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5685715936643021,
+      "gap_abs_q95_nm": 1.9988415422631054,
+      "gap_abs_max_nm": 2.4201113234880722,
+      "PSS_abs_median_nm": 0.8806756377828933,
+      "PSS_abs_q95_nm": 2.018054462738816,
+      "dz_arm_abs_median_nm": 0.12662591229672948,
+      "dz_arm_abs_q95_nm": 0.26762263405790676,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.03333333333333333,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 5,
+      "strict_pass_rate": 0.16666666666666666,
+      "strict_wilson_95": [
+        0.0733654237184855,
+        0.3356435050641603
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 0.6666666666666666,
+      "geom_wilson_95": [
+        0.4878005164454384,
+        0.8076950191632386
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "A01",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5566939296350881,
+      "gap_abs_q95_nm": 1.937010563372608,
+      "gap_abs_max_nm": 2.272772741605422,
+      "PSS_abs_median_nm": 0.8526029680909182,
+      "PSS_abs_q95_nm": 1.9553017344808694,
+      "dz_arm_abs_median_nm": 0.1049537071433626,
+      "dz_arm_abs_q95_nm": 0.20029383389784658,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.03333333333333333,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.13333333333333333,
+      "strict_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "geom_pass_count": 22,
+      "geom_pass_rate": 0.7333333333333333,
+      "geom_wilson_95": [
+        0.555520383048111,
+        0.8581733668040368
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.03459988874733419,
+        0.25621082579184085
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "A10",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5685715538170655,
+      "gap_abs_q95_nm": 1.998841519394998,
+      "gap_abs_max_nm": 2.4201113234880722,
+      "PSS_abs_median_nm": 0.8806756376074643,
+      "PSS_abs_q95_nm": 2.0180552458977505,
+      "dz_arm_abs_median_nm": 0.12662590678602648,
+      "dz_arm_abs_q95_nm": 0.26761966730038933,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.03333333333333333,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 5,
+      "strict_pass_rate": 0.16666666666666666,
+      "strict_wilson_95": [
+        0.0733654237184855,
+        0.3356435050641603
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 0.6666666666666666,
+      "geom_wilson_95": [
+        0.4878005164454384,
+        0.8076950191632386
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "A11",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.7834142082216999,
+      "gap_abs_q95_nm": 1.8613829362493555,
+      "gap_abs_max_nm": 1.9863886303710387,
+      "PSS_abs_median_nm": 0.2765867178435304,
+      "PSS_abs_q95_nm": 0.7647736360819075,
+      "dz_arm_abs_median_nm": 0.09963510813915111,
+      "dz_arm_abs_q95_nm": 0.1998169185988662,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 11,
+      "strict_pass_rate": 0.36666666666666664,
+      "strict_wilson_95": [
+        0.21873920806100708,
+        0.5448643634520511
+      ],
+      "geom_pass_count": 20,
+      "geom_pass_rate": 0.6666666666666666,
+      "geom_wilson_95": [
+        0.4878005164454384,
+        0.8076950191632386
+      ],
+      "legacy_pass_rate": 0.9666666666666667,
+      "fts_accept_primary_vs_ols_rate": 0.16666666666666666,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0733654237184855,
+        0.3356435050641603
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.26666666666666666,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.1418266331959632,
+        0.44447961695188876
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "A11_biased",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.6860672561259662,
+      "gap_abs_q95_nm": 1.8510972172947486,
+      "gap_abs_max_nm": 2.463699627128335,
+      "PSS_abs_median_nm": 0.3661264062191689,
+      "PSS_abs_q95_nm": 0.6160021513327649,
+      "dz_arm_abs_median_nm": 0.10315716747344439,
+      "dz_arm_abs_q95_nm": 0.1994150547676375,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 14,
+      "strict_pass_rate": 0.4666666666666667,
+      "strict_wilson_95": [
+        0.3023238890769976,
+        0.638577003801267
+      ],
+      "geom_pass_count": 23,
+      "geom_pass_rate": 0.7666666666666667,
+      "geom_wilson_95": [
+        0.5907167384187784,
+        0.8820761185551049
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.26666666666666666,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.1418266331959632,
+        0.44447961695188876
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "ALL",
+      "regime": "OLS",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5566938846222058,
+      "gap_abs_q95_nm": 1.9370101153128854,
+      "gap_abs_max_nm": 2.2727844007022213,
+      "PSS_abs_median_nm": 0.8526029689026728,
+      "PSS_abs_q95_nm": 1.9553017366565009,
+      "dz_arm_abs_median_nm": 0.1049537416002444,
+      "dz_arm_abs_q95_nm": 0.2002938338581117,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.03333333333333333,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.13333333333333333,
+      "strict_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "geom_pass_count": 22,
+      "geom_pass_rate": 0.7333333333333333,
+      "geom_wilson_95": [
+        0.555520383048111,
+        0.8581733668040368
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.13333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.053096554840547455,
+        0.296813266820363
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.03459988874733419,
+        0.25621082579184085
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "A00",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.6015793903273448,
+      "gap_abs_q95_nm": 1.9989320110795459,
+      "gap_abs_max_nm": 2.2287472244784112,
+      "PSS_abs_median_nm": 1.328518570245937,
+      "PSS_abs_q95_nm": 2.7541409663767795,
+      "dz_arm_abs_median_nm": 0.14484218920829406,
+      "dz_arm_abs_q95_nm": 0.3013741633119957,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.6333333333333333,
+      "geom_wilson_95": [
+        0.4551356365479487,
+        0.7812607919389929
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "A01",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5638603410886844,
+      "gap_abs_q95_nm": 1.8684759698345488,
+      "gap_abs_max_nm": 2.184327457598556,
+      "PSS_abs_median_nm": 1.2975582426877033,
+      "PSS_abs_q95_nm": 2.144746286419101,
+      "dz_arm_abs_median_nm": 0.14258126301136542,
+      "dz_arm_abs_q95_nm": 0.2432537373267205,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.6333333333333333,
+      "geom_wilson_95": [
+        0.4551356365479487,
+        0.7812607919389929
+      ],
+      "legacy_pass_rate": 0.36666666666666664,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "A10",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.6015793048064211,
+      "gap_abs_q95_nm": 1.9989320110795459,
+      "gap_abs_max_nm": 2.2287472244784112,
+      "PSS_abs_median_nm": 1.3285183882938134,
+      "PSS_abs_q95_nm": 2.7541401872101274,
+      "dz_arm_abs_median_nm": 0.14484218920829406,
+      "dz_arm_abs_q95_nm": 0.3013741633119957,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.6333333333333333,
+      "geom_wilson_95": [
+        0.4551356365479487,
+        0.7812607919389929
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "A11",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.6891940175677291,
+      "gap_abs_q95_nm": 2.0737779961024216,
+      "gap_abs_max_nm": 2.1532003957531742,
+      "PSS_abs_median_nm": 0.3163299964131796,
+      "PSS_abs_q95_nm": 0.79029618277106,
+      "dz_arm_abs_median_nm": 0.13062561291543595,
+      "dz_arm_abs_q95_nm": 0.23437862559307893,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 13,
+      "strict_pass_rate": 0.43333333333333335,
+      "strict_wilson_95": [
+        0.2737748557646652,
+        0.6080269299918639
+      ],
+      "geom_pass_count": 21,
+      "geom_pass_rate": 0.7,
+      "geom_wilson_95": [
+        0.5212421254128503,
+        0.833352517317562
+      ],
+      "legacy_pass_rate": 0.9666666666666667,
+      "fts_accept_primary_vs_ols_rate": 0.03333333333333333,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.005908590381612455,
+        0.16670390991409173
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.3333333333333333,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.19230498083676134,
+        0.5121994835545616
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "A11_biased",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.6468012137190726,
+      "gap_abs_q95_nm": 1.8578072945530266,
+      "gap_abs_max_nm": 2.231273081292784,
+      "PSS_abs_median_nm": 0.29349864756401,
+      "PSS_abs_q95_nm": 0.669097211025309,
+      "dz_arm_abs_median_nm": 0.12415123421449792,
+      "dz_arm_abs_q95_nm": 0.20929013475035058,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 16,
+      "strict_pass_rate": 0.5333333333333333,
+      "strict_wilson_95": [
+        0.36142299619873297,
+        0.6976761109230025
+      ],
+      "geom_pass_count": 22,
+      "geom_pass_rate": 0.7333333333333333,
+      "geom_wilson_95": [
+        0.555520383048111,
+        0.8581733668040368
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.06666666666666667,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.018477023791270378,
+        0.2132345836261692
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.4666666666666667,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.3023238890769976,
+        0.638577003801267
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "ALL",
+      "regime": "OLS",
+      "n": 30,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5638603589304125,
+      "gap_abs_q95_nm": 1.8684756615414244,
+      "gap_abs_max_nm": 2.1843274585080508,
+      "PSS_abs_median_nm": 1.2975583121701142,
+      "PSS_abs_q95_nm": 2.1447456562630003,
+      "dz_arm_abs_median_nm": 0.14258100081376845,
+      "dz_arm_abs_q95_nm": 0.24325327548091447,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "geom_pass_count": 19,
+      "geom_pass_rate": 0.6333333333333333,
+      "geom_wilson_95": [
+        0.4551356365479487,
+        0.7812607919389929
+      ],
+      "legacy_pass_rate": 0.36666666666666664,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.11351339317396876
+      ]
+    }
+  ],
+  "by_band_groups": [
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5310467488079951,
+      "gap_abs_q95_nm": 0.913588409586907,
+      "gap_abs_max_nm": 1.0646004876164739,
+      "PSS_abs_median_nm": 1.1456884588312275,
+      "PSS_abs_q95_nm": 1.858295050438766,
+      "dz_arm_abs_median_nm": 0.13117193695744156,
+      "dz_arm_abs_q95_nm": 0.23700041452918705,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.4888421028752532,
+      "gap_abs_q95_nm": 1.093610488478447,
+      "gap_abs_max_nm": 1.13761423712333,
+      "PSS_abs_median_nm": 0.4536931595672189,
+      "PSS_abs_q95_nm": 2.071021339468147,
+      "dz_arm_abs_median_nm": 0.12450259579099843,
+      "dz_arm_abs_q95_nm": 0.2864137782542464,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.5,
+      "fts_accept_primary_vs_ols_rate": 0.3,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.3,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.3115281789453093,
+      "gap_abs_q95_nm": 2.399186502060502,
+      "gap_abs_max_nm": 2.4201113234880722,
+      "PSS_abs_median_nm": 0.7901662785439587,
+      "PSS_abs_q95_nm": 1.5324079740470122,
+      "dz_arm_abs_median_nm": 0.11850985658068414,
+      "dz_arm_abs_q95_nm": 0.15333704443680207,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.1,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.1,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.47130508137982474,
+      "gap_abs_q95_nm": 0.8382029374157439,
+      "gap_abs_max_nm": 0.8680751418665977,
+      "PSS_abs_median_nm": 1.0478285884517877,
+      "PSS_abs_q95_nm": 1.9193599172935008,
+      "dz_arm_abs_median_nm": 0.10773999859381433,
+      "dz_arm_abs_q95_nm": 0.16444763677918575,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 10,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.49410248897174824,
+      "gap_abs_q95_nm": 1.022985505785101,
+      "gap_abs_max_nm": 1.0714461235181716,
+      "PSS_abs_median_nm": 0.36216859251686007,
+      "PSS_abs_q95_nm": 1.9553017344808696,
+      "dz_arm_abs_median_nm": 0.1032787462170448,
+      "dz_arm_abs_q95_nm": 0.207290163654128,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 0.5,
+      "fts_accept_primary_vs_ols_rate": 0.3,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.2,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.2432615987449935,
+      "gap_abs_q95_nm": 2.2492586752889565,
+      "gap_abs_max_nm": 2.272772741605422,
+      "PSS_abs_median_nm": 0.7731529308497356,
+      "PSS_abs_q95_nm": 1.4671348757535279,
+      "dz_arm_abs_median_nm": 0.09895527752212807,
+      "dz_arm_abs_q95_nm": 0.13584899263010541,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.1,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5310464376080404,
+      "gap_abs_q95_nm": 0.9135865813963303,
+      "gap_abs_max_nm": 1.0645971636336071,
+      "PSS_abs_median_nm": 1.1457005245750378,
+      "PSS_abs_q95_nm": 1.8582958349256065,
+      "dz_arm_abs_median_nm": 0.13117198314849254,
+      "dz_arm_abs_q95_nm": 0.23699677146620243,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.48884224342771176,
+      "gap_abs_q95_nm": 1.0936105153341202,
+      "gap_abs_max_nm": 1.1376142859518268,
+      "PSS_abs_median_nm": 0.4536891052851688,
+      "PSS_abs_q95_nm": 2.071021338140241,
+      "dz_arm_abs_median_nm": 0.12450256831830764,
+      "dz_arm_abs_q95_nm": 0.2864137896518293,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.5,
+      "fts_accept_primary_vs_ols_rate": 0.3,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.3,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.3115246951826975,
+      "gap_abs_q95_nm": 2.399186502060502,
+      "gap_abs_max_nm": 2.4201113234880722,
+      "PSS_abs_median_nm": 0.7901667642527457,
+      "PSS_abs_q95_nm": 1.5324079740470122,
+      "dz_arm_abs_median_nm": 0.11850982737005022,
+      "dz_arm_abs_q95_nm": 0.15333696523109897,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.1,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.1,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.4759834881333802,
+      "gap_abs_q95_nm": 0.988249005288466,
+      "gap_abs_max_nm": 1.0677084816279603,
+      "PSS_abs_median_nm": 0.274836707042053,
+      "PSS_abs_q95_nm": 0.8617608572176799,
+      "dz_arm_abs_median_nm": 0.09580188837765569,
+      "dz_arm_abs_q95_nm": 0.20750492242085344,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 6,
+      "strict_pass_rate": 0.6,
+      "strict_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.2,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.6,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5860087372226985,
+      "gap_abs_q95_nm": 0.9628092354731165,
+      "gap_abs_max_nm": 1.0224490186203639,
+      "PSS_abs_median_nm": 0.3823793499366306,
+      "PSS_abs_q95_nm": 0.7647736360819075,
+      "dz_arm_abs_median_nm": 0.11008094932973833,
+      "dz_arm_abs_q95_nm": 0.19981691859886627,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.3,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.2,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.5130191756895783,
+      "gap_abs_q95_nm": 1.977248950740318,
+      "gap_abs_max_nm": 1.9863886303710387,
+      "PSS_abs_median_nm": 0.27082535488817516,
+      "PSS_abs_q95_nm": 0.7520115035153425,
+      "dz_arm_abs_median_nm": 0.09921767841347684,
+      "dz_arm_abs_q95_nm": 0.14673882821929493,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 2,
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "legacy_pass_rate": 0.9,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.4019684169165316,
+      "gap_abs_q95_nm": 0.921569208185957,
+      "gap_abs_max_nm": 1.0101970915030734,
+      "PSS_abs_median_nm": 0.31752102686588346,
+      "PSS_abs_q95_nm": 0.5448634360129354,
+      "dz_arm_abs_median_nm": 0.10078427310133975,
+      "dz_arm_abs_q95_nm": 0.20969617360113696,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 8,
+      "strict_pass_rate": 0.8,
+      "strict_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.2,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.6,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.7245132766087181,
+      "gap_abs_q95_nm": 1.0620483956763846,
+      "gap_abs_max_nm": 1.1588323434637005,
+      "PSS_abs_median_nm": 0.40424202818176624,
+      "PSS_abs_q95_nm": 0.5929531867555161,
+      "dz_arm_abs_median_nm": 0.1084547086148413,
+      "dz_arm_abs_q95_nm": 0.1994150547676376,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.2,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.029973382173921,
+      "gap_abs_q95_nm": 2.322812720404954,
+      "gap_abs_max_nm": 2.463699627128335,
+      "PSS_abs_median_nm": 0.3867452408670635,
+      "PSS_abs_q95_nm": 0.6334474524056528,
+      "dz_arm_abs_median_nm": 0.09651779733321764,
+      "dz_arm_abs_q95_nm": 0.13247306089437805,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.2,
+      "strict_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "geom_pass_count": 5,
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "short_50um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.47130508137982474,
+      "gap_abs_q95_nm": 0.8382030254047378,
+      "gap_abs_max_nm": 0.8680751267604592,
+      "PSS_abs_median_nm": 1.0478286384255329,
+      "PSS_abs_q95_nm": 1.9193596360753096,
+      "dz_arm_abs_median_nm": 0.10773999774560394,
+      "dz_arm_abs_q95_nm": 0.1644476526016402,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 10,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.4941023891547047,
+      "gap_abs_q95_nm": 1.0229855089868065,
+      "gap_abs_max_nm": 1.0714461600116465,
+      "PSS_abs_median_nm": 0.36216851105347114,
+      "PSS_abs_q95_nm": 1.9553017366565013,
+      "dz_arm_abs_median_nm": 0.10327881811938999,
+      "dz_arm_abs_q95_nm": 0.2072901556469775,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 3,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 0.5,
+      "fts_accept_primary_vs_ols_rate": 0.3,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.2,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ]
+    },
+    {
+      "config": "FullUV_Eopt_K10",
+      "regime_band": "long_500um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.2432601288878686,
+      "gap_abs_q95_nm": 2.249264789048766,
+      "gap_abs_max_nm": 2.2727844007022213,
+      "PSS_abs_median_nm": 0.7731522972618157,
+      "PSS_abs_q95_nm": 1.4671348757535279,
+      "dz_arm_abs_median_nm": 0.09895523198139022,
+      "dz_arm_abs_q95_nm": 0.13584899263010541,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.1,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.346489504451597,
+      "gap_abs_q95_nm": 1.324030455388936,
+      "gap_abs_max_nm": 1.3651843192832303,
+      "PSS_abs_median_nm": 1.4155491885244906,
+      "PSS_abs_q95_nm": 2.460323350842509,
+      "dz_arm_abs_median_nm": 0.1762052278242443,
+      "dz_arm_abs_q95_nm": 0.30137416331199585,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5666126437731123,
+      "gap_abs_q95_nm": 1.3095694023981248,
+      "gap_abs_max_nm": 1.445298001542028,
+      "PSS_abs_median_nm": 0.8804513772399676,
+      "PSS_abs_q95_nm": 2.557086376578899,
+      "dz_arm_abs_median_nm": 0.10247222378301224,
+      "dz_arm_abs_q95_nm": 0.26829548574946993,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A00",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.484008711770457,
+      "gap_abs_q95_nm": 2.1437311635224887,
+      "gap_abs_max_nm": 2.2287472244784112,
+      "PSS_abs_median_nm": 1.9542644533031508,
+      "PSS_abs_q95_nm": 2.75414096637678,
+      "dz_arm_abs_median_nm": 0.1708068470294144,
+      "dz_arm_abs_q95_nm": 0.23034228344674942,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.0,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.397587921057152,
+      "gap_abs_q95_nm": 1.2853267571188098,
+      "gap_abs_max_nm": 1.3155668137727616,
+      "PSS_abs_median_nm": 1.2975582426877033,
+      "PSS_abs_q95_nm": 1.9292009900584497,
+      "dz_arm_abs_median_nm": 0.16833081272249473,
+      "dz_arm_abs_q95_nm": 0.25895217477653876,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5002757704986038,
+      "gap_abs_q95_nm": 1.2257593269424656,
+      "gap_abs_max_nm": 1.3703122714048277,
+      "PSS_abs_median_nm": 0.5126042340082035,
+      "PSS_abs_q95_nm": 2.167811293067727,
+      "dz_arm_abs_median_nm": 0.1025971258969971,
+      "dz_arm_abs_q95_nm": 0.22793553731728078,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.6,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A01",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.407553893216118,
+      "gap_abs_q95_nm": 2.0453079975652595,
+      "gap_abs_max_nm": 2.184327457598556,
+      "PSS_abs_median_nm": 1.5988412793904185,
+      "PSS_abs_q95_nm": 2.144746286419101,
+      "dz_arm_abs_median_nm": 0.15863126159776364,
+      "dz_arm_abs_q95_nm": 0.19251956978489915,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.346489504451597,
+      "gap_abs_q95_nm": 1.3240324065442621,
+      "gap_abs_max_nm": 1.3651878668383688,
+      "PSS_abs_median_nm": 1.415549011915112,
+      "PSS_abs_q95_nm": 2.4603176713026187,
+      "dz_arm_abs_median_nm": 0.1762052128642111,
+      "dz_arm_abs_q95_nm": 0.30137416331199585,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5666125976588887,
+      "gap_abs_q95_nm": 1.3095694023981248,
+      "gap_abs_max_nm": 1.445298001542028,
+      "PSS_abs_median_nm": 0.880451372710382,
+      "PSS_abs_q95_nm": 2.5570881704491377,
+      "dz_arm_abs_median_nm": 0.10247222131898326,
+      "dz_arm_abs_q95_nm": 0.26829565418193235,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.4,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A10",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.4840087270897584,
+      "gap_abs_q95_nm": 2.1437311635224887,
+      "gap_abs_max_nm": 2.2287472244784112,
+      "PSS_abs_median_nm": 1.9542644511090783,
+      "PSS_abs_q95_nm": 2.754140187210128,
+      "dz_arm_abs_median_nm": 0.1708070406319928,
+      "dz_arm_abs_q95_nm": 0.23034223412450314,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.0,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.41359142390717807,
+      "gap_abs_q95_nm": 1.0374074389496,
+      "gap_abs_max_nm": 1.1321718888623877,
+      "PSS_abs_median_nm": 0.3483414356964447,
+      "PSS_abs_q95_nm": 0.807113652469571,
+      "dz_arm_abs_median_nm": 0.16711954988890554,
+      "dz_arm_abs_q95_nm": 0.2351609664034803,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 7,
+      "strict_pass_rate": 0.7,
+      "strict_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.6,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5438402224484662,
+      "gap_abs_q95_nm": 1.0073341402843992,
+      "gap_abs_max_nm": 1.1105287583319523,
+      "PSS_abs_median_nm": 0.3135502709286233,
+      "PSS_abs_q95_nm": 0.7902961827710603,
+      "dz_arm_abs_median_nm": 0.1021589248981769,
+      "dz_arm_abs_q95_nm": 0.16672090537162002,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 4,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.3,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A11",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.4951068777975252,
+      "gap_abs_q95_nm": 2.127717028068332,
+      "gap_abs_max_nm": 2.1532003957531742,
+      "PSS_abs_median_nm": 0.22727761639722477,
+      "PSS_abs_q95_nm": 0.6412036426806501,
+      "dz_arm_abs_median_nm": 0.1761213903668235,
+      "dz_arm_abs_q95_nm": 0.23339983024071026,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 2,
+      "strict_pass_rate": 0.2,
+      "strict_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.9,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.4257775556055776,
+      "gap_abs_q95_nm": 0.9783843748710551,
+      "gap_abs_max_nm": 1.0381506756402814,
+      "PSS_abs_median_nm": 0.24624626642451597,
+      "PSS_abs_q95_nm": 0.538745246535042,
+      "dz_arm_abs_median_nm": 0.1669200871103893,
+      "dz_arm_abs_q95_nm": 0.23486826407954622,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 8,
+      "strict_pass_rate": 0.8,
+      "strict_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.7,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.656654942488899,
+      "gap_abs_q95_nm": 0.9956362239677217,
+      "gap_abs_max_nm": 1.109388752695395,
+      "PSS_abs_median_nm": 0.4399699802102912,
+      "PSS_abs_q95_nm": 0.5616956307883946,
+      "dz_arm_abs_median_nm": 0.08985377481307566,
+      "dz_arm_abs_q95_nm": 0.12402481950548049,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 7,
+      "strict_pass_rate": 0.7,
+      "strict_wilson_95": [
+        0.39677814746114537,
+        0.8922087325936989
+      ],
+      "geom_pass_count": 9,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.1,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.6,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.31267376973365824,
+        0.8318196702937638
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "A11_biased",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.3414683694747964,
+      "gap_abs_q95_nm": 2.0688750226952375,
+      "gap_abs_max_nm": 2.231273081292784,
+      "PSS_abs_median_nm": 0.28550487983478146,
+      "PSS_abs_q95_nm": 0.715380949392529,
+      "dz_arm_abs_median_nm": 0.15661796135252315,
+      "dz_arm_abs_q95_nm": 0.2092901347503506,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 1,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ],
+      "geom_pass_count": 4,
+      "geom_pass_rate": 0.4,
+      "geom_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "legacy_pass_rate": 1.0,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.1,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.017876213095072868,
+        0.4041500267952385
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "short_50um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.39758807238499116,
+      "gap_abs_q95_nm": 1.2853262937838394,
+      "gap_abs_max_nm": 1.3155668137727616,
+      "PSS_abs_median_nm": 1.2975583121701142,
+      "PSS_abs_q95_nm": 1.9292008964697114,
+      "dz_arm_abs_median_nm": 0.1683308435174169,
+      "dz_arm_abs_q95_nm": 0.25895223472978113,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.3,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "mid_100um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 0.5002760707313314,
+      "gap_abs_q95_nm": 1.2257593035180032,
+      "gap_abs_max_nm": 1.3703122288148961,
+      "PSS_abs_median_nm": 0.5126041942426776,
+      "PSS_abs_q95_nm": 2.167803888965109,
+      "dz_arm_abs_median_nm": 0.10259705272686048,
+      "dz_arm_abs_q95_nm": 0.22793486839391963,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 8,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "legacy_pass_rate": 0.6,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "config": "Opt250_Dopt_K10",
+      "regime_band": "long_500um",
+      "regime": "OLS",
+      "n": 10,
+      "solver_converged_rate": 1.0,
+      "fallback_rate": 0.0,
+      "gap_abs_median_nm": 1.4075539569660123,
+      "gap_abs_q95_nm": 2.0453077458256526,
+      "gap_abs_max_nm": 2.1843274585080508,
+      "PSS_abs_median_nm": 1.5988412793904185,
+      "PSS_abs_q95_nm": 2.1447456562630003,
+      "dz_arm_abs_median_nm": 0.15863123947634783,
+      "dz_arm_abs_q95_nm": 0.19251952220585844,
+      "fringe_skip_rate": 0.0,
+      "boundary_hit_rate": 0.0,
+      "gap_bound_hit_rate": 0.0,
+      "dz_arm_bound_hit_rate": 0.0,
+      "strict_pass_count": 0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "geom_pass_count": 3,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "legacy_pass_rate": 0.2,
+      "fts_accept_primary_vs_ols_rate": 0.0,
+      "fts_accept_primary_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "fts_accept_wls_vs_ols_rate": 0.0,
+      "fts_accept_wls_vs_ols_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    }
+  ]
+}
