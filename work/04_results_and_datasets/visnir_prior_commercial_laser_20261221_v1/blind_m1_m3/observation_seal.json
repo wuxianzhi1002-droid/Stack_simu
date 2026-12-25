@@ -1,0 +1,1428 @@
+{
+  "records": {
+    "M1_BARC__BARC_Opt250_0p05nm__10": {
+      "sha256": "c73a52a6bf56d02c9eba2e696cd1e015b09d5daae56af69792f81f9d9438656c",
+      "saturation_count": 0,
+      "seconds": 2.195991500047967
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__11": {
+      "sha256": "a70eb2c21aa4f0f545ce39ae2d477c4e55b30d87eb4b19b034afce6e4250bd24",
+      "saturation_count": 0,
+      "seconds": 2.1963985001202673
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__12": {
+      "sha256": "469266a1d5fc15ee87ee72123b4d0548d445ad218f9551feca13d99299bf5d1b",
+      "saturation_count": 0,
+      "seconds": 2.1877617998979986
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__13": {
+      "sha256": "81681d7c5fc0920a8487d48c878dc540b7106e171c7383b9c3d5bea1ed950632",
+      "saturation_count": 0,
+      "seconds": 2.1943779001012444
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__14": {
+      "sha256": "75613bfb20c6e3ada3560c4ecad882d5d4044e54e6b672ece02cba1793258e47",
+      "saturation_count": 0,
+      "seconds": 2.1903481998015195
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__15": {
+      "sha256": "dfd1a57be0d73d905f975d2735cc37a26a8a30e33f0c96af4c35ea8e684b1f72",
+      "saturation_count": 0,
+      "seconds": 2.190170999849215
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__16": {
+      "sha256": "182ed61d9d1d3fcd58b84b0a87a072e3181088e5002a20a98d6b62090d3c71cf",
+      "saturation_count": 0,
+      "seconds": 0.0639394000172615
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__17": {
+      "sha256": "4151f0f0b60e638e22a19f590cb6052ca372d992c287510c9c93444910653387",
+      "saturation_count": 0,
+      "seconds": 0.06329910014756024
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__18": {
+      "sha256": "a80d2637284ffc6e70d59957c4a95a35d033b232cada0b4f67c48c646e5072a4",
+      "saturation_count": 0,
+      "seconds": 0.06380959996022284
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__19": {
+      "sha256": "94d95ffee2ead029299dbd915e6e29f2785e8b148e4678d7d135116098490d44",
+      "saturation_count": 0,
+      "seconds": 0.06516080000437796
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__10": {
+      "sha256": "74b216480a4297491a24d4e6e0c3c24e60808d0a47ad36e58b431756edcd1753",
+      "saturation_count": 0,
+      "seconds": 0.21088180015794933
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__11": {
+      "sha256": "4495bbf4e716b3e8d6d923c639347e0949184f25e55410bc3bb155e40d6c6a7b",
+      "saturation_count": 0,
+      "seconds": 0.2105183000676334
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__12": {
+      "sha256": "4c2537186db41f6b7381f7d2fd66eacf26076cd821155232bf533d0c20d72bea",
+      "saturation_count": 0,
+      "seconds": 0.22707200003787875
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__13": {
+      "sha256": "ccefe1b51b76596edac4046d07dbc489bdc2397993d3b74e5fbc5fa92af86bf6",
+      "saturation_count": 0,
+      "seconds": 0.22703020018525422
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__14": {
+      "sha256": "be045ac2340d6d6333dbf0790481cceccc2c919e014ea1b70938b4b8547a9ac2",
+      "saturation_count": 0,
+      "seconds": 0.2225801998283714
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__15": {
+      "sha256": "3c550dd13776167f5c90718b2f8b66b771294bce460c9effcfd0c4071726e332",
+      "saturation_count": 0,
+      "seconds": 0.21887199999764562
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__16": {
+      "sha256": "2bdf93687fd24caf13b6d0909fc333076142f430c28d3eea9cf6a22d7144d14a",
+      "saturation_count": 0,
+      "seconds": 0.10787249985150993
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__17": {
+      "sha256": "f9c3339e7883100166d56a4d530fe9ce99445531d38b2c3cec16b7a16e24a4f5",
+      "saturation_count": 0,
+      "seconds": 0.10716079990379512
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__18": {
+      "sha256": "90ee6728a5880ef3ec9d7527f581ce337ea53cad42e61748b4d6c7ec2368ff10",
+      "saturation_count": 0,
+      "seconds": 0.10268949996680021
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__19": {
+      "sha256": "0c7513c909bd7ac10e978b2fd1777e427a9e8b7beb58361fb1cbfc92b0dbd1c3",
+      "saturation_count": 0,
+      "seconds": 0.10066779982298613
+    },
+    "M1__Opt250_0p05nm__00": {
+      "sha256": "d2cc5b0c52613bdf7032d6eac2cd0c883609029df7decb53ed6fc404675c36a8",
+      "saturation_count": 0,
+      "seconds": 0.14547490002587438
+    },
+    "M1__Opt250_0p05nm__01": {
+      "sha256": "f656f0383742860d51a895c98cc48d5d8584e885e1621bbf57c5771209c80920",
+      "saturation_count": 0,
+      "seconds": 0.14412770001217723
+    },
+    "M1__Opt250_0p05nm__02": {
+      "sha256": "e80a33992e8755e38f3fc6000d2f10cd9b6ac006e05302d41f7722496e2ff906",
+      "saturation_count": 0,
+      "seconds": 0.14541759993880987
+    },
+    "M1__Opt250_0p05nm__03": {
+      "sha256": "2195fd0a89c21bad0e9430f5dcb2e53964fddafffb8d25ddce6d312e2b0dd22b",
+      "saturation_count": 0,
+      "seconds": 0.14476240007206798
+    },
+    "M1__Opt250_0p05nm__04": {
+      "sha256": "281f02e4f8402bd347df1136a03568268a90f8e8eaeda0fdf12a78918c1ca86c",
+      "saturation_count": 0,
+      "seconds": 0.14435580000281334
+    },
+    "M1__Opt250_0p05nm__05": {
+      "sha256": "b38b52802bcc9bfef4d19d6a375cdcfc7d9c09c2e815ddea6922943ac30318bc",
+      "saturation_count": 0,
+      "seconds": 0.14240090013481677
+    },
+    "M1__Opt250_0p05nm__06": {
+      "sha256": "8ecbe2d92a2a19b6ae4ee0d923436417976c01ba0eb08ab5be4fa7a27576254a",
+      "saturation_count": 0,
+      "seconds": 0.06305649993009865
+    },
+    "M1__Opt250_0p05nm__07": {
+      "sha256": "e8359f840676559949a8fecd5b518b0d32fcec8550f7aafcc0a83bc07c026a82",
+      "saturation_count": 0,
+      "seconds": 0.05987889994867146
+    },
+    "M1__Opt250_0p05nm__08": {
+      "sha256": "999670b6acba1d7f8928224118e503f7dc9601ce96e176e3fe317429b2360615",
+      "saturation_count": 0,
+      "seconds": 0.06470170011743903
+    },
+    "M1__Opt250_0p05nm__09": {
+      "sha256": "9257bc11452f4b6c2832525f300468aed20fcdcadef2e7fe79b41b1f50788100",
+      "saturation_count": 0,
+      "seconds": 0.06467580003663898
+    },
+    "M1__Opt250_0p05nm__10": {
+      "sha256": "b7cb693c3a6f14e9fc46deb8a09b73f4cbbbf369908e78ca0a39e0a77f83de5e",
+      "saturation_count": 0,
+      "seconds": 0.06636990001425147
+    },
+    "M1__Opt250_0p05nm__11": {
+      "sha256": "32e0d0b64912d7a931536f0c1d64a4f7d6e374a6646accbf13b7ab9aa4aa03c7",
+      "saturation_count": 0,
+      "seconds": 0.06541989999823272
+    },
+    "M1__Opt250_0p05nm__12": {
+      "sha256": "98a69c8ae2ad123aa87ae345f0ab72ee165bfc667b3036781995bd4c2d895cc3",
+      "saturation_count": 0,
+      "seconds": 0.061272800201550126
+    },
+    "M1__Opt250_0p05nm__13": {
+      "sha256": "ee41e6f1c4424de577db2100d921967b3d58d3fb6ec506b092f5614687f4419a",
+      "saturation_count": 0,
+      "seconds": 0.061248600017279387
+    },
+    "M1__Opt250_0p05nm__14": {
+      "sha256": "0feb393e4ac5f2757367e55abb73dd6a3f2e81f2bccac99e524085724dbff605",
+      "saturation_count": 0,
+      "seconds": 0.0612189001403749
+    },
+    "M1__Opt250_0p05nm__15": {
+      "sha256": "f33cf56ba9de5f0add332c5f72ccb0be8af2dce13456e958b488d14af54c88b1",
+      "saturation_count": 0,
+      "seconds": 0.06292289984412491
+    },
+    "M1__Opt250_0p05nm__16": {
+      "sha256": "5728e299b42af364709445b72ddcc867217d163accd57a681a9c0a6652a6a1b1",
+      "saturation_count": 0,
+      "seconds": 0.06369410012848675
+    },
+    "M1__Opt250_0p05nm__17": {
+      "sha256": "41d8a6403e3c47ebfbc1427435e6783329f3a24593ea02d3c0e0ee563c32d98c",
+      "saturation_count": 0,
+      "seconds": 0.0629252998623997
+    },
+    "M1__Opt250_0p05nm__18": {
+      "sha256": "92e8a505fd38cfb01100c12691eaab24d4126be8d9376aa96ab744b010fb4bb9",
+      "saturation_count": 0,
+      "seconds": 0.06314340000972152
+    },
+    "M1__Opt250_0p05nm__19": {
+      "sha256": "a9e41c8b8ce3da445f1ed88c57a13b76b6140b490b7bed411d1d81da9c134177",
+      "saturation_count": 0,
+      "seconds": 0.06312429998070002
+    },
+    "M1__Opt250_0p05nm__20": {
+      "sha256": "a237489a751c3744a40f54a77f6b48fed1236c2e3ad583ea739d58295b60ffa9",
+      "saturation_count": 0,
+      "seconds": 0.06261490005999804
+    },
+    "M1__Opt250_0p05nm__21": {
+      "sha256": "1c802fe7fe91e6b023916ffc1e1b5dd111d1cf1c9bbde253a0608c5a9e31d61e",
+      "saturation_count": 0,
+      "seconds": 0.06234780000522733
+    },
+    "M1__Opt250_0p05nm__22": {
+      "sha256": "de4ee03ee24ff1c8ac510866ff7393e3b3a2140b00660768e14b953ecfc1a69b",
+      "saturation_count": 0,
+      "seconds": 0.060107599943876266
+    },
+    "M1__Opt250_0p05nm__23": {
+      "sha256": "550b48137036ea3da1b954e5ac78330772208642101db7006dd8daf02e9ba3f5",
+      "saturation_count": 0,
+      "seconds": 0.061737600015476346
+    },
+    "M1__PureNIR_700_1650_0p05nm__00": {
+      "sha256": "01d135162433199642cb577e17a9fa9dcb7fbebd8986456464f0f57400dc4416",
+      "saturation_count": 0,
+      "seconds": 0.09813459985889494
+    },
+    "M1__PureNIR_700_1650_0p05nm__01": {
+      "sha256": "71c354c4a0619ec0d4af0cac0571494a909e007891d32348b4134fb958b0f9d2",
+      "saturation_count": 0,
+      "seconds": 0.09811359993182123
+    },
+    "M1__PureNIR_700_1650_0p05nm__02": {
+      "sha256": "d644c5424841a8d62707c40088b3b262f2d34fd68061ef788293e3886afa0a73",
+      "saturation_count": 0,
+      "seconds": 0.09546869993209839
+    },
+    "M1__PureNIR_700_1650_0p05nm__03": {
+      "sha256": "979cc34f03708c371aa1c59e16760eef013d7167299c030780cb7b4f83ee6458",
+      "saturation_count": 0,
+      "seconds": 0.0976587999612093
+    },
+    "M1__PureNIR_700_1650_0p05nm__04": {
+      "sha256": "0876d1727851100c2452ac2759b2e5818bdd4404d03949781b32feb3d304ca96",
+      "saturation_count": 0,
+      "seconds": 0.0943966000340879
+    },
+    "M1__PureNIR_700_1650_0p05nm__05": {
+      "sha256": "a2d06d4ccaa699ea4299c79ebe76b14f65f673cb232c3058f44772206a74b4e0",
+      "saturation_count": 0,
+      "seconds": 0.09315200010314584
+    },
+    "M1__PureNIR_700_1650_0p05nm__06": {
+      "sha256": "f8a5c60b35a01e7cf8f1f5bf24e960df6884fc4a90b6b9d047ceb3b74b20407a",
+      "saturation_count": 0,
+      "seconds": 0.034160499926656485
+    },
+    "M1__PureNIR_700_1650_0p05nm__07": {
+      "sha256": "9fd5f4bac36cda9cbf526b5fc30009eb609a1a942225fde0f21a61ceeab2dc9a",
+      "saturation_count": 0,
+      "seconds": 0.033633199986070395
+    },
+    "M1__PureNIR_700_1650_0p05nm__08": {
+      "sha256": "f636e4cb66475f6749c062bab86d2a5f587d8fd912166a5f312edcaa5a5206a9",
+      "saturation_count": 0,
+      "seconds": 0.03313470003195107
+    },
+    "M1__PureNIR_700_1650_0p05nm__09": {
+      "sha256": "1e7acd8a85b7d624300587d2b2d5d847e1bb957340eac8b75bd9b62c855ed850",
+      "saturation_count": 0,
+      "seconds": 0.03376190015114844
+    },
+    "M1__PureNIR_700_1650_0p05nm__10": {
+      "sha256": "d67234fe8d5d448198fcbadcd242433ddf14d4f22abaff1e4f278648ea0fad3f",
+      "saturation_count": 0,
+      "seconds": 0.032143899938091636
+    },
+    "M1__PureNIR_700_1650_0p05nm__11": {
+      "sha256": "a7d82929af7343681473eb8839859adb4c8ac121db0ab1c5bcde1b045ad89b03",
+      "saturation_count": 0,
+      "seconds": 0.033643600065261126
+    },
+    "M1__PureNIR_700_1650_0p05nm__12": {
+      "sha256": "2bbb24b4fc67543948a4afa1ced6bcf698d68b39dae1ae0c2e2774858dc60fc7",
+      "saturation_count": 0,
+      "seconds": 0.03360540000721812
+    },
+    "M1__PureNIR_700_1650_0p05nm__13": {
+      "sha256": "933cec75c6a8b4b56acdb4e9630c22c6afcfe20dd7b4d25b81b96ed4ec675726",
+      "saturation_count": 0,
+      "seconds": 0.03471140004694462
+    },
+    "M1__PureNIR_700_1650_0p05nm__14": {
+      "sha256": "9a5d2db542015cb517b6e8850d9a6046a5917b727b9966ba4353025ec1303a47",
+      "saturation_count": 0,
+      "seconds": 0.0346953000407666
+    },
+    "M1__PureNIR_700_1650_0p05nm__15": {
+      "sha256": "19d14f0105c60b6c6ab954e92b10a847b546c4aed64997d6f387354aee4c5b1e",
+      "saturation_count": 0,
+      "seconds": 0.0355852001812309
+    },
+    "M1__PureNIR_700_1650_0p05nm__16": {
+      "sha256": "a28b52b2e0bc7ca1aca2052f940c3f20ddca1e75d3ae5e1253918c3395ff88fe",
+      "saturation_count": 0,
+      "seconds": 0.03592180018313229
+    },
+    "M1__PureNIR_700_1650_0p05nm__17": {
+      "sha256": "c4c5bfab424378aa60b8fbbbf93fe6cab2c3d343cfdb8cf5610dc1319e62e4f3",
+      "saturation_count": 0,
+      "seconds": 0.038893100107088685
+    },
+    "M1__PureNIR_700_1650_0p05nm__18": {
+      "sha256": "7ee2b8ed661b97868d55648a729697f30115faa23812661c21e7299fac93d81c",
+      "saturation_count": 0,
+      "seconds": 0.03890389995649457
+    },
+    "M1__PureNIR_700_1650_0p05nm__19": {
+      "sha256": "ce2fec10ab66344657ddd9bd081c778baab0044b288ded8d44346fc7c5c52c0e",
+      "saturation_count": 0,
+      "seconds": 0.03717179992236197
+    },
+    "M1__PureNIR_700_1650_0p05nm__20": {
+      "sha256": "6f85d8894eb7c886010ec51ecf80faf0939c1aaf1d0a99f1d3780610b423ff19",
+      "saturation_count": 0,
+      "seconds": 0.03723770007491112
+    },
+    "M1__PureNIR_700_1650_0p05nm__21": {
+      "sha256": "92bf6a2c8f8c40769b98dd0a60326343441c4ce32c13b4cbd6078519b713bfd4",
+      "saturation_count": 0,
+      "seconds": 0.03603420010767877
+    },
+    "M1__PureNIR_700_1650_0p05nm__22": {
+      "sha256": "96d8f19ec5eab2de9c10ca98073910c3e64f88f723cc2c7251382521ebdc9ba4",
+      "saturation_count": 0,
+      "seconds": 0.03739900002256036
+    },
+    "M1__PureNIR_700_1650_0p05nm__23": {
+      "sha256": "3dd2a650af0f4bc395335dbbb830b31c3399afb6a66aa3c2b7eeea53afaa393f",
+      "saturation_count": 0,
+      "seconds": 0.04030130011960864
+    },
+    "M1__PureNIR_700_1650_0p50nm__00": {
+      "sha256": "7e6f3f727a95e6dea2629872b9f7ba15eb938c363490052f081823bff64ce869",
+      "saturation_count": 0,
+      "seconds": 0.14889479987323284
+    },
+    "M1__PureNIR_700_1650_0p50nm__01": {
+      "sha256": "6ad8d0a2330eab48f191ba920513f2c3198a529f1165c5069b13ef67678253a4",
+      "saturation_count": 0,
+      "seconds": 0.14883320010267198
+    },
+    "M1__PureNIR_700_1650_0p50nm__02": {
+      "sha256": "b89da12f930c3b7b8eac5d5dbdaba97ddc0a6ad073fc3cb120f4f8eab77cf8b0",
+      "saturation_count": 0,
+      "seconds": 0.14401739998720586
+    },
+    "M1__PureNIR_700_1650_0p50nm__03": {
+      "sha256": "3e0600e8bd0c3e8b4c9e5b5e7891420a153593ff6ea31b9fb5bab37403386905",
+      "saturation_count": 0,
+      "seconds": 0.14564460003748536
+    },
+    "M1__PureNIR_700_1650_0p50nm__04": {
+      "sha256": "9edd232ae056f0370213288204eba84f9f91d6e7dc3b2b6cd50ece1e21767e46",
+      "saturation_count": 0,
+      "seconds": 0.1470293002203107
+    },
+    "M1__PureNIR_700_1650_0p50nm__05": {
+      "sha256": "34780698131d8159d92f8df8113fb9d8f0b7cc4c9307a30e7ca6bdc44a1ccaa3",
+      "saturation_count": 0,
+      "seconds": 0.14905739994719625
+    },
+    "M1__PureNIR_700_1650_0p50nm__06": {
+      "sha256": "2285ec7ec17c090792fdb0402e3576da3028593ba87ee4d3a819c54e87afdcd7",
+      "saturation_count": 0,
+      "seconds": 0.08302649995312095
+    },
+    "M1__PureNIR_700_1650_0p50nm__07": {
+      "sha256": "e73f0416f8e8f11ef88f6f2e01bf341109d5f3602c1e52c3792de17945ccf9bc",
+      "saturation_count": 0,
+      "seconds": 0.08298390009440482
+    },
+    "M1__PureNIR_700_1650_0p50nm__08": {
+      "sha256": "fbbdb3cb5238e2ae767f3cfcb2f36c432707b4ee2ab6eef5f20d01ccb7b5370e",
+      "saturation_count": 0,
+      "seconds": 0.08178019989281893
+    },
+    "M1__PureNIR_700_1650_0p50nm__09": {
+      "sha256": "4e7a4193c6f307f5bd4c6ea4943fb851dafc718dfde758fa0566958efc0cd8be",
+      "saturation_count": 0,
+      "seconds": 0.08295390009880066
+    },
+    "M1__PureNIR_700_1650_0p50nm__10": {
+      "sha256": "9461ecf6716850edcb6ede0c890d1edd04c93469e1f1503ebc5d1782a1084d82",
+      "saturation_count": 0,
+      "seconds": 0.08184179989621043
+    },
+    "M1__PureNIR_700_1650_0p50nm__11": {
+      "sha256": "f4f2c37c7038594563225966e0dd3357fa65880a730fed4bde040afc810741c6",
+      "saturation_count": 0,
+      "seconds": 0.07942530000582337
+    },
+    "M1__PureNIR_700_1650_0p50nm__12": {
+      "sha256": "3ca56a94c9b06d0fe32a22dcf8313b91693b8339f303b9f981dfdb36488f7dd9",
+      "saturation_count": 0,
+      "seconds": 0.07537940004840493
+    },
+    "M1__PureNIR_700_1650_0p50nm__13": {
+      "sha256": "e3b34a53d2b07716a0832ddf501a359b5ea1682a0ac8e7209da4f0e3f5e8e32e",
+      "saturation_count": 0,
+      "seconds": 0.07666559983044863
+    },
+    "M1__PureNIR_700_1650_0p50nm__14": {
+      "sha256": "4f7f47bce887e968dedc97bee02fb2c67e741a87395800f9d960ad33642efeee",
+      "saturation_count": 0,
+      "seconds": 0.07456119987182319
+    },
+    "M1__PureNIR_700_1650_0p50nm__15": {
+      "sha256": "084a38135fb456ab75dd5e6f03e9d33973d79bef0f32830e1b6d9299dd75f1c6",
+      "saturation_count": 0,
+      "seconds": 0.07749819988384843
+    },
+    "M1__PureNIR_700_1650_0p50nm__16": {
+      "sha256": "c7d292b2ee9cfc82d48b7bc9daf17cf98159b1992db215d5ab65d472c4af81ac",
+      "saturation_count": 0,
+      "seconds": 0.07742280000820756
+    },
+    "M1__PureNIR_700_1650_0p50nm__17": {
+      "sha256": "f767c29c041608461216e78fdcc9ca17c5822afa954f2966c028b9acb8395640",
+      "saturation_count": 0,
+      "seconds": 0.07961019990034401
+    },
+    "M1__PureNIR_700_1650_0p50nm__18": {
+      "sha256": "3cd62310355e841ab1f6738d22ba5c77dfceef6b12276f35f8ef833dcfc5804e",
+      "saturation_count": 0,
+      "seconds": 0.08363609993830323
+    },
+    "M1__PureNIR_700_1650_0p50nm__19": {
+      "sha256": "6bbbc83d254d21190e216d0a9e1948ae75e8ca82c24176cd3435df8d6403324b",
+      "saturation_count": 0,
+      "seconds": 0.08220700011588633
+    },
+    "M1__PureNIR_700_1650_0p50nm__20": {
+      "sha256": "33103f440e59f49a49f0c1c314ba5efbabe8f49de465e6acaab36269e064f580",
+      "saturation_count": 0,
+      "seconds": 0.0817996000405401
+    },
+    "M1__PureNIR_700_1650_0p50nm__21": {
+      "sha256": "1b3d5dae56089f3841b363040e264dd6cb101aeeaf8d56acd7f501597689b892",
+      "saturation_count": 0,
+      "seconds": 0.07999280001968145
+    },
+    "M1__PureNIR_700_1650_0p50nm__22": {
+      "sha256": "ae0e99a7b0c5dce6c3e565d077d1968eb0a3aef27ee7082717496e46672d6bcf",
+      "saturation_count": 0,
+      "seconds": 0.078183300094679
+    },
+    "M1__PureNIR_700_1650_0p50nm__23": {
+      "sha256": "79ad7586412859c7f8d36beabfa6b94c3002ec76dbbe10246787e15bbfbbde10",
+      "saturation_count": 0,
+      "seconds": 0.07726519997231662
+    },
+    "M1__VisNIR_400_900_0p05nm__00": {
+      "sha256": "62ed7ab9854500e59103e0d89a9dd3907083ccadb6dffa3e2dc7ac034692c56c",
+      "saturation_count": 0,
+      "seconds": 0.11409560008905828
+    },
+    "M1__VisNIR_400_900_0p05nm__01": {
+      "sha256": "90b6f18a120ae0c6a69039ae9aecb1b86c0fcdc2b715fd13fe64a8612a2a9276",
+      "saturation_count": 0,
+      "seconds": 0.11334999999962747
+    },
+    "M1__VisNIR_400_900_0p05nm__02": {
+      "sha256": "5285c74a6ff2c303ce4fa1c3f4af407d0a407128dd17b867db3042b9c840174d",
+      "saturation_count": 0,
+      "seconds": 0.1132588000036776
+    },
+    "M1__VisNIR_400_900_0p05nm__03": {
+      "sha256": "d6d3657d33f3e6d13938a06ac3574796a3aec5450d8a8e7c5096c7dbcbad5528",
+      "saturation_count": 0,
+      "seconds": 0.11245309980586171
+    },
+    "M1__VisNIR_400_900_0p05nm__04": {
+      "sha256": "2ba6f59b65a938041cf956d8ec48bd3905ea7336d9562ab184b549ed30691298",
+      "saturation_count": 0,
+      "seconds": 0.12108229985460639
+    },
+    "M1__VisNIR_400_900_0p05nm__05": {
+      "sha256": "099dd1edada133f5aad91b264cbc2af5fe77b2ee16e2f0ccd22c4e17389a3f2c",
+      "saturation_count": 0,
+      "seconds": 0.11734510003589094
+    },
+    "M1__VisNIR_400_900_0p05nm__06": {
+      "sha256": "7e83a47b7e80f2e0819cb28109905e8636d8d29049f1c0d6fb58d8497ef0eb27",
+      "saturation_count": 0,
+      "seconds": 0.04708849987946451
+    },
+    "M1__VisNIR_400_900_0p05nm__07": {
+      "sha256": "fb895ff7e6f4f800d30efc1ee1dd6b3b3deb30576c3645e2f3021fbc43bdb408",
+      "saturation_count": 0,
+      "seconds": 0.045681399991735816
+    },
+    "M1__VisNIR_400_900_0p05nm__08": {
+      "sha256": "fc6743b5884a68029142bae83c8a731d297cc9b2ef435b2cdcac1ca9db5a6ba8",
+      "saturation_count": 0,
+      "seconds": 0.04625150002539158
+    },
+    "M1__VisNIR_400_900_0p05nm__09": {
+      "sha256": "47fc1e69ebe9d62e7df0a6c3da04ce02d8d488e1c0cf5eabeeb52ba4fb334598",
+      "saturation_count": 0,
+      "seconds": 0.043794200057163835
+    },
+    "M1__VisNIR_400_900_0p05nm__10": {
+      "sha256": "78b35ae04fa0432cbeb0b5a87e8d4ab61b26dfbab0f40d6ec7a8eccfcc569fba",
+      "saturation_count": 0,
+      "seconds": 0.04218299989588559
+    },
+    "M1__VisNIR_400_900_0p05nm__11": {
+      "sha256": "cb003cfbe6a3177bf303ea4d61439c1903cc340c7839d919ecfdacddb6c4c275",
+      "saturation_count": 0,
+      "seconds": 0.04228909988887608
+    },
+    "M1__VisNIR_400_900_0p05nm__12": {
+      "sha256": "438eb65293aeb9446b025b43d3f56112dbfefebe0c22043abe0e71227e66f2dd",
+      "saturation_count": 0,
+      "seconds": 0.046376600163057446
+    },
+    "M1__VisNIR_400_900_0p05nm__13": {
+      "sha256": "ad393c2834e9b82693d7c3ff6c3bb5570d15766a7c8dfd8a67dcf4fb4a03c4d8",
+      "saturation_count": 0,
+      "seconds": 0.04575020004995167
+    },
+    "M1__VisNIR_400_900_0p05nm__14": {
+      "sha256": "65c8f86c72a37a3d83ba59a0d54a9f69d31f116b3e66c6ab90b603f9b9340f61",
+      "saturation_count": 0,
+      "seconds": 0.04571589990518987
+    },
+    "M1__VisNIR_400_900_0p05nm__15": {
+      "sha256": "1ae606589b551397bbf58a7973e30766645b289d7b04a834361082d2e30aab91",
+      "saturation_count": 0,
+      "seconds": 0.0461322998162359
+    },
+    "M1__VisNIR_400_900_0p05nm__16": {
+      "sha256": "b760acdcfbdce6e36102fca6e9371620c0f101d01438c6987203d3f0a0dba2c7",
+      "saturation_count": 0,
+      "seconds": 0.041939300019294024
+    },
+    "M1__VisNIR_400_900_0p05nm__17": {
+      "sha256": "9e1b4d13184e8ed5c4e7b9fdc405915ad3bbf0c272db9dc83829fab3f8004743",
+      "saturation_count": 0,
+      "seconds": 0.0403974000364542
+    },
+    "M1__VisNIR_400_900_0p05nm__18": {
+      "sha256": "baa07bffb1958042629997b424733af1b2323402e111af3f8efa8cc61dbb1014",
+      "saturation_count": 0,
+      "seconds": 0.046089999843388796
+    },
+    "M1__VisNIR_400_900_0p05nm__19": {
+      "sha256": "1331f89367ec65a1672354be31d87c7ff3516e89b42f0018f6dcf1ac650845fe",
+      "saturation_count": 0,
+      "seconds": 0.046032899990677834
+    },
+    "M1__VisNIR_400_900_0p05nm__20": {
+      "sha256": "8776e24fd4eed8b95e07d3c6c183230dcf1462aa72c2e0abd7a80fe67f00965c",
+      "saturation_count": 0,
+      "seconds": 0.045979800168424845
+    },
+    "M1__VisNIR_400_900_0p05nm__21": {
+      "sha256": "b96c88e3c7fdefbadc05815ef924376a2af6330494f58decff5e62058e178118",
+      "saturation_count": 0,
+      "seconds": 0.0429712999612093
+    },
+    "M1__VisNIR_400_900_0p05nm__22": {
+      "sha256": "5462a8dcf7a07a5d760a321f0a7d32a857eae258d0b253c28490f014029fc0c5",
+      "saturation_count": 0,
+      "seconds": 0.044197999872267246
+    },
+    "M1__VisNIR_400_900_0p05nm__23": {
+      "sha256": "0d598181df27894f8e09b85a8271d8a2c66bfd12494a2adf257f9ce2a01722ee",
+      "saturation_count": 0,
+      "seconds": 0.04481690004467964
+    },
+    "M1__VisNIR_400_900_0p20nm__00": {
+      "sha256": "d025dedf2e79446c067f5b0369cdae16861e82b79ab7979ec146a8a9a8b3923a",
+      "saturation_count": 0,
+      "seconds": 0.14295310014858842
+    },
+    "M1__VisNIR_400_900_0p20nm__01": {
+      "sha256": "44b1b1debe86eee606ce39e0b9ca37ede1346d9c38c7df9315ae0bdd87eb4b13",
+      "saturation_count": 0,
+      "seconds": 0.14009960019029677
+    },
+    "M1__VisNIR_400_900_0p20nm__02": {
+      "sha256": "c3e0651efc3a2087596b95df58fe2582850a2d9751ca0c2d3d70faf174a47c1e",
+      "saturation_count": 0,
+      "seconds": 0.1398710000794381
+    },
+    "M1__VisNIR_400_900_0p20nm__03": {
+      "sha256": "79273af100b5e73ac95534e0fda432cf7d251830b9e44290e5b0fb3850067db8",
+      "saturation_count": 0,
+      "seconds": 0.13854199997149408
+    },
+    "M1__VisNIR_400_900_0p20nm__04": {
+      "sha256": "d2a39e12bb842e5ecfbb6a988312d263dc9dff0174c70423e7fd65706acf3916",
+      "saturation_count": 0,
+      "seconds": 0.13642730005085468
+    },
+    "M1__VisNIR_400_900_0p20nm__05": {
+      "sha256": "1ad4a8ea4975c2c78c2cacfe60ac76450ffbe6bb27ad14a6190b83afeb04ea3f",
+      "saturation_count": 0,
+      "seconds": 0.14058650005608797
+    },
+    "M1__VisNIR_400_900_0p20nm__06": {
+      "sha256": "cc5ba46985e8d26fe3c181275a0cfe4dc2d12e4c25a9723c207bbb181dfb6e5f",
+      "saturation_count": 0,
+      "seconds": 0.08984389994293451
+    },
+    "M1__VisNIR_400_900_0p20nm__07": {
+      "sha256": "1d1daffdbbec6c3a3a748e66e35d7c7fad162c3cd3d1250963c1e6ac4d7ef829",
+      "saturation_count": 0,
+      "seconds": 0.0903006000444293
+    },
+    "M1__VisNIR_400_900_0p20nm__08": {
+      "sha256": "371210a1a650155c0c7f7e08a284ca3b51a203d85da241ca2c04f3354f3b48b4",
+      "saturation_count": 0,
+      "seconds": 0.08922580000944436
+    },
+    "M1__VisNIR_400_900_0p20nm__09": {
+      "sha256": "99e8e1c3130350ef448768dd0435d731b5cb6b7ca4fe5f16290e42ec8ff840f9",
+      "saturation_count": 0,
+      "seconds": 0.09119730000384152
+    },
+    "M1__VisNIR_400_900_0p20nm__10": {
+      "sha256": "6d9296a2b6c6ac430503411e80fcd93a3fce6a85282bf02246472a7e645e3759",
+      "saturation_count": 0,
+      "seconds": 0.08584970002993941
+    },
+    "M1__VisNIR_400_900_0p20nm__11": {
+      "sha256": "9750b31d02958773ae3786b62493b4ffdc75d014f3cd0440aad5129dd1bfb48e",
+      "saturation_count": 0,
+      "seconds": 0.08701110002584755
+    },
+    "M1__VisNIR_400_900_0p20nm__12": {
+      "sha256": "5269d1d571731fc4d63b8ec54731f6788bd37af9c6b2a731de71533ba740bede",
+      "saturation_count": 0,
+      "seconds": 0.08190689980983734
+    },
+    "M1__VisNIR_400_900_0p20nm__13": {
+      "sha256": "02f3044b0ddb81ba8d229e1a73167770d94d668db6342790d319befffc077dfb",
+      "saturation_count": 0,
+      "seconds": 0.08172759995795786
+    },
+    "M1__VisNIR_400_900_0p20nm__14": {
+      "sha256": "1c3053e3a93df345a90f8daae424189d5ea729adf206e46894587ee758993d71",
+      "saturation_count": 0,
+      "seconds": 0.08141169999726117
+    },
+    "M1__VisNIR_400_900_0p20nm__15": {
+      "sha256": "9bc2978a14ce4b56cec657838ceaf4da48c011dc4404d9950200576ff5000016",
+      "saturation_count": 0,
+      "seconds": 0.08346430002711713
+    },
+    "M1__VisNIR_400_900_0p20nm__16": {
+      "sha256": "eba39cdaa95fa036fbecbd67ea80daa80771e7c05ee1ca7675f4216a476de49e",
+      "saturation_count": 0,
+      "seconds": 0.08116950001567602
+    },
+    "M1__VisNIR_400_900_0p20nm__17": {
+      "sha256": "e49ca9b7cc5663b2ea3bd7fc320c0a31025ae8504393f2d7d1e2dcd864974dca",
+      "saturation_count": 0,
+      "seconds": 0.08233090001158416
+    },
+    "M1__VisNIR_400_900_0p20nm__18": {
+      "sha256": "3ba429dd2ff90a83325bd00271eb7092525732b9e5a00c8969e201a0ab3620c8",
+      "saturation_count": 0,
+      "seconds": 0.09453959995880723
+    },
+    "M1__VisNIR_400_900_0p20nm__19": {
+      "sha256": "017220c4a119958331682b5854297bfb3bc20f9b03b524afcf169c3edfd22142",
+      "saturation_count": 0,
+      "seconds": 0.09314489993266761
+    },
+    "M1__VisNIR_400_900_0p20nm__20": {
+      "sha256": "c25a4b856d1b2e37b69eb5363ab8a22f5bacd7eabcc8bb21a758c34ce80d11d3",
+      "saturation_count": 0,
+      "seconds": 0.0932088999543339
+    },
+    "M1__VisNIR_400_900_0p20nm__21": {
+      "sha256": "5288f40bdad270d830509e26a0be5ad1fcb4b687cc31ed5c3d752ced9dd12f3c",
+      "saturation_count": 0,
+      "seconds": 0.09137200005352497
+    },
+    "M1__VisNIR_400_900_0p20nm__22": {
+      "sha256": "1ba1b4778e6b64c9b6ab144a4004811299053788fb918f768e1171bca418661f",
+      "saturation_count": 0,
+      "seconds": 0.09507299982942641
+    },
+    "M1__VisNIR_400_900_0p20nm__23": {
+      "sha256": "4921883679cf9bb8c40bbd16fc1bfa48c059a8b62c3685f0d0e0591bdc59a508",
+      "saturation_count": 0,
+      "seconds": 0.10503170010633767
+    },
+    "M3__C1_K10__00": {
+      "sha256": "5b667d2898e981ecfc0a1311a0c7f2ab128a21a75dd0c52e10104288081dfdaf",
+      "saturation_count": 0,
+      "seconds": 0.16708100005052984
+    },
+    "M3__C1_K10__01": {
+      "sha256": "703cd189bd98169f8c8e941e6ebaffb41e733d4968af38cf3e85b1bcb47ccefa",
+      "saturation_count": 0,
+      "seconds": 0.17140029999427497
+    },
+    "M3__C1_K10__02": {
+      "sha256": "c0523f61ac44440b87dd67074c675d9c11c52078fa42070b5414a23a5ea73989",
+      "saturation_count": 0,
+      "seconds": 0.1660480999853462
+    },
+    "M3__C1_K10__03": {
+      "sha256": "60d85f0d7257c50b5136ce0ea4a28466bf5c0c3afe23aebd632f291ac266fe4b",
+      "saturation_count": 0,
+      "seconds": 0.1696152000222355
+    },
+    "M3__C1_K10__04": {
+      "sha256": "a18f3e965fbee21eda50acd790e5545f2439ab05d168991a8dfb8e19d268209b",
+      "saturation_count": 0,
+      "seconds": 0.1655458000022918
+    },
+    "M3__C1_K10__05": {
+      "sha256": "dfa3fa52a436b5d64d19c64489273bb8a9480b57d9ac3bf2664ba9a9d0a02fae",
+      "saturation_count": 0,
+      "seconds": 0.17572559998370707
+    },
+    "M3__C1_K10__06": {
+      "sha256": "f28eb38968c5baffc7329f62f1b77f172720fb602e923d086ac26b39b3d3328d",
+      "saturation_count": 0,
+      "seconds": 0.09309069998562336
+    },
+    "M3__C1_K10__07": {
+      "sha256": "e07ab79241063cc9560df1eb6db8564c392f61b716b3ee58d59ec378e639c93a",
+      "saturation_count": 0,
+      "seconds": 0.0914958999492228
+    },
+    "M3__C1_K10__08": {
+      "sha256": "e4764f42a832ac9bf4615330bdfa4cd53c11d09cd99b4dac095ed01f1b79690e",
+      "saturation_count": 0,
+      "seconds": 0.0950891999527812
+    },
+    "M3__C1_K10__09": {
+      "sha256": "2f66d530e10cfa80810ad41f20ecef6cf3124533cb348b52ddcae534d28d25f5",
+      "saturation_count": 0,
+      "seconds": 0.09392530005425215
+    },
+    "M3__C1_K10__10": {
+      "sha256": "8130960d74acc2648c9072a17fb8bb51c35d30aa063c86538e584b77331973d7",
+      "saturation_count": 0,
+      "seconds": 0.09501859988085926
+    },
+    "M3__C1_K10__11": {
+      "sha256": "d97d8044fa832027959513819931a14ff126aa8883f45fd4617838b27fb3584d",
+      "saturation_count": 0,
+      "seconds": 0.08588929986581206
+    },
+    "M3__C1_K10__12": {
+      "sha256": "c0bdcd076dc8ac7caefd10092bfab782ffeb5fe72b3b737a3e7b576f82ed1b18",
+      "saturation_count": 0,
+      "seconds": 0.08943000016734004
+    },
+    "M3__C1_K10__13": {
+      "sha256": "46d1370b25e43cadee17e35bb7b701df9e1ee267f714fe5c9868faa2a4223c11",
+      "saturation_count": 0,
+      "seconds": 0.08893479988910258
+    },
+    "M3__C1_K10__14": {
+      "sha256": "f460b50a942e9e6cd9421e436cc53f160f0f8c06299e5eccce0155a8cce09c22",
+      "saturation_count": 0,
+      "seconds": 0.0893167001195252
+    },
+    "M3__C1_K10__15": {
+      "sha256": "7a55a1102a4be0611d173e08e55537c3058df32071c44046efe80b51fcce450d",
+      "saturation_count": 0,
+      "seconds": 0.08929849998094141
+    },
+    "M3__C1_K10__16": {
+      "sha256": "3d97a7b48a6f8b14b9e25c14735f902fe804913536f81f9f2b581dc07991e3e9",
+      "saturation_count": 0,
+      "seconds": 0.08969629998318851
+    },
+    "M3__C1_K10__17": {
+      "sha256": "87a87b187c6a0b77140ab5011e28605077608726f2fa2e422248397006dc00f8",
+      "saturation_count": 0,
+      "seconds": 0.08809979981742799
+    },
+    "M3__C1_K10__18": {
+      "sha256": "ad718344c0ba37391df3788f32675f104f7436ad808b440f25deea41816c22fa",
+      "saturation_count": 0,
+      "seconds": 0.08873499999754131
+    },
+    "M3__C1_K10__19": {
+      "sha256": "4508a25833083883bd0b84b283ddd166485f16c34f3d11d5d6b7082f1e5a4be1",
+      "saturation_count": 0,
+      "seconds": 0.08656229986809194
+    },
+    "M3__C1_K10__20": {
+      "sha256": "8864fa44c426c730f97273f266da3a6d25d4b2df200320c286d48fd2c1939fcc",
+      "saturation_count": 0,
+      "seconds": 0.09143629996106029
+    },
+    "M3__C1_K10__21": {
+      "sha256": "494561da83ab25cf919731ed20df5e051afb4d823162e1d53d4e3ebb77e8d332",
+      "saturation_count": 0,
+      "seconds": 0.0909120999276638
+    },
+    "M3__C1_K10__22": {
+      "sha256": "4c2866038108da596fb0ae154c2b884a9863826365d1f648dee05326abb78e22",
+      "saturation_count": 0,
+      "seconds": 0.08940779999829829
+    },
+    "M3__C1_K10__23": {
+      "sha256": "6051553f1a4bda9c7906f375e3b9c611d7ebcbf99f6ade04174e93917b7d34e1",
+      "saturation_count": 0,
+      "seconds": 0.0938162999227643
+    },
+    "M3__C1_K8__00": {
+      "sha256": "d7253b3fbdf33bee80132a2a210e1c4d4301d6c27618f69071c7f9098c2948a2",
+      "saturation_count": 0,
+      "seconds": 0.09268129989504814
+    },
+    "M3__C1_K8__01": {
+      "sha256": "d5846bd5b4aa87011e9f351964779cdf9727f501802ca82eb8ddb5e72fc5555d",
+      "saturation_count": 0,
+      "seconds": 0.09148039994761348
+    },
+    "M3__C1_K8__02": {
+      "sha256": "acba6c472e2750235de83ac93f5c1111d85c0d44701822d858eeea564cde5a6e",
+      "saturation_count": 0,
+      "seconds": 0.09345080005005002
+    },
+    "M3__C1_K8__03": {
+      "sha256": "65b331b40d8bd07d158b4193fb72f2748b1d777f6a970730d62104b2f2f6f1e4",
+      "saturation_count": 0,
+      "seconds": 0.0929990999866277
+    },
+    "M3__C1_K8__04": {
+      "sha256": "f8dca6ace9ed6929c0ad1328a43e8b5bbc4c3578e28eab80b323e3b78c7fb32b",
+      "saturation_count": 0,
+      "seconds": 0.09459559991955757
+    },
+    "M3__C1_K8__05": {
+      "sha256": "9f36fe3bf416a7795766d11bbd0ec07af7d4e82f3e958c9c018748d110b7db54",
+      "saturation_count": 0,
+      "seconds": 0.09410149999894202
+    },
+    "M3__C1_K8__06": {
+      "sha256": "daaaf5a03d8ca5394e2ccd86661f1667d8ba8c32dbb8b2a96c1cf3b4e93d8347",
+      "saturation_count": 0,
+      "seconds": 0.09184330003336072
+    },
+    "M3__C1_K8__07": {
+      "sha256": "9258ab25a00a2771cbf06f7856fbc579fc31b8c4490bf2e33b8f797c2e0d7d0d",
+      "saturation_count": 0,
+      "seconds": 0.09615790005773306
+    },
+    "M3__C1_K8__08": {
+      "sha256": "af9eb77c8cd06af31e82521f782509e0f270b6b6d83bb464d7d92261a13e758b",
+      "saturation_count": 0,
+      "seconds": 0.09434360009618104
+    },
+    "M3__C1_K8__09": {
+      "sha256": "c26316b18be8e7f7bf12a0272aabb72ebe8cc0b07b95ed3c2c400389bac41c6a",
+      "saturation_count": 0,
+      "seconds": 0.09833190008066595
+    },
+    "M3__C1_K8__10": {
+      "sha256": "115467cd49afd8bd8ca02a1abbfb31a1e54181ddd71d27b8d34eacbf356aaf14",
+      "saturation_count": 0,
+      "seconds": 0.09745680005289614
+    },
+    "M3__C1_K8__11": {
+      "sha256": "b14baaa01043fc3928860b4b1fc4bb00f63b4c9c6a8322aec34911244c531bcc",
+      "saturation_count": 0,
+      "seconds": 0.09190439991652966
+    },
+    "M3__C1_K8__12": {
+      "sha256": "e331cc7de3c54e9687f293efbfc1082247d4cc860cdead9c21502713a5d091fe",
+      "saturation_count": 0,
+      "seconds": 0.09042160003446043
+    },
+    "M3__C1_K8__13": {
+      "sha256": "ad1ab7b2a5d41486fcb8cab1aba12416cecbc57d6a9a4095fbcee921a395905b",
+      "saturation_count": 0,
+      "seconds": 0.09131000004708767
+    },
+    "M3__C1_K8__14": {
+      "sha256": "0ba62c2bb926f7f0d2bf6c866149a3baae7f5a516cbeab41c9443392fdb9ff10",
+      "saturation_count": 0,
+      "seconds": 0.08760840003378689
+    },
+    "M3__C1_K8__15": {
+      "sha256": "eeef282fca64a06b3c32fa4a4ea7d0f513e4c8a177b5d47b0c48da5250b4eac5",
+      "saturation_count": 0,
+      "seconds": 0.08852220000699162
+    },
+    "M3__C1_K8__16": {
+      "sha256": "cc939e515e349593735e9cc4c6524d348ad38d5252fdd113d600c1151bc89de8",
+      "saturation_count": 0,
+      "seconds": 0.0876234001480043
+    },
+    "M3__C1_K8__17": {
+      "sha256": "6a5209d8bc7f88d9c9ec4fba257bd2206b5ad16808f2263a55b6164f5628870d",
+      "saturation_count": 0,
+      "seconds": 0.08852950017899275
+    },
+    "M3__C1_K8__18": {
+      "sha256": "90b168b1ad62cc7319653c04262ca51baef65a034c39ca1f4d94be4271983b0f",
+      "saturation_count": 0,
+      "seconds": 0.0774564000312239
+    },
+    "M3__C1_K8__19": {
+      "sha256": "a54a1005998106e4b4186f42f1429219f5f76c78f104726403dc0b68e1868307",
+      "saturation_count": 0,
+      "seconds": 0.07929020002484322
+    },
+    "M3__C1_K8__20": {
+      "sha256": "b8155a2e258133fe134000f5e2af0c22bc14d53f77b919d6f9036c769222dc46",
+      "saturation_count": 0,
+      "seconds": 0.07947280001826584
+    },
+    "M3__C1_K8__21": {
+      "sha256": "0babdd2c9c27717086c63bf10f95be94485800cf1e132a85a1f44968e1dd30e9",
+      "saturation_count": 0,
+      "seconds": 0.08414900000207126
+    },
+    "M3__C1_K8__22": {
+      "sha256": "d5c35192a054e3d793dbec90cb3bfc75cf70b1fe072bb6e076b613eb75481049",
+      "saturation_count": 0,
+      "seconds": 0.07669149991124868
+    },
+    "M3__C1_K8__23": {
+      "sha256": "de263b157e438b39491f68c89f6ed8de2c9d4802184afdfeeaefcb26ff1a66bc",
+      "saturation_count": 0,
+      "seconds": 0.0805693999864161
+    },
+    "M3__C2_K10_0p05nm__00": {
+      "sha256": "e0136e93071cef35fa7ca2b113eb1aa602439bb6bd7738443505149ada78c6a8",
+      "saturation_count": 0,
+      "seconds": 0.10875979997217655
+    },
+    "M3__C2_K10_0p05nm__01": {
+      "sha256": "ac99bdde605ecf78d0e649e450df6a4ef18f62ad6e573bc0ee27a85aa2e7c4b7",
+      "saturation_count": 0,
+      "seconds": 0.10377960000187159
+    },
+    "M3__C2_K10_0p05nm__02": {
+      "sha256": "5fb46e6ed2e8705e920f7402453c242d6e4f96f19c3645229806ecf9f747f934",
+      "saturation_count": 0,
+      "seconds": 0.10274830018170178
+    },
+    "M3__C2_K10_0p05nm__03": {
+      "sha256": "fb5ae6fd573df460f95ba527c8cfa1f4feaa773ebd6bd293d69dc87f5a035ce7",
+      "saturation_count": 0,
+      "seconds": 0.10110259987413883
+    },
+    "M3__C2_K10_0p05nm__04": {
+      "sha256": "d8082d8c9fe614b42534e583a2d2fe4101fe5af3af7c8e4a621fd14a81812c3f",
+      "saturation_count": 0,
+      "seconds": 0.10168329998850822
+    },
+    "M3__C2_K10_0p05nm__05": {
+      "sha256": "b8fa9b03310e844c706cd69309682b8be921380e3f593ea5118a4da2734dce8c",
+      "saturation_count": 0,
+      "seconds": 0.10909859999082983
+    },
+    "M3__C2_K10_0p05nm__06": {
+      "sha256": "7ccd0e10bf7d7accc2e9d614d195735cc577926421e7386617fda23d66cc0d48",
+      "saturation_count": 0,
+      "seconds": 0.05327160004526377
+    },
+    "M3__C2_K10_0p05nm__07": {
+      "sha256": "b49680e44fabd85e431bf7804498dd1bdea411ae665f69e3aa5a1272e433d9e1",
+      "saturation_count": 0,
+      "seconds": 0.05475170002318919
+    },
+    "M3__C2_K10_0p05nm__08": {
+      "sha256": "09773bc357cde9c8869daf296e65b56de63ba822ff1aec8030aee332d3d740c0",
+      "saturation_count": 0,
+      "seconds": 0.05684940004721284
+    },
+    "M3__C2_K10_0p05nm__09": {
+      "sha256": "0a1f9506d274890493098b91a38bb10c8ee681bfa9445009852a61f33e474780",
+      "saturation_count": 0,
+      "seconds": 0.05717120016925037
+    },
+    "M3__C2_K10_0p05nm__10": {
+      "sha256": "cff51c2af5825ea224d4f0cc2b218d89ba1e16eb49228ccacf23045ac9d8d156",
+      "saturation_count": 0,
+      "seconds": 0.06152059999294579
+    },
+    "M3__C2_K10_0p05nm__11": {
+      "sha256": "7e39d4a81a66397a4bc07faf1fa8f6a0a88e4ee0a6cb68aa5d1b54a98d508bb2",
+      "saturation_count": 0,
+      "seconds": 0.05301639996469021
+    },
+    "M3__C2_K10_0p05nm__12": {
+      "sha256": "43f9610bd8b7c43863eebf456ac6a509d047f2779d1ccd910cfec86b5c55ec66",
+      "saturation_count": 0,
+      "seconds": 0.05488039995543659
+    },
+    "M3__C2_K10_0p05nm__13": {
+      "sha256": "a35087c35fe5a24df7b5cce825be5bfe136bcf9bcd00c8b043f08c491f2001e0",
+      "saturation_count": 0,
+      "seconds": 0.05599009990692139
+    },
+    "M3__C2_K10_0p05nm__14": {
+      "sha256": "c22759c9fd724e424237dce3f2ec385f7dd22828fb049c1462d9041782b9bea0",
+      "saturation_count": 0,
+      "seconds": 0.053562500048428774
+    },
+    "M3__C2_K10_0p05nm__15": {
+      "sha256": "6538e3307f054e3c0da5e73273e3036257251ed98a4b930aa4555c8ad67c6bbb",
+      "saturation_count": 0,
+      "seconds": 0.05519600003026426
+    },
+    "M3__C2_K10_0p05nm__16": {
+      "sha256": "43a557fe6e3fbc4b81f01aa367a20e25ad23a17950be6ecd1a73f0efc310f5ae",
+      "saturation_count": 0,
+      "seconds": 0.05296309990808368
+    },
+    "M3__C2_K10_0p05nm__17": {
+      "sha256": "f598e26e2c271d516558d8f6c2aa7658cb6862cef179f983a802263fc2136325",
+      "saturation_count": 0,
+      "seconds": 0.053572900127619505
+    },
+    "M3__C2_K10_0p05nm__18": {
+      "sha256": "1f884665e314273404d5fe7a850c0506ffa2794ec99c59e82baf716d5b68e751",
+      "saturation_count": 0,
+      "seconds": 0.05316890007816255
+    },
+    "M3__C2_K10_0p05nm__19": {
+      "sha256": "8764e1f56aefcbd8ee4ac62ab3e4499daafaa5ec972a9fc982d558f9ad4bb72f",
+      "saturation_count": 0,
+      "seconds": 0.053058299934491515
+    },
+    "M3__C2_K10_0p05nm__20": {
+      "sha256": "dfcade69fa2df17166a4ffeb5d6b6aee265d6eeb1212bcf714d1601b5095a58d",
+      "saturation_count": 0,
+      "seconds": 0.05181370000354946
+    },
+    "M3__C2_K10_0p05nm__21": {
+      "sha256": "3661ec9b7c1d51d4f8b4019b5a3034588915381ea339477b34fde29afac08de3",
+      "saturation_count": 0,
+      "seconds": 0.05255270004272461
+    },
+    "M3__C2_K10_0p05nm__22": {
+      "sha256": "49b2668b2a763f0b98c28fe3c69e5e9a81b52c85de5cbd7e194dd69d8fa04692",
+      "saturation_count": 0,
+      "seconds": 0.054079300025478005
+    },
+    "M3__C2_K10_0p05nm__23": {
+      "sha256": "d0cf89dd9b414efc5cc064be3cab15acb67983984002c4a709605738fdd5f371",
+      "saturation_count": 0,
+      "seconds": 0.051843399880453944
+    },
+    "M3__C2_K10_zoned__00": {
+      "sha256": "9739d73f0f9c8cad335f3e22ad1ba488f5edbdc2d0f8447255851591924b86f3",
+      "saturation_count": 0,
+      "seconds": 0.0887884998228401
+    },
+    "M3__C2_K10_zoned__01": {
+      "sha256": "a59f3d99362dd641b3fc08de4a02f02363f54892370ab97bbc64ba1ead63b825",
+      "saturation_count": 0,
+      "seconds": 0.08776620007120073
+    },
+    "M3__C2_K10_zoned__02": {
+      "sha256": "43f24ddb67aad1ced737df2205191675d89a3e0b80cac4d5f2e790b55ea619d1",
+      "saturation_count": 0,
+      "seconds": 0.09250020002946258
+    },
+    "M3__C2_K10_zoned__03": {
+      "sha256": "8f781583726926d86348c501697ec6a61ff6d2390ecb4c674771cb41e4b120f5",
+      "saturation_count": 0,
+      "seconds": 0.09104600013233721
+    },
+    "M3__C2_K10_zoned__04": {
+      "sha256": "f566a86ce56eec827dab08c7691862751b0c3ba11f64312dad7b231f164730b6",
+      "saturation_count": 0,
+      "seconds": 0.09408769989386201
+    },
+    "M3__C2_K10_zoned__05": {
+      "sha256": "7a58543d813238da644e9e076917053e531d78b6f31129b48ce95ace79696e6b",
+      "saturation_count": 0,
+      "seconds": 0.10037160012871027
+    },
+    "M3__C2_K10_zoned__06": {
+      "sha256": "dfe6c5539304d3d26a6995925cfd81511f6affb777977bae34ffce89cef55d26",
+      "saturation_count": 0,
+      "seconds": 0.0869024998974055
+    },
+    "M3__C2_K10_zoned__07": {
+      "sha256": "0ab944c39794d7065751a7be03dc77cf7ef7f4b2a2442a2f6883895c06c1cd28",
+      "saturation_count": 0,
+      "seconds": 0.08795469999313354
+    },
+    "M3__C2_K10_zoned__08": {
+      "sha256": "7bf790af9021b9d9038e5e3911e42e172db978d346a3cfbf2c4a23417028819f",
+      "saturation_count": 0,
+      "seconds": 0.08873260021209717
+    },
+    "M3__C2_K10_zoned__09": {
+      "sha256": "fe8c114af9b29140d1384c4a34417c67184ef41c61ed00e394e74d0a18b6875d",
+      "saturation_count": 0,
+      "seconds": 0.08568599983118474
+    },
+    "M3__C2_K10_zoned__10": {
+      "sha256": "6b4cfcf043a20d14e96b5575021a0e7f426bca0014f2dcf5d78f653e80b91fb2",
+      "saturation_count": 0,
+      "seconds": 0.08455760008655488
+    },
+    "M3__C2_K10_zoned__11": {
+      "sha256": "720848dfb9b90583ec5b9d3486f0a46367737e213fabd4d75b553a0aad774fa8",
+      "saturation_count": 0,
+      "seconds": 0.08586420002393425
+    },
+    "M3__C2_K10_zoned__12": {
+      "sha256": "ec9c6e1803bd8a3346e36e096c6745d7de120008255734ccc5c2df03b4246c91",
+      "saturation_count": 0,
+      "seconds": 0.0815733999479562
+    },
+    "M3__C2_K10_zoned__13": {
+      "sha256": "ca4cc355e1510e45fff530d5d5c698f2e7f618f806beab6c1c91f282061acb20",
+      "saturation_count": 0,
+      "seconds": 0.08144710003398359
+    },
+    "M3__C2_K10_zoned__14": {
+      "sha256": "a3d73d99427a68ce2a385483dc0c6aff72f1ec39d60e8cb68ce5a41eecb6a478",
+      "saturation_count": 0,
+      "seconds": 0.08167330012656748
+    },
+    "M3__C2_K10_zoned__15": {
+      "sha256": "13ba2145b4bcdfe75feaba9c44ddd6cb0ea7254e99362343ea139d975ae52037",
+      "saturation_count": 0,
+      "seconds": 0.08229149994440377
+    },
+    "M3__C2_K10_zoned__16": {
+      "sha256": "c086fd6e946c67ceab0bd462b82fe80f294839b0dcaf39ab66fc6e7e319b8f9b",
+      "saturation_count": 0,
+      "seconds": 0.0820285000372678
+    },
+    "M3__C2_K10_zoned__17": {
+      "sha256": "0f61b9430b0741ed2ff18ca7ee15d65f56ab15e8dffbde8502c5fb1f4d1c007f",
+      "saturation_count": 0,
+      "seconds": 0.08004349982365966
+    },
+    "M3__C2_K10_zoned__18": {
+      "sha256": "c20b71b6793ba78d4315add993f9a31420d4dd656063eef127b6396f4ad346aa",
+      "saturation_count": 0,
+      "seconds": 0.07539160014130175
+    },
+    "M3__C2_K10_zoned__19": {
+      "sha256": "9cb47c45de99a7a8cf9dea3e524ed4ae727dfb639989267a0741b067cc8c0264",
+      "saturation_count": 0,
+      "seconds": 0.0764123999979347
+    },
+    "M3__C2_K10_zoned__20": {
+      "sha256": "dd85da2965820e598c4b54a07a356ecdab624cd268b6e23a413583e5b6977670",
+      "saturation_count": 0,
+      "seconds": 0.077981699956581
+    },
+    "M3__C2_K10_zoned__21": {
+      "sha256": "3944d9db806277b1811ed88c604a650b3671ca4b5733433cca78e77a140886a1",
+      "saturation_count": 0,
+      "seconds": 0.07888319995254278
+    },
+    "M3__C2_K10_zoned__22": {
+      "sha256": "8310d0102f435ad185325f4d2c9780e3183a2e9caff06fc6e44187bac53d2e0e",
+      "saturation_count": 0,
+      "seconds": 0.0743487998843193
+    },
+    "M3__C2_K10_zoned__23": {
+      "sha256": "f89f80cd2cf63b095ee929423fbc423aa1d6be6fa78b60f685386902f820f18c",
+      "saturation_count": 0,
+      "seconds": 0.08134129992686212
+    },
+    "M3__C2_K8_0p05nm__00": {
+      "sha256": "f64f981531465bcea30915157dff4c2c9087e46d553f26238fbaa84d67197dc2",
+      "saturation_count": 0,
+      "seconds": 0.054430600022897124
+    },
+    "M3__C2_K8_0p05nm__01": {
+      "sha256": "45ce2e45c444e87e08dfdee88efbd5255ec763d59ee9c9fe00580d60b5d41b32",
+      "saturation_count": 0,
+      "seconds": 0.05860959994606674
+    },
+    "M3__C2_K8_0p05nm__02": {
+      "sha256": "49e8d97b2cde5764da93e998c91a0bf5582e69f23312552333d7066c34e79fe6",
+      "saturation_count": 0,
+      "seconds": 0.05714000016450882
+    },
+    "M3__C2_K8_0p05nm__03": {
+      "sha256": "b94b304b2049273d23b45d5b7e67a973ead1f68eb738d200116781172d4d61db",
+      "saturation_count": 0,
+      "seconds": 0.05581029993481934
+    },
+    "M3__C2_K8_0p05nm__04": {
+      "sha256": "0ec844e022cacc61becff3a34f09961181b92073d067374012c4165aafe798f3",
+      "saturation_count": 0,
+      "seconds": 0.058272199938073754
+    },
+    "M3__C2_K8_0p05nm__05": {
+      "sha256": "03e75a4eea779fed5367b5c073c2a33ffee3dc97cc904688eed5c74fb92d4087",
+      "saturation_count": 0,
+      "seconds": 0.050312899984419346
+    },
+    "M3__C2_K8_0p05nm__06": {
+      "sha256": "0ecb43b869541874bfd99b3b674866c00e202076cf5341d3ed43edd830e52cbe",
+      "saturation_count": 0,
+      "seconds": 0.05627449997700751
+    },
+    "M3__C2_K8_0p05nm__07": {
+      "sha256": "3e56b706976489b1c92036f6d5aae50b19f4ec23b3d552046006472fc71cc511",
+      "saturation_count": 0,
+      "seconds": 0.04742190008983016
+    },
+    "M3__C2_K8_0p05nm__08": {
+      "sha256": "a2b5084bd81e37ba5e29b4d317f3c5063b05510beea2778c087066274f92900a",
+      "saturation_count": 0,
+      "seconds": 0.04911679984070361
+    },
+    "M3__C2_K8_0p05nm__09": {
+      "sha256": "501fe8c3f0bf2ff487335795da2764355642e52e15e61c356fc441f5fe3cb912",
+      "saturation_count": 0,
+      "seconds": 0.05046060006134212
+    },
+    "M3__C2_K8_0p05nm__10": {
+      "sha256": "cc2e9323ce0636daf987c9851818fc954bf5ca7ab58fb3c3ab23133b71e8b30f",
+      "saturation_count": 0,
+      "seconds": 0.04901849990710616
+    },
+    "M3__C2_K8_0p05nm__11": {
+      "sha256": "6117c1586604c3522b1a623d58271328eb327dcff9bfaf861f9210633d734211",
+      "saturation_count": 0,
+      "seconds": 0.04932860005646944
+    },
+    "M3__C2_K8_0p05nm__12": {
+      "sha256": "ffaa75659babd5518b0931f6f6d7a2ea0728ee897391aa9553fae9f7724e33d2",
+      "saturation_count": 0,
+      "seconds": 0.046858999878168106
+    },
+    "M3__C2_K8_0p05nm__13": {
+      "sha256": "9db2384127a23b6b9ebc913b7eb89aabb39902b0dcf1e92d9ec738e5aafb1ee3",
+      "saturation_count": 0,
+      "seconds": 0.049141300143674016
+    },
+    "M3__C2_K8_0p05nm__14": {
+      "sha256": "230e5d719b94a58cc4bb7e28c74f23f5b08d3c1b42d0ddb9b77a3c29d4ffddb8",
+      "saturation_count": 0,
+      "seconds": 0.048287600046023726
+    },
+    "M3__C2_K8_0p05nm__15": {
+      "sha256": "f461e26adaf9e24532f229a8916d8966146a48a220464d0a38df6a6a8f6d2b11",
+      "saturation_count": 0,
+      "seconds": 0.04783009993843734
+    },
+    "M3__C2_K8_0p05nm__16": {
+      "sha256": "68a0e82adbb2bc5c19618b51a1975fd8aeea92b4d774508cc3b58aceb100318c",
+      "saturation_count": 0,
+      "seconds": 0.046721900114789605
+    },
+    "M3__C2_K8_0p05nm__17": {
+      "sha256": "479acd012a5dc3dd23dd77145842d54e82c4cdb0949786dbd91bb8b11dbac63b",
+      "saturation_count": 0,
+      "seconds": 0.046022099908441305
+    },
+    "M3__C2_K8_0p05nm__18": {
+      "sha256": "1fe4637d8fe0a883ee9de4b41f989b76cca6ff0e8518fbc156ed3f3d4fee1654",
+      "saturation_count": 0,
+      "seconds": 0.04621140006929636
+    },
+    "M3__C2_K8_0p05nm__19": {
+      "sha256": "28fb2df224d275c31bb1deb960901ad1c17a4f5ff66eceac3a15d77b3f7ecb30",
+      "saturation_count": 0,
+      "seconds": 0.04531949991360307
+    },
+    "M3__C2_K8_0p05nm__20": {
+      "sha256": "b78bb7bac139ccac3ddc5019a5ae6004a4b4811c12c9d71e37c92a0158627ebe",
+      "saturation_count": 0,
+      "seconds": 0.0457927999086678
+    },
+    "M3__C2_K8_0p05nm__21": {
+      "sha256": "848453043891eb3c16acbbfbf83974bdd2e1b62417d08b942a620e62f5b09afe",
+      "saturation_count": 0,
+      "seconds": 0.04641299997456372
+    },
+    "M3__C2_K8_0p05nm__22": {
+      "sha256": "47fe4faf0d95c0bd7959efc0151ea6f19f11231294bcb137f25ea7b34783cbef",
+      "saturation_count": 0,
+      "seconds": 0.04419789998792112
+    },
+    "M3__C2_K8_0p05nm__23": {
+      "sha256": "99810f0383f4da68bc447c5fe1177f5e091d9a6549d5a545c110151b19db9d5f",
+      "saturation_count": 0,
+      "seconds": 0.046644699992612004
+    },
+    "M3__C2_K8_zoned__00": {
+      "sha256": "7cefa7faf8c62ea14037bb8ec610385e96a049112454bee512e9f2dc0cc9d204",
+      "saturation_count": 0,
+      "seconds": 0.07017649989575148
+    },
+    "M3__C2_K8_zoned__01": {
+      "sha256": "6543cc9d9fe8a9c388e3c8d6abb90e5fa1ebfcf0e708b069dadeeee828c2f536",
+      "saturation_count": 0,
+      "seconds": 0.0699819999281317
+    },
+    "M3__C2_K8_zoned__02": {
+      "sha256": "a31859d66bf4d0003a4678d1674c4f87502804e0a4f265035bc2bdf9d3b8f685",
+      "saturation_count": 0,
+      "seconds": 0.07030289992690086
+    },
+    "M3__C2_K8_zoned__03": {
+      "sha256": "07d729cb179d817fc39d7ab291023ec05df4e05d3cce2964006588abef166a3d",
+      "saturation_count": 0,
+      "seconds": 0.07413970003835857
+    },
+    "M3__C2_K8_zoned__04": {
+      "sha256": "4a79cf8061f963fbb53f6dfb2648eb42697fa0f3e03f6bc265679098460ddb9d",
+      "saturation_count": 0,
+      "seconds": 0.07049180008471012
+    },
+    "M3__C2_K8_zoned__05": {
+      "sha256": "7c707904c70b759f934ab1258eb2c323d6f59f7fd0089e3f1266260d4cdad917",
+      "saturation_count": 0,
+      "seconds": 0.07263559987768531
+    },
+    "M3__C2_K8_zoned__06": {
+      "sha256": "7f3679844ebd391a87a84a7eb1ae86f0884d7ba25f565f4ddae718c1187ee1d4",
+      "saturation_count": 0,
+      "seconds": 0.07520460011437535
+    },
+    "M3__C2_K8_zoned__07": {
+      "sha256": "3ece95b5cdd55826c83a9b317b547bcb239ec13755e6ad97068b396f040f5185",
+      "saturation_count": 0,
+      "seconds": 0.07142270007170737
+    },
+    "M3__C2_K8_zoned__08": {
+      "sha256": "1edd46dd594a6a10187666aaff30ba7d051925f4ba7d0d7ebe0b1af9a5adfea6",
+      "saturation_count": 0,
+      "seconds": 0.071900499984622
+    },
+    "M3__C2_K8_zoned__09": {
+      "sha256": "c0f4412cf69db1e3becf42e4cd0c21682c16bf37d466c12a4fb8f80d1192ec6b",
+      "saturation_count": 0,
+      "seconds": 0.0786626001354307
+    },
+    "M3__C2_K8_zoned__10": {
+      "sha256": "09af651dd521e51e8f334d54058d5e9980d1b1e2812dee253bc94e37d624e6f7",
+      "saturation_count": 0,
+      "seconds": 0.0722600999288261
+    },
+    "M3__C2_K8_zoned__11": {
+      "sha256": "ca8225535b0111aa7a9e66ed6aa83f09446e7a4214506d564608bf0d376da07a",
+      "saturation_count": 0,
+      "seconds": 0.0749335999134928
+    },
+    "M3__C2_K8_zoned__12": {
+      "sha256": "40ad6335b35fd9b1271fec2b66a9d73ddebd4c6134dac84c0d62ed2d32ca0d90",
+      "saturation_count": 0,
+      "seconds": 0.07419299986213446
+    },
+    "M3__C2_K8_zoned__13": {
+      "sha256": "7382d4beb057d28c9a7ff1b979add9b0a870bd243a42d01b3500e9037a473cbd",
+      "saturation_count": 0,
+      "seconds": 0.07391429995186627
+    },
+    "M3__C2_K8_zoned__14": {
+      "sha256": "107c224c5e2c9b18de4e139925900c9f1dd76e67dcbb3bf749cb03093f5a0214",
+      "saturation_count": 0,
+      "seconds": 0.07564510009251535
+    },
+    "M3__C2_K8_zoned__15": {
+      "sha256": "3d96cabe5faa0ed3fddf6fe4f0faafac931e7185223864d07b6f422615f6db97",
+      "saturation_count": 0,
+      "seconds": 0.07457770011387765
+    },
+    "M3__C2_K8_zoned__16": {
+      "sha256": "321db1be283cc185b76b1b02e927dd41c2f2776387c35fef8333bc7b00c7aa53",
+      "saturation_count": 0,
+      "seconds": 0.07857390004210174
+    },
+    "M3__C2_K8_zoned__17": {
+      "sha256": "35b9af183d9fbe7e12281cfb4f8b623510e6665885b7fd51aa22f3775eb4469c",
+      "saturation_count": 0,
+      "seconds": 0.0728857999201864
+    },
+    "M3__C2_K8_zoned__18": {
+      "sha256": "336cac4d38cd407db2a8cc7bd7768877c1cb44a2d18a51bf951d6ea7716288dd",
+      "saturation_count": 0,
+      "seconds": 0.07292209984734654
+    },
+    "M3__C2_K8_zoned__19": {
+      "sha256": "2234701cd8ecc7d45916ce51e4457d01a24c769998a1c9207d2a3864dd18ca5f",
+      "saturation_count": 0,
+      "seconds": 0.07081990013830364
+    },
+    "M3__C2_K8_zoned__20": {
+      "sha256": "a992bc93868cc5c4b367b386de9ea2449d4a78272b404790beb8297e210e9f18",
+      "saturation_count": 0,
+      "seconds": 0.06863920018076897
+    },
+    "M3__C2_K8_zoned__21": {
+      "sha256": "4d31d292441ddda3d22600bcbe088e0832161f2546cdfd8628bf1993ae1fcdfc",
+      "saturation_count": 0,
+      "seconds": 0.06826169998385012
+    },
+    "M3__C2_K8_zoned__22": {
+      "sha256": "8d297b1277edd8375a0d554a76b53ebda31f9e091a3974d83734007e2ccdbeba",
+      "saturation_count": 0,
+      "seconds": 0.06619329983368516
+    },
+    "M3__C2_K8_zoned__23": {
+      "sha256": "b5ad112469b9bdda1c558b2cd47743f4df7c840de3c3b2af2e94cbc1b40b0ef1",
+      "saturation_count": 0,
+      "seconds": 0.06347179994918406
+    }
+  },
+  "plan_sha256": "05a79ea25f1f20b57ed5e56cb4c1dc05c8c75f9d7b18b0b8b1d8f267756b56b4",
+  "truth_sha256": "ba95df2062c6eb3af3270eca469887b86c74412d5e99b292a0c34edfa41ed5c2",
+  "priors_sha256": "32f700eb22df200b6a7b74a9e2ed151603ac3e7ce9c2ed67f77c1e99d26f10b5",
+  "count": 284
+}

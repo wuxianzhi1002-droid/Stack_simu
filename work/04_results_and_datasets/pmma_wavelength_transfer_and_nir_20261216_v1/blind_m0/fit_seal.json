@@ -1,0 +1,9 @@
+{
+  "records": {
+    "PMMA_frozen_K10__00": "dd5e2c5bb16b6a1d6e04a1d4afa911954de5d546ee9da2a3c9f93a4e16007b6d",
+    "PMMA_reselected_D__00": "bcdf4ca5d0c428a5a3ad9acbef27ccfa86174baae104fecb70e60d3841f2c859",
+    "PMMA_reselected_E__00": "b409bef23ef22fe35dbc7b0bc029c1cd028c5099bde94bf0720ee05090284c95",
+    "frozen_HSQ_K10__00": "b69cd1f4be8dff2a414511ff0f5d511737ac3d77b2c939fc518e6e037cfda660"
+  },
+  "observation_seal_sha256": "4dc51341005783c0926c4b3da90ae249da4853b787fcf663ba1c8beecdfbae35"
+}

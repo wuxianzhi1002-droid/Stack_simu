@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "D:\\Users\\wuxianzhi\\anaconda3\\python.exe",
+    "-B",
+    "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\visnir_stage_b_screening_20261223_v2\\gen_truth_vault.py"
+  ],
+  "exact_windows_command": "D:\\Users\\wuxianzhi\\anaconda3\\python.exe -B D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\visnir_stage_b_screening_20261223_v2\\gen_truth_vault.py",
+  "cwd": "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu",
+  "started_utc": "2026-12-23T05:20:00.029294Z",
+  "source_sha256": "3eedf44cab51737c7dc2f263c3ab96d9676fcd81ddf23c8f4912622e27d3fef3",
+  "expected_count": 1,
+  "ended_utc": "2026-12-23T05:20:02.039366Z",
+  "exit_code": 0,
+  "executed_count": 1,
+  "skipped_count": 0,
+  "stdout_sha256": "be67c96c09fa351a1c60b44f41e2a90ab2fe8657b8ba708576b0f09d2c968245"
+}

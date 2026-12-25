@@ -1,0 +1,22 @@
+{
+  "records": {
+    "PMMA_frozen_K10__00": {
+      "sha256": "7b80918af5278e392138d65afd9e8afac0113735fc8cc3cc7558dcaaf6416ae2",
+      "saturation_count": 0
+    },
+    "PMMA_reselected_D__00": {
+      "sha256": "81b94d0ee8250b314ac508f69c44a95e3fedaa0615af59dc3d2cc0d45f77df1b",
+      "saturation_count": 0
+    },
+    "PMMA_reselected_E__00": {
+      "sha256": "45ed1e30bc1fe9b66da41f0ce3ce6b0c2c2082d11209b5588beb0b6f21fb7e02",
+      "saturation_count": 0
+    },
+    "frozen_HSQ_K10__00": {
+      "sha256": "f2d4952edf0880ec74b5207a19fb9960ae64fe10089452b190c61d4a98eebbd4",
+      "saturation_count": 0
+    }
+  },
+  "truth_sha256": "d61548466dc77dc9ad4a071951cd19f506b8b5ce117c0420e90287d96b4cf958",
+  "plan_sha256": "0a2c7dd2e756225ef80bd85f464725b15e570a23df28c4a7db1f0461e11da692"
+}

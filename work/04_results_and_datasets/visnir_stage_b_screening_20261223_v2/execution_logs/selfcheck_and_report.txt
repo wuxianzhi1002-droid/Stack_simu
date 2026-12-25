@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\02_analysis_code\visnir_stage_b_screening_20261223_v2\verify_and_report.py", line 318, in <module>
+    audit()
+  File "D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\02_analysis_code\visnir_stage_b_screening_20261223_v2\verify_and_report.py", line 163, in audit
+    "frozen": frozen["historical_counts_verified"], "observations": observations(), "figures": figures,
+                                                                    ^^^^^^^^^^^^^^
+  File "D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\02_analysis_code\visnir_stage_b_screening_20261223_v2\verify_and_report.py", line 96, in observations
+    assert np.allclose(cov, saved, rtol=2e-14, atol=1e-24), key
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: M6_4b_src__4b_K10__Halogen_QTH_3200K__06

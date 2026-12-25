@@ -1,0 +1,11 @@
+architecture,combiner_min_eff,combiner_mean_eff,c24_roi_power_uW,flux_gain_vs_h1_c24,notes
+H1_EQ99X_Mono_eta0p30_C24,0.3,0.3,0.00047422351476788887,1.0,Baseline EQ-99X 0.05nm filtered radiance into C24 (Diel 50:50)
+Dichroic_Opt250K10_Std2pct,0.4776423676954977,0.8053191147168395,5.234574245659457,11038.200516525516,2-4nm clusters (362/364/368) suffer severe edge loss
+Dichroic_Opt250K10_Steep1pct,0.6786047731377522,0.8929045709438451,5.803879711134995,12238.700803303129,Custom 1% steep VBG/coatings still clip 362/364nm
+Dichroic_Spaced15nm_K10_Std2pct,0.924522046216542,0.953173214328854,6.195625893137552,13064.780003939773,15nm min spacing restores >80% throughput
+Dichroic_Spaced15nm_K8_Std2pct,0.9385534198641714,0.9658002975521972,6.277701934089283,13237.854595131024,K=8 spaced avoids tight clusters
+Fiber_MMF_Passive10x1,0.06685063514843258,0.07086423142023124,0.46061750423150305,971.3088657296015,1/N etendue splitting (-10 dB for K=10) + 7.2-15.6% modal speckle without scrambler
+Fiber_MMF_1x10_Switch,0.6685063514843256,0.7086423142023123,4.60617504231503,9713.088657296013,No 1/N splitting penalty (mean ~68% eff); 10 ms/ch switch; needs scrambler + monitor
+Fiber_SMF_1x10_Switch,0.23132028760824008,0.4738295565477751,3.0798921175605383,6494.600165637099,Commercial SMF switches unavailable <350-400 nm; 289 nm solarization & 2.2 um core loss severe
+ReverseGrating_Opt250K10,0.3992338371882297,0.47335367944981377,3.07679891642379,6488.0775006059,Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)
+ReverseGrating_Spaced15nm_K10,0.4025736606406238,0.4721117808086718,3.068726575256367,6471.055271812851,Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)

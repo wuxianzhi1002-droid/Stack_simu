@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-23T05:17:00.623304Z",
+  "files": {
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/build_inputs_and_protocol.py": "c3175c8a54fe73f1e267b8053245cdf9e02267628c7cf8a3ce73b608fc5b4b48",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/csv_response_kernel.py": "47d5507b904be5783d9bc83456a7476a935286263d5fa347aa56d5f36fd82d2c",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/G_replay.py": "bc88f4f22075067181ac45fa08bb400ef37257aa1b6d0118b327b1649303c9b5",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/gen_truth_vault.py": "3eedf44cab51737c7dc2f263c3ab96d9676fcd81ddf23c8f4912622e27d3fef3",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/observe_stage_b.py": "7c54e32e02bdc1d1d54540671245c22a82d22ce77759292020fc28544cb940b2",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/render_figures_and_manifest.py": "99574ee9ed2c1f651552170ea92905dc092617a3bb1fae0b162690978bca8e2a",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/run_clean.py": "99e44cb2c4d7f691bf8da89c7cfec69c882d22234d3c311f0f5541f4f3c5c6e8",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/score_stage_b.py": "e7440a5b8dfe5a8fe1964011160983fb9bf3fe8f27415eacb55e2670851e6b27",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/solve_stage_b.py": "553ba829ff5ad1078467cc2ac8be912f593969e45c30e149a73d5bb975e544f7",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/stage_b_config.py": "c38d12517c9f9ed20046cec20d8834891af5c7d3519f284256fb732e7af60eb8",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/verify_and_report.py": "387f1b858914022aa0061bdaf4114d09c360b9298c61e2a21cfb314be20c4fde",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_4b_lsf_table.csv": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_extinction_matrix.csv": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_spectrum_table.csv": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_coating_table.csv": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/filter_405nm_od5_table.csv": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_4b_spectrometer.json": "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_5a_cw_frontends.json": "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/inputs_manifest.json": "31fa6938c16d9a4c0638c8fead753c617176271e6d2c1f0064fb3daa14572824",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/sources_4b_radiance_table.csv": "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_factors.npz": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_kernels.json": "bfdaa46d83c201faa7eab20cca4f749385ab00f68b1ab3474815647cf2cb7849",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/uv_405nm_od5_verification.json": "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/protocol_stage_b_exec_v3.json": "2dd225ab2f89149beffe1f3e16461ddeaab4d95b90d3afd101990a28402d1117",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/pre_snapshot.json": "ffe73e9b2acbf78091bd353324561ba1671cf70df6920ca832c66c26c9039e84"
+  },
+  "source_sha256": "df077d2b54a9df027ee6f7bc5b2c7a0a9740de321445ebca1cbfbd614cf9921b"
+}

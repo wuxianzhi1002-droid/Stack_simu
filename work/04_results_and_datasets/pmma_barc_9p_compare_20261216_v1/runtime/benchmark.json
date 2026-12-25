@@ -1,0 +1,36 @@
+{
+  "cases": {
+    "M2__five__K15__zero__17": {
+      "acquisition_seconds": 0.17309379996731877,
+      "observation_sha256": "7d3ee76e78f18811e8866fabb77ae91a55a520e153b1531090d3485e59044e8b",
+      "fit_seconds": 6.191942800069228
+    },
+    "M3__five__K15__full__00": {
+      "acquisition_seconds": 0.22074989997781813,
+      "observation_sha256": "387a358f5357b64774adbb8e058af1878f29a5d83906c627c6a1acb00c90be03",
+      "fit_seconds": 5.898195399902761
+    }
+  },
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "cpu_count": 8,
+  "thread_pools": [
+    {
+      "filepath": "D:\\Users\\wuxianzhi\\anaconda3\\Library\\bin\\mkl_rt.2.dll",
+      "prefix": "mkl_rt",
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "version": "2023.1-Product",
+      "num_threads": 1,
+      "threading_layer": "intel"
+    },
+    {
+      "filepath": "D:\\Users\\wuxianzhi\\anaconda3\\Library\\bin\\libiomp5md.dll",
+      "prefix": "libiomp",
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "version": null,
+      "num_threads": 1
+    }
+  ]
+}

@@ -121,3 +121,21 @@ Block_33 ran 09:05:41–09:27:50 +08 and exited 0; B0 continuation reached compl
 ## A_Yp block_34 running (2026-10-28)
 
 After B0 completed and passed full local audit, the frozen selection hash confirmed A_bad=A_Yp. Preflight verified the same cloud identity, data disk, RTX4090, package hash, B0 complete, no A_Yp continuation, no active process, free lock, and absent block_34. A_Yp started at 09:34:47 +08 using the unchanged v4 package; launcher PID 843293, timeout PID 843318, Python PID 843319. At 09:35:35 it was running at 3/644 nodes (200.250 nm), GPU 8696 MiB/100%, lock held. Continue monitoring this single job; no duplicate launch.
+
+
+## A_D47 恢复证据与正式 P4 范围
+
+本地回收 `work/04_results_and_datasets/receiver_roi_integration_20261028_accel_v4/runs/run_20261027_01/block_30/` 中有原回执和 `recovered_spectrum_A_D47/`。原运行 02:23:06 至 03:18:32 +08，退出 0，644/644 节点，源网格含 199.000–600.875 nm，合格输出支持 200–600 nm。断点切换先核同一主机/盘/GPU、原锁及 PID、现行配额与回执，在 04:55 发现旧线程因配额终止且无活动作业，06:59 实查允许后仅恢复原线程一次。回读 active 仅证明线程恢复，GPU 新块以随后唯一真实回执为准。
+
+- `full_spectrum.npz` SHA-256 `89a3a05e7fcdb35b79254113b0f8bcd149436d7cfec32912526d1d4736261d8c`，`spectrum_report.json` SHA-256 `0b5b1de308813d521316bfce9ddb1fd8c54a7ae2636a4b93e2ccdc62d5bad9e0`，`continuation.json` SHA-256 `c498f2436542b1bc9b82e75d5980dcebcac1425385aafb456eaa1386c564df99`。
+- 原 117 节点导入索引为 `cache_import/accel_cache_import_index.json`，同一结果根，SHA-256 `bbc5712aef59fe040542a1d446a4cc967f80cefc726f1f4293520611c641dd59`。04:55 文件验收与后来逐数组 644/644 检查是两个证据阶段。
+- P3 的 A_D47、B0、A_Yp 全谱均为 5×20,001 点，三例 8 留出最大绝对反射率分别为 $3.90549034\times10^{-6}$、$3.13423195\times10^{-6}$、$4.02897430\times10^{-6}$。P4 v5 三工况双种子共六组均退出 0，18 项输出哈希匹配。局部拟合成功、残差精确闭合，六组 DE60 未满足停止条件。M_R 因缺独立全带空间标定数组，按任务书未实现分支处理。
+- 12:54 核对时实际运行包为 P6 v1 的首个 1000 代试次，与正式 P4 v5 分开。追加运行由对持续修复授权的误读触发，范围纠正要求保留已运行单块的结果或失败，并等待具体后续授权。预约在原范围交付后确认暂停，已在途的块按原保护自然收尾。后续具体 P6 授权、结果与最终状态见 [接收端状态](Receiver_ROI_Integration_TASK_STATE.md) 中 2026-10-28 的后续更新。
+- 正式结果及盲评分见 [接收端反演报告](../04_Experiments/Receiver_ROI_Integration_20261027.md)、`work/04_results_and_datasets/receiver_roi_integration_20261028_p4_v5/` 与 `work/02_analysis_code/receiver_roi_integration_20261028_p4_postfit_v1/REPRODUCTION.md`。
+
+
+## 早期入口失败与验证范围
+
+- 10 月 27 日 02:00 的检查确认发生上下文压缩后的任务身份混淆，同一执行回合用旧 DE60 状态结束新接收端任务。当时额度仍允许，内部机制根因无独立证据。P0 只核 93 组原生节点和 186 个场与元数据哈希，199/400/601 nm 样例是有限 complex128、形状 (2,2,512,512)。接收草稿目录误留 DE60 清单，接收端专用清单仍缺。另发现同一函数自比较，以及 B1 后表面鬼像未覆盖。原 P0 见 `work/04_results_and_datasets/receiver_roi_integration_20261027_v1/run_20261027_01/p0_preflight.json`。
+- P1 的 v3 / block_01 将接收配置误用于完整前向模型，缺 `spatial` 键，约 6.43 s 后退出 1。v2 / block_02 的 CuPy 标量嵌套列表触发隐式 NumPy 转换，约 34.55 s 后退出 1。原始证据在上述 v1 结果根的 `block_01/v3_attempt01_failure.json` 及 `work/04_results_and_datasets/receiver_roi_integration_20261027_v2/run_20261027_01/block_02/block_02_manifest.json`。现存 v3 包有 36 项字节一致，但 `block_01/prelaunch.json` 的旧 `3d653161…` 与当前 `07b5a7cf…` 清单不同，历史绑定未闭合。v2 当前核对 42 项一致。CRLF 早期失败作为入口记录保留。
+- v4 / block_03 的 `rotation` 已定义但漏导入，约 30.3 s 后退出 1。v4r1 / block_04 补导入后，29 项文件与脚本语法检查通过，仍因 `validate_package()` 限 v4 清单版本，P1 初始化前约 0.55 s 退出 1。完整源码及 `output/failure.json`、`remote_block/` 回执在版本对应的 `work/02_analysis_code/receiver_roi_integration_20261027_v4{,r1}/` 与 `work/04_results_and_datasets/receiver_roi_integration_20261027_v4{,r1}/run_20261027_01/block_0{3,4}/`。四个块的失败与后续实际成功光学控制分别计账。

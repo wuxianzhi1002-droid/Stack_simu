@@ -95,3 +95,20 @@ tags:
 - [[01_Projects/Optiland_MAROONX_Unsliced_Reference_20261116/FREEZE_MANIFEST_20261118]]：关键处方/实际代码/目录/图形的哈希快照。
 - [[03_Methods/Simulation/Echelle_Multifiber_Optiland_Workflow_20261118]]：可复用方法。
 - 原始NPZ/CSV/PNG/SVG/HTML保留`work/01_simulation_models/optiland_maroonx_unsliced_reference_20261116_v1/`；有限几何与局部L2不等于全带0.04nm或真实仪器达标。
+
+
+## 2026-12-23 可见近红外四层膜双路线筛选
+
+- [1 s 墙时十通道光栅与八线激光的正式 L2 筛选](../04_Experiments/VisNIR_Grating_vs_Eight_Laser_Screening_20261223_Report.md)收录 12 月 23 日新仿真的前置控制、正式阶段 B、舍入补验及独立验收。原始数据与代码版本为 `visnir_stage_b_screening_20261223_v2`。
+- [12 月 22 日封存筛选及 12 月 23 日终审降级](../04_Experiments/VisNIR_Grating_vs_Eight_Laser_Screening_20261222_Historical_Assessment.md)收录前一自然日的仿真和当日降级结案。原始数据与代码版本为 `visnir_stage_b_screening_20261222_v1`。
+- 阶段 A-v2 的原始独立校准报告仍见 [12 月 22 日校准及协议签字](../04_Experiments/VisNIR_ZeroUV_Tier0_V2_Signoff_20261222.md)。
+- 两版原始证据索引及已登记的源码入口见 [来源总表](../sources.md)、[项目日志](../log.md) 和 [代码函数索引](../05_CodeNotes/Analysis_Code_Function_Index.md)。
+
+## 历史仿真与评审入口
+
+- 默认倾角的 60 代 DE 控制复用原 GH5 观测、仅标定输入、M0 模型与两个原种子。局部解和远程回收通过，两个 DE 仍耗尽预算。这一范围及复现见 [收敛检查](../04_Experiments/OAP_Tilt_DE60_Convergence_20261026.md#复现与文件) 与结果目录 `work/04_results_and_datasets/oap_tilt_default_20261026_v3/run_20261026_01/` 的 `delivery_manifest.json`。
+- Optiland 五纤 1 倍成像保留后级尺寸、位置与面型，88 级两种源模式的逐面审查发现出口棱镜、相机 OAP 与 CCD 局部不足。另一次 200 mm 尺寸、40% 接受目标的测试使用 f75/D25/off25 入口，前端达有限几何目标而后级失败。［[固定后级审查](../01_Projects/Optiland_Five_Fiber_M1_Fixed_Optics_Review_20261112/FINAL_REVIEW.md)］［[入口与后级审查](../01_Projects/Optiland_Five_Fiber_Entrance40_200mm_Review_20261112/FINAL_REVIEW.md)］
+- 单 60° 棱镜五纤系统的尺寸因果解释提供来源和局部尺度关系，验证范围沿用原模型。[尺寸来源与因果关系](../01_Projects/Optiland_System_Size_Provenance_20261112/SIZE_CAUSALITY.md)。
+- 三路线展示含 12 页横向 PDF，逐页渲染与目检记录覆盖原理、接受率、尺寸权衡、三个候选及来源。原仿真及归档结论由母线程横向审查给出。[展示与复现](../01_Projects/Optiland_Three_Routes_Review_20261114/Presentation_Report_20261116/Report.md)。
+- 光谱 CNN CPU 检查以含 2,000 点的实际数据口径及测试拆分为准。[CPU 最终同字节摘要](../04_Experiments/ML_Runs/CNN_spectral_cnn_compare_quick_cpu_final.md)。
+- 简单残差 MLP 的特征对照保留一份完整统计及输入白名单。[残差 MLP 同字节摘要](../04_Experiments/ML_Runs/residual_mlp_simple_20260629_173532.md)。

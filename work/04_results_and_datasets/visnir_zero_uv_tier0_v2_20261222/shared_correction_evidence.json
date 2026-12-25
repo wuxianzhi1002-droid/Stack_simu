@@ -1,0 +1,53 @@
+{
+  "wiki/log.md": {
+    "criteria": {
+      "8/10_and_Wilson": [
+        5
+      ],
+      "UVA_and_400": [
+        3,
+        5
+      ],
+      "PureNIR_and_BARC_single_factor": [
+        5
+      ],
+      "GH_and_fixed_pool": [
+        5
+      ],
+      "DE_and_ROI": [
+        5
+      ]
+    },
+    "a_v1_link": [
+      3,
+      5
+    ]
+  },
+  "wiki/sources.md": {
+    "criteria": {
+      "8/10_and_Wilson": [],
+      "UVA_and_400": [],
+      "PureNIR_and_BARC_single_factor": [],
+      "GH_and_fixed_pool": [],
+      "DE_and_ROI": []
+    },
+    "a_v1_link": [
+      5,
+      9
+    ]
+  },
+  "wiki/05_CodeNotes/Analysis_Code_Function_Index.md": {
+    "criteria": {
+      "8/10_and_Wilson": [],
+      "UVA_and_400": [],
+      "PureNIR_and_BARC_single_factor": [],
+      "GH_and_fixed_pool": [
+        30
+      ],
+      "DE_and_ROI": []
+    },
+    "a_v1_link": [
+      16
+    ]
+  }
+}

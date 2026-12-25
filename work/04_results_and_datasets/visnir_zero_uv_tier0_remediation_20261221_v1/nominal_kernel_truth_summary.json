@@ -1,0 +1,46 @@
+{
+  "rule": "Post-score only; truth evaluated as a diagnostic after fit seals.",
+  "failed_same_model_cases": [
+    {
+      "key": "4b_same8__A__02",
+      "gate": "A",
+      "truth_rms": 2.3906569006702685e-14,
+      "fit_rms": 0.13964470867772158,
+      "true_nominal_peak_complex": 9.534296767686051e-14,
+      "center_error_nm": -401.6644164298242,
+      "disposition": "search_or_parameter_error"
+    },
+    {
+      "key": "4b_same8__B__02",
+      "gate": "B",
+      "truth_rms": 4.1555083065659516e-14,
+      "fit_rms": 0.13964470867795153,
+      "true_nominal_peak_complex": 1.272206714797652e-13,
+      "center_error_nm": -401.6644069256756,
+      "disposition": "search_or_parameter_error"
+    },
+    {
+      "key": "5a_same8__A__02",
+      "gate": "A",
+      "truth_rms": 2.390324092361308e-14,
+      "fit_rms": 0.1396435197644888,
+      "true_nominal_peak_complex": 9.554327075954015e-14,
+      "center_error_nm": -401.6674679092347,
+      "disposition": "search_or_parameter_error"
+    },
+    {
+      "key": "5a_same8__B__02",
+      "gate": "B",
+      "truth_rms": 4.150837752955479e-14,
+      "fit_rms": 0.13964351976470593,
+      "true_nominal_peak_complex": 1.270141358186504e-13,
+      "center_error_nm": -401.66747009394044,
+      "disposition": "search_or_parameter_error"
+    }
+  ],
+  "maximum_truth_rms": {
+    "A": 3.064925505204629e-14,
+    "B": 6.2649659414504e-14,
+    "C": 0.025711422273366667
+  }
+}

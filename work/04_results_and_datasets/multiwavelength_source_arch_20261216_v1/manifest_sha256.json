@@ -1,0 +1,147 @@
+{
+  "frozen_input_count": 159,
+  "frozen_inputs_verified": true,
+  "artifact_count": 35,
+  "artifacts": {
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/generate_figures_and_manifest.py": {
+      "sha256": "26c91c3fc8c116137acdbf9ebc16bf8d2637bfc39e164e55a399ee040673aa8e",
+      "bytes": 17509
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/module_a1_common_pzt_demod.py": {
+      "sha256": "16ec054fd11e5d66258b8ca43ca0bd6794b3ea516df0a5786e980110cf7c54f5",
+      "bytes": 15925
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/module_a2_spectrometer_resolution_etalon.py": {
+      "sha256": "65f4b2148457c05e1721c1d522c0b4cb25a035af5e59919e3e528f9d8650b856",
+      "bytes": 16318
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/module_a3_sld_commercial_and_snr.py": {
+      "sha256": "4d659f4b80aa91f5067ab544382e403abf60c79925372b00dc3907f28892d135",
+      "bytes": 24589
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/module_b1_combiner_optics.py": {
+      "sha256": "0e2ec5b7cfe8149912096baf2d55f331714bffd4fb68097be0d794cf38016a85",
+      "bytes": 19405
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/module_b2_narrowband_mc_and_matrix.py": {
+      "sha256": "0909f6b7f836bfd23e59a4fcce333b81a2dd30f429776515cd23e371151cef9f",
+      "bytes": 18182
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/pmma_baseline.py": {
+      "sha256": "d1ade920c9c7d133de1c10ad40518e8fc0307be3928312f18ac394a5b55c0986",
+      "bytes": 46555
+    },
+    "work/02_analysis_code/multiwavelength_source_arch_20261216_v1/REPRODUCE.md": {
+      "sha256": "e278a9161d8bc65c4e2b95d2dbb28f4eb0bedbbecb639df886fcf712b3fafa5e",
+      "bytes": 2610
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a1_common_pzt_best_steps.csv": {
+      "sha256": "fb4c770b4df0f62d5b12627e03dd145caeadb393ec5e63e338ca220ac1f996a8",
+      "bytes": 4718
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a1_common_pzt_step_scan.csv": {
+      "sha256": "afe7992cea04e6774dd4a9b0d4fcb49bb0fa02205c1bd4cc8e953e52b6f89eb5",
+      "bytes": 500739
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a1_common_pzt_summary.json": {
+      "sha256": "7938d6bb1e541ddab24eec0aeaec1f81c9d2cdbe1736b37686b4e8a31d20a247",
+      "bytes": 19431
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a1_pzt_tolerance_comparison.csv": {
+      "sha256": "bac6e7f88591778d95b69af5a67ee96c97d9e18e87134d835e50b17ee0ab3846",
+      "bytes": 524
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a1_zero_noise_closures.csv": {
+      "sha256": "8aef9bb29535687664a2ff33d15e887550f2fe3871603eed5b15da88d7715b08",
+      "bytes": 1948
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a2_quadrature_refinement_check.csv": {
+      "sha256": "25f91261bd9ac103d6734ef3bd5f3819c5e178d73fc6662a17795eb88d9f9da4",
+      "bytes": 854
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a2_slit_etalon_visibility.csv": {
+      "sha256": "94ae036167da1799135c0e4b8bb56ec3417e6d11759c038a4db11e00c1051c4c",
+      "bytes": 8116
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a2_spectrometer_mc_cases.csv": {
+      "sha256": "9e7b24802b5970a43c13f92765ec782127b77795b202ddb7deffb67e250a5d7e",
+      "bytes": 146199
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a2_spectrometer_summary.json": {
+      "sha256": "607dba9649c8ed4d3aa5e563a85cd3a5c92b6531df38c09d04d3be570629db01",
+      "bytes": 51263
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a3_band_crlb_comparison.csv": {
+      "sha256": "a1c6e488c8d6a3e40fc5da18d9a9b4fde2b4930339fc58b88c1d653eb74bf395",
+      "bytes": 2232
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a3_pixel_snr_fellgett_budget.csv": {
+      "sha256": "148f1e625ced861a6619cbab0e35f2fade89b73dc6e8a025b115f199dd3f9cb9",
+      "bytes": 1738
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a3_sld_summary.json": {
+      "sha256": "0f733139681009231b0c2630a13271ddd5251286b4a8980846ec535ac67632cd",
+      "bytes": 18238
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/a3_sld_vs_broadband_mc_cases.csv": {
+      "sha256": "91760ec077dd9e6cc2461d96c5085283e9bcf426119983ad7798bdb00734848e",
+      "bytes": 50022
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b1_combiner_c24_flux_budget.csv": {
+      "sha256": "a0e056677a52045eb63a1eef680a499ad23122d70f1f0c8840313f529dd7b699",
+      "bytes": 1885
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b1_combiner_summary.json": {
+      "sha256": "5ee9700cdea7cdb815c62ac632ab63de51db58f1817d684b486d0d40085ad7f8",
+      "bytes": 25511
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b1_spaced_wavelength_cond.csv": {
+      "sha256": "8652bd092b8edc1b8cf8415c85184cc536969e8f3b7346b7681e3985901c39c8",
+      "bytes": 402
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b2_full_architecture_decision_matrix.csv": {
+      "sha256": "872979ec87e582bc0509e0de6ed0ffa569fbfb41afedbcc5ae65f96bc987b798",
+      "bytes": 3215
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b2_narrowband_mc_cases.csv": {
+      "sha256": "2c6bb9e6db6ffc00133a63d4792356a6ea668032bd47579ed2b10ab61baa3cbc",
+      "bytes": 100961
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b2_narrowband_summary.json": {
+      "sha256": "be684ffb38c7503c439b002728376bc3578844a1bc1a4ac2150d1841a4c791a6",
+      "bytes": 26678
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/b2_slm_vs_broadened_etalon.csv": {
+      "sha256": "387bc4b36ae4dd89d05e5b5119b17f194569a3e27149d28252c3f0d87f4e0858",
+      "bytes": 336
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/baseline_pmma_self_check.json": {
+      "sha256": "c69891dd2844070565739fee9ecb89028f095a7d2879a61f80bea01c7468daf8",
+      "bytes": 1194
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/figures/fig1_a1_common_pzt_demod_and_band_coverage.png": {
+      "sha256": "7cb268f58e007d59cab33b8980357d1254d4a6eb5dffd8a955c90f7a76e6d7b3",
+      "bytes": 504736
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/figures/fig2_a2_spectrometer_slit_etalon_and_blind_err.png": {
+      "sha256": "70a69c0fb756f429250a2ca9ab7b6a6ab2132cb9322fc0085b00b2d25a9976f3",
+      "bytes": 571698
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/figures/fig3_a3_b1_sld_band_vs_combiner_budget.png": {
+      "sha256": "e5c14130655e9d8951574314f0197bcbbbd4338f7173f0eb9552ca8aebad17bf",
+      "bytes": 342443
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/figures/fig4_b2_etalon_collapse_and_architecture_pareto.png": {
+      "sha256": "015762375750f81b3375795cd02b6e36f9895de1f494448a8d4f7840bc8cb4a6",
+      "bytes": 279954
+    },
+    "work/04_results_and_datasets/multiwavelength_source_arch_20261216_v1/frozen_input_hashes.json": {
+      "sha256": "ed33edc09c842098f784f864267d4ad294bf0984b85cb6fd0a08602429df656a",
+      "bytes": 25709
+    },
+    "wiki/04_Experiments/MultiWavelength_SLD_Spectrometer_vs_Combiner_20261216_v1.md": {
+      "sha256": "09bf11773452f291bdc71e0a8a73062d83ac82d94d4af73e86db4d927d5f7914",
+      "bytes": 35794
+    }
+  }
+}

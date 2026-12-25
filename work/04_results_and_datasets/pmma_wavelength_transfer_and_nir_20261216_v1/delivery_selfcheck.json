@@ -1,0 +1,32 @@
+{
+  "m0": {
+    "expected_observations": 4,
+    "regime_outcomes": 8,
+    "fit_exceptions": 0,
+    "generation_exceptions": 0,
+    "scored_success": 8
+  },
+  "a2": {
+    "expected_observations": 48,
+    "regime_outcomes": 96,
+    "fit_exceptions": 0,
+    "generation_exceptions": 0,
+    "scored_success": 96
+  },
+  "b": {
+    "expected_observations": 400,
+    "regime_outcomes": 800,
+    "fit_exceptions": 0,
+    "generation_exceptions": 0,
+    "scored_success": 800
+  },
+  "material_reference_original_prefix_verified": true,
+  "high_resolution_figures": 4,
+  "environment": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "bytecode_disabled": true
+  }
+}

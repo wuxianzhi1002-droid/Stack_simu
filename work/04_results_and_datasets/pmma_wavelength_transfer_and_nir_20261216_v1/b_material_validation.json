@@ -1,0 +1,16 @@
+{
+  "Cu_domain_nm": [
+    187.9,
+    1937.0
+  ],
+  "Cu_max_knot_error": 0.0,
+  "Cu_pchip_linear_max_dn": 0.039611589340768305,
+  "Cu_pchip_linear_max_dk": 0.041235661002491764,
+  "Cu_held_knot_rmse_dn": 0.02788659496895514,
+  "Cu_held_knot_rmse_dk": 0.046554413548208134,
+  "C7980_22C_max_data_error": 2.1720090708221562e-06,
+  "rutile_633_o_e": [
+    2.583580138476016,
+    2.871754392766049
+  ]
+}

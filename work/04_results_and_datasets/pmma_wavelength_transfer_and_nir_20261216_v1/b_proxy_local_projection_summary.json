@@ -1,0 +1,26 @@
+{
+  "proxy_low": {
+    "window": "B_II_Hybrid_UV_NIR_D",
+    "max_projected_film_abs_nm": 48.14232954472978
+  },
+  "proxy_high": {
+    "window": "B_II_Hybrid_UV_NIR_E",
+    "max_projected_film_abs_nm": 119.11811833837844
+  },
+  "Cu_linear": {
+    "window": "B_II_Pure_NIR_D",
+    "max_projected_film_abs_nm": 4.009354176594873
+  },
+  "rutile_o": {
+    "window": "B_II_Pure_NIR_E",
+    "max_projected_film_abs_nm": 141.7004436791274
+  },
+  "rutile_e": {
+    "window": "B_II_Pure_NIR_E",
+    "max_projected_film_abs_nm": 760.8385449380961
+  },
+  "PMMA_extrap": {
+    "window": "B_II_Pure_NIR_E",
+    "max_projected_film_abs_nm": 11.404366364611203
+  }
+}

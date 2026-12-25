@@ -1,0 +1,13 @@
+Built 11 input files & protocol_stage_b_exec_v3.json (exploratory_n=24)
+UV 405nm/OD5 check: {'blue_shift_+0nm': {'4b_EQ99X_sub400_ratio': 3.165501462816811e-05, '4b_pass_lt_1e4': True, '5a_K8_margin_worst_minus5nm_sub400_ratio': 2.3610346044556473e-05, '5a_pass_lt_1e4': True, 'mechanical_bypass_modeled': 2e-05, 'mechanical_bypass_limit': 3.7e-05}, 'blue_shift_-1nm': {'4b_EQ99X_sub400_ratio': 3.1707372386158584e-05, '4b_pass_lt_1e4': True, '5a_K8_margin_worst_minus5nm_sub400_ratio': 2.3606904567242844e-05, '5a_pass_lt_1e4': True, 'mechanical_bypass_modeled': 2e-05, 'mechanical_bypass_limit': 3.7e-05}, 'observation_integration_support_nm': [405.0, 905.0], 'scope': 'Sampled optical model hard support and separate nonzero engineering leakage budget, not absolute dose certification'}
+  5a FS: t_exp_step=20.00 ms, E_avg=784.59 W/m^2 (rel=+0.00e+00), capped=[]
+  5a F1: t_exp_step=20.00 ms, E_avg=784.59 W/m^2 (rel=+0.00e+00), capped=[]
+  5a F3: t_exp_step=18.75 ms, E_avg=784.59 W/m^2 (rel=+0.00e+00), capped=[]
+  5a F4: t_exp_step=20.00 ms, E_avg=784.59 W/m^2 (rel=+0.00e+00), capped=[515]
+  Speckle 4b_K10__broadband: dim=300, min_eig=5.897e-03, sep_frob=0.0000
+  Speckle 4b_same8__broadband: dim=240, min_eig=3.567e-01, sep_frob=0.0000
+  Speckle 5a_K8_margin__FS: dim=160, min_eig=2.598e-02, sep_frob=0.0029
+  Speckle 5a_K8_margin__F1: dim=160, min_eig=1.103e-02, sep_frob=0.0014
+  Speckle 5a_K8_margin__F3: dim=160, min_eig=4.034e-01, sep_frob=0.0000
+  Speckle 5a_K8_margin__F4: dim=160, min_eig=7.161e-01, sep_frob=0.0000
+executed_count=1 skipped_count=0

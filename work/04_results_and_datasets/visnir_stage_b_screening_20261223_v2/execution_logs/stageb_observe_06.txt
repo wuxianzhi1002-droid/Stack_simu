@@ -1,0 +1,10 @@
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+[obs stageb shard=6] 24/162 (M2_T1_Tier2__5a_K8_margin__46)
+[obs stageb shard=6] 48/162 (M4_drift__5a_K8_margin__additive_common__1pm__44)
+[obs stageb shard=6] 72/162 (M4_drift__5a_K8_margin__axis_scale__2pm__44)
+[obs stageb shard=6] 96/162 (M4_drift__5a_K8_margin__channel_independent_zero_mean__5pm__44)
+[obs stageb shard=6] 120/162 (M5_fiber__5a_K8_margin__FS__sp1pct__44)
+[obs stageb shard=6] 144/162 (M5_fiber__5a_K8_margin__F4__sp0pct__44)
+[obs stageb shard=6] 162/162 (M6_4b_src__4b_K10__Halogen_QTH_3200K__46)
+executed_count=162 skipped_count=0

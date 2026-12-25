@@ -1,0 +1,72 @@
+{
+  "key": "M6_4b_src__4b_K10__Xenon_Arc_75W__43",
+  "inputs": {
+    "obs_npz_sha256": "c5d598a9e8190787bbfd2743d1073ad0a0dcbe0d192588a7e41e7ef62a472185",
+    "protocol_sha256": "40aeb97ffb5033df51eafefd3ab56d98f7a7ea780f17ad3da8c19430a7911327",
+    "inputs_manifest_sha256": "60b6e85a4d005dda19d63db71811a991e8e2b62e309f18ed85b14afbe276f283",
+    "plan_sha256": "793a84de5167cef3a4988dafcba7bae83d4357993b94615621760f31fdc35e8e"
+  },
+  "seed": 3649111298,
+  "elapsed_s": 3.3747036000713706,
+  "search_attempts": 1,
+  "de_budget_exhausted_all": true,
+  "de_nfev_total": 2624,
+  "A01": {
+    "parameters": [
+      96.1252451259549,
+      -0.00038378133472783196,
+      0.006826902284299954,
+      37.20620614866172,
+      2.2994021422412887,
+      53.55864826428278,
+      44.01848740972942,
+      4.0571572624322
+    ],
+    "source": "DE",
+    "trf_accepted": true,
+    "trf_status": 2,
+    "used_fallback": false,
+    "rmse_weighted": 0.14938221833652626,
+    "raw_rms": 0.001493900026574074,
+    "refined_rms": 0.14938221833652626,
+    "refinement_peak": null,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "P2p0": {
+    "parameters": [
+      96.12523836422862,
+      -0.0003837498167294393,
+      0.006826333544401189,
+      36.99177396329611,
+      2.376737167617828,
+      53.67586076908776,
+      44.03250503614494,
+      4.057169923018671
+    ],
+    "source": "A01_best",
+    "trf_accepted": true,
+    "trf_status": 4,
+    "used_fallback": false,
+    "rmse_map": 0.164556329687835,
+    "raw_rms": 0.0014998047526712907,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

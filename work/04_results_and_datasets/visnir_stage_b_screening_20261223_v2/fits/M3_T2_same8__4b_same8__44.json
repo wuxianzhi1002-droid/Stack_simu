@@ -1,0 +1,102 @@
+{
+  "key": "M3_T2_same8__4b_same8__44",
+  "inputs": {
+    "obs_npz_sha256": "51f1467d1ddd3162f222dfece082ee0baf90bf3657d69e774753b9ccf877e2f2",
+    "protocol_sha256": "e9274b5b72c2414e57002b42101434bfc4761d3f788e54592b5aa47c5996b8f3",
+    "inputs_manifest_sha256": "4460418e4c03190ccb8a5375354e520cf170a99f07fc1737518f596b467547a4",
+    "plan_sha256": "3e99d355da130bcd7c83ad214eae64e1a57cc0d563a7df689119d18fc9282655",
+    "source_sha256": "66f9d583c3e1281accf0eb81c68b9c8ed2eee8fa0b6822a3776c61a7dc83ef01"
+  },
+  "seed": 3858544267,
+  "elapsed_s": 6.579980800161138,
+  "search_attempts": 1,
+  "de_budget_exhausted_all": true,
+  "de_nfev_total": 2624,
+  "de_attempts": [
+    {
+      "nfev": 2624,
+      "nit": 40,
+      "success": false,
+      "message": "Maximum number of iterations has been exceeded.",
+      "best_energy": 0.00029938167323520444,
+      "budget_exhausted": true
+    }
+  ],
+  "A01": {
+    "parameters": [
+      91.51379814103474,
+      -0.0008130863721315147,
+      0.011702933895257348,
+      17.914269641356675,
+      4.293592716177244,
+      23.022572141407466,
+      23.22353484238809,
+      0.03169621744229343
+    ],
+    "source": "DE",
+    "trf_accepted": true,
+    "trf_status": 4,
+    "used_fallback": false,
+    "rmse_weighted": 0.12497855547079043,
+    "raw_rms": 0.0012498002288967457,
+    "refined_rms": 0.12497855547079043,
+    "refinement_peak": null,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "top_3": [
+      {
+        "source": "DE",
+        "start": [
+          91.51410615535679,
+          -0.0008130424679079507,
+          0.011702695341825086,
+          10.000000000000002,
+          4.44165963975193,
+          30.438214024990195,
+          22.823727376341235,
+          0.03171509426191949
+        ],
+        "parameters": [
+          91.51379814103474,
+          -0.0008130863721315147,
+          0.011702933895257348,
+          17.914269641356675,
+          4.293592716177244,
+          23.022572141407466,
+          23.22353484238809,
+          0.03169621744229343
+        ],
+        "rmse": 0.12497855547079043,
+        "chi2": 1.249571146205235,
+        "nfev": 14,
+        "njev": 13,
+        "status": 4,
+        "optimality": 0.001604214077198351,
+        "success": true,
+        "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+        "active_mask": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw_rms": 0.0012498002288967457,
+        "used_fallback": false
+      }
+    ],
+    "winner_nfev": 14,
+    "winner_message": "Both `ftol` and `xtol` termination conditions are satisfied."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "flat_405_to_900_sub400": 0.0,
+  "flat_350_to_950_longpass_only_sub400": 0.0016445316357061993,
+  "note": "Flat bin density; channel LSF resides downstream of this irradiance plane."
+}

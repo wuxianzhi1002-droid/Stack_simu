@@ -1,0 +1,44 @@
+{
+  "key": "M4_drift__4b_K10__additive_common__2pm__32",
+  "inputs": {
+    "obs_npz_sha256": "10a3afd96cf4c6b9a4efd753dbef0dbd4ace26f90987862ab6cf14dd9885c43b",
+    "protocol_sha256": "40aeb97ffb5033df51eafefd3ab56d98f7a7ea780f17ad3da8c19430a7911327",
+    "inputs_manifest_sha256": "60b6e85a4d005dda19d63db71811a991e8e2b62e309f18ed85b14afbe276f283",
+    "plan_sha256": "793a84de5167cef3a4988dafcba7bae83d4357993b94615621760f31fdc35e8e"
+  },
+  "seed": 2098443865,
+  "elapsed_s": 6.734537499956787,
+  "search_attempts": 1,
+  "de_budget_exhausted_all": true,
+  "de_nfev_total": 2624,
+  "A01": {
+    "parameters": [
+      99.99010164298619,
+      0.011310858625619855,
+      -0.011516539409476901,
+      45.22742827251022,
+      11.89601722608182,
+      65.30836217170074,
+      20.48462617576655,
+      8.902671870172012
+    ],
+    "source": "DE",
+    "trf_accepted": true,
+    "trf_status": 2,
+    "used_fallback": false,
+    "rmse_weighted": 0.11434864520524658,
+    "raw_rms": 0.0011434992118984175,
+    "refined_rms": 0.11434864520524658,
+    "refinement_peak": null,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

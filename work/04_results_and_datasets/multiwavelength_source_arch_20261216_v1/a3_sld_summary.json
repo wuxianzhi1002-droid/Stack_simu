@@ -1,0 +1,594 @@
+{
+  "elapsed_s": 111.88843189994805,
+  "commercial_sld_catalog": [
+    {
+      "band": "UV (<380 nm)",
+      "availability": "None (commercial gap)",
+      "center_nm": "N/A",
+      "fwhm_nm": "N/A",
+      "power_mW": 0.0,
+      "notes": "No mainstream CW commercial SLD below 380 nm"
+    },
+    {
+      "band": "Blue-Violet (~405 nm)",
+      "availability": "Rare / niche GaN SLD",
+      "center_nm": "395-420",
+      "fwhm_nm": "4-8",
+      "power_mW": 3.0,
+      "notes": "Narrower spectrum, higher cost/degradation risk"
+    },
+    {
+      "band": "Red / NIR (650-1050 nm)",
+      "availability": "Mainstream GaAs/InGaAs",
+      "center_nm": "650,685,780,830,850,930,980,1050",
+      "fwhm_nm": "15-50",
+      "power_mW": 10.0,
+      "notes": "Mature fiber-coupled SLD modules"
+    },
+    {
+      "band": "Telecom NIR (1250-1650 nm)",
+      "availability": "Mainstream InP SLD",
+      "center_nm": "1280,1310,1450,1550,1625",
+      "fwhm_nm": "30-70",
+      "power_mW": 15.0,
+      "notes": "Mature high-power fiber SLD; requires InGaAs array"
+    }
+  ],
+  "opt250_pmma_dopt_k10_nm": [
+    292.0,
+    308.0,
+    312.0,
+    360.0,
+    372.0,
+    380.0,
+    388.0,
+    532.0,
+    578.0,
+    590.0
+  ],
+  "band_crlb": [
+    {
+      "config": "4b_Opt250_Frozen_K10",
+      "detector_type": "uv_si_nir",
+      "wl_min_nm": 289.0,
+      "wl_max_nm": 597.0,
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "cond_scaled": 648.2354549076128,
+      "jac_step_halving": 3.621904850282598e-08,
+      "rho_PMMA_PSS": -0.15165437763751904,
+      "rho_PSS_SOC": -0.41014257970523443,
+      "rho_PMMA_SOC": -0.8359895887988598,
+      "crlb8_gap_nm": 7.494057240919953e-05,
+      "crlb8_beta_x_deg": 4.434512318080559e-09,
+      "crlb8_beta_y_deg": 4.18456125074047e-09,
+      "crlb8_PMMA_nm": 0.00031227249255352406,
+      "crlb8_PSS_nm": 0.0001934777382926043,
+      "crlb8_SOC_nm": 0.0003101160521991693,
+      "crlb8_TiO2_nm": 3.465653615782806e-05,
+      "crlb8_dz_arm_nm": 6.076166521072152e-05
+    },
+    {
+      "config": "4b_Opt250_PMMA_Dopt_K10",
+      "detector_type": "uv_si_nir",
+      "wl_min_nm": 292.0,
+      "wl_max_nm": 590.0,
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        312.0,
+        360.0,
+        372.0,
+        380.0,
+        388.0,
+        532.0,
+        578.0,
+        590.0
+      ],
+      "cond_scaled": 634.3691569293272,
+      "jac_step_halving": 3.596370331758735e-08,
+      "rho_PMMA_PSS": -0.0715616612138,
+      "rho_PSS_SOC": -0.4925618910651494,
+      "rho_PMMA_SOC": -0.8295485651536642,
+      "crlb8_gap_nm": 6.793815746069635e-05,
+      "crlb8_beta_x_deg": 4.415912625534293e-09,
+      "crlb8_beta_y_deg": 4.299522159783189e-09,
+      "crlb8_PMMA_nm": 0.00030517721113774575,
+      "crlb8_PSS_nm": 0.0001992010884162951,
+      "crlb8_SOC_nm": 0.00032268649670413814,
+      "crlb8_TiO2_nm": 3.404791115008079e-05,
+      "crlb8_dz_arm_nm": 4.549047922032681e-05
+    },
+    {
+      "config": "4a_VisNIR_405_1050_SLD_K10",
+      "detector_type": "uv_si_nir",
+      "wl_min_nm": 405.0,
+      "wl_max_nm": 1050.0,
+      "wavelengths_nm": [
+        405.0,
+        408.0,
+        412.0,
+        650.0,
+        685.0,
+        780.0,
+        830.0,
+        850.0,
+        980.0,
+        1050.0
+      ],
+      "cond_scaled": 452.116843817337,
+      "jac_step_halving": 3.3573011998587966e-08,
+      "rho_PMMA_PSS": -0.5750031072451514,
+      "rho_PSS_SOC": -0.6983769426165353,
+      "rho_PMMA_SOC": -0.1796923301404515,
+      "crlb8_gap_nm": 0.00014924036757043557,
+      "crlb8_beta_x_deg": 6.124258042778259e-09,
+      "crlb8_beta_y_deg": 6.194130827130687e-09,
+      "crlb8_PMMA_nm": 0.00032328404885408816,
+      "crlb8_PSS_nm": 0.00046932302285496836,
+      "crlb8_SOC_nm": 0.0003781617895777112,
+      "crlb8_TiO2_nm": 4.1974460170776614e-05,
+      "crlb8_dz_arm_nm": 4.972787219711764e-05
+    },
+    {
+      "config": "4a_VisNIR_400_1050_Full_K10",
+      "detector_type": "uv_si_nir",
+      "wl_min_nm": 401.0,
+      "wl_max_nm": 1050.0,
+      "wavelengths_nm": [
+        401.0,
+        405.0,
+        435.0,
+        488.0,
+        532.0,
+        597.0,
+        685.0,
+        780.0,
+        940.0,
+        1050.0
+      ],
+      "cond_scaled": 623.7328266378777,
+      "jac_step_halving": 3.858174189706828e-08,
+      "rho_PMMA_PSS": -0.740554241595049,
+      "rho_PSS_SOC": -0.7445572771398538,
+      "rho_PMMA_SOC": 0.1055272082747217,
+      "crlb8_gap_nm": 0.00011281694743821619,
+      "crlb8_beta_x_deg": 5.261753741868928e-09,
+      "crlb8_beta_y_deg": 5.04380501146056e-09,
+      "crlb8_PMMA_nm": 0.0004171473223120438,
+      "crlb8_PSS_nm": 0.000640395634672215,
+      "crlb8_SOC_nm": 0.00042662652570291977,
+      "crlb8_TiO2_nm": 4.321429199096912e-05,
+      "crlb8_dz_arm_nm": 6.934192902187448e-05
+    },
+    {
+      "config": "4a_NIR_650_1600_SLD_K10",
+      "detector_type": "ingaas",
+      "wl_min_nm": 650.0,
+      "wl_max_nm": 1550.0,
+      "wavelengths_nm": [
+        650.0,
+        685.0,
+        780.0,
+        830.0,
+        850.0,
+        980.0,
+        1050.0,
+        1280.0,
+        1310.0,
+        1550.0
+      ],
+      "cond_scaled": 3522.1762592728232,
+      "jac_step_halving": 3.660497739139718e-08,
+      "rho_PMMA_PSS": -0.9344926800780597,
+      "rho_PSS_SOC": 0.9149491487872596,
+      "rho_PMMA_SOC": -0.9985510162815011,
+      "crlb8_gap_nm": 0.0006124104642143115,
+      "crlb8_beta_x_deg": 9.519963794680362e-09,
+      "crlb8_beta_y_deg": 9.508186478627456e-09,
+      "crlb8_PMMA_nm": 0.005378260614996728,
+      "crlb8_PSS_nm": 0.000978664155479725,
+      "crlb8_SOC_nm": 0.004502663445185038,
+      "crlb8_TiO2_nm": 0.00034399319276696153,
+      "crlb8_dz_arm_nm": 7.508766479062681e-05
+    }
+  ],
+  "pixel_snr_fellgett": [
+    {
+      "arch": "H1_EQ99X_Mono_20s",
+      "t_total_s": 20.0,
+      "n_pzt_steps": 40,
+      "dt_step_s": 0.5,
+      "detector": "5x UV-Si PD + 24-bit TIA (1 GOhm)",
+      "min_signal_e_per_step": 41315723.512882955,
+      "max_signal_e_per_step": 117799013.05806883,
+      "readout_noise_e_eff": 34157.902821353586,
+      "mean_readout_var_frac": 0.9374580123637287,
+      "min_channel_amp_snr": 1259.7960826655083,
+      "mean_channel_amp_snr": 2526.430199565598,
+      "fellgett_broadband_shot_e": 0.0,
+      "pixel_fullwell_note": "PD TIA well=3.12e+10 e- (0 sat)"
+    },
+    {
+      "arch": "FTS_Broadband_20s_Ref",
+      "t_total_s": 20.0,
+      "n_pzt_steps": 200000,
+      "dt_step_s": 0.0001,
+      "detector": "5x UV-Si PD + 16/24-bit TIA",
+      "min_signal_e_per_step": 182981479.8030703,
+      "max_signal_e_per_step": 182981479.8030703,
+      "readout_noise_e_eff": 1000.0,
+      "mean_readout_var_frac": 0.01,
+      "min_channel_amp_snr": 238.85552468226285,
+      "mean_channel_amp_snr": 488.1698264001852,
+      "fellgett_broadband_shot_e": 36596295960614.06,
+      "pixel_fullwell_note": "Single PD absorbs entire 200-600 nm DC (Fellgett shot penalty on UV bins)"
+    },
+    {
+      "arch": "4b_EQ99X_Spec_20s_sCMOS",
+      "t_total_s": 20.0,
+      "n_pzt_steps": 8,
+      "dt_step_s": 2.5,
+      "detector": "UV-sCMOS (100ke- well, 1ms x 2500 subframes/step)",
+      "min_signal_e_per_step": 241008387.1584839,
+      "max_signal_e_per_step": 687160909.5054015,
+      "readout_noise_e_eff": 150.01666574084362,
+      "mean_readout_var_frac": 5.5998940222120085e-05,
+      "min_channel_amp_snr": 23189.72746703062,
+      "mean_channel_amp_snr": 33383.242509431315,
+      "fellgett_broadband_shot_e": 0.0,
+      "pixel_fullwell_note": "Subframe peak=5.12e+05 e- vs well=1.0e+05 e- (SAT)"
+    },
+    {
+      "arch": "4b_EQ99X_Spec_2s_NMOS",
+      "t_total_s": 2.0,
+      "n_pzt_steps": 8,
+      "dt_step_s": 0.25,
+      "detector": "High-well NMOS/CMOS linear array (50Me- well, 10 subframes)",
+      "min_signal_e_per_step": 24100838.71584839,
+      "max_signal_e_per_step": 68716090.95054014,
+      "readout_noise_e_eff": 47.43943507252168,
+      "mean_readout_var_frac": 5.5998940222120085e-05,
+      "min_channel_amp_snr": 7333.235711438399,
+      "mean_channel_amp_snr": 10556.708201155801,
+      "fellgett_broadband_shot_e": 0.0,
+      "pixel_fullwell_note": "Subframe peak=1.28e+07 e- vs well=5.0e+07 e- (OK)"
+    },
+    {
+      "arch": "4b_EQ99X_Spec_1s_sCMOS",
+      "t_total_s": 1.0,
+      "n_pzt_steps": 8,
+      "dt_step_s": 0.125,
+      "detector": "UV-sCMOS (100ke- well, 1ms x 125 subframes/step)",
+      "min_signal_e_per_step": 12050419.357924195,
+      "max_signal_e_per_step": 34358045.47527007,
+      "readout_noise_e_eff": 33.544746235439014,
+      "mean_readout_var_frac": 5.5998940222120085e-05,
+      "min_channel_amp_snr": 5185.380699597449,
+      "mean_channel_amp_snr": 7464.719956044907,
+      "fellgett_broadband_shot_e": 0.0,
+      "pixel_fullwell_note": "Subframe peak=5.12e+05 e- vs well=1.0e+05 e- (SAT)"
+    },
+    {
+      "arch": "4a_SLD_Spec_0p2s_ShotDom",
+      "t_total_s": 0.2,
+      "n_pzt_steps": 8,
+      "dt_step_s": 0.025,
+      "detector": "UV-sCMOS / NMOS array (50 subframes/step)",
+      "min_signal_e_per_step": 16626460758.781862,
+      "max_signal_e_per_step": 47405212870.65187,
+      "readout_noise_e_eff": 21.2143819141638,
+      "mean_readout_var_frac": 1.6233843882742405e-08,
+      "min_channel_amp_snr": 193082.62082023305,
+      "mean_channel_amp_snr": 281527.40294078627,
+      "fellgett_broadband_shot_e": 0.0,
+      "pixel_fullwell_note": "Shot-noise dominated (>99.9%) at 0.2 s total acquisition (100x faster than H1)"
+    }
+  ],
+  "kohler_speckle": {
+    "c24_entrance_aperture_mm": 1.0,
+    "sample_na": 0.0125,
+    "etendue_per_roi_mm2_sr": 1.5421256876702127e-05,
+    "etendue_5roi_mm2_sr": 7.710628438351063e-05,
+    "frozen_port1_nominal_etendue_mm2_sr": 4.96004e-05,
+    "sld_coherence_lengths": [
+      {
+        "wl_nm": 405.0,
+        "sld_fwhm_nm": 6.0,
+        "lc_raw_um": 27.337500000000002,
+        "lc_spec_0p05nm_mm": 3.2805
+      },
+      {
+        "wl_nm": 685.0,
+        "sld_fwhm_nm": 20.0,
+        "lc_raw_um": 23.46125,
+        "lc_spec_0p05nm_mm": 9.3845
+      },
+      {
+        "wl_nm": 850.0,
+        "sld_fwhm_nm": 35.0,
+        "lc_raw_um": 20.642857142857142,
+        "lc_spec_0p05nm_mm": 14.45
+      },
+      {
+        "wl_nm": 1310.0,
+        "sld_fwhm_nm": 50.0,
+        "lc_raw_um": 34.322,
+        "lc_spec_0p05nm_mm": 34.321999999999996
+      }
+    ],
+    "speckle_requirement": "Single-mode fiber / chip SLD has M^2 ~ 1 spatial coherence across the Kohler entrance; after 0.05 nm spectrometer dispersion, L_c increases from 10-35 um to 3.3-34 mm (>> 200 um cavity OPD). Without spatial scrambling, static spatial speckle contrast approaches ~100% across sub-apertures or 7-21% in MMF; to suppress speckle contrast below 1% (0.3%), a rotating diffuser / piezo fiber scrambler must generate N_indep >= 10,000 (111,000) independent spatial/angular modes per step (feasible via >10 kHz scrambler over 25-250 ms step)."
+  },
+  "mc_groups": [
+    {
+      "route": "4a_VisNIR_405_1050_SLD",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 2.5513774966867686,
+      "max_film_abs_median_nm": 8.125253702561672,
+      "PMMA_abs_median_nm": 4.819241157467943,
+      "PSS_abs_median_nm": 6.967759773643972,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.15,
+      "geom_wilson_95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4a_VisNIR_405_1050_SLD",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 1.8595547457920247,
+      "max_film_abs_median_nm": 0.8709603439771065,
+      "PMMA_abs_median_nm": 0.6113577312487735,
+      "PSS_abs_median_nm": 0.2261542909207952,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "four_film_lt1_rate": 0.7,
+      "four_film_lt1_wilson_95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "four_film_lt1_and_geom_rate": 0.2,
+      "strict_pass_rate": 0.1,
+      "strict_wilson_95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ]
+    },
+    {
+      "route": "4a_VisNIR_405_1050_Speckle3pct",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 2.068627057319361,
+      "max_film_abs_median_nm": 8.221064652920656,
+      "PMMA_abs_median_nm": 5.10359766305541,
+      "PSS_abs_median_nm": 6.967759773644841,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.25,
+      "geom_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4a_VisNIR_405_1050_Speckle3pct",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 1.6872392745952425,
+      "max_film_abs_median_nm": 0.8415352720742817,
+      "PMMA_abs_median_nm": 0.6649774429331377,
+      "PSS_abs_median_nm": 0.27811665114998707,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.35,
+      "geom_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ],
+      "four_film_lt1_rate": 0.75,
+      "four_film_lt1_wilson_95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "four_film_lt1_and_geom_rate": 0.3,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ]
+    },
+    {
+      "route": "4a_NIR_650_1600_SLD",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 3.08794911852317,
+      "max_film_abs_median_nm": 10.994278778151493,
+      "PMMA_abs_median_nm": 6.337804125894948,
+      "PSS_abs_median_nm": 5.986654324916086,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4a_NIR_650_1600_SLD",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 2.2986117691914387,
+      "max_film_abs_median_nm": 1.5517350736101596,
+      "PMMA_abs_median_nm": 1.2272437414704704,
+      "PSS_abs_median_nm": 0.7406303379107992,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "four_film_lt1_rate": 0.35,
+      "four_film_lt1_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ],
+      "four_film_lt1_and_geom_rate": 0.1,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4b_Opt250_EQ99X_Spec_2s",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.6453130473929036,
+      "max_film_abs_median_nm": 2.549952835813327,
+      "PMMA_abs_median_nm": 0.8124214884730989,
+      "PSS_abs_median_nm": 1.8157270580970075,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.75,
+      "geom_wilson_95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.05,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4b_Opt250_EQ99X_Spec_2s",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.4312537951918216,
+      "max_film_abs_median_nm": 0.579884418959022,
+      "PMMA_abs_median_nm": 0.41223604224605026,
+      "PSS_abs_median_nm": 0.2981845696226584,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "four_film_lt1_rate": 0.95,
+      "four_film_lt1_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "four_film_lt1_and_geom_rate": 0.75,
+      "strict_pass_rate": 0.35,
+      "strict_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ]
+    },
+    {
+      "route": "4b_Opt250_PMMA_Dopt_2s",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.6695869966151236,
+      "max_film_abs_median_nm": 2.245189651819211,
+      "PMMA_abs_median_nm": 0.4875107536964549,
+      "PSS_abs_median_nm": 1.8644885746399047,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.05,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "route": "4b_Opt250_PMMA_Dopt_2s",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.45156601961338083,
+      "max_film_abs_median_nm": 0.5651906565691922,
+      "PMMA_abs_median_nm": 0.41289219585803316,
+      "PSS_abs_median_nm": 0.2855066324392084,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.95,
+      "four_film_lt1_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.35,
+      "strict_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ]
+    }
+  ]
+}

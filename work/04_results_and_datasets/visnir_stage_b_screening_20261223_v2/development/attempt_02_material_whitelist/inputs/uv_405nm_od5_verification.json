@@ -1,0 +1,23 @@
+{
+  "blue_shift_+0nm": {
+    "4b_EQ99X_sub400_ratio": 3.165501462816811e-05,
+    "4b_pass_lt_1e4": true,
+    "5a_K8_margin_worst_minus5nm_sub400_ratio": 2.3610346044556473e-05,
+    "5a_pass_lt_1e4": true,
+    "mechanical_bypass_modeled": 2e-05,
+    "mechanical_bypass_limit": 3.7e-05
+  },
+  "blue_shift_-1nm": {
+    "4b_EQ99X_sub400_ratio": 3.1707372386158584e-05,
+    "4b_pass_lt_1e4": true,
+    "5a_K8_margin_worst_minus5nm_sub400_ratio": 2.3606904567242844e-05,
+    "5a_pass_lt_1e4": true,
+    "mechanical_bypass_modeled": 2e-05,
+    "mechanical_bypass_limit": 3.7e-05
+  },
+  "observation_integration_support_nm": [
+    405.0,
+    905.0
+  ],
+  "scope": "Sampled optical model hard support and separate nonzero engineering leakage budget, not absolute dose certification"
+}

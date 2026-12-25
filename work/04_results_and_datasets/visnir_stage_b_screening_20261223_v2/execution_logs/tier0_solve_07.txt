@@ -1,0 +1,9 @@
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+[fit tier0 s=7] 1/6 T0__4b_K10__T0_C2_cal__07 rms=2.83e-13 qd=4.74e-13 trf=True t=6.8s
+[fit tier0 s=7] 2/6 T0__4b_K10__T0_C3_plus__07 rms=2.57e-05 qd=4.80e-13 trf=True t=6.7s
+[fit tier0 s=7] 3/6 T0__4b_K10__T0_C3_minus__07 rms=2.58e-05 qd=4.65e-13 trf=True t=4.9s
+[fit tier0 s=7] 4/6 T0__5a_K8_margin__T0_C2_cal__07 rms=1.38e-10 qd=5.98e-12 trf=True t=61.8s
+[fit tier0 s=7] 5/6 T0__5a_K8_margin__T0_C3_plus__07 rms=4.10e-04 qd=5.95e-12 trf=True t=32.5s
+[fit tier0 s=7] 6/6 T0__5a_K8_margin__T0_C3_minus__07 rms=4.62e-04 qd=5.83e-12 trf=True t=16.8s
+executed_count=6 skipped_count=0 failed_count=0

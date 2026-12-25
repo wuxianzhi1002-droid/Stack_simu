@@ -1,0 +1,4624 @@
+{
+  "summary": {
+    "same8": {
+      "scheduled": 24,
+      "matched": 24,
+      "max_relative_difference": 3.9623859748871837e-13
+    },
+    "cross": {
+      "scheduled": 48,
+      "matched": 48,
+      "max_relative_difference": 2.6645352591003757e-15
+    }
+  },
+  "cases": {
+    "M3_T2_Tier1__5a_K8_margin__00": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__00",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.516634833734136e-08,
+        5.531870677062791e-08,
+        5.4897710640388e-08,
+        5.532710306950915e-08,
+        5.486150026608901e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.521274421718075e-08,
+        3.5387699531394675e-08,
+        3.4890028473210036e-08,
+        3.539776439692751e-08,
+        3.484455434418643e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8103913201.364118,
+      "inverse_trace_mean_roi_5a": 8103913201.36413,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.8174568181475,
+        784.8174568181475,
+        784.8174568181475,
+        784.8174568181475,
+        784.8174568181475
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42272330258398216,
+        0.42272330258398216,
+        0.42272330258398216,
+        0.42272330258398216,
+        0.42272330258398216
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.996131010584987,
+        1.996131010584987,
+        1.996131010584987,
+        1.996131010584987,
+        1.996131010584987
+      ],
+      "effective_weighted_fisher_trace_4b": 3001460.483612288,
+      "effective_weighted_fisher_trace_5a": 2229516.333181983,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7428104902113313
+    },
+    "M3_T2_Tier1__5a_K8_margin__01": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__01",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.295221389671661e-08,
+        5.3667031854049656e-08,
+        5.262136114638018e-08,
+        5.270773317904957e-08,
+        5.3303790828980496e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.419750180681738e-08,
+        3.403261298070895e-08,
+        3.370794278053108e-08,
+        3.402872495960703e-08,
+        3.419612779624982e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8295388557.918271,
+      "inverse_trace_mean_roi_5a": 8295388557.918277,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3130397239495,
+        784.3130397239495,
+        784.3130397239495,
+        784.3130397239495,
+        784.3130397239495
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4332361510343512,
+        0.4332361510343512,
+        0.4332361510343512,
+        0.4332361510343512,
+        0.4332361510343512
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.045066416875965,
+        2.045066416875965,
+        2.045066416875965,
+        2.045066416875965,
+        2.045066416875965
+      ],
+      "effective_weighted_fisher_trace_4b": 2426971.3860557624,
+      "effective_weighted_fisher_trace_5a": 2286683.353962103,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9421962562477297
+    },
+    "M3_T2_Tier1__5a_K8_margin__02": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__02",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.7329966551693863e-08,
+        4.7777212569188644e-08,
+        4.760089081664828e-08,
+        4.7407247039495874e-08,
+        4.73749830540769e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.9332077213377614e-08,
+        2.963045461596234e-08,
+        2.9066339260579716e-08,
+        2.9450992514766358e-08,
+        2.9220439176320566e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9312348834.730406,
+      "inverse_trace_mean_roi_5a": 9312348834.730415,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.2538623992098,
+        785.2538623992098,
+        785.2538623992098,
+        785.2538623992098,
+        785.2538623992098
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4538947725829454,
+        0.4538947725829454,
+        0.4538947725829454,
+        0.4538947725829454,
+        0.4538947725829454
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.1414220618989144,
+        2.1414220618989144,
+        2.1414220618989144,
+        2.1414220618989144,
+        2.1414220618989144
+      ],
+      "effective_weighted_fisher_trace_4b": 1842830.4442867541,
+      "effective_weighted_fisher_trace_5a": 1696164.510804948,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9204126815158128
+    },
+    "M3_T2_Tier1__5a_K8_margin__03": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__03",
+      "max_relative_difference": 8.881784197001252e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.43616707990214e-08,
+        5.458304962917146e-08,
+        5.390211170131262e-08,
+        5.4415818164810434e-08,
+        5.430217618951363e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.4805618168385284e-08,
+        3.4440084455805584e-08,
+        3.5304892925052883e-08,
+        3.4733527567556335e-08,
+        3.4881334401626827e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8082923695.808484,
+      "inverse_trace_mean_roi_5a": 8082923695.808492,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.586658167901,
+        784.586658167901,
+        784.586658167901,
+        784.586658167901,
+        784.586658167901
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4264157710019982,
+        0.4264157710019982,
+        0.4264157710019982,
+        0.4264157710019982,
+        0.4264157710019982
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0140581101277957,
+        2.0140581101277957,
+        2.0140581101277957,
+        2.0140581101277957,
+        2.0140581101277957
+      ],
+      "effective_weighted_fisher_trace_4b": 3130075.6705237073,
+      "effective_weighted_fisher_trace_5a": 2473212.4507021103,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7901446198226594
+    },
+    "M3_T2_Tier1__5a_K8_margin__04": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__04",
+      "max_relative_difference": 8.881784197001252e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.331856133358812e-08,
+        5.332213878982625e-08,
+        5.3313627085646824e-08,
+        5.2645688220283855e-08,
+        5.298345863651711e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.289311719634785e-08,
+        3.2913819282952274e-08,
+        3.287236715369794e-08,
+        3.234797443991858e-08,
+        3.341146560218602e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8463257380.561116,
+      "inverse_trace_mean_roi_5a": 8463257380.561124,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.458660769332,
+        785.458660769332,
+        785.458660769332,
+        785.458660769332,
+        785.458660769332
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4418047862143779,
+        0.4418047862143779,
+        0.4418047862143779,
+        0.4418047862143779,
+        0.4418047862143779
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.085821900023198,
+        2.085821900023198,
+        2.085821900023198,
+        2.085821900023198,
+        2.085821900023198
+      ],
+      "effective_weighted_fisher_trace_4b": 2656307.9437554195,
+      "effective_weighted_fisher_trace_5a": 2194204.1895669033,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8260353227212031
+    },
+    "M3_T2_Tier1__5a_K8_margin__05": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__05",
+      "max_relative_difference": 1.7763568394002505e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.492216221497152e-08,
+        5.4927022481150964e-08,
+        5.486102942360448e-08,
+        5.492444919885738e-08,
+        5.4919620734508196e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.434101144879738e-08,
+        3.452396259210276e-08,
+        3.414185625752602e-08,
+        3.435407959827999e-08,
+        3.432785477598999e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8237008876.912005,
+      "inverse_trace_mean_roi_5a": 8237008876.912021,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.841626185993,
+        784.841626185993,
+        784.841626185993,
+        784.841626185993,
+        784.841626185993
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4193912116232612,
+        0.4193912116232612,
+        0.4193912116232612,
+        0.4193912116232612,
+        0.4193912116232612
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9801936251640693,
+        1.9801936251640693,
+        1.9801936251640693,
+        1.9801936251640693,
+        1.9801936251640693
+      ],
+      "effective_weighted_fisher_trace_4b": 2866875.2430181894,
+      "effective_weighted_fisher_trace_5a": 2378614.0460692304,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8296887183570195
+    },
+    "M3_T2_Tier1__5a_K8_margin__06": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__06",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.847385438768429e-08,
+        4.860397429516277e-08,
+        4.8502961353660295e-08,
+        4.8559951405306106e-08,
+        4.846789472185048e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.9828907236098875e-08,
+        3.05085593478171e-08,
+        2.9445063309501822e-08,
+        3.0319863403343036e-08,
+        2.9494539394699297e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9150733760.637163,
+      "inverse_trace_mean_roi_5a": 9150733760.637175,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.1580806524597,
+        784.1580806524597,
+        784.1580806524597,
+        784.1580806524597,
+        784.1580806524597
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4468995940414625,
+        0.4468995940414625,
+        0.4468995940414625,
+        0.4468995940414625,
+        0.4468995940414625
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.109041118901137,
+        2.109041118901137,
+        2.109041118901137,
+        2.109041118901137,
+        2.109041118901137
+      ],
+      "effective_weighted_fisher_trace_4b": 2004794.70713986,
+      "effective_weighted_fisher_trace_5a": 1619276.8631969928,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8077020841236826
+    },
+    "M3_T2_Tier1__5a_K8_margin__07": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__07",
+      "max_relative_difference": 2.6645352591003757e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.3436809828851556e-08,
+        5.3289609416170594e-08,
+        5.301824767245481e-08,
+        5.345720249453563e-08,
+        5.333131264090793e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.3445042337715927e-08,
+        3.2998522272215885e-08,
+        3.3535599706043755e-08,
+        3.330806421845162e-08,
+        3.352629731564033e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8430073303.924112,
+      "inverse_trace_mean_roi_5a": 8430073303.924135,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3947710178919,
+        784.3947710178919,
+        784.3947710178919,
+        784.3947710178919,
+        784.3947710178919
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42210790285483535,
+        0.42210790285483535,
+        0.42210790285483535,
+        0.42210790285483535,
+        0.42210790285483535
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9923236547052403,
+        1.9923236547052403,
+        1.9923236547052403,
+        1.9923236547052403,
+        1.9923236547052403
+      ],
+      "effective_weighted_fisher_trace_4b": 2313786.87128614,
+      "effective_weighted_fisher_trace_5a": 1864468.766155255,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.805808343583034
+    },
+    "M3_T2_Tier1__5a_K8_margin__08": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__08",
+      "max_relative_difference": 2.4424906541753444e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.0627352197856124e-08,
+        5.068787589745841e-08,
+        5.008992470689807e-08,
+        5.0650367889802197e-08,
+        5.06015143960855e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.089643135935645e-08,
+        3.0956206781349204e-08,
+        3.102420087759961e-08,
+        3.089498880645841e-08,
+        3.089896989341104e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8901068974.27869,
+      "inverse_trace_mean_roi_5a": 8901068974.278711,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        783.6903480655818,
+        783.6903480655818,
+        783.6903480655818,
+        783.6903480655818,
+        783.6903480655818
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4317411569969092,
+        0.4317411569969092,
+        0.4317411569969092,
+        0.4317411569969092,
+        0.4317411569969092
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.038422669198054,
+        2.038422669198054,
+        2.038422669198054,
+        2.038422669198054,
+        2.038422669198054
+      ],
+      "effective_weighted_fisher_trace_4b": 1815732.1229726765,
+      "effective_weighted_fisher_trace_5a": 1991564.391749287,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.096838221096591
+    },
+    "M3_T2_Tier1__5a_K8_margin__09": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__09",
+      "max_relative_difference": 2.220446049250313e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.082818317383451e-08,
+        5.108128897771846e-08,
+        5.030855502878342e-08,
+        5.106218434476727e-08,
+        5.039452257978209e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.0725217393593055e-08,
+        3.091994467191759e-08,
+        3.0252613603416516e-08,
+        3.0913056983046485e-08,
+        3.032865742434129e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9000783257.490778,
+      "inverse_trace_mean_roi_5a": 9000783257.490799,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.24806866367,
+        785.24806866367,
+        785.24806866367,
+        785.24806866367,
+        785.24806866367
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.43979701853761005,
+        0.43979701853761005,
+        0.43979701853761005,
+        0.43979701853761005,
+        0.43979701853761005
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.075637037666667,
+        2.075637037666667,
+        2.075637037666667,
+        2.075637037666667,
+        2.075637037666667
+      ],
+      "effective_weighted_fisher_trace_4b": 1775737.5348335735,
+      "effective_weighted_fisher_trace_5a": 1897777.1135812453,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0687261356781026
+    },
+    "M3_T2_Tier1__5a_K8_margin__10": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__10",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.9575041816315835e-08,
+        4.95884045225485e-08,
+        4.956197631267394e-08,
+        4.9489761605380206e-08,
+        5.0925989839748704e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.088380893137075e-08,
+        3.0880861935013024e-08,
+        3.0886815940848974e-08,
+        3.118545809860117e-08,
+        3.088410839996116e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8897908934.744675,
+      "inverse_trace_mean_roi_5a": 8897908934.744688,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3133131164132,
+        784.3133131164132,
+        784.3133131164132,
+        784.3133131164132,
+        784.3133131164132
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.44050531199866233,
+        0.44050531199866233,
+        0.44050531199866233,
+        0.44050531199866233,
+        0.44050531199866233
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.080358845683736,
+        2.080358845683736,
+        2.080358845683736,
+        2.080358845683736,
+        2.080358845683736
+      ],
+      "effective_weighted_fisher_trace_4b": 2085516.543568915,
+      "effective_weighted_fisher_trace_5a": 1893028.0627974686,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9077022518162127
+    },
+    "M3_T2_Tier1__5a_K8_margin__11": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__11",
+      "max_relative_difference": 1.9984014443252818e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.2005228916041e-08,
+        5.3237272767720113e-08,
+        5.090460274435748e-08,
+        5.171712168604871e-08,
+        5.2303209702824416e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.2270584069363844e-08,
+        3.271739745992672e-08,
+        3.2070779896480966e-08,
+        3.218759920876075e-08,
+        3.236655439945322e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8619451558.66796,
+      "inverse_trace_mean_roi_5a": 8619451558.667976,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6976234119509,
+        784.6976234119509,
+        784.6976234119509,
+        784.6976234119509,
+        784.6976234119509
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42871534409085565,
+        0.42871534409085565,
+        0.42871534409085565,
+        0.42871534409085565,
+        0.42871534409085565
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0233276737698516,
+        2.0233276737698516,
+        2.0233276737698516,
+        2.0233276737698516,
+        2.0233276737698516
+      ],
+      "effective_weighted_fisher_trace_4b": 2797365.1866182527,
+      "effective_weighted_fisher_trace_5a": 2003803.6020032,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7163182024244775
+    },
+    "M3_T2_Tier1__5a_K8_margin__12": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__12",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.911997838791787e-08,
+        4.875663070262992e-08,
+        4.9504624040262445e-08,
+        4.838331352743945e-08,
+        5.003832897778042e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.025688351997599e-08,
+        3.019198195694212e-08,
+        3.035989127447933e-08,
+        3.0210316398831385e-08,
+        3.0576123722805e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9071332274.42172,
+      "inverse_trace_mean_roi_5a": 9071332274.421734,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        783.9180868744766,
+        783.9180868744766,
+        783.9180868744766,
+        783.9180868744766,
+        783.9180868744766
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4434016436863731,
+        0.4434016436863731,
+        0.4434016436863731,
+        0.4434016436863731,
+        0.4434016436863731
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.092740743426632,
+        2.092740743426632,
+        2.092740743426632,
+        2.092740743426632,
+        2.092740743426632
+      ],
+      "effective_weighted_fisher_trace_4b": 1966562.023712506,
+      "effective_weighted_fisher_trace_5a": 1870524.148607733,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9511645837015243
+    },
+    "M3_T2_Tier1__5a_K8_margin__13": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__13",
+      "max_relative_difference": 1.7763568394002505e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.8581906599141404e-08,
+        4.848993707016649e-08,
+        4.825242132194222e-08,
+        4.804804682156854e-08,
+        4.8371016040013785e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.891503139823241e-08,
+        2.9235108687734735e-08,
+        2.8607295023427873e-08,
+        2.8538066419034556e-08,
+        2.9315805782116723e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9345530771.421808,
+      "inverse_trace_mean_roi_5a": 9345530771.421825,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.5827813045299,
+        784.5827813045299,
+        784.5827813045299,
+        784.5827813045299,
+        784.5827813045299
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4503873277615479,
+        0.4503873277615479,
+        0.4503873277615479,
+        0.4503873277615479,
+        0.4503873277615479
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.1252577862101893,
+        2.1252577862101893,
+        2.1252577862101893,
+        2.1252577862101893,
+        2.1252577862101893
+      ],
+      "effective_weighted_fisher_trace_4b": 1999329.7259553152,
+      "effective_weighted_fisher_trace_5a": 1480051.2102012024,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7402736982235423
+    },
+    "M3_T2_Tier1__5a_K8_margin__14": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__14",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.5264923921104394e-08,
+        5.523042437070305e-08,
+        5.5347100250191686e-08,
+        5.523510048627837e-08,
+        5.5322121204330876e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.570138027192587e-08,
+        3.548109734651356e-08,
+        3.5875435733056364e-08,
+        3.553880388703719e-08,
+        3.5837584935913894e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8017215037.923139,
+      "inverse_trace_mean_roi_5a": 8017215037.923147,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.0783428731115,
+        785.0783428731115,
+        785.0783428731115,
+        785.0783428731115,
+        785.0783428731115
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4213276157633649,
+        0.4213276157633649,
+        0.4213276157633649,
+        0.4213276157633649,
+        0.4213276157633649
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9887024369364015,
+        1.9887024369364015,
+        1.9887024369364015,
+        1.9887024369364015,
+        1.9887024369364015
+      ],
+      "effective_weighted_fisher_trace_4b": 2999113.374284333,
+      "effective_weighted_fisher_trace_5a": 2500281.2682302636,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8336734748571805
+    },
+    "M3_T2_Tier1__5a_K8_margin__15": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__15",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.291459319084584e-08,
+        5.293134968242541e-08,
+        5.289801425502654e-08,
+        5.249178204210812e-08,
+        5.362201560619068e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.382903387123782e-08,
+        3.383485125785131e-08,
+        3.382321589496507e-08,
+        3.364559092691396e-08,
+        3.4034137938951764e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8326098624.724729,
+      "inverse_trace_mean_roi_5a": 8326098624.724734,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.409602633661,
+        784.409602633661,
+        784.409602633661,
+        784.409602633661,
+        784.409602633661
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4363309090128815,
+        0.4363309090128815,
+        0.4363309090128815,
+        0.4363309090128815,
+        0.4363309090128815
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.059869262498559,
+        2.059869262498559,
+        2.059869262498559,
+        2.059869262498559,
+        2.059869262498559
+      ],
+      "effective_weighted_fisher_trace_4b": 2675296.036521935,
+      "effective_weighted_fisher_trace_5a": 2560215.902806448,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9569841497372757
+    },
+    "M3_T2_Tier1__5a_K8_margin__16": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__16",
+      "max_relative_difference": 1.7763568394002505e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.9467662152250554e-08,
+        4.963969103412001e-08,
+        5.032400975543055e-08,
+        5.0125871628069865e-08,
+        4.951792399509144e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.139372474516443e-08,
+        3.156044325730736e-08,
+        3.0892388797325653e-08,
+        3.096291795186958e-08,
+        3.158492053216984e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8887846933.212635,
+      "inverse_trace_mean_roi_5a": 8887846933.21265,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.0220951823732,
+        784.0220951823732,
+        784.0220951823732,
+        784.0220951823732,
+        784.0220951823732
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4389605554157193,
+        0.4389605554157193,
+        0.4389605554157193,
+        0.4389605554157193,
+        0.4389605554157193
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0716757425682637,
+        2.0716757425682637,
+        2.0716757425682637,
+        2.0716757425682637,
+        2.0716757425682637
+      ],
+      "effective_weighted_fisher_trace_4b": 1970901.9786208158,
+      "effective_weighted_fisher_trace_5a": 2001546.432221995,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.015548441238373
+    },
+    "M3_T2_Tier1__5a_K8_margin__17": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__17",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.386781487685171e-08,
+        5.390054337163636e-08,
+        5.384982749468432e-08,
+        5.4341722602924175e-08,
+        5.4169585772876786e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.587159114869923e-08,
+        3.5920762922936415e-08,
+        3.581761260716319e-08,
+        3.606673102781649e-08,
+        3.545622812600719e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7981808642.429649,
+      "inverse_trace_mean_roi_5a": 7981808642.42966,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3034174687832,
+        784.3034174687832,
+        784.3034174687832,
+        784.3034174687832,
+        784.3034174687832
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4182312077499345,
+        0.4182312077499345,
+        0.4182312077499345,
+        0.4182312077499345,
+        0.4182312077499345
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.973613728988073,
+        1.973613728988073,
+        1.973613728988073,
+        1.973613728988073,
+        1.973613728988073
+      ],
+      "effective_weighted_fisher_trace_4b": 3000065.723538571,
+      "effective_weighted_fisher_trace_5a": 2724444.155312137,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9081281566387357
+    },
+    "M3_T2_Tier1__5a_K8_margin__18": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__18",
+      "max_relative_difference": 8.881784197001252e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.354943271847852e-08,
+        5.354971250239008e-08,
+        5.354916808959958e-08,
+        5.3544108496298396e-08,
+        5.348328320314291e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.416839449751968e-08,
+        3.4168275271923963e-08,
+        3.416849333032417e-08,
+        3.414891562634784e-08,
+        3.422537659015792e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8218973466.974861,
+      "inverse_trace_mean_roi_5a": 8218973466.974869,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.100478883429,
+        785.100478883429,
+        785.100478883429,
+        785.100478883429,
+        785.100478883429
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42947049255617165,
+        0.42947049255617165,
+        0.42947049255617165,
+        0.42947049255617165,
+        0.42947049255617165
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.026611106896763,
+        2.026611106896763,
+        2.026611106896763,
+        2.026611106896763,
+        2.026611106896763
+      ],
+      "effective_weighted_fisher_trace_4b": 2632287.4850100353,
+      "effective_weighted_fisher_trace_5a": 2319385.951031192,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8811294223139726
+    },
+    "M3_T2_Tier1__5a_K8_margin__19": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__19",
+      "max_relative_difference": 2.220446049250313e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.885690550812041e-08,
+        4.980714075792909e-08,
+        4.877834049322577e-08,
+        4.927188433439313e-08,
+        4.866846618764715e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.07846319109757e-08,
+        3.0496298215509765e-08,
+        3.0732210845495716e-08,
+        3.064971458748652e-08,
+        3.080905809440034e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9020563711.861925,
+      "inverse_trace_mean_roi_5a": 9020563711.861944,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.0100656434663,
+        785.0100656434663,
+        785.0100656434663,
+        785.0100656434663,
+        785.0100656434663
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4359502945217977,
+        0.4359502945217977,
+        0.4359502945217977,
+        0.4359502945217977,
+        0.4359502945217977
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0576574686422564,
+        2.0576574686422564,
+        2.0576574686422564,
+        2.0576574686422564,
+        2.0576574686422564
+      ],
+      "effective_weighted_fisher_trace_4b": 2027269.3486665962,
+      "effective_weighted_fisher_trace_5a": 1872989.00899845,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9238974634674856
+    },
+    "M3_T2_Tier1__5a_K8_margin__20": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__20",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.264759472839404e-08,
+        5.299477090477213e-08,
+        5.135511615313247e-08,
+        5.1708562464729864e-08,
+        5.304396910503511e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.194612232465028e-08,
+        3.2542030361569206e-08,
+        3.225686434702139e-08,
+        3.205330885583212e-08,
+        3.233078049851451e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8547349245.732745,
+      "inverse_trace_mean_roi_5a": 8547349245.732756,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.0136247615025,
+        784.0136247615025,
+        784.0136247615025,
+        784.0136247615025,
+        784.0136247615025
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4323052155082573,
+        0.4323052155082573,
+        0.4323052155082573,
+        0.4323052155082573,
+        0.4323052155082573
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0407125276432723,
+        2.0407125276432723,
+        2.0407125276432723,
+        2.0407125276432723,
+        2.0407125276432723
+      ],
+      "effective_weighted_fisher_trace_4b": 2550007.987444239,
+      "effective_weighted_fisher_trace_5a": 1983189.4608921525,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7777189211394652
+    },
+    "M3_T2_Tier1__5a_K8_margin__21": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__21",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.202069144832908e-08,
+        5.2464165693387605e-08,
+        5.215794685519148e-08,
+        5.232473707849328e-08,
+        5.268326984958332e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.3741125382612645e-08,
+        3.358949775103845e-08,
+        3.383701639291732e-08,
+        3.3866893904344166e-08,
+        3.352862114003555e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8327635772.854523,
+      "inverse_trace_mean_roi_5a": 8327635772.854527,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6769914230838,
+        784.6769914230838,
+        784.6769914230838,
+        784.6769914230838,
+        784.6769914230838
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4357409605558965,
+        0.4357409605558965,
+        0.4357409605558965,
+        0.4357409605558965,
+        0.4357409605558965
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0568299675563257,
+        2.0568299675563257,
+        2.0568299675563257,
+        2.0568299675563257,
+        2.0568299675563257
+      ],
+      "effective_weighted_fisher_trace_4b": 2488323.868829076,
+      "effective_weighted_fisher_trace_5a": 2252754.154829582,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9053299624898324
+    },
+    "M3_T2_Tier1__5a_K8_margin__22": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__22",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.0995866726575875e-08,
+        5.138331158243807e-08,
+        5.067503768579136e-08,
+        5.048694857083145e-08,
+        5.25734276810466e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.317969288589832e-08,
+        3.336360609477217e-08,
+        3.300279506676153e-08,
+        3.2768057983199384e-08,
+        3.372578715698316e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8510764805.02553,
+      "inverse_trace_mean_roi_5a": 8510764805.025541,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.2682622243154,
+        784.2682622243154,
+        784.2682622243154,
+        784.2682622243154,
+        784.2682622243154
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4274415352918124,
+        0.4274415352918124,
+        0.4274415352918124,
+        0.4274415352918124,
+        0.4274415352918124
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0172052859173357,
+        2.0172052859173357,
+        2.0172052859173357,
+        2.0172052859173357,
+        2.0172052859173357
+      ],
+      "effective_weighted_fisher_trace_4b": 2563493.8295694008,
+      "effective_weighted_fisher_trace_5a": 2007700.1344933964,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7831889865834539
+    },
+    "M3_T2_Tier1__5a_K8_margin__23": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__23",
+      "max_relative_difference": 1.7763568394002505e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.2386309432549484e-08,
+        5.155408462366692e-08,
+        5.371852874313222e-08,
+        5.162449758487109e-08,
+        5.343758441103534e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.2660918195959475e-08,
+        3.260572612849346e-08,
+        3.3864978048425964e-08,
+        3.244552345502137e-08,
+        3.354564166980374e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8390986071.0417,
+      "inverse_trace_mean_roi_5a": 8390986071.041715,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6784531541534,
+        784.6784531541534,
+        784.6784531541534,
+        784.6784531541534,
+        784.6784531541534
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42705016812608704,
+        0.42705016812608704,
+        0.42705016812608704,
+        0.42705016812608704,
+        0.42705016812608704
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0153779247253456,
+        2.0153779247253456,
+        2.0153779247253456,
+        2.0153779247253456,
+        2.0153779247253456
+      ],
+      "effective_weighted_fisher_trace_4b": 2309726.831160115,
+      "effective_weighted_fisher_trace_5a": 2004089.271125963,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8676737197183451
+    },
+    "M3_T2_Tier1__5a_K8_margin__24": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__24",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.965734631312889e-08,
+        4.994354610519696e-08,
+        4.936844717304704e-08,
+        5.0376744193395065e-08,
+        4.893046860939778e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.104680494853233e-08,
+        3.0947941892064334e-08,
+        3.1162151602414064e-08,
+        3.083575453539655e-08,
+        3.136048519625776e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8875402761.140375,
+      "inverse_trace_mean_roi_5a": 8875402761.140385,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.7816799736568,
+        784.7816799736568,
+        784.7816799736568,
+        784.7816799736568,
+        784.7816799736568
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4511269165467379,
+        0.4511269165467379,
+        0.4511269165467379,
+        0.4511269165467379,
+        0.4511269165467379
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.129243032804538,
+        2.129243032804538,
+        2.129243032804538,
+        2.129243032804538,
+        2.129243032804538
+      ],
+      "effective_weighted_fisher_trace_4b": 2383696.598176295,
+      "effective_weighted_fisher_trace_5a": 2177350.467050085,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9134343979497725
+    },
+    "M3_T2_Tier1__5a_K8_margin__25": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__25",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.548432605096744e-08,
+        5.562335002307349e-08,
+        5.49542624351647e-08,
+        5.5330021525486015e-08,
+        5.558589472425521e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.5770799755281976e-08,
+        3.5717294223880287e-08,
+        3.564456778089422e-08,
+        3.5747582613898606e-08,
+        3.5773032244899786e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7972602051.465594,
+      "inverse_trace_mean_roi_5a": 7972602051.465599,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.3774363471857,
+        785.3774363471857,
+        785.3774363471857,
+        785.3774363471857,
+        785.3774363471857
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4250365910925157,
+        0.4250365910925157,
+        0.4250365910925157,
+        0.4250365910925157,
+        0.4250365910925157
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0064116697126226,
+        2.0064116697126226,
+        2.0064116697126226,
+        2.0064116697126226,
+        2.0064116697126226
+      ],
+      "effective_weighted_fisher_trace_4b": 2709464.8078676513,
+      "effective_weighted_fisher_trace_5a": 2432212.2371147843,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8976725698935855
+    },
+    "M3_T2_Tier1__5a_K8_margin__26": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__26",
+      "max_relative_difference": 2.220446049250313e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.015688090226543e-08,
+        5.018614515462392e-08,
+        5.0033014669374344e-08,
+        4.9747078649614694e-08,
+        5.008024896666795e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.970620574265052e-08,
+        2.985136268054597e-08,
+        2.9667086047670304e-08,
+        2.976649931150419e-08,
+        3.0218560315226534e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9089670370.063345,
+      "inverse_trace_mean_roi_5a": 9089670370.063366,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.4714721074027,
+        784.4714721074027,
+        784.4714721074027,
+        784.4714721074027,
+        784.4714721074027
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4390834415064685,
+        0.4390834415064685,
+        0.4390834415064685,
+        0.4390834415064685,
+        0.4390834415064685
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.071875525970511,
+        2.071875525970511,
+        2.071875525970511,
+        2.071875525970511,
+        2.071875525970511
+      ],
+      "effective_weighted_fisher_trace_4b": 1805831.2848865758,
+      "effective_weighted_fisher_trace_5a": 1496656.4688940907,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8287908629227762
+    },
+    "M3_T2_Tier1__5a_K8_margin__27": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__27",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.2344078616236944e-08,
+        5.249123403208243e-08,
+        5.2258896062998074e-08,
+        5.233941719693117e-08,
+        5.2348841224552815e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.281689456424541e-08,
+        3.314959893642976e-08,
+        3.25994428325361e-08,
+        3.280462352756082e-08,
+        3.28293674393939e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8473677847.401294,
+      "inverse_trace_mean_roi_5a": 8473677847.401303,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.232584327791,
+        785.232584327791,
+        785.232584327791,
+        785.232584327791,
+        785.232584327791
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4335730449138693,
+        0.4335730449138693,
+        0.4335730449138693,
+        0.4335730449138693,
+        0.4335730449138693
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0466641893646735,
+        2.0466641893646735,
+        2.0466641893646735,
+        2.0466641893646735,
+        2.0466641893646735
+      ],
+      "effective_weighted_fisher_trace_4b": 2509385.2055818774,
+      "effective_weighted_fisher_trace_5a": 2395031.355011517,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9544295350446829
+    },
+    "M3_T2_Tier1__5a_K8_margin__28": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__28",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.261753736811565e-08,
+        5.272306978510741e-08,
+        5.399739295799541e-08,
+        5.404585006433794e-08,
+        5.2759388669484896e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.4144711287736936e-08,
+        3.4004432493545336e-08,
+        3.485169203324387e-08,
+        3.4877468512161124e-08,
+        3.401915365017667e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8198224105.586337,
+      "inverse_trace_mean_roi_5a": 8198224105.586347,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.7881158442524,
+        784.7881158442524,
+        784.7881158442524,
+        784.7881158442524,
+        784.7881158442524
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.42343939933717345,
+        0.42343939933717345,
+        0.42343939933717345,
+        0.42343939933717345,
+        0.42343939933717345
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9986623822744682,
+        1.9986623822744682,
+        1.9986623822744682,
+        1.9986623822744682,
+        1.9986623822744682
+      ],
+      "effective_weighted_fisher_trace_4b": 2631512.956031557,
+      "effective_weighted_fisher_trace_5a": 2222257.8422274343,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8444791568036593
+    },
+    "M3_T2_Tier1__5a_K8_margin__29": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__29",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.451832349446244e-08,
+        5.2978111253694234e-08,
+        5.4132482643339066e-08,
+        5.2674829673431264e-08,
+        5.38753137484795e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.396162576120453e-08,
+        3.4150893134171417e-08,
+        3.383198305418681e-08,
+        3.415521963161302e-08,
+        3.38198784239763e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8245713598.151657,
+      "inverse_trace_mean_roi_5a": 8245713598.1516695,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.5044715536987,
+        784.5044715536987,
+        784.5044715536987,
+        784.5044715536987,
+        784.5044715536987
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.424388252791319,
+        0.424388252791319,
+        0.424388252791319,
+        0.424388252791319,
+        0.424388252791319
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.00319526034579,
+        2.00319526034579,
+        2.00319526034579,
+        2.00319526034579,
+        2.00319526034579
+      ],
+      "effective_weighted_fisher_trace_4b": 2443824.255342178,
+      "effective_weighted_fisher_trace_5a": 2083556.5239687355,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8525803438664215
+    },
+    "M3_T2_Tier1__5a_K8_margin__30": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__30",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.166578945958157e-08,
+        5.1570654602911283e-08,
+        5.1337689942839384e-08,
+        5.1311810821395175e-08,
+        5.155041253296277e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.295488088840487e-08,
+        3.258091971840904e-08,
+        3.281416434599616e-08,
+        3.277412068758159e-08,
+        3.2552534197974196e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8565837620.487228,
+      "inverse_trace_mean_roi_5a": 8565837620.487238,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.9575691274824,
+        784.9575691274824,
+        784.9575691274824,
+        784.9575691274824,
+        784.9575691274824
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4349789896708058,
+        0.4349789896708058,
+        0.4349789896708058,
+        0.4349789896708058,
+        0.4349789896708058
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0534456570624235,
+        2.0534456570624235,
+        2.0534456570624235,
+        2.0534456570624235,
+        2.0534456570624235
+      ],
+      "effective_weighted_fisher_trace_4b": 2286271.8734756717,
+      "effective_weighted_fisher_trace_5a": 2074760.236786494,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9074862271880071
+    },
+    "M3_T2_Tier1__5a_K8_margin__31": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__31",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.4161925755304995e-08,
+        5.247359294124267e-08,
+        5.402949142267788e-08,
+        5.228436323015857e-08,
+        5.3829158810283353e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.432330356474994e-08,
+        3.4121468940705793e-08,
+        3.468328425543408e-08,
+        3.416963801329546e-08,
+        3.465722402458821e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8171588479.533569,
+      "inverse_trace_mean_roi_5a": 8171588479.533575,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.8147163798585,
+        784.8147163798585,
+        784.8147163798585,
+        784.8147163798585,
+        784.8147163798585
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.429507892739162,
+        0.429507892739162,
+        0.429507892739162,
+        0.429507892739162,
+        0.429507892739162
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.027902429956391,
+        2.027902429956391,
+        2.027902429956391,
+        2.027902429956391,
+        2.027902429956391
+      ],
+      "effective_weighted_fisher_trace_4b": 2183580.931804342,
+      "effective_weighted_fisher_trace_5a": 2056196.8124672102,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.941662744219024
+    },
+    "M3_T2_Tier1__5a_K8_margin__32": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__32",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.813435723014765e-08,
+        4.6841528429788467e-08,
+        4.910945653245938e-08,
+        4.911221609543319e-08,
+        4.682927340785941e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.916974010698806e-08,
+        2.9264226364423818e-08,
+        2.862829296537038e-08,
+        2.8621684533861763e-08,
+        2.925692858868065e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9354184893.130756,
+      "inverse_trace_mean_roi_5a": 9354184893.130768,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.1344669139086,
+        785.1344669139086,
+        785.1344669139086,
+        785.1344669139086,
+        785.1344669139086
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.45671619738809677,
+        0.45671619738809677,
+        0.45671619738809677,
+        0.45671619738809677,
+        0.45671619738809677
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.1565817021162714,
+        2.1565817021162714,
+        2.1565817021162714,
+        2.1565817021162714,
+        2.1565817021162714
+      ],
+      "effective_weighted_fisher_trace_4b": 1500957.457194727,
+      "effective_weighted_fisher_trace_5a": 1570745.931534025,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0464959709582522
+    },
+    "M3_T2_Tier1__5a_K8_margin__33": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__33",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.4293821637399707e-08,
+        5.4740226421071875e-08,
+        5.388094793629988e-08,
+        5.389293494834887e-08,
+        5.4744986968249576e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.531345187506615e-08,
+        3.5863926872066615e-08,
+        3.468819633216709e-08,
+        3.466947373708275e-08,
+        3.5868759052636045e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8056002346.859042,
+      "inverse_trace_mean_roi_5a": 8056002346.859052,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.5847489517887,
+        785.5847489517887,
+        785.5847489517887,
+        785.5847489517887,
+        785.5847489517887
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4202759561865252,
+        0.4202759561865252,
+        0.4202759561865252,
+        0.4202759561865252,
+        0.4202759561865252
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9834811664144143,
+        1.9834811664144143,
+        1.9834811664144143,
+        1.9834811664144143,
+        1.9834811664144143
+      ],
+      "effective_weighted_fisher_trace_4b": 2727901.5293160994,
+      "effective_weighted_fisher_trace_5a": 2324279.7071413035,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8520394457654833
+    },
+    "M3_T2_Tier1__5a_K8_margin__34": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__34",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.205644802862392e-08,
+        5.296471014791512e-08,
+        5.223793561546032e-08,
+        5.3265020523562586e-08,
+        5.251119516700306e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.258813171981303e-08,
+        3.317379997718427e-08,
+        3.259288719554308e-08,
+        3.328849877609617e-08,
+        3.2633096310250595e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8465116455.932698,
+      "inverse_trace_mean_roi_5a": 8465116455.932709,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6049320371276,
+        784.6049320371276,
+        784.6049320371276,
+        784.6049320371276,
+        784.6049320371276
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4345489067178325,
+        0.4345489067178325,
+        0.4345489067178325,
+        0.4345489067178325,
+        0.4345489067178325
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.051038096622266,
+        2.051038096622266,
+        2.051038096622266,
+        2.051038096622266,
+        2.051038096622266
+      ],
+      "effective_weighted_fisher_trace_4b": 2510040.0768291336,
+      "effective_weighted_fisher_trace_5a": 1858173.6392649715,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7402964026026041
+    },
+    "M3_T2_Tier1__5a_K8_margin__35": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__35",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.06971323276545e-08,
+        4.982040108522793e-08,
+        5.000346814977771e-08,
+        5.0217119809178675e-08,
+        4.9967465575772644e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.0905012373404994e-08,
+        3.0228370575849926e-08,
+        3.1431035515028973e-08,
+        3.141837469411306e-08,
+        3.0251356888290696e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8929291198.996279,
+      "inverse_trace_mean_roi_5a": 8929291198.996288,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        783.4097562022295,
+        783.4097562022295,
+        783.4097562022295,
+        783.4097562022295,
+        783.4097562022295
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.44297802820314647,
+        0.44297802820314647,
+        0.44297802820314647,
+        0.44297802820314647,
+        0.44297802820314647
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0913231093132767,
+        2.0913231093132767,
+        2.0913231093132767,
+        2.0913231093132767,
+        2.0913231093132767
+      ],
+      "effective_weighted_fisher_trace_4b": 1815256.789633584,
+      "effective_weighted_fisher_trace_5a": 1797602.7279560624,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9902746202199386
+    },
+    "M3_T2_Tier1__5a_K8_margin__36": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__36",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.2036339662365566e-08,
+        5.2773838697967776e-08,
+        5.1478478692231555e-08,
+        5.147626174181551e-08,
+        5.277873266905388e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.308699305170445e-08,
+        3.19677419019922e-08,
+        3.3521514064464387e-08,
+        3.351794616011975e-08,
+        3.195508522047717e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8487062694.912176,
+      "inverse_trace_mean_roi_5a": 8487062694.912186,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.9426247870357,
+        784.9426247870357,
+        784.9426247870357,
+        784.9426247870357,
+        784.9426247870357
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.43341818240798324,
+        0.43341818240798324,
+        0.43341818240798324,
+        0.43341818240798324,
+        0.43341818240798324
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0453228013485965,
+        2.0453228013485965,
+        2.0453228013485965,
+        2.0453228013485965,
+        2.0453228013485965
+      ],
+      "effective_weighted_fisher_trace_4b": 2132271.275127425,
+      "effective_weighted_fisher_trace_5a": 1850069.0776229333,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8676518317362658
+    },
+    "M3_T2_Tier1__5a_K8_margin__37": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__37",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.9329888786456774e-08,
+        5.0158130150963e-08,
+        5.052008572432069e-08,
+        5.020600037687935e-08,
+        5.058134397395109e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.128724047596931e-08,
+        3.151701315920364e-08,
+        3.178089302726968e-08,
+        3.154676036019303e-08,
+        3.180015244743233e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8785440350.62235,
+      "inverse_trace_mean_roi_5a": 8785440350.62236,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        783.6197584301394,
+        783.6197584301394,
+        783.6197584301394,
+        783.6197584301394,
+        783.6197584301394
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4355214909497585,
+        0.4355214909497585,
+        0.4355214909497585,
+        0.4355214909497585,
+        0.4355214909497585
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0554872375771187,
+        2.0554872375771187,
+        2.0554872375771187,
+        2.0554872375771187,
+        2.0554872375771187
+      ],
+      "effective_weighted_fisher_trace_4b": 1912463.9006444828,
+      "effective_weighted_fisher_trace_5a": 1712139.7862140222,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8952533878610973
+    },
+    "M3_T2_Tier1__5a_K8_margin__38": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__38",
+      "max_relative_difference": 8.881784197001252e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.075830439689087e-08,
+        5.048234242337281e-08,
+        5.0483098691389704e-08,
+        5.074442367398497e-08,
+        5.074687522960451e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.154821398554442e-08,
+        3.0700880065425135e-08,
+        3.174668183323279e-08,
+        3.166746016279883e-08,
+        3.139573873753222e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8830914562.669071,
+      "inverse_trace_mean_roi_5a": 8830914562.669079,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.5748209303507,
+        784.5748209303507,
+        784.5748209303507,
+        784.5748209303507,
+        784.5748209303507
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.44423110869857463,
+        0.44423110869857463,
+        0.44423110869857463,
+        0.44423110869857463,
+        0.44423110869857463
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.097029045721027,
+        2.097029045721027,
+        2.097029045721027,
+        2.097029045721027,
+        2.097029045721027
+      ],
+      "effective_weighted_fisher_trace_4b": 1998851.0581231622,
+      "effective_weighted_fisher_trace_5a": 1785655.4769523114,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8933409368824946
+    },
+    "M3_T2_Tier1__5a_K8_margin__39": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__39",
+      "max_relative_difference": 2.4424906541753444e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.086948527813957e-08,
+        5.166185494907381e-08,
+        5.106026863391015e-08,
+        5.083896672004781e-08,
+        5.0927058683481826e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.0892275825105456e-08,
+        3.115615524087448e-08,
+        3.14236798380434e-08,
+        3.093555873157409e-08,
+        3.0868540695006464e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8833021896.927511,
+      "inverse_trace_mean_roi_5a": 8833021896.927532,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.0473904989282,
+        785.0473904989282,
+        785.0473904989282,
+        785.0473904989282,
+        785.0473904989282
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4302586758651519,
+        0.4302586758651519,
+        0.4302586758651519,
+        0.4302586758651519,
+        0.4302586758651519
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0312041444798434,
+        2.0312041444798434,
+        2.0312041444798434,
+        2.0312041444798434,
+        2.0312041444798434
+      ],
+      "effective_weighted_fisher_trace_4b": 2023329.1961787094,
+      "effective_weighted_fisher_trace_5a": 1900208.944515775,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9391496688252899
+    },
+    "M3_T2_Tier1__5a_K8_margin__40": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__40",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.580405115105103e-08,
+        5.537751318539549e-08,
+        5.557240039123717e-08,
+        5.5717984172180554e-08,
+        5.561078281795169e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.56381342931464e-08,
+        3.514404876930983e-08,
+        3.592232796515702e-08,
+        3.585222677886626e-08,
+        3.5327939470908285e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8031316029.500162,
+      "inverse_trace_mean_roi_5a": 8031316029.500173,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.5414821321887,
+        784.5414821321887,
+        784.5414821321887,
+        784.5414821321887,
+        784.5414821321887
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4196273228335857,
+        0.4196273228335857,
+        0.4196273228335857,
+        0.4196273228335857,
+        0.4196273228335857
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.980388837655032,
+        1.980388837655032,
+        1.980388837655032,
+        1.980388837655032,
+        1.980388837655032
+      ],
+      "effective_weighted_fisher_trace_4b": 2880176.7496033804,
+      "effective_weighted_fisher_trace_5a": 2581935.035317339,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8964502042011445
+    },
+    "M3_T2_Tier1__5a_K8_margin__41": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__41",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.8962078452264226e-08,
+        4.850673393842947e-08,
+        4.8634296784803454e-08,
+        4.8666522456408253e-08,
+        4.8757492318375494e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.8974598377442322e-08,
+        2.8842088546413228e-08,
+        2.9084093183377247e-08,
+        2.8864390849626137e-08,
+        2.9070289541727834e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9337119518.492643,
+      "inverse_trace_mean_roi_5a": 9337119518.492659,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.4521798866232,
+        784.4521798866232,
+        784.4521798866232,
+        784.4521798866232,
+        784.4521798866232
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.45257827437904335,
+        0.45257827437904335,
+        0.45257827437904335,
+        0.45257827437904335,
+        0.45257827437904335
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.136166648273191,
+        2.136166648273191,
+        2.136166648273191,
+        2.136166648273191,
+        2.136166648273191
+      ],
+      "effective_weighted_fisher_trace_4b": 1567041.8512150168,
+      "effective_weighted_fisher_trace_5a": 1533361.2464807022,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9785068888184447
+    },
+    "M3_T2_Tier1__5a_K8_margin__42": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__42",
+      "max_relative_difference": 1.5543122344752192e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.09788142629469e-08,
+        5.086955560582495e-08,
+        5.103096801879971e-08,
+        5.1008157637443025e-08,
+        5.070889516419922e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.1989030742118334e-08,
+        3.222224570070714e-08,
+        3.17715372576888e-08,
+        3.158654178015993e-08,
+        3.246126566628597e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8666965823.737709,
+      "inverse_trace_mean_roi_5a": 8666965823.737722,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.2558512480537,
+        784.2558512480537,
+        784.2558512480537,
+        784.2558512480537,
+        784.2558512480537
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4382878113366429,
+        0.4382878113366429,
+        0.4382878113366429,
+        0.4382878113366429,
+        0.4382878113366429
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0676805213947818,
+        2.0676805213947818,
+        2.0676805213947818,
+        2.0676805213947818,
+        2.0676805213947818
+      ],
+      "effective_weighted_fisher_trace_4b": 2509591.574355265,
+      "effective_weighted_fisher_trace_5a": 2437283.0224241065,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.9711871235662181
+    },
+    "M3_T2_Tier1__5a_K8_margin__43": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__43",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.0632999182399635e-08,
+        5.0620220578715544e-08,
+        5.0646224346925876e-08,
+        5.098830227580692e-08,
+        5.0454591583555676e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.105765752775419e-08,
+        3.108979631399356e-08,
+        3.102523170917443e-08,
+        3.051771515534292e-08,
+        3.150622371456122e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8877400316.068367,
+      "inverse_trace_mean_roi_5a": 8877400316.068377,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.180029115961,
+        785.180029115961,
+        785.180029115961,
+        785.180029115961,
+        785.180029115961
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4454626428541875,
+        0.4454626428541875,
+        0.4454626428541875,
+        0.4454626428541875,
+        0.4454626428541875
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.1032660657351827,
+        2.1032660657351827,
+        2.1032660657351827,
+        2.1032660657351827,
+        2.1032660657351827
+      ],
+      "effective_weighted_fisher_trace_4b": 2213084.7229620744,
+      "effective_weighted_fisher_trace_5a": 1879427.9684844278,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8492345317755987
+    },
+    "M3_T2_Tier1__5a_K8_margin__44": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__44",
+      "max_relative_difference": 2.4424906541753444e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.055249316938731e-08,
+        5.056360438778535e-08,
+        5.054315979220884e-08,
+        5.051973702349369e-08,
+        5.085440368401842e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.038292645603903e-08,
+        3.0451493778807104e-08,
+        3.0318870115421275e-08,
+        3.026880585164802e-08,
+        3.139954781706856e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8956653593.648169,
+      "inverse_trace_mean_roi_5a": 8956653593.64819,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.7844705969549,
+        784.7844705969549,
+        784.7844705969549,
+        784.7844705969549,
+        784.7844705969549
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4357310074495695,
+        0.4357310074495695,
+        0.4357310074495695,
+        0.4357310074495695,
+        0.4357310074495695
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0562232934263553,
+        2.0562232934263553,
+        2.0562232934263553,
+        2.0562232934263553,
+        2.0562232934263553
+      ],
+      "effective_weighted_fisher_trace_4b": 2243305.6962711345,
+      "effective_weighted_fisher_trace_5a": 1595093.2949340597,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.7110458898158437
+    },
+    "M3_T2_Tier1__5a_K8_margin__45": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__45",
+      "max_relative_difference": 1.3322676295501878e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.51916804712367e-08,
+        5.4697558383086535e-08,
+        5.544199775395034e-08,
+        5.5354555240372335e-08,
+        5.4124686894725385e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.556381858788131e-08,
+        3.5781274144457435e-08,
+        3.5426423309185794e-08,
+        3.5394047712936744e-08,
+        3.596743472509675e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7952005577.78833,
+      "inverse_trace_mean_roi_5a": 7952005577.788341,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.4782382016524,
+        784.4782382016524,
+        784.4782382016524,
+        784.4782382016524,
+        784.4782382016524
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4191711696061359,
+        0.4191711696061359,
+        0.4191711696061359,
+        0.4191711696061359,
+        0.4191711696061359
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.979497389914897,
+        1.979497389914897,
+        1.979497389914897,
+        1.979497389914897,
+        1.979497389914897
+      ],
+      "effective_weighted_fisher_trace_4b": 2617269.723150391,
+      "effective_weighted_fisher_trace_5a": 2326046.0346301254,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.8887299669788249
+    },
+    "M3_T2_Tier1__5a_K8_margin__46": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__46",
+      "max_relative_difference": 1.1102230246251565e-15,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        4.76754330369473e-08,
+        4.7465440220660225e-08,
+        4.7782761861361044e-08,
+        4.722631454706613e-08,
+        4.780679539041486e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        2.8552103074144317e-08,
+        2.831124547515735e-08,
+        2.8768485840574876e-08,
+        2.812335867235302e-08,
+        2.891224232399248e-08
+      ],
+      "inverse_trace_mean_roi_4b": 9445851213.599367,
+      "inverse_trace_mean_roi_5a": 9445851213.599377,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.3432883325852,
+        785.3432883325852,
+        785.3432883325852,
+        785.3432883325852,
+        785.3432883325852
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.45939100620190637,
+        0.45939100620190637,
+        0.45939100620190637,
+        0.45939100620190637,
+        0.45939100620190637
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.167997588825689,
+        2.167997588825689,
+        2.167997588825689,
+        2.167997588825689,
+        2.167997588825689
+      ],
+      "effective_weighted_fisher_trace_4b": 1724618.4036053293,
+      "effective_weighted_fisher_trace_5a": 1585154.465193593,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.919133451133198
+    },
+    "M3_T2_Tier1__5a_K8_margin__47": {
+      "mode": "cross",
+      "status": "matched",
+      "reference": "M3_T2_Tier1__4b_K10__47",
+      "max_relative_difference": 6.661338147750939e-16,
+      "roi_channel_cov_trace_ratio": null,
+      "roi_total_cov_trace_4b": [
+        5.170722292781399e-08,
+        5.135860977465157e-08,
+        5.138041100407422e-08,
+        5.1469896534074764e-08,
+        5.1475145553551184e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.2709719595695e-08,
+        3.226637786832042e-08,
+        3.2097290058192546e-08,
+        3.2435987265476046e-08,
+        3.230796809077239e-08
+      ],
+      "inverse_trace_mean_roi_4b": 8597323574.17066,
+      "inverse_trace_mean_roi_5a": 8597323574.170666,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        783.8236248118662,
+        783.8236248118662,
+        783.8236248118662,
+        783.8236248118662,
+        783.8236248118662
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.4405248150368378,
+        0.4405248150368378,
+        0.4405248150368378,
+        0.4405248150368378,
+        0.4405248150368378
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        2.0795109352526953,
+        2.0795109352526953,
+        2.0795109352526953,
+        2.0795109352526953,
+        2.0795109352526953
+      ],
+      "effective_weighted_fisher_trace_4b": 2212007.951913256,
+      "effective_weighted_fisher_trace_5a": 1995678.5700643929,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 0.902202258512791
+    },
+    "M3_T2_same8__5a_same8__00": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__00",
+      "max_relative_difference": 3.3451019731955967e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000415,
+          1.0000000000000207,
+          1.0000000000000038,
+          1.0000000000000488,
+          0.9999999999999972,
+          0.9999999999996655,
+          1.0000000000000018,
+          1.0
+        ],
+        [
+          1.0000000000000375,
+          1.0000000000000202,
+          1.0000000000000053,
+          1.000000000000056,
+          0.999999999999996,
+          0.9999999999996746,
+          1.0000000000000013,
+          1.0
+        ],
+        [
+          1.0000000000000477,
+          1.000000000000022,
+          1.0000000000000033,
+          1.000000000000042,
+          0.9999999999999982,
+          0.9999999999996695,
+          1.0000000000000016,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000373,
+          1.0000000000000202,
+          1.0000000000000053,
+          1.0000000000000566,
+          0.999999999999996,
+          0.999999999999676,
+          1.0000000000000013,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000482,
+          1.000000000000022,
+          1.0000000000000036,
+          1.0000000000000409,
+          0.9999999999999986,
+          0.999999999999671,
+          1.0000000000000018,
+          0.9999999999999998
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.162226003537561e-08,
+        4.1728209891535104e-08,
+        4.145667427377906e-08,
+        4.173563559386403e-08,
+        4.143499872480598e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.162226003537438e-08,
+        4.172820989153393e-08,
+        4.1456674273777884e-08,
+        4.173563559386287e-08,
+        4.14349987248048e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6682576080.306108,
+      "inverse_trace_mean_roi_5a": 6295336466.723491,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.133262147597,
+        785.133262147597,
+        785.133262147597,
+        785.133262147597,
+        785.133262147597
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3631431540533397,
+        0.3630104912225035,
+        0.36290521875191817,
+        0.362981203227988,
+        0.36284789793698263
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8741865897267904,
+        1.8742431570596805,
+        1.8733833727426774,
+        1.8742313598142848,
+        1.8732253788302178
+      ],
+      "effective_weighted_fisher_trace_4b": 2107200.084077194,
+      "effective_weighted_fisher_trace_5a": 2219000.8236975023,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0530565371865337
+    },
+    "M3_T2_same8__5a_same8__02": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__02",
+      "max_relative_difference": 3.33510996597397e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000653,
+          1.0000000000000275,
+          1.0000000000000038,
+          1.0000000000000335,
+          0.9999999999999934,
+          0.9999999999996882,
+          1.000000000000001,
+          1.0
+        ],
+        [
+          1.0000000000000586,
+          1.0000000000000242,
+          1.0000000000000038,
+          1.0000000000000449,
+          0.9999999999999878,
+          0.9999999999996665,
+          1.000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.00000000000006,
+          1.0000000000000278,
+          1.0000000000000075,
+          1.0000000000000313,
+          0.9999999999999974,
+          0.9999999999997476,
+          1.0000000000000007,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000064,
+          1.0000000000000264,
+          1.000000000000004,
+          1.0000000000000373,
+          0.9999999999999915,
+          0.999999999999675,
+          1.000000000000001,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000648,
+          1.0000000000000284,
+          1.0000000000000047,
+          1.0000000000000318,
+          0.9999999999999961,
+          0.9999999999997075,
+          1.0000000000000009,
+          1.0000000000000002
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.921935195298195e-08,
+        3.941930717877748e-08,
+        3.8616396881616773e-08,
+        3.934918016777188e-08,
+        3.9025555326618335e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.921935195298078e-08,
+        3.9419307178776176e-08,
+        3.861639688161596e-08,
+        3.9349180167770626e-08,
+        3.902555532661729e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7194597025.027918,
+      "inverse_trace_mean_roi_5a": 6739452503.497716,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.1978849217275,
+        784.1978849217275,
+        784.1978849217275,
+        784.1978849217275,
+        784.1978849217275
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3655566788670908,
+        0.3612287974424372,
+        0.3718517283936785,
+        0.36340452127153067,
+        0.3679924220508439
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8819592304846837,
+        1.8659640760791156,
+        1.9081191896577139,
+        1.8737620859799247,
+        1.8916944325508944
+      ],
+      "effective_weighted_fisher_trace_4b": 1691863.6999749043,
+      "effective_weighted_fisher_trace_5a": 1763884.0600348467,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0425686537638998
+    },
+    "M3_T2_same8__5a_same8__04": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__04",
+      "max_relative_difference": 2.636779683484747e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000424,
+          1.000000000000016,
+          1.0000000000000022,
+          1.0000000000000284,
+          1.0000000000000002,
+          0.9999999999997368,
+          1.0000000000000016,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000433,
+          1.0000000000000164,
+          1.0000000000000024,
+          1.0000000000000286,
+          0.9999999999999997,
+          0.9999999999997363,
+          1.0000000000000013,
+          1.0
+        ],
+        [
+          1.0000000000000429,
+          1.0000000000000167,
+          1.0000000000000027,
+          1.0000000000000278,
+          1.0,
+          0.9999999999997368,
+          1.0000000000000013,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000357,
+          1.0000000000000135,
+          1.0000000000000033,
+          1.00000000000002,
+          1.0,
+          0.9999999999997394,
+          1.0000000000000013,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000001146,
+          1.0000000000000184,
+          1.0000000000000027,
+          1.00000000000004,
+          1.0,
+          0.9999999999997433,
+          1.0000000000000013,
+          0.9999999999999999
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.1107074633848826e-08,
+        4.112505072008063e-08,
+        4.108885599916389e-08,
+        4.0548888134662984e-08,
+        4.153636968911589e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.110707463384782e-08,
+        4.112505072007964e-08,
+        4.1088855999162885e-08,
+        4.05488881346619e-08,
+        4.1536369689115404e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6791944295.085019,
+      "inverse_trace_mean_roi_5a": 6332981885.399656,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.1099293719393,
+        785.1099293719393,
+        785.1099293719393,
+        785.1099293719393,
+        785.1099293719393
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36078356264276445,
+        0.3606843186482395,
+        0.3608845995967044,
+        0.3644027392919146,
+        0.35815123802312954
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.868762472021382,
+        1.8683900705783325,
+        1.8691404307795196,
+        1.8820537899380323,
+        1.8584234310706211
+      ],
+      "effective_weighted_fisher_trace_4b": 2307354.6720042224,
+      "effective_weighted_fisher_trace_5a": 2425665.5159879616,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0512755344547753
+    },
+    "M3_T2_same8__5a_same8__06": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__06",
+      "max_relative_difference": 2.7189361873070084e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000195,
+          1.0000000000000058,
+          1.0000000000000022,
+          1.0000000000000129,
+          0.9999999999999997,
+          0.9999999999997345,
+          1.0000000000000018,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000153,
+          1.0000000000000042,
+          1.0000000000000009,
+          1.0000000000000062,
+          0.9999999999999997,
+          0.9999999999997625,
+          1.000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000022,
+          1.0000000000000073,
+          1.0000000000000353,
+          1.0000000000000253,
+          1.0,
+          0.9999999999997284,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000167,
+          1.0000000000000047,
+          1.0000000000000013,
+          1.0000000000000073,
+          1.0,
+          0.9999999999997518,
+          1.0000000000000018,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000218,
+          1.0000000000000069,
+          1.000000000000015,
+          1.0000000000000209,
+          0.9999999999999997,
+          0.9999999999997281,
+          1.0000000000000013,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.8238776048636014e-08,
+        3.8846241794687783e-08,
+        3.7836179345396553e-08,
+        3.869866281629174e-08,
+        3.7888161277395994e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.8238776048634776e-08,
+        3.884624179468666e-08,
+        3.7836179345395455e-08,
+        3.869866281629056e-08,
+        3.788816127739481e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7348399205.449976,
+      "inverse_trace_mean_roi_5a": 6915632552.78613,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.7521443475935,
+        784.7521443475935,
+        784.7521443475935,
+        784.7521443475935,
+        784.7521443475935
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36683170747539634,
+        0.3646153324791247,
+        0.37182035323819007,
+        0.3647332500317577,
+        0.3704711085455955
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8928241597714266,
+        1.8865339378407577,
+        1.911309407403524,
+        1.886337255624799,
+        1.9060406184937766
+      ],
+      "effective_weighted_fisher_trace_4b": 1734921.7605918818,
+      "effective_weighted_fisher_trace_5a": 1804096.6700149027,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0398720628182225
+    },
+    "M3_T2_same8__5a_same8__08": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__08",
+      "max_relative_difference": 3.0597746558669314e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000389,
+          1.0000000000000189,
+          1.0000000000000253,
+          1.000000000000015,
+          0.9999999999999978,
+          0.9999999999997655,
+          1.0000000000000002,
+          0.9999999999999996
+        ],
+        [
+          1.0000000000000395,
+          1.0000000000000182,
+          1.000000000000087,
+          1.0000000000000124,
+          0.9999999999999957,
+          0.9999999999998295,
+          1.0000000000000007,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000389,
+          1.0000000000000193,
+          1.0000000000000047,
+          1.000000000000021,
+          0.9999999999999992,
+          0.999999999999694,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.0000000000000386,
+          1.0000000000000187,
+          1.0000000000000282,
+          1.0000000000000153,
+          0.9999999999999976,
+          0.9999999999997708,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000389,
+          1.0000000000000187,
+          1.0000000000000222,
+          1.0000000000000158,
+          0.9999999999999981,
+          0.99999999999976,
+          1.0000000000000004,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.8249373796534216e-08,
+        3.815367519329298e-08,
+        3.860621581140049e-08,
+        3.823249240924882e-08,
+        3.826784277215741e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.824937379653341e-08,
+        3.815367519329267e-08,
+        3.8606215811399284e-08,
+        3.823249240924806e-08,
+        3.8267842772156576e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7301411952.773073,
+      "inverse_trace_mean_roi_5a": 7019603913.391104,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.953987704832,
+        784.953987704832,
+        784.953987704832,
+        784.953987704832,
+        784.953987704832
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3707119321881598,
+        0.3734467214360485,
+        0.3663522083587393,
+        0.3709906620158371,
+        0.3704231248415891
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.906097591423644,
+        1.917791877960036,
+        1.8880024562587765,
+        1.9072801784823874,
+        1.9048753874204327
+      ],
+      "effective_weighted_fisher_trace_4b": 1976987.359158496,
+      "effective_weighted_fisher_trace_5a": 2086449.6044792342,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0553682069911317
+    },
+    "M3_T2_same8__5a_same8__10": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__10",
+      "max_relative_difference": 2.0172752357439094e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000613,
+          1.000000000000028,
+          1.0000000000000042,
+          1.0000000000000702,
+          0.9999999999999936,
+          0.9999999999998237,
+          1.000000000000001,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000061,
+          1.0000000000000278,
+          1.0000000000000044,
+          1.00000000000007,
+          0.9999999999999939,
+          0.999999999999824,
+          1.0000000000000016,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000613,
+          1.0000000000000282,
+          1.0000000000000042,
+          1.00000000000007,
+          0.9999999999999936,
+          0.9999999999998237,
+          1.000000000000001,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000684,
+          1.0000000000000293,
+          1.0000000000000042,
+          1.0000000000000577,
+          0.9999999999999972,
+          0.9999999999997983,
+          1.0000000000000004,
+          0.9999999999999999
+        ],
+        [
+          1.000000000000043,
+          1.0000000000000226,
+          1.0000000000000033,
+          1.0000000000000753,
+          0.9999999999999907,
+          0.9999999999998282,
+          1.000000000000002,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.995150335637643e-08,
+        3.993807025355422e-08,
+        3.996491007596032e-08,
+        4.0803427746531494e-08,
+        3.919885607763649e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.995150335637619e-08,
+        3.993807025355398e-08,
+        3.996491007596008e-08,
+        4.080342774653116e-08,
+        3.919885607763617e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7020340769.192111,
+      "inverse_trace_mean_roi_5a": 6574598454.112141,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.7730992537042,
+        784.7730992537042,
+        784.7730992537042,
+        784.7730992537042,
+        784.7730992537042
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36161461015638735,
+        0.36167025210762893,
+        0.36155944811083707,
+        0.358892671318959,
+        0.36474666337662254
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8664979035126934,
+        1.8666970842553117,
+        1.8663015158390384,
+        1.858112937794726,
+        1.8796983720790772
+      ],
+      "effective_weighted_fisher_trace_4b": 1930317.597421528,
+      "effective_weighted_fisher_trace_5a": 2042278.4261507848,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.05800124750394
+    },
+    "M3_T2_same8__5a_same8__12": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__12",
+      "max_relative_difference": 2.241540286718191e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.000000000000069,
+          1.0000000000000333,
+          1.0000000000000044,
+          1.0000000000000204,
+          0.999999999999999,
+          0.9999999999998181,
+          1.000000000000003,
+          0.9999999999999997
+        ],
+        [
+          1.0000000000000753,
+          1.0000000000000355,
+          1.0000000000001004,
+          1.0000000000000189,
+          0.9999999999999992,
+          0.999999999999805,
+          1.000000000000003,
+          1.0
+        ],
+        [
+          1.0000000000000646,
+          1.0000000000000324,
+          1.000000000000004,
+          1.0000000000000222,
+          0.999999999999999,
+          0.999999999999831,
+          1.0000000000000033,
+          1.0
+        ],
+        [
+          1.0000000000000888,
+          1.0000000000000422,
+          1.00000000000002,
+          1.0000000000000178,
+          0.9999999999999996,
+          0.9999999999997758,
+          1.000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000622,
+          1.000000000000034,
+          1.0000000000000484,
+          1.0000000000000273,
+          0.9999999999999996,
+          0.9999999999998522,
+          1.0000000000000024,
+          1.0000000000000002
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.760225639057983e-08,
+        3.773234535031183e-08,
+        3.7636056936765214e-08,
+        3.8395279931258105e-08,
+        3.804366743113633e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.760225639057937e-08,
+        3.7732345350311616e-08,
+        3.763605693676482e-08,
+        3.8395279931257596e-08,
+        3.8043667431136246e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7331538214.646645,
+      "inverse_trace_mean_roi_5a": 7036617451.31293,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.0995829278519,
+        785.0995829278519,
+        785.0995829278519,
+        785.0995829278519,
+        785.0995829278519
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.37582958841760067,
+        0.3738833955346097,
+        0.3763970621361714,
+        0.3676180395743675,
+        0.374192951844479
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9295934768568104,
+        1.921600474751235,
+        1.932134198779116,
+        1.8962162581979016,
+        1.9239414532108357
+      ],
+      "effective_weighted_fisher_trace_4b": 1961412.913759388,
+      "effective_weighted_fisher_trace_5a": 2085003.862125483,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0630111831624538
+    },
+    "M3_T2_same8__5a_same8__14": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__14",
+      "max_relative_difference": 2.078337502098293e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000001628,
+          1.0000000000000375,
+          1.0000000000000109,
+          1.0000000000000335,
+          0.9999999999999843,
+          0.9999999999998496,
+          1.0000000000000009,
+          0.9999999999999996
+        ],
+        [
+          1.0000000000002078,
+          1.0000000000000369,
+          1.0000000000000198,
+          1.0000000000000342,
+          0.9999999999999839,
+          0.9999999999998453,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000001352,
+          1.000000000000038,
+          1.0000000000000078,
+          1.0000000000000333,
+          0.9999999999999862,
+          0.9999999999998509,
+          1.0000000000000004,
+          0.9999999999999999
+        ],
+        [
+          1.000000000000195,
+          1.000000000000037,
+          1.0000000000000167,
+          1.000000000000034,
+          0.999999999999984,
+          0.9999999999998469,
+          1.0000000000000009,
+          1.0
+        ],
+        [
+          1.0000000000001406,
+          1.0000000000000375,
+          1.0000000000000084,
+          1.0000000000000335,
+          0.9999999999999855,
+          0.9999999999998508,
+          1.0000000000000004,
+          0.9999999999999999
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.2579950674656666e-08,
+        4.235788530826592e-08,
+        4.27497197654882e-08,
+        4.241677923817127e-08,
+        4.271341219391285e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.2579950674657155e-08,
+        4.235788530826668e-08,
+        4.2749719765488525e-08,
+        4.241677923817195e-08,
+        4.271341219391322e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6561200825.878741,
+      "inverse_trace_mean_roi_5a": 6160197593.93692,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.5813386222217,
+        784.5813386222217,
+        784.5813386222217,
+        784.5813386222217,
+        784.5813386222217
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3606329807145269,
+        0.3621206569551161,
+        0.3592474927955477,
+        0.3617493670850551,
+        0.3595753169346434
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8684917158694831,
+        1.8747435495003641,
+        1.8626180071574852,
+        1.873188657589468,
+        1.86401300286729
+      ],
+      "effective_weighted_fisher_trace_4b": 2231335.958808017,
+      "effective_weighted_fisher_trace_5a": 2301274.221024919,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0313436719113616
+    },
+    "M3_T2_same8__5a_same8__16": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__16",
+      "max_relative_difference": 1.986188991054405e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000404,
+          1.0000000000000193,
+          1.0000000000000024,
+          1.0000000000000524,
+          0.9999999999999999,
+          0.9999999999998117,
+          1.0000000000000004,
+          0.9999999999999997
+        ],
+        [
+          1.0000000000000393,
+          1.0000000000000204,
+          1.0000000000000033,
+          1.0000000000000262,
+          0.9999999999999988,
+          0.9999999999998014,
+          1.000000000000001,
+          1.0
+        ],
+        [
+          1.0000000000000393,
+          1.0000000000000158,
+          1.000000000000003,
+          1.0000000000000724,
+          1.0,
+          0.9999999999998026,
+          1.0000000000000007,
+          1.0
+        ],
+        [
+          1.0000000000000397,
+          1.0000000000000167,
+          1.0000000000000027,
+          1.0000000000000704,
+          1.0000000000000002,
+          0.9999999999998062,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.0000000000000393,
+          1.0000000000000202,
+          1.0000000000000029,
+          1.0000000000000302,
+          0.9999999999999992,
+          0.9999999999998044,
+          1.000000000000001,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.019594477048713e-08,
+        3.87342900360475e-08,
+        4.031103573430976e-08,
+        4.042015311610583e-08,
+        3.906623593690803e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.0195944770486666e-08,
+        3.873429003604681e-08,
+        4.0311035734309357e-08,
+        4.042015311610543e-08,
+        3.9066235936907384e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7015192126.400862,
+      "inverse_trace_mean_roi_5a": 6587692983.351858,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.3300097496887,
+        785.3300097496887,
+        785.3300097496887,
+        785.3300097496887,
+        785.3300097496887
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3596207864920868,
+        0.3674192511760911,
+        0.3599695143021493,
+        0.35923710461979486,
+        0.3653432847521385
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8616204508471743,
+        1.8912286849608912,
+        1.865177326376034,
+        1.8619517076368752,
+        1.8829984894247955
+      ],
+      "effective_weighted_fisher_trace_4b": 2009722.2721875506,
+      "effective_weighted_fisher_trace_5a": 2095929.4320785175,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0428950612151657
+    },
+    "M3_T2_same8__5a_same8__18": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__18",
+      "max_relative_difference": 3.461675390781238e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000555,
+          1.0000000000000298,
+          1.000000000000004,
+          1.0000000000000293,
+          0.9999999999999986,
+          0.9999999999997171,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.000000000000055,
+          1.0000000000000298,
+          1.000000000000004,
+          1.0000000000000293,
+          0.9999999999999991,
+          0.9999999999997171,
+          1.0000000000000004,
+          0.9999999999999996
+        ],
+        [
+          1.0000000000000553,
+          1.0000000000000295,
+          1.000000000000004,
+          1.0000000000000295,
+          0.9999999999999986,
+          0.9999999999997168,
+          1.0000000000000004,
+          0.9999999999999998
+        ],
+        [
+          1.000000000000048,
+          1.000000000000025,
+          1.0000000000000038,
+          1.0000000000000129,
+          0.9999999999999997,
+          0.9999999999996791,
+          1.0000000000000002,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000003462,
+          1.0000000000000366,
+          1.0000000000000135,
+          1.0000000000000564,
+          0.9999999999999977,
+          0.9999999999997652,
+          1.0000000000000009,
+          1.0000000000000002
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.146883366015819e-08,
+        4.146753790755099e-08,
+        4.147005465576234e-08,
+        4.1624146927549864e-08,
+        4.094981127576361e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.146883366015721e-08,
+        4.146753790755e-08,
+        4.147005465576135e-08,
+        4.162414692754853e-08,
+        4.094981127576455e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6727001999.772714,
+      "inverse_trace_mean_roi_5a": 6310279639.793056,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.606940010029,
+        784.606940010029,
+        784.606940010029,
+        784.606940010029,
+        784.606940010029
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.357207303184811,
+        0.3572053638803911,
+        0.35720995781414444,
+        0.3612649452960453,
+        0.3610662775888192
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8513069163190092,
+        1.8513112965837695,
+        1.851305574800565,
+        1.8651051442767392,
+        1.8698733404415662
+      ],
+      "effective_weighted_fisher_trace_4b": 2191553.0438777544,
+      "effective_weighted_fisher_trace_5a": 2316098.9577201656,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0568299791740556
+    },
+    "M3_T2_same8__5a_same8__20": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__20",
+      "max_relative_difference": 3.453903829608862e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000846,
+          1.0000000000000473,
+          1.0000000000000069,
+          1.000000000000081,
+          0.999999999999984,
+          0.9999999999996821,
+          0.9999999999999999,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000837,
+          1.0000000000000413,
+          1.0000000000000064,
+          1.0000000000001288,
+          0.9999999999999899,
+          0.9999999999997324,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.0000000000000668,
+          1.000000000000038,
+          1.0000000000000533,
+          1.0000000000000646,
+          0.9999999999999845,
+          0.9999999999996546,
+          1.0000000000000004,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000073,
+          1.0000000000000417,
+          1.0000000000000195,
+          1.0000000000000655,
+          0.9999999999999837,
+          0.9999999999996603,
+          1.0,
+          1.0
+        ],
+        [
+          1.0000000000000866,
+          1.0000000000000442,
+          1.0000000000000069,
+          1.0000000000001124,
+          0.9999999999999867,
+          0.999999999999716,
+          1.0000000000000007,
+          0.9999999999999996
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.01149788965301e-08,
+        4.1104276440045796e-08,
+        4.04847023107515e-08,
+        4.0230404096354286e-08,
+        4.073426839559851e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.01149788965292e-08,
+        4.110427644004552e-08,
+        4.048470231075044e-08,
+        4.0230404096353174e-08,
+        4.0734268395598035e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6947787658.761362,
+      "inverse_trace_mean_roi_5a": 6577404110.674207,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6864363229821,
+        784.6864363229821,
+        784.6864363229821,
+        784.6864363229821,
+        784.6864363229821
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36473621255771704,
+        0.3627865721937032,
+        0.3627030060673425,
+        0.36324456152078377,
+        0.36394207984275745
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8753758026247078,
+        1.8698193830791014,
+        1.8734880553459021,
+        1.8733811144346284,
+        1.8729447767216185
+      ],
+      "effective_weighted_fisher_trace_4b": 1920171.5499220071,
+      "effective_weighted_fisher_trace_5a": 2033790.2372550978,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.059171112777765
+    },
+    "M3_T2_same8__5a_same8__22": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__22",
+      "max_relative_difference": 3.3084646133829665e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000637,
+          1.000000000000034,
+          1.0000000000000282,
+          1.0000000000000413,
+          1.0000000000000002,
+          0.9999999999997494,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.0000000000000613,
+          1.0000000000000353,
+          1.0000000000000115,
+          1.0000000000000426,
+          0.9999999999999999,
+          0.9999999999997549,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000668,
+          1.0000000000000329,
+          1.00000000000006,
+          1.000000000000039,
+          0.9999999999999997,
+          0.9999999999997471,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.0000000000003308,
+          1.000000000000029,
+          1.0000000000000753,
+          1.0000000000000275,
+          0.9999999999999997,
+          0.9999999999997488,
+          1.0000000000000009,
+          1.0
+        ],
+        [
+          1.000000000000058,
+          1.0000000000000326,
+          1.0000000000000047,
+          1.0000000000000386,
+          0.9999999999999998,
+          0.9999999999997857,
+          1.0000000000000009,
+          1.0000000000000002
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.9595283311241375e-08,
+        3.975236320287344e-08,
+        3.9480098746315355e-08,
+        3.953379541015338e-08,
+        4.027357190114759e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.95952833112408e-08,
+        3.975236320287285e-08,
+        3.948009874631486e-08,
+        3.953379541015421e-08,
+        4.027357190114712e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6970986799.568979,
+      "inverse_trace_mean_roi_5a": 6639263966.741602,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3239793234196,
+        784.3239793234196,
+        784.3239793234196,
+        784.3239793234196,
+        784.3239793234196
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36690532396219744,
+        0.36589095107923875,
+        0.36770198622466005,
+        0.3672612896084731,
+        0.36293551584815914
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8927763225114431,
+        1.8874925099550408,
+        1.8972438752692782,
+        1.8978368058581532,
+        1.8733896618206323
+      ],
+      "effective_weighted_fisher_trace_4b": 1818189.2331713377,
+      "effective_weighted_fisher_trace_5a": 1923063.045232408,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0576803613989871
+    },
+    "M3_T2_same8__5a_same8__24": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__24",
+      "max_relative_difference": 2.134958876354176e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000635,
+          1.0000000000000318,
+          1.0000000000000042,
+          1.0000000000001281,
+          0.9999999999999984,
+          0.9999999999998005,
+          1.000000000000001,
+          1.0
+        ],
+        [
+          1.0000000000000635,
+          1.0000000000000304,
+          1.0000000000000038,
+          1.0000000000001377,
+          0.9999999999999989,
+          0.9999999999997976,
+          1.0000000000000013,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000633,
+          1.0000000000000324,
+          1.0000000000000042,
+          1.00000000000012,
+          0.9999999999999984,
+          0.9999999999997996,
+          1.000000000000001,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000642,
+          1.0000000000000295,
+          1.0000000000000038,
+          1.0000000000001577,
+          0.9999999999999988,
+          0.9999999999997865,
+          1.000000000000001,
+          1.0
+        ],
+        [
+          1.0000000000000633,
+          1.0000000000000344,
+          1.0000000000000042,
+          1.0000000000001081,
+          0.999999999999997,
+          0.9999999999997876,
+          1.0000000000000004,
+          0.9999999999999999
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.146179478604089e-08,
+        4.1458867199679e-08,
+        4.14173137362162e-08,
+        4.134162310662627e-08,
+        4.124131940907778e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.1461794786040915e-08,
+        4.145886719967906e-08,
+        4.141731373621618e-08,
+        4.134162310662636e-08,
+        4.124131940907763e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6675610665.420393,
+      "inverse_trace_mean_roi_5a": 6290679048.936068,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.015025605475,
+        785.015025605475,
+        785.015025605475,
+        785.015025605475,
+        785.015025605475
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3619480478722671,
+        0.3618063656075605,
+        0.3621862941369228,
+        0.3618257291202718,
+        0.362803932080542
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.866803539448777,
+        1.8666235607816843,
+        1.8673618311092939,
+        1.8672969526628436,
+        1.8691999942474857
+      ],
+      "effective_weighted_fisher_trace_4b": 2211701.5995143754,
+      "effective_weighted_fisher_trace_5a": 2262725.0946347155,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0230697916624663
+    },
+    "M3_T2_same8__5a_same8__26": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__26",
+      "max_relative_difference": 3.398392678377604e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.000000000000024,
+          1.0000000000000073,
+          1.0000000000000022,
+          1.000000000000112,
+          0.9999999999999996,
+          0.9999999999997485,
+          1.0000000000000007,
+          0.9999999999999996
+        ],
+        [
+          1.0000000000000246,
+          1.0000000000000075,
+          1.000000000000002,
+          1.0000000000001168,
+          0.9999999999999992,
+          0.9999999999997159,
+          1.0000000000000004,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000222,
+          1.000000000000006,
+          1.0000000000000029,
+          1.0000000000001026,
+          0.9999999999999991,
+          0.9999999999997743,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000249,
+          1.0000000000000056,
+          1.0000000000000155,
+          1.000000000000083,
+          0.9999999999999991,
+          0.9999999999998006,
+          1.000000000000001,
+          1.0000000000000004
+        ],
+        [
+          1.0000000000000246,
+          1.000000000000009,
+          1.0000000000000016,
+          1.000000000000116,
+          0.9999999999999982,
+          0.9999999999996602,
+          1.0000000000000004,
+          0.9999999999999998
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.93067478512982e-08,
+        3.914152731587465e-08,
+        3.944411324884985e-08,
+        3.9435776911053065e-08,
+        3.901176281256849e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.9306747851297524e-08,
+        3.9141527315873825e-08,
+        3.944411324884926e-08,
+        3.943577691105371e-08,
+        3.9011762812567364e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7272250991.657886,
+      "inverse_trace_mean_roi_5a": 6852024614.263152,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.687524603306,
+        784.687524603306,
+        784.687524603306,
+        784.687524603306,
+        784.687524603306
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36712935468215896,
+        0.36809817469700373,
+        0.36661323698556414,
+        0.36745490833958344,
+        0.36882458984586286
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.888242203054137,
+        1.889502726377753,
+        1.8888797886124695,
+        1.8956176538923024,
+        1.8900064270578254
+      ],
+      "effective_weighted_fisher_trace_4b": 1720722.9914830453,
+      "effective_weighted_fisher_trace_5a": 1778777.9885332808,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0337387233956812
+    },
+    "M3_T2_same8__5a_same8__28": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__28",
+      "max_relative_difference": 3.531619441332623e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000169,
+          1.0000000000000062,
+          1.0000000000000502,
+          1.0000000000000286,
+          0.999999999999998,
+          0.9999999999996625,
+          1.0000000000000007,
+          1.0000000000000004
+        ],
+        [
+          1.000000000000257,
+          1.0000000000000082,
+          1.0000000000000058,
+          1.0000000000000098,
+          0.9999999999999967,
+          0.9999999999996468,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.0000000000000158,
+          1.0000000000000069,
+          1.0000000000000029,
+          1.0000000000000435,
+          0.9999999999999996,
+          0.999999999999717,
+          1.0000000000000004,
+          0.9999999999999998
+        ],
+        [
+          1.000000000000016,
+          1.0000000000000073,
+          1.0000000000000022,
+          1.0000000000000437,
+          0.9999999999999993,
+          0.9999999999997192,
+          1.0000000000000002,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000002425,
+          1.0000000000000087,
+          1.0000000000000053,
+          1.0000000000000093,
+          0.9999999999999967,
+          0.9999999999996476,
+          1.000000000000001,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.013038745483586e-08,
+        4.05404118548542e-08,
+        4.142700163958604e-08,
+        4.148015730843446e-08,
+        4.0584218898770035e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.013038745483443e-08,
+        4.0540411854853715e-08,
+        4.1427001639584846e-08,
+        4.148015730843327e-08,
+        4.058421889876949e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6735587917.424741,
+      "inverse_trace_mean_roi_5a": 6421353129.727587,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.2196548640406,
+        784.2196548640406,
+        784.2196548640406,
+        784.2196548640406,
+        784.2196548640406
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36938585751672215,
+        0.3628435669468431,
+        0.36106927019130375,
+        0.3606879894135012,
+        0.36246724176289596
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9012368194410512,
+        1.8774031106925497,
+        1.8663649364344757,
+        1.8648220276879903,
+        1.875965721122983
+      ],
+      "effective_weighted_fisher_trace_4b": 2065860.0847978485,
+      "effective_weighted_fisher_trace_5a": 2215349.2261438547,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0723616969251981
+    },
+    "M3_T2_same8__5a_same8__30": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__30",
+      "max_relative_difference": 2.332578574737454e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000502,
+          1.0000000000000264,
+          1.0000000000000047,
+          1.0000000000000544,
+          0.9999999999999996,
+          0.9999999999998084,
+          1.0000000000000007,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000001465,
+          1.000000000000022,
+          1.0000000000000069,
+          1.0000000000000757,
+          0.9999999999999948,
+          0.9999999999997965,
+          1.0000000000000007,
+          1.0
+        ],
+        [
+          1.0000000000000633,
+          1.000000000000029,
+          1.0000000000000049,
+          1.0000000000000404,
+          1.0000000000000002,
+          0.9999999999997705,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.0000000000000646,
+          1.000000000000029,
+          1.0000000000000047,
+          1.00000000000004,
+          1.0,
+          0.9999999999997667,
+          1.0000000000000004,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000147,
+          1.0000000000000215,
+          1.0000000000000082,
+          1.0000000000000773,
+          0.9999999999999944,
+          0.9999999999997925,
+          1.0000000000000007,
+          0.9999999999999998
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.11885302204922e-08,
+        4.049918542244312e-08,
+        4.101740067570501e-08,
+        4.09645567082113e-08,
+        4.0435440784802064e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.118853022049186e-08,
+        4.04991854224433e-08,
+        4.1017400675704425e-08,
+        4.096455670821069e-08,
+        4.0435440784802236e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6816296299.978039,
+      "inverse_trace_mean_roi_5a": 6427423905.845677,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.9437417276965,
+        784.9437417276965,
+        784.9437417276965,
+        784.9437417276965,
+        784.9437417276965
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.35722739895190475,
+        0.36170255912235955,
+        0.3617985784932888,
+        0.36231906478368153,
+        0.36237201679482967
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.852449831914888,
+        1.8726928147145707,
+        1.8687357358957397,
+        1.8707681653739339,
+        1.8755012009295018
+      ],
+      "effective_weighted_fisher_trace_4b": 2031910.6703484722,
+      "effective_weighted_fisher_trace_5a": 2123307.262547764,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0449806153060939
+    },
+    "M3_T2_same8__5a_same8__32": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__32",
+      "max_relative_difference": 3.44058115331336e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000824,
+          1.0000000000000375,
+          1.0000000000000044,
+          1.0000000000001021,
+          0.9999999999999997,
+          0.9999999999996653,
+          1.0000000000000004,
+          0.9999999999999997
+        ],
+        [
+          1.0000000000000797,
+          1.000000000000037,
+          1.0000000000000049,
+          1.0000000000000493,
+          0.9999999999999957,
+          0.9999999999996559,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000717,
+          1.0000000000000357,
+          1.000000000000005,
+          1.0000000000001246,
+          1.0,
+          0.9999999999997623,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.000000000000072,
+          1.0000000000000353,
+          1.0000000000000053,
+          1.0000000000001243,
+          0.9999999999999997,
+          0.9999999999997646,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000795,
+          1.0000000000000373,
+          1.0000000000000053,
+          1.0000000000000486,
+          0.9999999999999951,
+          0.9999999999996567,
+          1.0000000000000002,
+          1.0000000000000002
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.9536367511443555e-08,
+        3.93007592719314e-08,
+        3.8522764378320666e-08,
+        3.8502532861172297e-08,
+        3.9281727634375846e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.953636751144278e-08,
+        3.930075927193021e-08,
+        3.852276437832049e-08,
+        3.8502532861172125e-08,
+        3.9281727634374655e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7264459543.065317,
+      "inverse_trace_mean_roi_5a": 6815558749.27166,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.4023524069971,
+        784.4023524069971,
+        784.4023524069971,
+        784.4023524069971,
+        784.4023524069971
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3634816088508048,
+        0.36535860982744384,
+        0.36861325434116377,
+        0.36874572111594295,
+        0.36546831596557927
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8735868258779056,
+        1.8795882248425668,
+        1.8959892315023628,
+        1.8965551010586124,
+        1.8800184815428311
+      ],
+      "effective_weighted_fisher_trace_4b": 1783197.791085456,
+      "effective_weighted_fisher_trace_5a": 1849666.6464802572,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0372750884546242
+    },
+    "M3_T2_same8__5a_same8__34": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__34",
+      "max_relative_difference": 3.9623859748871837e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000597,
+          1.0000000000000284,
+          1.0000000000000038,
+          1.000000000000207,
+          0.9999999999999895,
+          0.9999999999996093,
+          1.0000000000000007,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000742,
+          1.0000000000000315,
+          1.0000000000000107,
+          1.0000000000001552,
+          0.9999999999999837,
+          0.9999999999996038,
+          1.0000000000000004,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000001956,
+          1.0000000000000253,
+          1.0000000000000033,
+          1.0000000000001903,
+          0.9999999999999976,
+          0.9999999999996585,
+          1.0000000000000004,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000002127,
+          1.0000000000000324,
+          1.0000000000000233,
+          1.0000000000001334,
+          0.9999999999999832,
+          0.9999999999996149,
+          1.0000000000000013,
+          0.9999999999999998
+        ],
+        [
+          1.000000000000098,
+          1.0000000000000246,
+          1.0000000000000038,
+          1.0000000000001712,
+          0.9999999999999988,
+          0.9999999999996797,
+          1.0000000000000004,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.091888976353679e-08,
+        4.1383960965245106e-08,
+        4.143272235863881e-08,
+        4.155870578872035e-08,
+        4.1581690221048926e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.091888976353603e-08,
+        4.138396096524417e-08,
+        4.1432722358639046e-08,
+        4.1558705788720205e-08,
+        4.158169022104869e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6787353245.765237,
+      "inverse_trace_mean_roi_5a": 6378250771.1304455,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.3557498676913,
+        784.3557498676913,
+        784.3557498676913,
+        784.3557498676913,
+        784.3557498676913
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36439741074339754,
+        0.3653034268629802,
+        0.3564820342631761,
+        0.36470654583325723,
+        0.35521733034901287
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8751064651973104,
+        1.883243340862608,
+        1.847062400396786,
+        1.8830556707884802,
+        1.8434809658317053
+      ],
+      "effective_weighted_fisher_trace_4b": 1873514.137180951,
+      "effective_weighted_fisher_trace_5a": 1949860.876453307,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0407505541363216
+    },
+    "M3_T2_same8__5a_same8__36": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__36",
+      "max_relative_difference": 3.8458125573015423e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000733,
+          1.0000000000000377,
+          1.0000000000000113,
+          1.000000000000225,
+          0.9999999999999942,
+          0.9999999999996154,
+          1.0000000000000004,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000822,
+          1.000000000000041,
+          1.0000000000000056,
+          1.0000000000002585,
+          0.9999999999999991,
+          0.9999999999996225,
+          1.0000000000000004,
+          1.0
+        ],
+        [
+          1.0000000000000613,
+          1.0000000000000346,
+          1.0000000000000042,
+          1.0000000000001326,
+          0.9999999999999847,
+          0.9999999999996524,
+          1.0000000000000009,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000613,
+          1.0000000000000346,
+          1.0000000000000042,
+          1.0000000000001312,
+          0.9999999999999847,
+          0.9999999999996532,
+          1.0000000000000009,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000828,
+          1.0000000000000417,
+          1.0000000000000056,
+          1.0000000000002585,
+          0.9999999999999991,
+          0.999999999999623,
+          1.0000000000000004,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.052367279153834e-08,
+        3.9752374614136286e-08,
+        4.1593759576611334e-08,
+        4.160414915112067e-08,
+        3.975280568566247e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.052367279153788e-08,
+        3.9752374614136094e-08,
+        4.1593759576610454e-08,
+        4.1604149151119794e-08,
+        3.97528056856623e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6864796225.9431715,
+      "inverse_trace_mean_roi_5a": 6538307948.3250885,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.3369362125424,
+        785.3369362125424,
+        785.3369362125424,
+        785.3369362125424,
+        785.3369362125424
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.36716910934201274,
+        0.3677686931484425,
+        0.3624529245189708,
+        0.36238517725833996,
+        0.367713976527297
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8905783591695056,
+        1.8972512746435255,
+        1.8681249595694926,
+        1.8678307150470528,
+        1.8970474746231951
+      ],
+      "effective_weighted_fisher_trace_4b": 1899827.8411472102,
+      "effective_weighted_fisher_trace_5a": 1995022.2660887104,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0501068690961055
+    },
+    "M3_T2_same8__5a_same8__38": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__38",
+      "max_relative_difference": 1.6420198534206065e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000226,
+          1.0000000000000098,
+          1.0000000000000024,
+          1.0000000000000586,
+          0.9999999999999996,
+          0.9999999999998512,
+          1.0000000000000002,
+          1.0000000000000002
+        ],
+        [
+          1.0000000000000235,
+          1.0000000000000087,
+          1.0000000000000022,
+          1.000000000000062,
+          0.9999999999999974,
+          0.9999999999998547,
+          1.0,
+          0.9999999999999997
+        ],
+        [
+          1.0000000000000244,
+          1.0000000000000098,
+          1.0000000000000033,
+          1.000000000000047,
+          1.0,
+          0.9999999999998358,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.0000000000000229,
+          1.00000000000001,
+          1.0000000000000018,
+          1.0000000000000568,
+          0.9999999999999996,
+          0.9999999999998489,
+          1.0000000000000002,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000229,
+          1.0000000000000093,
+          1.000000000000002,
+          1.0000000000000602,
+          0.9999999999999993,
+          0.9999999999998531,
+          1.0000000000000002,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.975062309750971e-08,
+        3.945453645654363e-08,
+        3.9792736773984687e-08,
+        3.979253531330019e-08,
+        3.9697373193884576e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.9750623097509346e-08,
+        3.945453645654329e-08,
+        3.9792736773984203e-08,
+        3.979253531329981e-08,
+        3.969737319388423e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6958044484.267897,
+      "inverse_trace_mean_roi_5a": 6667342106.884763,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.681435057061,
+        784.681435057061,
+        784.681435057061,
+        784.681435057061,
+        784.681435057061
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3666619964593787,
+        0.3681688332529571,
+        0.36617402381485104,
+        0.3663697574604422,
+        0.3670162300964758
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8864660253732406,
+        1.8912180345442036,
+        1.8880782645118988,
+        1.8859860412919474,
+        1.8872983177613831
+      ],
+      "effective_weighted_fisher_trace_4b": 1786423.5076292984,
+      "effective_weighted_fisher_trace_5a": 1863920.2470333553,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0433809447049318
+    },
+    "M3_T2_same8__5a_same8__40": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__40",
+      "max_relative_difference": 3.299582829185965e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.000000000000023,
+          1.0000000000000089,
+          1.0000000000000266,
+          1.0000000000000138,
+          0.9999999999999933,
+          0.9999999999996803,
+          1.0000000000000007,
+          1.0
+        ],
+        [
+          1.0000000000000235,
+          1.0000000000000089,
+          1.000000000000004,
+          1.0000000000000238,
+          0.9999999999999954,
+          0.99999999999967,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.000000000000023,
+          1.0000000000000093,
+          1.0000000000000577,
+          1.00000000000001,
+          0.9999999999999931,
+          0.9999999999997037,
+          1.0000000000000007,
+          1.0
+        ],
+        [
+          1.0000000000000229,
+          1.000000000000009,
+          1.0000000000000544,
+          1.0000000000000107,
+          0.9999999999999927,
+          0.9999999999996941,
+          1.0000000000000009,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000235,
+          1.000000000000009,
+          1.0000000000000075,
+          1.00000000000002,
+          0.9999999999999946,
+          0.9999999999996719,
+          1.0000000000000004,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        4.0906190910370925e-08,
+        4.1281570995997224e-08,
+        4.110144316553136e-08,
+        4.096951706137378e-08,
+        4.109016602062896e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        4.090619091036945e-08,
+        4.1281570995995656e-08,
+        4.110144316553011e-08,
+        4.0969517061372464e-08,
+        4.109016602062739e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6663655182.499105,
+      "inverse_trace_mean_roi_5a": 6414736754.564299,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.036104433918,
+        785.036104433918,
+        785.036104433918,
+        785.036104433918,
+        785.036104433918
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3684874325505335,
+        0.36558847924653026,
+        0.3657723912761368,
+        0.3673094580595597,
+        0.3672168861862999
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.8967922934230916,
+        1.8829697621227754,
+        1.8893800435162504,
+        1.8943971883493984,
+        1.8899374213323896
+      ],
+      "effective_weighted_fisher_trace_4b": 2255736.3540364015,
+      "effective_weighted_fisher_trace_5a": 2469349.8265999053,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0946978897517279
+    },
+    "M3_T2_same8__5a_same8__42": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__42",
+      "max_relative_difference": 2.348121697082206e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.000000000000093,
+          1.0000000000000449,
+          1.0000000000000813,
+          1.0000000000001459,
+          0.9999999999999932,
+          0.9999999999997781,
+          1.0000000000000009,
+          1.0
+        ],
+        [
+          1.0000000000000913,
+          1.0000000000000444,
+          1.000000000000062,
+          1.0000000000001557,
+          0.9999999999999909,
+          0.9999999999997743,
+          1.0000000000000009,
+          1.0
+        ],
+        [
+          1.0000000000000944,
+          1.0000000000000455,
+          1.0000000000000635,
+          1.0000000000001337,
+          0.9999999999999947,
+          0.9999999999997762,
+          1.000000000000001,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000944,
+          1.000000000000046,
+          1.0000000000000282,
+          1.0000000000001183,
+          0.9999999999999961,
+          0.9999999999997675,
+          1.0000000000000007,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000877,
+          1.0000000000000435,
+          1.0000000000000255,
+          1.0000000000001632,
+          0.9999999999999879,
+          0.9999999999997652,
+          1.0000000000000018,
+          0.9999999999999998
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.927983545833017e-08,
+        3.962040997631838e-08,
+        3.912851386102642e-08,
+        3.922479150559169e-08,
+        4.0157211384119275e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.9279835458330536e-08,
+        3.9620409976318704e-08,
+        3.9128513861026646e-08,
+        3.922479150559166e-08,
+        4.0157211384119474e-08
+      ],
+      "inverse_trace_mean_roi_4b": 6973173740.93586,
+      "inverse_trace_mean_roi_5a": 6774906735.656186,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6332914649387,
+        784.6332914649387,
+        784.6332914649387,
+        784.6332914649387,
+        784.6332914649387
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.3748247523381124,
+        0.37313367741686887,
+        0.3746468444521145,
+        0.37216008666131234,
+        0.3696349985217079
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9198524276094995,
+        1.9135370101248974,
+        1.918483482209369,
+        1.9078569769039806,
+        1.899700704820176
+      ],
+      "effective_weighted_fisher_trace_4b": 2338564.910189307,
+      "effective_weighted_fisher_trace_5a": 2483332.821323178,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0619045939255762
+    },
+    "M3_T2_same8__5a_same8__44": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__44",
+      "max_relative_difference": 3.1452618287630685e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.000000000000048,
+          1.0000000000000244,
+          1.0000000000000033,
+          1.0000000000000315,
+          0.9999999999999992,
+          0.9999999999997038,
+          1.0000000000000007,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000488,
+          1.000000000000025,
+          1.0000000000000042,
+          1.0000000000000326,
+          0.9999999999999992,
+          0.9999999999997004,
+          1.0000000000000007,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000473,
+          1.000000000000024,
+          1.0000000000000033,
+          1.0000000000000309,
+          0.9999999999999993,
+          0.9999999999997067,
+          1.0000000000000007,
+          1.0000000000000002
+        ],
+        [
+          1.00000000000004,
+          1.0000000000000198,
+          1.0000000000000204,
+          1.0000000000000135,
+          0.9999999999999978,
+          0.9999999999997568,
+          1.0000000000000007,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000002622,
+          1.0000000000000295,
+          1.000000000000004,
+          1.0000000000000362,
+          1.0000000000000004,
+          0.9999999999996855,
+          1.0000000000000002,
+          1.0
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.875003985910495e-08,
+        3.8767283831329664e-08,
+        3.87365352371831e-08,
+        3.909818390629287e-08,
+        3.899278525354109e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.875003985910381e-08,
+        3.876728383132853e-08,
+        3.8736535237181976e-08,
+        3.909818390629192e-08,
+        3.899278525354111e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7331045121.331963,
+      "inverse_trace_mean_roi_5a": 6939074942.201993,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        784.6295129082158,
+        784.6295129082158,
+        784.6295129082158,
+        784.6295129082158,
+        784.6295129082158
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.370375571462599,
+        0.3704421868612563,
+        0.3702635738228338,
+        0.36476021142386683,
+        0.36972029269085405
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9066290756396336,
+        1.9071259060099857,
+        1.9059727940482278,
+        1.8849209640605429,
+        1.9069358676904014
+      ],
+      "effective_weighted_fisher_trace_4b": 1759431.025322257,
+      "effective_weighted_fisher_trace_5a": 1834177.0173485319,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.042483047616251
+    },
+    "M3_T2_same8__5a_same8__46": {
+      "mode": "same8",
+      "status": "matched",
+      "reference": "M3_T2_same8__4b_same8__46",
+      "max_relative_difference": 2.0761170560490427e-13,
+      "roi_channel_cov_trace_ratio": [
+        [
+          1.0000000000000486,
+          1.0000000000000258,
+          1.0000000000000029,
+          1.0000000000000318,
+          0.9999999999999996,
+          0.9999999999998183,
+          1.0000000000000002,
+          0.9999999999999996
+        ],
+        [
+          1.0000000000000433,
+          1.0000000000000222,
+          1.0000000000000027,
+          1.0000000000000382,
+          1.0,
+          0.9999999999998266,
+          0.9999999999999998,
+          0.9999999999999998
+        ],
+        [
+          1.0000000000000553,
+          1.0000000000000293,
+          1.0000000000000646,
+          1.0000000000000293,
+          0.9999999999999987,
+          0.9999999999998058,
+          1.0000000000000002,
+          1.0
+        ],
+        [
+          1.0000000000000402,
+          1.000000000000019,
+          1.0000000000000824,
+          1.0000000000000446,
+          1.0,
+          0.9999999999998298,
+          1.0,
+          0.9999999999999999
+        ],
+        [
+          1.0000000000000608,
+          1.0000000000000315,
+          1.0000000000000309,
+          1.0000000000000289,
+          0.9999999999999974,
+          0.9999999999997924,
+          1.0000000000000002,
+          0.9999999999999998
+        ]
+      ],
+      "roi_total_cov_trace_4b": [
+        3.8295407113786085e-08,
+        3.7812658356902487e-08,
+        3.88536885738833e-08,
+        3.7581999676730146e-08,
+        3.927646362197194e-08
+      ],
+      "roi_total_cov_trace_5a": [
+        3.829540711378552e-08,
+        3.7812658356901964e-08,
+        3.8853688573882925e-08,
+        3.758199967672991e-08,
+        3.92764636219714e-08
+      ],
+      "inverse_trace_mean_roi_4b": 7371183521.128363,
+      "inverse_trace_mean_roi_5a": 7091228792.480936,
+      "sample_irradiance_by_roi_W_m2_4b": [
+        785.4254857797137,
+        785.4254857797137,
+        785.4254857797137,
+        785.4254857797137,
+        785.4254857797137
+      ],
+      "sample_irradiance_by_roi_W_m2_5a": [
+        0.37354184150767206,
+        0.3758000166717841,
+        0.3708681039772622,
+        0.376523246407931,
+        0.3689454509089722
+      ],
+      "nominal_N_mod_ratio_5a_over_4b": [
+        1.9187011077337466,
+        1.9272940624851391,
+        1.9073941102018195,
+        1.9289378129500143,
+        1.898549800659132
+      ],
+      "effective_weighted_fisher_trace_4b": 1809697.7774554612,
+      "effective_weighted_fisher_trace_5a": 1879410.7977904757,
+      "effective_weighted_fisher_trace_ratio_5a_over_4b": 1.0385219129975587
+    }
+  }
+}

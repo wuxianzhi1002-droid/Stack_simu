@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "D:\\Users\\wuxianzhi\\anaconda3\\python.exe",
+    "-B",
+    "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\visnir_stage_b_screening_20261223_v2\\observe_stage_b.py",
+    "--batch",
+    "stageb",
+    "--shard",
+    "6/8",
+    "--overwrite"
+  ],
+  "exact_windows_command": "D:\\Users\\wuxianzhi\\anaconda3\\python.exe -B D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\visnir_stage_b_screening_20261223_v2\\observe_stage_b.py --batch stageb --shard 6/8 --overwrite",
+  "cwd": "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu",
+  "started_utc": "2026-12-23T05:23:34.575875Z",
+  "source_sha256": "7c54e32e02bdc1d1d54540671245c22a82d22ce77759292020fc28544cb940b2",
+  "expected_count": 162,
+  "ended_utc": "2026-12-23T05:26:59.604005Z",
+  "exit_code": 0,
+  "executed_count": 162,
+  "skipped_count": 0,
+  "stdout_sha256": "36e213dbd8de51bb9ded73051f72f53eb206e543a960feba82cd2bb784aca785"
+}

@@ -1,0 +1,21 @@
+{
+  "pdf_sources": {
+    "Si": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1337_series_kspd1032e.pdf",
+      "pdf_sha256": "c5bb1bdd3a7cc4c016bde9e9850f64c722aecc50a6fa115b717c1dab115e9f50",
+      "page": 2
+    },
+    "InGaAs": {
+      "url": "https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/g12180_series_kird1121e.pdf",
+      "pdf_sha256": "56e5bc1bf52382b16f785cf7a7b5344642a11987b02aa526cf9188c15cceb562",
+      "page": 3
+    }
+  },
+  "max_absolute_curve_difference_A_W": 0.14104068252261281,
+  "rms_curve_difference_A_W": 0.03409863803147651,
+  "ratio_range_over_selected_K10": [
+    0.9564455053258989,
+    1.040531897923902
+  ],
+  "PyMuPDF_version": "1.28.2"
+}

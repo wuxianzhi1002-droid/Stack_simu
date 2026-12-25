@@ -1,0 +1,141 @@
+{
+  "verified_utc": "2026-12-23T06:13:55.924934Z",
+  "batch": "stageb",
+  "verification_order": [
+    "1_frozen_historical_baselines",
+    "2_protocol_and_inputs_manifest",
+    "3_pre_obs_truth_commitment_and_utc_chain",
+    "4_observation_seal_and_6field_npz_whitelist",
+    "5_fit_seal_and_14probe_isolation_audit",
+    "6_in_memory_single_byte_tamper_rejection",
+    "7_open_private_truth_vault_and_score"
+  ],
+  "utc_timestamp_chain": {
+    "truth_commitment_pre_obs": "2026-12-23T05:20:01.764567Z",
+    "observation_seal": "2026-12-23T05:27:04.267678Z",
+    "fit_seal": "2026-12-23T06:13:48.655403Z",
+    "monotonic_verified": true
+  },
+  "runtime_isolation_probe": {
+    "timestamp_utc": "2026-12-23T06:13:47.791327Z",
+    "batch": "stageb",
+    "probe_count": 14,
+    "all_private_denied": true,
+    "probes": {
+      "public_plan": "allowed",
+      "public_csv_table": "allowed",
+      "private_truth_n48": "denied",
+      "private_truth_tier0": "denied",
+      "private_prior_sealed": "denied",
+      "historical_a_v2_truth": "denied",
+      "historical_a_v1_truth": "denied",
+      "observer_source": "denied",
+      "scorer_source": "denied",
+      "truth_gen_source": "denied",
+      "builder_source": "denied",
+      "import_observe_stage_b": "denied",
+      "import_gen_truth_vault": "denied",
+      "import_score_stage_b": "denied"
+    }
+  },
+  "probe_sha256": "8254aebe8fc7992549769101e77a85a820ed86e70d37c5ffb9dfd806ae191c20",
+  "invalid_scheduled_cases": {},
+  "tamper_rejection": {
+    "truth_vault": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 6774
+    },
+    "protocol_exec": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 6362
+    },
+    "calibration_csv": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 60773
+    },
+    "observation_npz": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 2434
+    },
+    "fit_json": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 3184
+    }
+  },
+  "tier0_reverified_from_disk": {
+    "verified_utc": "2026-12-23T06:13:58.114591Z",
+    "batch": "tier0",
+    "verification_order": [
+      "1_frozen_historical_baselines",
+      "2_protocol_and_inputs_manifest",
+      "3_pre_obs_truth_commitment_and_utc_chain",
+      "4_observation_seal_and_6field_npz_whitelist",
+      "5_fit_seal_and_14probe_isolation_audit",
+      "6_in_memory_single_byte_tamper_rejection",
+      "7_open_private_truth_vault_and_score"
+    ],
+    "utc_timestamp_chain": {
+      "truth_commitment_pre_obs": "2026-12-23T05:20:01.764567Z",
+      "observation_seal": "2026-12-23T05:20:51.178263Z",
+      "fit_seal": "2026-12-23T05:23:29.268487Z",
+      "monotonic_verified": true
+    },
+    "runtime_isolation_probe": {
+      "timestamp_utc": "2026-12-23T05:23:29.231889Z",
+      "batch": "tier0",
+      "probe_count": 14,
+      "all_private_denied": true,
+      "probes": {
+        "public_plan": "allowed",
+        "public_csv_table": "allowed",
+        "private_truth_n48": "denied",
+        "private_truth_tier0": "denied",
+        "private_prior_sealed": "denied",
+        "historical_a_v2_truth": "denied",
+        "historical_a_v1_truth": "denied",
+        "observer_source": "denied",
+        "scorer_source": "denied",
+        "truth_gen_source": "denied",
+        "builder_source": "denied",
+        "import_observe_stage_b": "denied",
+        "import_gen_truth_vault": "denied",
+        "import_score_stage_b": "denied"
+      }
+    },
+    "probe_sha256": "e6c123c9c42324d368f5e54e48a3d9a8de254ba1be811ba766282f1ae1014247",
+    "invalid_scheduled_cases": {},
+    "tamper_rejection": {
+      "truth_vault": {
+        "intact": "accepted",
+        "single_byte_in_memory": "rejected",
+        "byte_offset": 785
+      },
+      "protocol_exec": {
+        "intact": "accepted",
+        "single_byte_in_memory": "rejected",
+        "byte_offset": 6362
+      },
+      "calibration_csv": {
+        "intact": "accepted",
+        "single_byte_in_memory": "rejected",
+        "byte_offset": 60773
+      },
+      "observation_npz": {
+        "intact": "accepted",
+        "single_byte_in_memory": "rejected",
+        "byte_offset": 1016
+      },
+      "fit_json": {
+        "intact": "accepted",
+        "single_byte_in_memory": "rejected",
+        "byte_offset": 2372
+      }
+    }
+  },
+  "scope_disclaimer": "Python process audit hook and SHA-256 cryptographic commitment chain over independent 4-process execution; OS account and administrator privileges are shared on the local host."
+}

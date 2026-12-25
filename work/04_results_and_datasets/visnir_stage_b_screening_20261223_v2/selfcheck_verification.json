@@ -1,0 +1,385 @@
+{
+  "created_utc": "2026-12-23T06:19:54.212212Z",
+  "disk_mtime_chain": [
+    [
+      "pre_snapshot",
+      "2026-12-23T05:19:58.784498Z",
+      "2026-12-23T05:19:58.784498Z"
+    ],
+    [
+      "code_and_inputs_freeze",
+      "2026-12-23T05:19:59.835335Z",
+      "2026-12-23T05:19:59.835335Z"
+    ],
+    [
+      "truth_commitment_pre_obs",
+      "2026-12-23T05:20:01.771881Z",
+      "2026-12-23T05:20:01.771881Z"
+    ],
+    [
+      "tier0_NPZ",
+      "2026-12-23T05:20:06.746823Z",
+      "2026-12-23T05:20:48.934049Z"
+    ],
+    [
+      "observation_seal_tier0",
+      "2026-12-23T05:20:51.180356Z",
+      "2026-12-23T05:20:51.180356Z"
+    ],
+    [
+      "fit_seal_tier0",
+      "2026-12-23T05:23:29.504067Z",
+      "2026-12-23T05:23:29.504067Z"
+    ],
+    [
+      "scores_tier0_summary",
+      "2026-12-23T05:23:34.028844Z",
+      "2026-12-23T05:23:34.028844Z"
+    ],
+    [
+      "stageb_NPZ",
+      "2026-12-23T05:23:37.389033Z",
+      "2026-12-23T05:26:58.988042Z"
+    ],
+    [
+      "observation_seal",
+      "2026-12-23T05:27:04.288419Z",
+      "2026-12-23T05:27:04.288419Z"
+    ],
+    [
+      "fit_seal",
+      "2026-12-23T06:13:48.851584Z",
+      "2026-12-23T06:13:48.851584Z"
+    ],
+    [
+      "role_isolation_and_tamper",
+      "2026-12-23T06:16:33.308918Z",
+      "2026-12-23T06:16:33.308918Z"
+    ],
+    [
+      "post_snapshot",
+      "2026-12-23T06:16:58.846640Z",
+      "2026-12-23T06:16:58.846640Z"
+    ]
+  ],
+  "execution_counts": {
+    "build_inputs_and_source_freeze": 1,
+    "figures": 5,
+    "post_snapshot": 1,
+    "stageb_fit_seal": 1296,
+    "stageb_G_replay": 28,
+    "stageb_observation_seal": 1296,
+    "stageb_observe_00": 162,
+    "stageb_observe_01": 162,
+    "stageb_observe_02": 162,
+    "stageb_observe_03": 162,
+    "stageb_observe_04": 162,
+    "stageb_observe_05": 162,
+    "stageb_observe_06": 162,
+    "stageb_observe_07": 162,
+    "stageb_score": 1296,
+    "stageb_solve_00": 162,
+    "stageb_solve_01": 162,
+    "stageb_solve_02": 162,
+    "stageb_solve_03": 162,
+    "stageb_solve_04": 162,
+    "stageb_solve_05": 162,
+    "stageb_solve_06": 162,
+    "stageb_solve_07": 162,
+    "tier0_fit_seal": 48,
+    "tier0_G_replay": 8,
+    "tier0_observation_seal": 48,
+    "tier0_observe_00": 6,
+    "tier0_observe_01": 6,
+    "tier0_observe_02": 6,
+    "tier0_observe_03": 6,
+    "tier0_observe_04": 6,
+    "tier0_observe_05": 6,
+    "tier0_observe_06": 6,
+    "tier0_observe_07": 6,
+    "tier0_score": 48,
+    "tier0_solve_00": 6,
+    "tier0_solve_01": 6,
+    "tier0_solve_02": 6,
+    "tier0_solve_03": 6,
+    "tier0_solve_04": 6,
+    "tier0_solve_05": 6,
+    "tier0_solve_06": 6,
+    "tier0_solve_07": 6,
+    "truth_commitment": 1
+  },
+  "frozen": {
+    "old": 942,
+    "a_v1": 473,
+    "a_v2": 396,
+    "b_v1": 4079
+  },
+  "observations": {
+    "counts": {
+      "tier0": 48,
+      "stageb": 1296
+    },
+    "max_abs_diff": {
+      "demod": 2.2887833992611187e-16,
+      "covariance": 6.352747104407253e-22,
+      "sigma_r": 0.0
+    },
+    "TRF_and_winner": {
+      "tier0/A01/TRF": {
+        "3": 48
+      },
+      "tier0/A01/winner": {
+        "public_nominal": 2,
+        "DE": 42,
+        "profile": 4
+      },
+      "stageb/A01/TRF": {
+        "3": 283,
+        "4": 408,
+        "2": 605
+      },
+      "stageb/A01/winner": {
+        "DE": 1139,
+        "profile": 157
+      },
+      "stageb/P2p0/TRF": {
+        "4": 147,
+        "3": 160,
+        "2": 77
+      },
+      "stageb/P2p0/winner": {
+        "A01_best": 145,
+        "prior_profile": 123,
+        "A01_plus_prior": 116
+      }
+    },
+    "peak": {
+      "EQ99X_LDLS": 0.6870518269815015,
+      "Xenon_Arc_75W": 0.6697245952379437,
+      "Halogen_QTH_3200K": 0.5645894045643722
+    },
+    "saturation": {
+      "EQ99X_LDLS": 0,
+      "Xenon_Arc_75W": 0,
+      "Halogen_QTH_3200K": 0
+    },
+    "drift_actual_pm": {
+      "4b/additive_common/1": [
+        -0.32204485824256085,
+        0.941848350162503,
+        0
+      ],
+      "5a/additive_common/1": [
+        -0.33213860635854575,
+        0.9420149277983223,
+        0
+      ],
+      "4b/additive_common/2": [
+        -1.6419300352297546,
+        2.0,
+        0
+      ],
+      "5a/additive_common/2": [
+        -1.6473883345126112,
+        2.0,
+        0
+      ],
+      "4b/additive_common/5": [
+        -4.50602865738243,
+        4.544421470076997,
+        0
+      ],
+      "5a/additive_common/5": [
+        -4.518416155441756,
+        4.551203247500857,
+        0
+      ],
+      "4b/axis_scale/1": [
+        -0.9309477052341671,
+        0.9344311105303332,
+        0
+      ],
+      "5a/axis_scale/1": [
+        -0.9572244549786799,
+        0.9608061821985281,
+        0
+      ],
+      "4b/axis_scale/2": [
+        -1.843391825365013,
+        1.8736113634857512,
+        0
+      ],
+      "5a/axis_scale/2": [
+        -1.7905076336537218,
+        1.9264955551970424,
+        0
+      ],
+      "4b/axis_scale/5": [
+        -4.714007572820685,
+        4.791286385489877,
+        0
+      ],
+      "5a/axis_scale/5": [
+        -4.5787696506496,
+        4.926524307660961,
+        0
+      ],
+      "4b/channel_independent_zero_mean/1": [
+        -0.9061572178087206,
+        0.9822088323185282,
+        0
+      ],
+      "5a/channel_independent_zero_mean/1": [
+        -1.1169774398399226,
+        0.8608700676427612,
+        1
+      ],
+      "4b/channel_independent_zero_mean/2": [
+        -1.9816360437490133,
+        1.919557881025868,
+        0
+      ],
+      "5a/channel_independent_zero_mean/2": [
+        -2.045614585712426,
+        2.0237292437544907,
+        2
+      ],
+      "4b/channel_independent_zero_mean/5": [
+        -4.651263063779298,
+        4.890882688734589,
+        0
+      ],
+      "5a/channel_independent_zero_mean/5": [
+        -4.655995660716076,
+        5.313682339796312,
+        1
+      ],
+      "4b/joint/1": [
+        -1.3461944640798118,
+        1.1718358877862338,
+        3
+      ],
+      "5a/joint/1": [
+        -1.0524785960637042,
+        0.9102831555451163,
+        1
+      ],
+      "4b/joint/2": [
+        -2.940390345969993,
+        2.3585953687099273,
+        8
+      ],
+      "5a/joint/2": [
+        -2.428109481149222,
+        1.925523409262107,
+        4
+      ],
+      "4b/joint/5": [
+        -6.431091545333267,
+        7.525086668281239,
+        10
+      ],
+      "5a/joint/5": [
+        -5.676254683764115,
+        6.762940344271155,
+        6
+      ]
+    }
+  },
+  "figures": [
+    {
+      "path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/figures/fig1_p1_405nm_tier0_closure.png",
+      "pixels": [
+        4324,
+        1231
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "layout_checked": true
+    },
+    {
+      "path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/figures/fig2_confirmatory_track1_and_track2.png",
+      "pixels": [
+        4624,
+        1384
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "layout_checked": true
+    },
+    {
+      "path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/figures/fig3_m4_wavelength_drift_levels.png",
+      "pixels": [
+        3634,
+        2308
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "layout_checked": true
+    },
+    {
+      "path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/figures/fig4_m5_fiber_speckle_and_m6_sources.png",
+      "pixels": [
+        4534,
+        1354
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "layout_checked": true
+    },
+    {
+      "path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/figures/fig5_paired_deltas_and_5roi_outer.png",
+      "pixels": [
+        4534,
+        1354
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "layout_checked": true
+    }
+  ],
+  "isolation": {
+    "tier0": {
+      "probe_count": 14,
+      "tamper_rejected": 5,
+      "probe_sha256": "e6c123c9c42324d368f5e54e48a3d9a8de254ba1be811ba766282f1ae1014247"
+    },
+    "stage_b": {
+      "probe_count": 14,
+      "tamper_rejected": 5,
+      "probe_sha256": "8254aebe8fc7992549769101e77a85a820ed86e70d37c5ffb9dfd806ae191c20"
+    }
+  },
+  "qth": {
+    "Xe_QTH_irradiance_W_m2": [
+      163.0514832109441,
+      20.02885527399709
+    ],
+    "QTH_898_over_406_radiance_sample_e": [
+      8.207629615721583,
+      9.09706383534824,
+      19.351146715272655
+    ]
+  },
+  "Wilson_upper_0_of_48": 0.07410012966611748,
+  "roundoff_recovery": {
+    "script": "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/verify_roundoff_recovery.ps1",
+    "source_sha256": "4d62b6e6273de912155a8ba6df4c6ec4bac5d2bc793cae71a2aa007884e141ba",
+    "original_failed_log": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/execution_logs/selfcheck_and_report.json",
+    "original_rejected_cases": 12,
+    "verified_cases": 1296,
+    "max_matrix_normalized_diff": 6.247092624178688e-16,
+    "matrix_normalized_tolerance": 1.7763568394002505e-15,
+    "max_absolute_diff": 6.352747104407253e-22
+  }
+}

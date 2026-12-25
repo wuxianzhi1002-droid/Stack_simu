@@ -1,6 +1,6 @@
-# 验证 B `_v3`：`0.05 nm` 黄金线宽离散光源硬件可行性与容差全耦合核算报告
+# 多波长相移干涉 `_v3`：`0.05 nm` 黄金线宽离散光源硬件可行性与容差全耦合核算报告
 
-> **任务定位与隔离说明**：本报告对应验证 B 在完全隔离目录 `work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/` 与 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/` 完成的 **L2 数值验证**（限定于指定冻结名义工作点 `theta_opt` 与给定搜索窗 $L_0 \in [90, 110]\ \mu\mathrm{m}$、$\Delta Z_{\mathrm{arm}} \in [-10, +10]\ \mu\mathrm{m}$）。全部 `60` 项只读冻结输入（含 `_v1`、`_v2` 代码/结果/图件/报告及上游冻结契约）前后 SHA-256 校验完全一致（`0` 改动）；本版 `8` 项代码与 `17` 项输出产物已封存至 `manifest_sha256.json`（SHA-256 `63a71c4e0aae62e067574b05f6bcb42a7228c17a00d77e2c46e152ce1dafbe10`）。
+> **任务定位与隔离说明**：本报告对应多波长相移干涉 在完全隔离目录 `work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/` 与 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/` 完成的 **L2 数值验证**（限定于指定冻结名义工作点 `theta_opt` 与给定搜索窗 $L_0 \in [90, 110]\ \mu\mathrm{m}$、$\Delta Z_{\mathrm{arm}} \in [-10, +10]\ \mu\mathrm{m}$）。全部 `60` 项只读冻结输入（含 `_v1`、`_v2` 代码/结果/图件/报告及上游冻结契约）前后 SHA-256 校验完全一致（`0` 改动）；本版 `8` 项代码与 `17` 项输出产物已封存至 `manifest_sha256.json`（SHA-256 `63a71c4e0aae62e067574b05f6bcb42a7228c17a00d77e2c46e152ce1dafbe10`）。
 
 ## 核心结论速览
 
@@ -188,5 +188,5 @@
 | `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261211_v3/figures/fig4_h2_rin_speckle_hardware_matrix.png` | `e6026b40211725136df8c52aaca064187c13c55b228c6c978946a69e41763806` |
 
 - **关联前置报告**：
-  - 验证 B `_v2` 8 参耦合压力测试报告：`wiki/04_Experiments/Sparse_Wavelength_PhaseShift_8Param_Coupled_20261211_v2.md`
-  - 验证 B `_v1` 预研报告：`wiki/04_Experiments/Sparse_Wavelength_PhaseShift_Feasibility_20261211_v1.md`
+  - 多波长相移干涉 `_v2` 8 参耦合压力测试报告：`wiki/04_Experiments/Sparse_Wavelength_PhaseShift_8Param_Coupled_20261211_v2.md`
+  - 多波长相移干涉 `_v1` 预研报告：`wiki/04_Experiments/Sparse_Wavelength_PhaseShift_Feasibility_20261211_v1.md`

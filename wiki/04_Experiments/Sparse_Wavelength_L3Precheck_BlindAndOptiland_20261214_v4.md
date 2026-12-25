@@ -1,6 +1,6 @@
-# 验证 B `_v4`：跨膜厚/跨腔长独立盲评与 `OAP5` 方案 B `Optiland` 光机复核报告（L3 前置关键验证）
+# 多波长相移干涉 `_v4`：跨膜厚/跨腔长独立盲评与 `OAP5` 方案 B `Optiland` 光机复核报告（L3 前置关键验证）
 
-> **验证等级与隔离声明**：本报告对应验证 B 在完全隔离目录 `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/` 与 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/` 执行的 **L2 数值与几何前置验证（尚未完成实机 L3 标定）**。全部 `89` 项上游及 `_v1`–`_v3`、`Optiland_v2` 只读冻结输入经 `frozen_input_hashes.json` 运行前后 SHA-256 校验完全一致（`0` 改动）；`30` 组盲评真值在求解前已封存至 `blind_truth_sealed_hashes.json`；本版 `7` 项代码与 `18` 项输出已封存至 `manifest_sha256.json`（SHA-256 `856f22d7bb028c8b1fe47e38e3e940e815ffb788d47e3a35b7d64f2e12b5a28d`）。
+> **验证等级与隔离声明**：本报告对应多波长相移干涉 在完全隔离目录 `work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/` 与 `work/04_results_and_datasets/sparse_wavelength_phase_shift_20261214_v4/` 执行的 **L2 数值与几何前置验证（尚未完成实机 L3 标定）**。全部 `89` 项上游及 `_v1`–`_v3`、`Optiland_v2` 只读冻结输入经 `frozen_input_hashes.json` 运行前后 SHA-256 校验完全一致（`0` 改动）；`30` 组盲评真值在求解前已封存至 `blind_truth_sealed_hashes.json`；本版 `7` 项代码与 `18` 项输出已封存至 `manifest_sha256.json`（SHA-256 `856f22d7bb028c8b1fe47e38e3e940e815ffb788d47e3a35b7d64f2e12b5a28d`）。
 
 ## 核心结论速览
 

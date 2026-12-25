@@ -1,0 +1,8 @@
+{
+  "public_plan": "allowed",
+  "private_truth": "denied",
+  "historical_truth": "denied",
+  "observer_source": "denied",
+  "scorer_source": "denied",
+  "observer_import": "denied"
+}

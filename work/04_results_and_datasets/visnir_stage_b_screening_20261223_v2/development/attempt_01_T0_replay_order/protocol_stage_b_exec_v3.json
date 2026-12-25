@@ -1,0 +1,451 @@
+{
+  "protocol_id": "visnir_stage_b_exec_v3_20261223",
+  "protocol_version": "3.0-executable",
+  "supersedes_freeze": "work/04_results_and_datasets/visnir_zero_uv_tier0_v2_20261222/protocol_stage_b_frozen.json",
+  "created_utc": "2026-12-23T05:14:37.141348Z",
+  "scope_and_validation_level": {
+    "validation_level": "L2_engineering_screening",
+    "hardware_L3_certification_claimed": false,
+    "critical_failure_5pct_upper_bound_claimed": false,
+    "explicit_wilson_disclaimer": "At engineering screening sample size n=48, even 0/48 failures yields a two-sided 95% Wilson upper bound of 7.4100% (exact 0.07410013). Thresholds 44/48 (80.45% lower) and 40/48 (70.42% lower) serve ONLY as engineering screening reference lines; <=5% critical-failure-rate certification is explicitly NOT claimed."
+  },
+  "item41_patches_applied": {
+    "P1_405nm_OD5_and_CSV_table_kernel": "Legacy 400 nm filter completely removed; unified 405 nm / OD 5 table (inputs/filter_405nm_od5_table.csv, mechanical bypass 2.0e-5 < 3.7e-5) applied across all routes; solver strictly loads synthetic CSV calibration tables with separate numerical implementation and never calls observer analytical lineshape/extinction/coating functions.",
+    "P2_pre_obs_truth_commitment_4process": "Four-process separation with UTC timestamp and SHA-256 chain: (1) gen_truth_vault.py -> private_truth_vault/ + truth_commitment_pre_obs.json written BEFORE observations; (2) observe_stage_b.py -> 15 named RNG substreams + 6-field whitelist NPZs + observation_seal.json; (3) solve_stage_b.py -> independent SOLVER_MASTER_SEED + deny-by-default sys.addaudithook + fit_seal.json separating DE budget exhaustion and TRF acceptance; (4) score_stage_b.py -> verifies all seals and single-byte in-memory tamper rejection before opening private_truth_vault/.",
+    "P3_executable_protocol_and_denominator_consistency": "Resolved prior protocol contradiction between track-mismatch exclusion vs denominator retention: ALL scheduled specimen IDs (n=48 confirmatory; n=48 or pre-registered proportional n=24 [8,6,5,5] exploratory) are strictly retained in the scheduled denominator. Track mismatch, fringe jump, bound hit, saturation, missing channel, fallback, or non-convergence are ALL recorded as failures with itemized counts."
+  },
+  "routes_and_stack": {
+    "primary_comparison": [
+      "4b_K10",
+      "5a_K8_margin"
+    ],
+    "same8_role": "algorithmic_control_only_not_5a_procurement_baseline",
+    "wavelengths_nm": {
+      "4b_K10": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ],
+      "5a_K8_margin": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ],
+      "same8": [
+        413.0,
+        450.0,
+        515.0,
+        638.0,
+        660.0,
+        685.0,
+        808.0,
+        850.0
+      ]
+    },
+    "film_stack": "4-layer_PMMA_PSS_SOC_TiO2_on_Cu_Caliber_II_no_BARC",
+    "barc_included": false,
+    "parameter_names": [
+      "L0_um",
+      "beta_x_deg",
+      "beta_y_deg",
+      "PMMA_nm",
+      "PSS_nm",
+      "SOC_nm",
+      "TiO2_nm",
+      "dz_arm_um"
+    ],
+    "public_search_box": {
+      "L0_um": [
+        90.0,
+        110.0
+      ],
+      "beta_x_deg": [
+        -0.0155,
+        0.0155
+      ],
+      "beta_y_deg": [
+        -0.0155,
+        0.0155
+      ],
+      "PMMA_nm": [
+        10.0,
+        95.0
+      ],
+      "PSS_nm": [
+        1.0,
+        25.0
+      ],
+      "SOC_nm": [
+        15.0,
+        80.0
+      ],
+      "TiO2_nm": [
+        12.0,
+        85.0
+      ],
+      "dz_arm_um": [
+        -10.0,
+        10.0
+      ]
+    },
+    "roi_geometry": {
+      "n_rois": 5,
+      "centers_um": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -250.0,
+          0.0
+        ],
+        [
+          250.0,
+          0.0
+        ],
+        [
+          0.0,
+          -250.0
+        ],
+        [
+          0.0,
+          250.0
+        ]
+      ],
+      "roi_radius_um": 100.0,
+      "roi_area_m2": 3.1415926535897924e-08
+    }
+  },
+  "solver_protocols": {
+    "A01_primary": {
+      "prior_used": false,
+      "statistical_covariance_formula": "Sigma_ik = (M_k^+ diag(var_frames_ik) (M_k^+)^T)_{[1:3,1:3]} / cal_e_ik^2; sigma_r_ik = sqrt(0.5 * tr(Sigma_ik))",
+      "model_error_floor": 0.01,
+      "effective_weight": "1.0 / hypot(sigma_r_ik, 0.01)",
+      "calibration_source": "inputs/*.csv table interpolation + Gauss-Legendre/Chebyshev projection only"
+    },
+    "P2p0_secondary": {
+      "prior_used": true,
+      "prior_sigma_nm": 2.0,
+      "prior_source": "inputs/blind_prior_p2p0_public.json (pre-committed in truth_commitment_pre_obs.json)",
+      "effective_data_weight": "1.0 / hypot(sigma_r_ik, 0.01)",
+      "role": "exploratory_secondary_prior_assisted_protocol"
+    }
+  },
+  "hard_gates_and_unified_denominator_rule": {
+    "center_gap_abs_error_nm_lt": 1.0,
+    "max_biaxial_tilt_abs_error_deg_lt": 0.002,
+    "zero_film_bound_hit_margin_nm_gt": 0.05,
+    "max_5roi_outer_err_nm_le": 2.5,
+    "five_roi_equivalence_note": "max_5roi_err_nm <= 2.5 nm over all 5 ROIs is mathematically equivalent to outer 4 ROIs <= 2.5 nm when center |delta_L0| < 1.0 nm.",
+    "trf_accepted_required": true,
+    "max_demod_cond": 3.0,
+    "fringe_jump_threshold_nm": 100.0,
+    "track1_irradiance_match_rel_tol": 0.01,
+    "track2_same8_cov_trace_rel_tol": 0.005,
+    "track2_cross_avg_roi_sum_inverse_cov_trace_rel_tol": 0.01,
+    "track2_scale_solver": "Positive brentq, fix 5a TIA ranges at nominal electron-matched design point, full covariance with modeled detector and monitor frame variances",
+    "tier0_c3_acceptance": {
+      "abs_L0_nm_strict_lt": 0.5,
+      "max_5ROI_nm_strict_lt": 1.0,
+      "no_fringe_jump": true,
+      "trf_accepted": true,
+      "per_route_per_sign_geometry_required": [
+        8,
+        8
+      ],
+      "interior_joint_zero_film_boundary_required": [
+        24,
+        24
+      ],
+      "sensitivity_ids": [
+        "01",
+        "02"
+      ],
+      "sensitivity_distance_nm": 0.15
+    },
+    "unified_denominator_disposition": "EVERY scheduled specimen ID is permanently retained in the scheduled denominator. Critical failures (track_mismatch, fringe_jump, film_bound_hit, saturation, missing_channel, demod_ill_conditioned, solver_fallback, trf_rejected, psd_violation) are NEVER excluded or replaced; every failure mode is counted individually and as a union.",
+    "joint_pass_formula": "trf_accepted AND (not any_critical_failure) AND (|delta_L0_nm| < 1.0) AND (max(|delta_beta_x_deg|, |delta_beta_y_deg|) < 0.002) AND (min_film_margin_nm > 0.05) AND (max_5roi_err_nm <= 2.5)"
+  },
+  "sample_size_and_statistics": {
+    "confirmatory_n": 48,
+    "exploratory_m4_m5_n": 24,
+    "exploratory_m6_n": 48,
+    "exploratory_same8_track2_n": 24,
+    "strata_n48": [
+      {
+        "name": "nominal_interior",
+        "n_full": 16,
+        "n_prereg_sub24": 8
+      },
+      {
+        "name": "near_gap_and_film_boundary",
+        "n_full": 12,
+        "n_prereg_sub24": 6
+      },
+      {
+        "name": "large_tilt_and_arm_stress",
+        "n_full": 10,
+        "n_prereg_sub24": 5
+      },
+      {
+        "name": "recipe_weak_and_strong_extremes",
+        "n_full": 10,
+        "n_prereg_sub24": 5
+      }
+    ],
+    "preregistered_n24_ids": [
+      "00",
+      "02",
+      "04",
+      "06",
+      "08",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "wilson_95_benchmarks": {
+      "n48_0_of_48_failure": {
+        "low_pct": 6.938893903907228e-16,
+        "high_pct": 7.410012966611748
+      },
+      "n48_44_of_48_ref_80pct": {
+        "low_pct": 80.44669820963271,
+        "high_pct": 96.71162431819081
+      },
+      "n48_40_of_48_ref_70pct": {
+        "low_pct": 70.42217159874441,
+        "high_pct": 91.30448642351445
+      },
+      "n24_0_of_24_failure": {
+        "low_pct": 1.3877787807814457e-15,
+        "high_pct": 13.797620467498017
+      }
+    },
+    "primary_confirmatory_family": [
+      "M1_Track1_Tier1_A01: 4b_K10 vs 5a_K8_margin joint pass rate paired difference (n=48)",
+      "M2_Track1_Tier2_A01: 4b_K10 vs 5a_K8_margin joint pass rate paired difference (n=48)"
+    ],
+    "fwer_control": {
+      "method": "Holm-Bonferroni",
+      "alpha_fwer": 0.05
+    },
+    "paired_inference": {
+      "exact_test": "exact_two_sided_McNemar",
+      "bootstrap_B": 10000,
+      "bootstrap_seed": 2026122299,
+      "bootstrap_unit": "stratified_within_strata_specimen_ID"
+    }
+  },
+  "perturbation_tiers_and_drift": {
+    "drift_pivot_nm": 650.0,
+    "drift_scale_edge_nm": [
+      405.0,
+      905.0
+    ],
+    "drift_tiers_pm": [
+      1.0,
+      2.0,
+      5.0
+    ],
+    "drift_modes": [
+      "additive_common",
+      "axis_scale",
+      "channel_independent_zero_mean",
+      "joint"
+    ],
+    "Tier1_typical": {
+      "b1b_tier": 1,
+      "e2_tier": 1,
+      "b3_tier": 1,
+      "b3_mode": "common_air",
+      "d1_tier": 1,
+      "b2_tier": 1,
+      "rf_delta_T_K_max": 0.15,
+      "rf_delta_d_nm_max": 15.0,
+      "pzt_scale_err": 0.002,
+      "pzt_jitter_nm": 0.2,
+      "pzt_hyst_rel": 0.002,
+      "pzt_creep_nm": 0.2,
+      "lamp_fluct_rms": 0.0015,
+      "wl_drift_mode": "joint",
+      "wl_drift_pm": 1.0,
+      "calibration_residual_sigma": 1.0,
+      "speckle_pct": 0.0
+    },
+    "Tier2_joint_stress": {
+      "b1b_tier": 2,
+      "e2_tier": 2,
+      "b3_tier": 2,
+      "b3_mode": "independent",
+      "d1_tier": 2,
+      "b2_tier": 2,
+      "rf_delta_T_K_max": 0.5,
+      "rf_delta_d_nm_max": 50.0,
+      "pzt_scale_err": 0.005,
+      "pzt_jitter_nm": 0.5,
+      "pzt_hyst_rel": 0.005,
+      "pzt_creep_nm": 0.5,
+      "lamp_fluct_rms": 0.003,
+      "wl_drift_mode": "joint",
+      "wl_drift_pm": 2.0,
+      "calibration_residual_sigma": 1.0,
+      "speckle_pct": 1.0
+    }
+  },
+  "experiment_matrix": {
+    "Tier0_precheck": {
+      "role": "mandatory_pre_run_P1_closure_gate",
+      "n": 8,
+      "routes": [
+        "4b_K10",
+        "5a_K8_margin"
+      ],
+      "scenarios": [
+        "T0_C2_cal",
+        "T0_C3_plus",
+        "T0_C3_minus"
+      ]
+    },
+    "M1_Track1_Tier1": {
+      "role": "primary_confirmatory_1",
+      "track": "track1_irradiance_exposure",
+      "n": 48,
+      "routes": [
+        "4b_K10",
+        "5a_K8_margin"
+      ],
+      "protocols": [
+        "A01",
+        "P2p0"
+      ]
+    },
+    "M2_Track1_Tier2": {
+      "role": "primary_confirmatory_2",
+      "track": "track1_irradiance_exposure",
+      "n": 48,
+      "routes": [
+        "4b_K10",
+        "5a_K8_margin"
+      ],
+      "protocols": [
+        "A01",
+        "P2p0"
+      ]
+    },
+    "M3_Track2_Tier1": {
+      "role": "exploratory_algorithmic_track2",
+      "track": "track2_covariance",
+      "n": 48,
+      "routes": [
+        "4b_K10",
+        "5a_K8_margin"
+      ],
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "same8_control": {
+        "role": "exploratory_same_wavelength_diagnostic_control",
+        "n": 24,
+        "routes": [
+          "4b_same8",
+          "5a_same8"
+        ],
+        "protocols": [
+          "A01"
+        ]
+      }
+    },
+    "M4_Wavelength_Drift_Redline": {
+      "role": "exploratory_redline_sweep",
+      "track": "track1_irradiance_exposure",
+      "n": 24,
+      "routes": [
+        "4b_K10",
+        "5a_K8_margin"
+      ],
+      "modes": [
+        "additive_common",
+        "axis_scale",
+        "channel_independent_zero_mean",
+        "joint"
+      ],
+      "tiers_pm": [
+        1.0,
+        2.0,
+        5.0
+      ],
+      "protocols": [
+        "A01"
+      ]
+    },
+    "M5_5a_Fiber_and_4D_Speckle": {
+      "role": "exploratory_fiber_and_speckle_redline",
+      "track": "track1_irradiance_exposure",
+      "n": 24,
+      "route": "5a_K8_margin",
+      "frontends": [
+        "FS",
+        "F1",
+        "F3",
+        "F4"
+      ],
+      "speckle_tiers_pct": [
+        0.0,
+        1.0,
+        3.0
+      ],
+      "protocols": [
+        "A01"
+      ]
+    },
+    "M6_4b_Source_Comparison": {
+      "role": "exploratory_4b_white_light_comparison",
+      "track": "track1_irradiance_exposure_native_source",
+      "n": 48,
+      "route": "4b_K10",
+      "sources": [
+        "EQ99X_LDLS",
+        "Xenon_Arc_75W",
+        "Halogen_QTH_3200K"
+      ],
+      "protocols": [
+        "A01",
+        "P2p0"
+      ]
+    }
+  },
+  "inputs_manifest_sha256": "9bcae097ad57ce2c1fdee0c2501af172c35e391586ab1d087a21c997b3554261",
+  "timing_benchmark": {
+    "status": "pending_tier0_benchmark"
+  }
+}

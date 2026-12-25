@@ -1,0 +1,994 @@
+{
+  "gate1_refinement": [
+    {
+      "config": "Opt250_0p05nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.05nm",
+      "max_diff_1x_vs_2x": 2.4810361901624597e-13,
+      "max_diff_gh20_vs_trapz_noRF": 2.248914056934042e-12,
+      "max_rf_etalon_complex_leak": 2.414319081409255e-05,
+      "max_v_rf_etalon": 0.0003372122383579369,
+      "min_v_cav_100um": 0.9129003886500787,
+      "gate1_pass": true
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.20nm",
+      "max_diff_1x_vs_2x": 1.2888632600367015e-13,
+      "max_diff_gh20_vs_trapz_noRF": 8.554150110231993e-12,
+      "max_rf_etalon_complex_leak": 2.9881765862310746e-09,
+      "max_v_rf_etalon": 4.525305088814487e-08,
+      "min_v_cav_100um": 0.8005296497422069,
+      "gate1_pass": true
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.05nm",
+      "max_diff_1x_vs_2x": 2.7380837819197704e-13,
+      "max_diff_gh20_vs_trapz_noRF": 9.66194608246112e-13,
+      "max_rf_etalon_complex_leak": 0.04394495987441831,
+      "max_v_rf_etalon": 0.34751854999092185,
+      "min_v_cav_100um": 0.986191122691057,
+      "gate1_pass": true
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.50nm",
+      "max_diff_1x_vs_2x": 1.4208819047583778e-13,
+      "max_diff_gh20_vs_trapz_noRF": 6.234118631247296e-11,
+      "max_rf_etalon_complex_leak": 5.979822621288115e-07,
+      "max_v_rf_etalon": 7.406063277133695e-06,
+      "min_v_cav_100um": 0.8622074603058729,
+      "gate1_pass": true
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.05nm",
+      "max_diff_1x_vs_2x": 2.4012235080698707e-13,
+      "max_diff_gh20_vs_trapz_noRF": 3.783029037573878e-13,
+      "max_rf_etalon_complex_leak": 0.11458462442923482,
+      "max_v_rf_etalon": 0.8885786500114391,
+      "min_v_cav_100um": 0.9985185048583395,
+      "gate1_pass": true
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "stack": "five",
+      "material": "II",
+      "fwhm_desc": "0.05nm",
+      "max_diff_1x_vs_2x": 2.886220513705638e-13,
+      "max_diff_gh20_vs_trapz_noRF": 1.5813313163531794e-12,
+      "max_rf_etalon_complex_leak": 0.00045857908597309076,
+      "max_v_rf_etalon": 0.004350090916808603,
+      "min_v_cav_100um": 0.9142191954755288,
+      "gate1_pass": true
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "stack": "five",
+      "material": "II",
+      "fwhm_desc": "0.20nm",
+      "max_diff_1x_vs_2x": 1.6440017313299208e-13,
+      "max_diff_gh20_vs_trapz_noRF": 7.9665245586307e-12,
+      "max_rf_etalon_complex_leak": 3.0541892924025594e-09,
+      "max_v_rf_etalon": 3.885488244556398e-08,
+      "min_v_cav_100um": 0.8005296497422069,
+      "gate1_pass": true
+    },
+    {
+      "config": "C1_K10",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.20nm",
+      "max_diff_1x_vs_2x": 1.5321102880726477e-13,
+      "max_diff_gh20_vs_trapz_noRF": 4.416473687247906e-10,
+      "max_rf_etalon_complex_leak": 5.252728760272612e-09,
+      "max_v_rf_etalon": 7.61369692000569e-08,
+      "min_v_cav_100um": 0.7497532804275512,
+      "gate1_pass": true
+    },
+    {
+      "config": "C1_K8",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.20nm",
+      "max_diff_1x_vs_2x": 1.5307351688457639e-13,
+      "max_diff_gh20_vs_trapz_noRF": 4.416473830677002e-10,
+      "max_rf_etalon_complex_leak": 5.252728792326607e-09,
+      "max_v_rf_etalon": 7.61369692000569e-08,
+      "min_v_cav_100um": 0.7497532804275512,
+      "gate1_pass": true
+    },
+    {
+      "config": "C2_K10_zoned",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.05-0.20nm",
+      "max_diff_1x_vs_2x": 1.6692973889260223e-13,
+      "max_diff_gh20_vs_trapz_noRF": 8.502324166664239e-12,
+      "max_rf_etalon_complex_leak": 5.481708140543777e-12,
+      "max_v_rf_etalon": 8.211327142656335e-11,
+      "min_v_cav_100um": 0.8092100564292155,
+      "gate1_pass": true
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "stack": "four",
+      "material": "II",
+      "fwhm_desc": "0.05nm",
+      "max_diff_1x_vs_2x": 3.6788268542362357e-13,
+      "max_diff_gh20_vs_trapz_noRF": 8.502324166664239e-12,
+      "max_rf_etalon_complex_leak": 0.020394541814793242,
+      "max_v_rf_etalon": 0.23423448529908555,
+      "min_v_cav_100um": 0.9313659837139723,
+      "gate1_pass": true
+    }
+  ],
+  "gate1_visibility": [
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 250.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 5.82750216745541e-97,
+      "v_cav_100um": 0.9129003886500787
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 253.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 8.269726729168514e-92,
+      "v_cav_100um": 0.9167848299922093
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 289.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 8.792840758158797e-51,
+      "v_cav_100um": 0.9502504580772373
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 329.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.277161416317385e-29,
+      "v_cav_100um": 0.9700739208476453
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 375.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 4.664001049562118e-17,
+      "v_cav_100um": 0.982160351843666
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 378.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 1.612852780570961e-16,
+      "v_cav_100um": 0.9827151182152543
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 398.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 1.9051347481252813e-13,
+      "v_cav_100um": 0.9859134370775735
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 487.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.1016306981433208e-06,
+      "v_cav_100um": 0.9936915166094455
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 532.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.00014703506542403463,
+      "v_cav_100um": 0.9955659239981304
+    },
+    {
+      "config": "Opt250_0p05nm",
+      "wavelength_nm": 545.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.0003372122383579369,
+      "v_cav_100um": 0.9959732708357354
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 400.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.0352174090574136e-200,
+      "v_cav_100um": 0.8005296497422069
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 404.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 6.629079972058249e-192,
+      "v_cav_100um": 0.8075094278560304
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 409.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.46764308223694e-182,
+      "v_cav_100um": 0.8158409067948941
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 464.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.599649693114932e-108,
+      "v_cav_100um": 0.8843744970285015
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 466.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.0338312002696102e-106,
+      "v_cav_100um": 0.8862299969846174
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 659.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.3227646596072403e-26,
+      "v_cav_100um": 0.9702524303779829
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 670.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 1.0731326578980245e-24,
+      "v_cav_100um": 0.9721315990232854
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 890.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.433880553265366e-08,
+      "v_cav_100um": 0.9909634105913698
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 894.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 3.330378492808316e-08,
+      "v_cav_100um": 0.9911233419274053
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "wavelength_nm": 898.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 4.525305088814487e-08,
+      "v_cav_100um": 0.9912797600256401
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 400.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.4984537688271313e-13,
+      "v_cav_100um": 0.986191122691057
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 404.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 1.1254878956869766e-12,
+      "v_cav_100um": 0.986726348036257
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 409.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 4.461877539620091e-12,
+      "v_cav_100um": 0.9873595754575295
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 464.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 1.8876965273228015e-07,
+      "v_cav_100um": 0.9923497466171165
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 466.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 2.4789609272777706e-07,
+      "v_cav_100um": 0.9924797464417745
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 659.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.024996276820725527,
+      "v_cav_100um": 0.9981143423506519
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 670.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.03176258485012516,
+      "v_cav_100um": 0.9982350534941103
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 890.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.334305640191115,
+      "v_cav_100um": 0.9994328067250964
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 894.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.340922645300882,
+      "v_cav_100um": 0.9994428871006327
+    },
+    {
+      "config": "VisNIR_400_900_0p05nm",
+      "wavelength_nm": 898.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.34751854999092185,
+      "v_cav_100um": 0.9994527445639563
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 700.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 3.5899691216275465e-126,
+      "v_cav_100um": 0.8622074603058729
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 703.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 5.1120101061850785e-124,
+      "v_cav_100um": 0.8643782863213584
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 708.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 1.5694410686108923e-120,
+      "v_cav_100um": 0.8679066651043569
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 923.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 7.925719195309077e-42,
+      "v_cav_100um": 0.9521369115412205
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 927.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 4.0526935821631523e-41,
+      "v_cav_100um": 0.9529380688807036
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 936.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 1.4033510773546895e-39,
+      "v_cav_100um": 0.9546811385478342
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 940.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 6.42280006117419e-39,
+      "v_cav_100um": 0.9554302710443536
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 949.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 1.7509491534203694e-37,
+      "v_cav_100um": 0.9570607890068423
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 958.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 4.090982756244741e-36,
+      "v_cav_100um": 0.9586183833423088
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "wavelength_nm": 1552.0,
+      "fwhm_nm": 0.5,
+      "v_rf_etalon": 7.406063277133695e-06,
+      "v_cav_100um": 0.9938833193403313
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 700.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.05566098751313725,
+      "v_cav_100um": 0.9985185048583395
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 703.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.058490578536508395,
+      "v_cav_100um": 0.9985436138151021
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 708.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.06338076111050693,
+      "v_cav_100um": 0.9985842920734227
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 923.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.3881417743080935,
+      "v_cav_100um": 0.9995096558591321
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 927.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.39452764279020475,
+      "v_cav_100um": 0.9995180625404401
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 936.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.4087630804277318,
+      "v_cav_100um": 0.9995363287228545
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 940.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.415027853317681,
+      "v_cav_100um": 0.9995441689788377
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 949.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.4289757432193615,
+      "v_cav_100um": 0.9995612126037274
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 958.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.4427089240388046,
+      "v_cav_100um": 0.9995774671405749
+    },
+    {
+      "config": "PureNIR_700_1650_0p05nm",
+      "wavelength_nm": 1552.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.8885786500114391,
+      "v_cav_100um": 0.9999386472403055
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 251.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.342460904208203e-95,
+      "v_cav_100um": 0.9142191954755288
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 256.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 5.201011065935042e-87,
+      "v_cav_100um": 0.9204607722497317
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 333.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 9.003027744554904e-28,
+      "v_cav_100um": 0.9714657623688729
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 338.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 4.222181137463432e-26,
+      "v_cav_100um": 0.9730946592278304
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 430.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 6.097856117028473e-10,
+      "v_cav_100um": 0.9896418674904229
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 431.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 7.475688037153725e-10,
+      "v_cav_100um": 0.9897371713316951
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 432.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 9.142316980572581e-10,
+      "v_cav_100um": 0.9898313849645782
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 592.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.003331940548206077,
+      "v_cav_100um": 0.9971060016227048
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 594.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.003601614780735818,
+      "v_cav_100um": 0.9971447262058822
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "wavelength_nm": 599.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.004350090916808603,
+      "v_cav_100um": 0.9972387437411506
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 400.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.0352174090574136e-200,
+      "v_cav_100um": 0.8005296497422069
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 401.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.916924949287153e-198,
+      "v_cav_100um": 0.8023015638586726
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 403.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 6.782475359222731e-194,
+      "v_cav_100um": 0.8057912620737334
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 453.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 1.5896147599046885e-119,
+      "v_cav_100um": 0.8734963691617805
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 463.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.832636422869826e-109,
+      "v_cav_100um": 0.8834331428141093
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 466.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.0338312002696102e-106,
+      "v_cav_100um": 0.8862299969846174
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 572.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.5243153384000006e-46,
+      "v_cav_100um": 0.9481858801697902
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 585.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.4819709956289172e-42,
+      "v_cav_100um": 0.9525328041528838
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 816.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 1.578854322128019e-11,
+      "v_cav_100um": 0.9872359905621018
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "wavelength_nm": 896.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 3.885488244556398e-08,
+      "v_cav_100um": 0.9912019843223073
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 375.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.0134678204747665e-262,
+      "v_cav_100um": 0.7497532804275512
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 405.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 6.10498889611849e-190,
+      "v_cav_100um": 0.8092100564292155
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 450.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 7.765933087151801e-123,
+      "v_cav_100um": 0.8703200728652392
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 488.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 4.0388402997708995e-88,
+      "v_cav_100um": 0.9044501941446416
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 515.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 8.917089605993841e-71,
+      "v_cav_100um": 0.9222245865855457
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 638.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.814397515507015e-30,
+      "v_cav_100um": 0.9662084311488354
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 660.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 3.3358957172122145e-26,
+      "v_cav_100um": 0.9704296231117535
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 808.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.7605000169087955e-12,
+      "v_cav_100um": 0.986726348036257
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 830.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 8.211327142656335e-11,
+      "v_cav_100um": 0.9880706027311758
+    },
+    {
+      "config": "C1_K10",
+      "wavelength_nm": 905.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 7.61369692000569e-08,
+      "v_cav_100um": 0.9915453127654112
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 375.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.0134678204747665e-262,
+      "v_cav_100um": 0.7497532804275512
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 405.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 6.10498889611849e-190,
+      "v_cav_100um": 0.8092100564292155
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 450.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 7.765933087151801e-123,
+      "v_cav_100um": 0.8703200728652392
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 488.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 4.0388402997708995e-88,
+      "v_cav_100um": 0.9044501941446416
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 515.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 8.917089605993841e-71,
+      "v_cav_100um": 0.9222245865855457
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 638.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.814397515507015e-30,
+      "v_cav_100um": 0.9662084311488354
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 808.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.7605000169087955e-12,
+      "v_cav_100um": 0.986726348036257
+    },
+    {
+      "config": "C1_K8",
+      "wavelength_nm": 905.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 7.61369692000569e-08,
+      "v_cav_100um": 0.9915453127654112
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 266.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.314918412451624e-73,
+      "v_cav_100um": 0.9313659837139723
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 355.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 2.5737863900427065e-21,
+      "v_cav_100um": 0.9778362603552125
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 375.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 4.664001049562118e-17,
+      "v_cav_100um": 0.982160351843666
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 405.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 6.10498889611849e-190,
+      "v_cav_100um": 0.8092100564292155
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 450.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 7.765933087151801e-123,
+      "v_cav_100um": 0.8703200728652392
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 488.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 4.0388402997708995e-88,
+      "v_cav_100um": 0.9044501941446416
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 532.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 4.772376583304166e-62,
+      "v_cav_100um": 0.9313659837139723
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 638.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 5.814397515507015e-30,
+      "v_cav_100um": 0.9662084311488354
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 785.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 2.3514262004417026e-13,
+      "v_cav_100um": 0.9851131511811916
+    },
+    {
+      "config": "C2_K10_zoned",
+      "wavelength_nm": 830.0,
+      "fwhm_nm": 0.2,
+      "v_rf_etalon": 8.211327142656335e-11,
+      "v_cav_100um": 0.9880706027311758
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 266.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.314918412451624e-73,
+      "v_cav_100um": 0.9313659837139723
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 355.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 2.5737863900427065e-21,
+      "v_cav_100um": 0.9778362603552125
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 375.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 4.664001049562118e-17,
+      "v_cav_100um": 0.982160351843666
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 405.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 1.4931564165357442e-12,
+      "v_cav_100um": 0.9868560988977432
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 450.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 2.3341948297785426e-08,
+      "v_cav_100um": 0.9913566804336267
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 488.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 3.4505715923526574e-06,
+      "v_cav_100um": 0.9937429051495577
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 532.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.00014703506542403463,
+      "v_cav_100um": 0.9955659239981304
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 638.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.014886121007677722,
+      "v_cav_100um": 0.9978538250333735
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 785.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.16244569613539908,
+      "v_cav_100um": 0.999063016111803
+    },
+    {
+      "config": "C2_K10_0p05nm",
+      "wavelength_nm": 830.0,
+      "fwhm_nm": 0.05,
+      "v_rf_etalon": 0.23423448529908555,
+      "v_cav_100um": 0.9992502110115237
+    }
+  ],
+  "gate2_closure": [
+    {
+      "config": "Opt250_0p05nm",
+      "stack": "four",
+      "gh_success": true,
+      "gh_rmse": 2.0629171047635448e-13,
+      "gh_abs_gap_nm": 1.4210854715202004e-11,
+      "gh_abs_beta_max_deg": 1.7121720707891086e-15,
+      "gh_max_film_err_nm": 9.43707334499777e-10,
+      "gh_abs_dz_arm_nm": 4.884981308350689e-12,
+      "analytic_abs_gap_nm": 0.002659826463968784,
+      "analytic_max_film_err_nm": 0.03800519906526745,
+      "seconds": 3.9162925998680294,
+      "gate2_pass": true
+    },
+    {
+      "config": "VisNIR_400_900_0p20nm",
+      "stack": "four",
+      "gh_success": true,
+      "gh_rmse": 1.6267115734484026e-12,
+      "gh_abs_gap_nm": 4.263256414560601e-11,
+      "gh_abs_beta_max_deg": 8.599024270417033e-15,
+      "gh_max_film_err_nm": 1.0166729680349817e-09,
+      "gh_abs_dz_arm_nm": 1.6608936448392342e-10,
+      "analytic_abs_gap_nm": 0.0854976540978214,
+      "analytic_max_film_err_nm": 0.06679790429637933,
+      "seconds": 3.83531149988994,
+      "gate2_pass": true
+    },
+    {
+      "config": "PureNIR_700_1650_0p50nm",
+      "stack": "four",
+      "gh_success": true,
+      "gh_rmse": 1.2161639895657025e-11,
+      "gh_abs_gap_nm": 2.3447910280083306e-09,
+      "gh_abs_beta_max_deg": 7.457749695571891e-14,
+      "gh_max_film_err_nm": 2.0075361817362136e-08,
+      "gh_abs_dz_arm_nm": 2.8466118351389014e-10,
+      "analytic_abs_gap_nm": 0.20347242657692277,
+      "analytic_max_film_err_nm": 2.158590255160391,
+      "seconds": 4.05401760013774,
+      "gate2_pass": true
+    },
+    {
+      "config": "BARC_Opt250_0p05nm",
+      "stack": "five",
+      "gh_success": true,
+      "gh_rmse": 1.6830129101639331e-13,
+      "gh_abs_gap_nm": 9.947598300641403e-11,
+      "gh_abs_beta_max_deg": 7.008282842946301e-16,
+      "gh_max_film_err_nm": 7.30757676592475e-10,
+      "gh_abs_dz_arm_nm": 1.0658141036401503e-11,
+      "analytic_abs_gap_nm": 0.005788992211819277,
+      "analytic_max_film_err_nm": 0.038921074153329016,
+      "seconds": 3.834273000014946,
+      "gate2_pass": true
+    },
+    {
+      "config": "BARC_VisNIR_400_900_0p20nm",
+      "stack": "five",
+      "gh_success": true,
+      "gh_rmse": 1.1664654554959734e-12,
+      "gh_abs_gap_nm": 2.1316282072803006e-10,
+      "gh_abs_beta_max_deg": 6.742870151121849e-15,
+      "gh_max_film_err_nm": 2.0696937497177714e-09,
+      "gh_abs_dz_arm_nm": 2.4424906541753444e-11,
+      "analytic_abs_gap_nm": 0.004829849146403831,
+      "analytic_max_film_err_nm": 0.18077214850228174,
+      "seconds": 4.677101599983871,
+      "gate2_pass": true
+    },
+    {
+      "config": "C1_K10",
+      "stack": "four",
+      "gh_success": true,
+      "gh_rmse": 4.580837644245206e-11,
+      "gh_abs_gap_nm": 4.988010005035903e-09,
+      "gh_abs_beta_max_deg": 1.4881845755709833e-13,
+      "gh_max_film_err_nm": 4.140524367812759e-09,
+      "gh_abs_dz_arm_nm": 1.014299755297543e-09,
+      "analytic_abs_gap_nm": 0.052518479733976164,
+      "analytic_max_film_err_nm": 0.11272989996398053,
+      "seconds": 3.611534500028938,
+      "gate2_pass": true
+    },
+    {
+      "config": "C2_K10_zoned",
+      "stack": "four",
+      "gh_success": true,
+      "gh_rmse": 1.3745961305369659e-12,
+      "gh_abs_gap_nm": 1.1368683772161603e-10,
+      "gh_abs_beta_max_deg": 3.8267999880048365e-15,
+      "gh_max_film_err_nm": 1.0808456352151552e-09,
+      "gh_abs_dz_arm_nm": 3.552713678800501e-11,
+      "analytic_abs_gap_nm": 0.00896355615509492,
+      "analytic_max_film_err_nm": 0.089249702148404,
+      "seconds": 3.7255821998696774,
+      "gate2_pass": true
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "architecture": "4b_K10_parallel_6step_grating_spectrometer",
+  "wavelengths_nm": [
+    406.0,
+    409.0,
+    414.0,
+    464.0,
+    475.0,
+    659.0,
+    670.0,
+    890.0,
+    894.0,
+    898.0
+  ],
+  "opd_steps_nm": [
+    0.0,
+    154.0,
+    308.0,
+    462.0,
+    616.0,
+    770.0
+  ],
+  "wall_time_s": 1.0,
+  "n_pzt_steps": 6,
+  "sample_NA": 0.0125,
+  "sample_solid_angle_sr": 0.0004908738521234052,
+  "roi_radius_um": 100.0,
+  "roi_area_m2": 3.1415926535897924e-08,
+  "roi_etendue_m2_sr": 1.542125687670212e-11,
+  "kohler_field_radius_um": 350.0,
+  "kohler_field_area_m2": 3.8484510006474966e-07,
+  "kohler_field_etendue_m2_sr": 1.88910396739601e-10,
+  "eta_illum_pre_filter": 0.14112,
+  "filter_spec": "405nm_OD5_table",
+  "return_optics_transmission": 0.306,
+  "slit_width_um": 20.0,
+  "slit_fwhm_nm": 0.2,
+  "slit_coupling_transmission": 0.35,
+  "grating_grooves_per_mm": 1200,
+  "grating_efficiency_at_4b": [
+    0.612804771536706,
+    0.6150086846462693,
+    0.6186455126915097,
+    0.6512396971117106,
+    0.6571459420003009,
+    0.6495350442237691,
+    0.6429681145740738,
+    0.49310805831266147,
+    0.49118988584457995,
+    0.4893191307544848
+  ],
+  "dispersion_nm_per_pixel": 0.05,
+  "spectral_pixels_binned": 4,
+  "spatial_pixels_binned_per_roi": 16,
+  "effective_binned_pixels_per_roi_ch": 64,
+  "pixel_full_well_capacity_e": 150000.0,
+  "frame_binned_full_well_e": 9600000.0,
+  "conversion_gain_e_per_adu": 2.3,
+  "adc_bits": 16,
+  "dark_current_e_per_pixel_s": 0.05,
+  "read_noise_e_rms_per_pixel": 3.5,
+  "t_pzt_settle_s": 0.008,
+  "t_sync_overhead_s": 0.002,
+  "source_profiles": {
+    "EQ99X_LDLS": {
+      "sample_plane_irradiance_W_m2": 784.5873785742227,
+      "sample_plane_exposure_J_m2": 784.5873785742227,
+      "n_subframes_per_pzt_step": 40,
+      "t_readout_per_subframe_s": 0.0008,
+      "t_readout_per_pzt_step_s": 0.032,
+      "t_exp_per_pzt_step_s": 0.12466666666666665,
+      "total_exposure_s": 0.7479999999999999,
+      "source_provenance": "L2_Energetiq_EQ99X_digitized_200_800nm_plus_smooth_800_1100nm_continuum"
+    },
+    "Xenon_Arc_75W": {
+      "sample_plane_irradiance_W_m2": 163.0514832109441,
+      "sample_plane_exposure_J_m2": 163.0514832109441,
+      "n_subframes_per_pzt_step": 10,
+      "t_readout_per_subframe_s": 0.0008,
+      "t_readout_per_pzt_step_s": 0.008,
+      "t_exp_per_pzt_step_s": 0.14866666666666664,
+      "total_exposure_s": 0.892,
+      "source_provenance": "L2_conventional_75W_short_arc_Xe_lamp_radiance_proxy"
+    },
+    "Halogen_QTH_3200K": {
+      "sample_plane_irradiance_W_m2": 20.02885527399709,
+      "sample_plane_exposure_J_m2": 20.02885527399709,
+      "n_subframes_per_pzt_step": 2,
+      "t_readout_per_subframe_s": 0.004,
+      "t_readout_per_pzt_step_s": 0.008,
+      "t_exp_per_pzt_step_s": 0.14866666666666664,
+      "total_exposure_s": 0.892,
+      "source_provenance": "L2_Planck_3200K_emissivity_0p42_QTH_filament_radiance"
+    }
+  },
+  "arm_power_split": {
+    "sample_arm_fraction_of_incident": 0.48,
+    "reference_arm_fraction_of_incident": 0.48,
+    "visibility_overlap_factor": 0.96
+  }
+}

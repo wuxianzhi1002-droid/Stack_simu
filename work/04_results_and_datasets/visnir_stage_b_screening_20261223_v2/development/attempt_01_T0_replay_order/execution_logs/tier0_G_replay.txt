@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\02_analysis_code\visnir_stage_b_screening_20261223_v2\G_replay.py", line 73, in <module>
+    result = replay(batch)
+             ^^^^^^^^^^^^^
+  File "D:\激光干涉仪\simulation\Lumerical_simulation\STACK_simu\work\02_analysis_code\visnir_stage_b_screening_20261223_v2\G_replay.py", line 41, in replay
+    assert shuffle != list(keys) and shuffle != list(reversed(keys))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

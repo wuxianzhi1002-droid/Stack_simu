@@ -1,0 +1,87 @@
+{
+  "created_utc": "2026-12-23T05:17:00.582676Z",
+  "directory": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs",
+  "file_count": 11,
+  "files": {
+    "filter_405nm_od5_table.csv": {
+      "rows": 3571,
+      "domain_nm": [
+        200.0,
+        1100.0
+      ],
+      "edge_nm": 405.0,
+      "stopband_od": 5.0,
+      "transition_slope_nm": 0.45,
+      "passband_transmittance": 0.95,
+      "sha256": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a",
+      "source": "L2_unified_405nm_OD5_dielectric_longpass_table"
+    },
+    "calibration_4b_lsf_table.csv": {
+      "rows": 3801,
+      "offset_domain_nm": [
+        -0.95,
+        0.95
+      ],
+      "synthetic_calibration": true,
+      "sha256": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+      "source": "L2_asymmetric_pixel_box_dual_gaussian_LSF_table"
+    },
+    "calibration_5a_spectrum_table.csv": {
+      "rows": 6751,
+      "offset_domain_nm": [
+        -6.0,
+        6.0
+      ],
+      "includes_dichroic_path_columns": true,
+      "synthetic_calibration": true,
+      "sha256": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+      "source": "L2_5mode_Lorentzian_wing_and_dichroic_path_table"
+    },
+    "calibration_5a_extinction_matrix.csv": {
+      "shape": [
+        8,
+        8
+      ],
+      "crosstalk_db_pattern": "30/35/40 dB by channel distance mod 3",
+      "synthetic_calibration": true,
+      "sha256": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+      "source": "L2_5a_finite_extinction_crosstalk_table"
+    },
+    "calibration_coating_table.csv": {
+      "rows": 2101,
+      "domain_nm": [
+        395.0,
+        920.0
+      ],
+      "nominal_ar_power": 0.005,
+      "synthetic_calibration": true,
+      "sha256": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+      "source": "L2_RF_window_AR_coating_complex_reflection_table"
+    },
+    "speckle_4d_factors.npz": {
+      "sha256": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+      "source": "Frozen NumPy Cholesky factors"
+    },
+    "sources_4b_radiance_table.csv": {
+      "sha256": "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414",
+      "source": "L2_EQ99X_digitized_plus_Xe75W_and_3200K_QTH"
+    },
+    "hardware_4b_spectrometer.json": {
+      "sha256": "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a",
+      "source": "L2_4b_spectrometer_etendue_FWC_walltime"
+    },
+    "hardware_5a_cw_frontends.json": {
+      "sha256": "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456",
+      "source": "L2_5a_CW_catalog_FS_F1_F3_F4_frontends"
+    },
+    "uv_405nm_od5_verification.json": {
+      "sha256": "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848",
+      "source": "L2_405nm_OD5_sample_plane_UV_budget_check"
+    },
+    "speckle_4d_kernels.json": {
+      "sha256": "bfdaa46d83c201faa7eab20cca4f749385ab00f68b1ab3474815647cf2cb7849",
+      "source": "L2_4D_speckle_correlation_kernels_PSD_audit"
+    }
+  },
+  "manifest_self_sha256": "8b2a72a7e29586ee6593e4a6aa2ded68b9ea2396d9b9ce1822d799ea410afb06"
+}

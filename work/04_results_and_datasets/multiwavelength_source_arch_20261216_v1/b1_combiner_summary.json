@@ -1,0 +1,886 @@
+{
+  "elapsed_s": 3.59878099989146,
+  "wavelength_set_conditions": [
+    {
+      "config": "Opt250_Frozen_K10",
+      "K": 10,
+      "min_spacing_nm": 2.0,
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "pmma_cond_scaled": 648.2354549076128
+    },
+    {
+      "config": "Opt250_Spaced15nm_K8",
+      "K": 8,
+      "min_spacing_nm": 16.0,
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        332.0,
+        364.0,
+        380.0,
+        488.0,
+        532.0,
+        590.0
+      ],
+      "pmma_cond_scaled": 635.6332507437854
+    },
+    {
+      "config": "Opt250_Spaced15nm_K10",
+      "K": 10,
+      "min_spacing_nm": 16.0,
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        332.0,
+        360.0,
+        380.0,
+        398.0,
+        472.0,
+        532.0,
+        548.0,
+        590.0
+      ],
+      "pmma_cond_scaled": 601.7732510936561
+    }
+  ],
+  "dichroic_opt250_k10_2pct_stages": [
+    {
+      "stage": 1,
+      "lam_short_nm": 289.0,
+      "lam_long_nm": 298.0,
+      "spacing_nm": 9.0,
+      "cutoff_nm": 293.5,
+      "edge_10_90_nm": 5.87,
+      "t_prev_worst": 0.9522152620411036,
+      "r_new": 0.9522152620411036
+    },
+    {
+      "stage": 2,
+      "lam_short_nm": 298.0,
+      "lam_long_nm": 302.0,
+      "spacing_nm": 4.0,
+      "cutoff_nm": 300.0,
+      "edge_10_90_nm": 6.0,
+      "t_prev_worst": 0.8000841921206769,
+      "r_new": 0.8000841921206769
+    },
+    {
+      "stage": 3,
+      "lam_short_nm": 302.0,
+      "lam_long_nm": 362.0,
+      "spacing_nm": 60.0,
+      "cutoff_nm": 332.0,
+      "edge_10_90_nm": 6.640000000000001,
+      "t_prev_worst": 0.9899999976397271,
+      "r_new": 0.9899999976397271
+    },
+    {
+      "stage": 4,
+      "lam_short_nm": 362.0,
+      "lam_long_nm": 364.0,
+      "spacing_nm": 2.0,
+      "cutoff_nm": 363.0,
+      "edge_10_90_nm": 7.26,
+      "t_prev_worst": 0.6403983419390239,
+      "r_new": 0.6403983419390239
+    },
+    {
+      "stage": 5,
+      "lam_short_nm": 364.0,
+      "lam_long_nm": 368.0,
+      "spacing_nm": 4.0,
+      "cutoff_nm": 366.0,
+      "edge_10_90_nm": 7.32,
+      "t_prev_worst": 0.7609573578914265,
+      "r_new": 0.7609573578914265
+    },
+    {
+      "stage": 6,
+      "lam_short_nm": 368.0,
+      "lam_long_nm": 473.0,
+      "spacing_nm": 105.0,
+      "cutoff_nm": 420.5,
+      "edge_10_90_nm": 8.41,
+      "t_prev_worst": 0.9949999999987866,
+      "r_new": 0.9949999999987866
+    },
+    {
+      "stage": 7,
+      "lam_short_nm": 473.0,
+      "lam_long_nm": 488.0,
+      "spacing_nm": 15.0,
+      "cutoff_nm": 480.5,
+      "edge_10_90_nm": 9.61,
+      "t_prev_worst": 0.9637735476573938,
+      "r_new": 0.9637735476573938
+    },
+    {
+      "stage": 8,
+      "lam_short_nm": 488.0,
+      "lam_long_nm": 532.0,
+      "spacing_nm": 44.0,
+      "cutoff_nm": 510.0,
+      "edge_10_90_nm": 10.200000000000001,
+      "t_prev_worst": 0.9949238885901465,
+      "r_new": 0.9949238885901465
+    },
+    {
+      "stage": 9,
+      "lam_short_nm": 532.0,
+      "lam_long_nm": 597.0,
+      "spacing_nm": 65.0,
+      "cutoff_nm": 564.5,
+      "edge_10_90_nm": 11.290000000000001,
+      "t_prev_worst": 0.9949968087967441,
+      "r_new": 0.9949968087967441
+    }
+  ],
+  "combiner_models": [
+    {
+      "name": "Dichroic_Opt250K10_Std2pct",
+      "edge_rel_pct": 2.0,
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "per_channel_efficiency": [
+        0.8917263693416353,
+        0.7245506235510745,
+        0.7609105323442775,
+        0.5640904642232744,
+        0.4776423676954977,
+        0.7458519743332915,
+        0.9493889936130311,
+        0.9540869191267253,
+        0.9899460941428431,
+        0.9949968087967441
+      ],
+      "min_efficiency": 0.4776423676954977,
+      "mean_efficiency": 0.8053191147168395,
+      "max_efficiency": 0.9949968087967441,
+      "rss_angular_err_urad": 300.0,
+      "lateral_walkoff_400mm_um": 119.99999999999999,
+      "angle_err_to_c24_na_ratio": 0.023999999999999997,
+      "stages": [
+        {
+          "stage": 1,
+          "lam_short_nm": 289.0,
+          "lam_long_nm": 298.0,
+          "spacing_nm": 9.0,
+          "cutoff_nm": 293.5,
+          "edge_10_90_nm": 5.87,
+          "t_prev_worst": 0.9522152620411036,
+          "r_new": 0.9522152620411036
+        },
+        {
+          "stage": 2,
+          "lam_short_nm": 298.0,
+          "lam_long_nm": 302.0,
+          "spacing_nm": 4.0,
+          "cutoff_nm": 300.0,
+          "edge_10_90_nm": 6.0,
+          "t_prev_worst": 0.8000841921206769,
+          "r_new": 0.8000841921206769
+        },
+        {
+          "stage": 3,
+          "lam_short_nm": 302.0,
+          "lam_long_nm": 362.0,
+          "spacing_nm": 60.0,
+          "cutoff_nm": 332.0,
+          "edge_10_90_nm": 6.640000000000001,
+          "t_prev_worst": 0.9899999976397271,
+          "r_new": 0.9899999976397271
+        },
+        {
+          "stage": 4,
+          "lam_short_nm": 362.0,
+          "lam_long_nm": 364.0,
+          "spacing_nm": 2.0,
+          "cutoff_nm": 363.0,
+          "edge_10_90_nm": 7.26,
+          "t_prev_worst": 0.6403983419390239,
+          "r_new": 0.6403983419390239
+        },
+        {
+          "stage": 5,
+          "lam_short_nm": 364.0,
+          "lam_long_nm": 368.0,
+          "spacing_nm": 4.0,
+          "cutoff_nm": 366.0,
+          "edge_10_90_nm": 7.32,
+          "t_prev_worst": 0.7609573578914265,
+          "r_new": 0.7609573578914265
+        },
+        {
+          "stage": 6,
+          "lam_short_nm": 368.0,
+          "lam_long_nm": 473.0,
+          "spacing_nm": 105.0,
+          "cutoff_nm": 420.5,
+          "edge_10_90_nm": 8.41,
+          "t_prev_worst": 0.9949999999987866,
+          "r_new": 0.9949999999987866
+        },
+        {
+          "stage": 7,
+          "lam_short_nm": 473.0,
+          "lam_long_nm": 488.0,
+          "spacing_nm": 15.0,
+          "cutoff_nm": 480.5,
+          "edge_10_90_nm": 9.61,
+          "t_prev_worst": 0.9637735476573938,
+          "r_new": 0.9637735476573938
+        },
+        {
+          "stage": 8,
+          "lam_short_nm": 488.0,
+          "lam_long_nm": 532.0,
+          "spacing_nm": 44.0,
+          "cutoff_nm": 510.0,
+          "edge_10_90_nm": 10.200000000000001,
+          "t_prev_worst": 0.9949238885901465,
+          "r_new": 0.9949238885901465
+        },
+        {
+          "stage": 9,
+          "lam_short_nm": 532.0,
+          "lam_long_nm": 597.0,
+          "spacing_nm": 65.0,
+          "cutoff_nm": 564.5,
+          "edge_10_90_nm": 11.290000000000001,
+          "t_prev_worst": 0.9949968087967441,
+          "r_new": 0.9949968087967441
+        }
+      ],
+      "notes": "2-4nm clusters (362/364/368) suffer severe edge loss"
+    },
+    {
+      "name": "Dichroic_Opt250K10_Steep1pct",
+      "edge_rel_pct": 1.0,
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "per_channel_efficiency": [
+        0.9216283098070406,
+        0.8748944655142716,
+        0.889270644749479,
+        0.7267185150408699,
+        0.6786047731377522,
+        0.8897405126526712,
+        0.9791216454179833,
+        0.9840418489326358,
+        0.990024994195983,
+        0.994999999989765
+      ],
+      "min_efficiency": 0.6786047731377522,
+      "mean_efficiency": 0.8929045709438451,
+      "max_efficiency": 0.994999999989765,
+      "rss_angular_err_urad": 300.0,
+      "lateral_walkoff_400mm_um": 119.99999999999999,
+      "angle_err_to_c24_na_ratio": 0.023999999999999997,
+      "stages": [
+        {
+          "stage": 1,
+          "lam_short_nm": 289.0,
+          "lam_long_nm": 298.0,
+          "spacing_nm": 9.0,
+          "cutoff_nm": 293.5,
+          "edge_10_90_nm": 2.935,
+          "t_prev_worst": 0.9838337413698645,
+          "r_new": 0.9838337413698645
+        },
+        {
+          "stage": 2,
+          "lam_short_nm": 298.0,
+          "lam_long_nm": 302.0,
+          "spacing_nm": 4.0,
+          "cutoff_nm": 300.0,
+          "edge_10_90_nm": 3.0,
+          "t_prev_worst": 0.9350526158347697,
+          "r_new": 0.9350526158347697
+        },
+        {
+          "stage": 3,
+          "lam_short_nm": 302.0,
+          "lam_long_nm": 362.0,
+          "spacing_nm": 60.0,
+          "cutoff_nm": 332.0,
+          "edge_10_90_nm": 3.3200000000000003,
+          "t_prev_worst": 0.99,
+          "r_new": 0.99
+        },
+        {
+          "stage": 4,
+          "lam_short_nm": 362.0,
+          "lam_long_nm": 364.0,
+          "spacing_nm": 2.0,
+          "cutoff_nm": 363.0,
+          "edge_10_90_nm": 3.63,
+          "t_prev_worst": 0.7626996449948771,
+          "r_new": 0.7626996449948771
+        },
+        {
+          "stage": 5,
+          "lam_short_nm": 364.0,
+          "lam_long_nm": 368.0,
+          "spacing_nm": 4.0,
+          "cutoff_nm": 366.0,
+          "edge_10_90_nm": 3.66,
+          "t_prev_worst": 0.907760002005124,
+          "r_new": 0.907760002005124
+        },
+        {
+          "stage": 6,
+          "lam_short_nm": 368.0,
+          "lam_long_nm": 473.0,
+          "spacing_nm": 105.0,
+          "cutoff_nm": 420.5,
+          "edge_10_90_nm": 4.205,
+          "t_prev_worst": 0.995,
+          "r_new": 0.995
+        },
+        {
+          "stage": 7,
+          "lam_short_nm": 473.0,
+          "lam_long_nm": 488.0,
+          "spacing_nm": 15.0,
+          "cutoff_nm": 480.5,
+          "edge_10_90_nm": 4.805,
+          "t_prev_worst": 0.9939565714920879,
+          "r_new": 0.9939565714920879
+        },
+        {
+          "stage": 8,
+          "lam_short_nm": 488.0,
+          "lam_long_nm": 532.0,
+          "spacing_nm": 44.0,
+          "cutoff_nm": 510.0,
+          "edge_10_90_nm": 5.1000000000000005,
+          "t_prev_worst": 0.9949999941770521,
+          "r_new": 0.9949999941770521
+        },
+        {
+          "stage": 9,
+          "lam_short_nm": 532.0,
+          "lam_long_nm": 597.0,
+          "spacing_nm": 65.0,
+          "cutoff_nm": 564.5,
+          "edge_10_90_nm": 5.6450000000000005,
+          "t_prev_worst": 0.994999999989765,
+          "r_new": 0.994999999989765
+        }
+      ],
+      "notes": "Custom 1% steep VBG/coatings still clip 362/364nm"
+    },
+    {
+      "name": "Dichroic_Spaced15nm_K10_Std2pct",
+      "edge_rel_pct": 2.0,
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        332.0,
+        360.0,
+        380.0,
+        398.0,
+        472.0,
+        532.0,
+        548.0,
+        590.0
+      ],
+      "per_channel_efficiency": [
+        0.9247661085083196,
+        0.924522046216542,
+        0.9411496220496167,
+        0.9484069555742345,
+        0.9522171042529268,
+        0.9643709716115596,
+        0.9801475493491608,
+        0.948484394556178,
+        0.9529665375174791,
+        0.9947008536525221
+      ],
+      "min_efficiency": 0.924522046216542,
+      "mean_efficiency": 0.953173214328854,
+      "max_efficiency": 0.9947008536525221,
+      "rss_angular_err_urad": 300.0,
+      "lateral_walkoff_400mm_um": 119.99999999999999,
+      "angle_err_to_c24_na_ratio": 0.023999999999999997,
+      "stages": [
+        {
+          "stage": 1,
+          "lam_short_nm": 292.0,
+          "lam_long_nm": 308.0,
+          "spacing_nm": 16.0,
+          "cutoff_nm": 300.0,
+          "edge_10_90_nm": 6.0,
+          "t_prev_worst": 0.9821974575256783,
+          "r_new": 0.9821974575256783
+        },
+        {
+          "stage": 2,
+          "lam_short_nm": 308.0,
+          "lam_long_nm": 332.0,
+          "spacing_nm": 24.0,
+          "cutoff_nm": 320.0,
+          "edge_10_90_nm": 6.4,
+          "t_prev_worst": 0.9897387169271308,
+          "r_new": 0.9897387169271308
+        },
+        {
+          "stage": 3,
+          "lam_short_nm": 332.0,
+          "lam_long_nm": 360.0,
+          "spacing_nm": 28.0,
+          "cutoff_nm": 346.0,
+          "edge_10_90_nm": 6.92,
+          "t_prev_worst": 0.9898637053911877,
+          "r_new": 0.9898637053911877
+        },
+        {
+          "stage": 4,
+          "lam_short_nm": 360.0,
+          "lam_long_nm": 380.0,
+          "spacing_nm": 20.0,
+          "cutoff_nm": 370.0,
+          "edge_10_90_nm": 7.4,
+          "t_prev_worst": 0.9873970961418522,
+          "r_new": 0.9873970961418522
+        },
+        {
+          "stage": 5,
+          "lam_short_nm": 380.0,
+          "lam_long_nm": 398.0,
+          "spacing_nm": 18.0,
+          "cutoff_nm": 389.0,
+          "edge_10_90_nm": 7.78,
+          "t_prev_worst": 0.9839019235030467,
+          "r_new": 0.9839019235030467
+        },
+        {
+          "stage": 6,
+          "lam_short_nm": 398.0,
+          "lam_long_nm": 472.0,
+          "spacing_nm": 74.0,
+          "cutoff_nm": 435.0,
+          "edge_10_90_nm": 8.700000000000001,
+          "t_prev_worst": 0.9949999923918708,
+          "r_new": 0.9949999923918708
+        },
+        {
+          "stage": 7,
+          "lam_short_nm": 472.0,
+          "lam_long_nm": 532.0,
+          "spacing_nm": 60.0,
+          "cutoff_nm": 502.0,
+          "edge_10_90_nm": 10.040000000000001,
+          "t_prev_worst": 0.9949980267689468,
+          "r_new": 0.9949980267689468
+        },
+        {
+          "stage": 8,
+          "lam_short_nm": 532.0,
+          "lam_long_nm": 548.0,
+          "spacing_nm": 16.0,
+          "cutoff_nm": 540.0,
+          "edge_10_90_nm": 10.8,
+          "t_prev_worst": 0.9580433494333542,
+          "r_new": 0.9580433494333542
+        },
+        {
+          "stage": 9,
+          "lam_short_nm": 548.0,
+          "lam_long_nm": 590.0,
+          "spacing_nm": 42.0,
+          "cutoff_nm": 569.0,
+          "edge_10_90_nm": 11.38,
+          "t_prev_worst": 0.9947008536525221,
+          "r_new": 0.9947008536525221
+        }
+      ],
+      "notes": "15nm min spacing restores >80% throughput"
+    },
+    {
+      "name": "Dichroic_Spaced15nm_K8_Std2pct",
+      "edge_rel_pct": 2.0,
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        332.0,
+        364.0,
+        380.0,
+        488.0,
+        532.0,
+        590.0
+      ],
+      "per_channel_efficiency": [
+        0.9388011862426482,
+        0.9385534198641714,
+        0.9555257375924399,
+        0.9569453397720816,
+        0.9666510757497139,
+        0.9849995227997633,
+        0.9899377132511247,
+        0.9949883851456341
+      ],
+      "min_efficiency": 0.9385534198641714,
+      "mean_efficiency": 0.9658002975521972,
+      "max_efficiency": 0.9949883851456341,
+      "rss_angular_err_urad": 264.5751311064591,
+      "lateral_walkoff_400mm_um": 105.83005244258362,
+      "angle_err_to_c24_na_ratio": 0.021166010488516723,
+      "stages": [
+        {
+          "stage": 1,
+          "lam_short_nm": 292.0,
+          "lam_long_nm": 308.0,
+          "spacing_nm": 16.0,
+          "cutoff_nm": 300.0,
+          "edge_10_90_nm": 6.0,
+          "t_prev_worst": 0.9821974575256783,
+          "r_new": 0.9821974575256783
+        },
+        {
+          "stage": 2,
+          "lam_short_nm": 308.0,
+          "lam_long_nm": 332.0,
+          "spacing_nm": 24.0,
+          "cutoff_nm": 320.0,
+          "edge_10_90_nm": 6.4,
+          "t_prev_worst": 0.9897387169271308,
+          "r_new": 0.9897387169271308
+        },
+        {
+          "stage": 3,
+          "lam_short_nm": 332.0,
+          "lam_long_nm": 364.0,
+          "spacing_nm": 32.0,
+          "cutoff_nm": 348.0,
+          "edge_10_90_nm": 6.96,
+          "t_prev_worst": 0.9899594215302704,
+          "r_new": 0.9899594215302704
+        },
+        {
+          "stage": 4,
+          "lam_short_nm": 364.0,
+          "lam_long_nm": 380.0,
+          "spacing_nm": 16.0,
+          "cutoff_nm": 372.0,
+          "edge_10_90_nm": 7.44,
+          "t_prev_worst": 0.9812970569886971,
+          "r_new": 0.9812970569886971
+        },
+        {
+          "stage": 5,
+          "lam_short_nm": 380.0,
+          "lam_long_nm": 488.0,
+          "spacing_nm": 108.0,
+          "cutoff_nm": 434.0,
+          "edge_10_90_nm": 8.68,
+          "t_prev_worst": 0.9949999999986673,
+          "r_new": 0.9949999999986673
+        },
+        {
+          "stage": 6,
+          "lam_short_nm": 488.0,
+          "lam_long_nm": 532.0,
+          "spacing_nm": 44.0,
+          "cutoff_nm": 510.0,
+          "edge_10_90_nm": 10.200000000000001,
+          "t_prev_worst": 0.9949238885901465,
+          "r_new": 0.9949238885901465
+        },
+        {
+          "stage": 7,
+          "lam_short_nm": 532.0,
+          "lam_long_nm": 590.0,
+          "spacing_nm": 58.0,
+          "cutoff_nm": 561.0,
+          "edge_10_90_nm": 11.22,
+          "t_prev_worst": 0.9949883851456341,
+          "r_new": 0.9949883851456341
+        }
+      ],
+      "notes": "K=8 spaced avoids tight clusters"
+    },
+    {
+      "name": "Fiber_MMF_Passive10x1",
+      "topology": "MMF_passive_Nx1_combiner",
+      "mode_support": "CW simultaneous (5b) & sequential (5a)",
+      "per_channel_efficiency": [
+        0.06685063514843258,
+        0.06747716788429681,
+        0.0677366489366124,
+        0.07058933375385297,
+        0.07065887576060638,
+        0.07079421426847105,
+        0.0731108035844542,
+        0.0733135504030035,
+        0.0738006662040998,
+        0.0743104182584828
+      ],
+      "min_efficiency": 0.06685063514843258,
+      "mean_efficiency": 0.07086423142023124,
+      "switch_time_ms": 0.0,
+      "repeatability_pct": 0.0,
+      "raw_speckle_m1_pct_range": [
+        10.407656614776144,
+        21.49955362983169
+      ],
+      "uv_289nm_feasible": true,
+      "notes": "1/N etendue splitting (-10 dB for K=10) + 7.2-15.6% modal speckle without scrambler"
+    },
+    {
+      "name": "Fiber_MMF_1x10_Switch",
+      "topology": "MMF_1xN_mechanical_switch",
+      "mode_support": "Sequential only (5a)",
+      "per_channel_efficiency": [
+        0.6685063514843256,
+        0.674771678842968,
+        0.6773664893661241,
+        0.7058933375385297,
+        0.7065887576060638,
+        0.7079421426847105,
+        0.7311080358445415,
+        0.7331355040300348,
+        0.7380066620409979,
+        0.7431041825848278
+      ],
+      "min_efficiency": 0.6685063514843256,
+      "mean_efficiency": 0.7086423142023123,
+      "switch_time_ms": 10.0,
+      "repeatability_pct": 0.46,
+      "raw_speckle_m1_pct_range": [
+        10.407656614776144,
+        21.49955362983169
+      ],
+      "uv_289nm_feasible": true,
+      "notes": "No 1/N splitting penalty (mean ~68% eff); 10 ms/ch switch; needs scrambler + monitor"
+    },
+    {
+      "name": "Fiber_SMF_1x10_Switch",
+      "topology": "SMF_1xN_switch",
+      "mode_support": "Sequential only (5a)",
+      "per_channel_efficiency": [
+        0.23132028760824008,
+        0.24303077000790513,
+        0.2478543199289244,
+        0.5303109942877932,
+        0.5323235478409276,
+        0.5362082311694777,
+        0.5944403861342993,
+        0.5986154494109684,
+        0.607884047899428,
+        0.6163075311897869
+      ],
+      "min_efficiency": 0.23132028760824008,
+      "mean_efficiency": 0.4738295565477751,
+      "switch_time_ms": 3.0,
+      "repeatability_pct": 0.7,
+      "raw_speckle_m1_pct_range": [
+        0.0,
+        0.0
+      ],
+      "uv_289nm_feasible": false,
+      "notes": "Commercial SMF switches unavailable <350-400 nm; 289 nm solarization & 2.2 um core loss severe"
+    },
+    {
+      "name": "ReverseGrating_Opt250K10",
+      "topology": "Reverse_Grating_WDM_Combiner_1200lpmm",
+      "mode_support": "CW simultaneous (5b) & sequential (5a)",
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "rld_nm_per_mm_range": [
+        3.5877870564234087,
+        4.126283549403518
+      ],
+      "slit_width_for_0p05nm_um_range": [
+        12.117441615767738,
+        13.936167117410802
+      ],
+      "min_adjacent_input_spacing_mm": 0.49280611702913074,
+      "per_channel_efficiency": [
+        0.4787108250367017,
+        0.4882884693773347,
+        0.4918494260746599,
+        0.508712284257706,
+        0.5084432644121731,
+        0.507797952411787,
+        0.46336640819347186,
+        0.45531715954054847,
+        0.43181716800552483,
+        0.3992338371882297
+      ],
+      "min_efficiency": 0.3992338371882297,
+      "mean_efficiency": 0.47335367944981377,
+      "max_efficiency": 0.508712284257706,
+      "coaxial_walkoff_um": 0.0,
+      "self_limits_to_0p05nm": true,
+      "notes": "Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)"
+    },
+    {
+      "name": "ReverseGrating_Spaced15nm_K10",
+      "topology": "Reverse_Grating_WDM_Combiner_1200lpmm",
+      "mode_support": "CW simultaneous (5b) & sequential (5a)",
+      "wavelengths_nm": [
+        292.0,
+        308.0,
+        332.0,
+        360.0,
+        380.0,
+        398.0,
+        472.0,
+        532.0,
+        548.0,
+        590.0
+      ],
+      "rld_nm_per_mm_range": [
+        3.608226718544374,
+        4.124152020892334
+      ],
+      "slit_width_for_0p05nm_um_range": [
+        12.123704399524442,
+        13.857222369932158
+      ],
+      "min_adjacent_input_spacing_mm": 3.879585407847821,
+      "per_channel_efficiency": [
+        0.4821554401784981,
+        0.49645684134149065,
+        0.507411739509463,
+        0.5089438026911375,
+        0.5050914309743607,
+        0.49927246516388063,
+        0.46390031625430395,
+        0.43181716800552483,
+        0.4234949433274359,
+        0.4025736606406238
+      ],
+      "min_efficiency": 0.4025736606406238,
+      "mean_efficiency": 0.4721117808086718,
+      "max_efficiency": 0.5089438026911375,
+      "coaxial_walkoff_um": 0.0,
+      "self_limits_to_0p05nm": true,
+      "notes": "Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)"
+    }
+  ],
+  "c24_flux_budget": [
+    {
+      "architecture": "H1_EQ99X_Mono_eta0p30_C24",
+      "combiner_min_eff": 0.3,
+      "combiner_mean_eff": 0.3,
+      "c24_roi_power_uW": 0.00047422351476788887,
+      "flux_gain_vs_h1_c24": 1.0,
+      "notes": "Baseline EQ-99X 0.05nm filtered radiance into C24 (Diel 50:50)"
+    },
+    {
+      "architecture": "Dichroic_Opt250K10_Std2pct",
+      "combiner_min_eff": 0.4776423676954977,
+      "combiner_mean_eff": 0.8053191147168395,
+      "c24_roi_power_uW": 5.234574245659457,
+      "flux_gain_vs_h1_c24": 11038.200516525516,
+      "notes": "2-4nm clusters (362/364/368) suffer severe edge loss"
+    },
+    {
+      "architecture": "Dichroic_Opt250K10_Steep1pct",
+      "combiner_min_eff": 0.6786047731377522,
+      "combiner_mean_eff": 0.8929045709438451,
+      "c24_roi_power_uW": 5.803879711134995,
+      "flux_gain_vs_h1_c24": 12238.700803303129,
+      "notes": "Custom 1% steep VBG/coatings still clip 362/364nm"
+    },
+    {
+      "architecture": "Dichroic_Spaced15nm_K10_Std2pct",
+      "combiner_min_eff": 0.924522046216542,
+      "combiner_mean_eff": 0.953173214328854,
+      "c24_roi_power_uW": 6.195625893137552,
+      "flux_gain_vs_h1_c24": 13064.780003939773,
+      "notes": "15nm min spacing restores >80% throughput"
+    },
+    {
+      "architecture": "Dichroic_Spaced15nm_K8_Std2pct",
+      "combiner_min_eff": 0.9385534198641714,
+      "combiner_mean_eff": 0.9658002975521972,
+      "c24_roi_power_uW": 6.277701934089283,
+      "flux_gain_vs_h1_c24": 13237.854595131024,
+      "notes": "K=8 spaced avoids tight clusters"
+    },
+    {
+      "architecture": "Fiber_MMF_Passive10x1",
+      "combiner_min_eff": 0.06685063514843258,
+      "combiner_mean_eff": 0.07086423142023124,
+      "c24_roi_power_uW": 0.46061750423150305,
+      "flux_gain_vs_h1_c24": 971.3088657296015,
+      "notes": "1/N etendue splitting (-10 dB for K=10) + 7.2-15.6% modal speckle without scrambler"
+    },
+    {
+      "architecture": "Fiber_MMF_1x10_Switch",
+      "combiner_min_eff": 0.6685063514843256,
+      "combiner_mean_eff": 0.7086423142023123,
+      "c24_roi_power_uW": 4.60617504231503,
+      "flux_gain_vs_h1_c24": 9713.088657296013,
+      "notes": "No 1/N splitting penalty (mean ~68% eff); 10 ms/ch switch; needs scrambler + monitor"
+    },
+    {
+      "architecture": "Fiber_SMF_1x10_Switch",
+      "combiner_min_eff": 0.23132028760824008,
+      "combiner_mean_eff": 0.4738295565477751,
+      "c24_roi_power_uW": 3.0798921175605383,
+      "flux_gain_vs_h1_c24": 6494.600165637099,
+      "notes": "Commercial SMF switches unavailable <350-400 nm; 289 nm solarization & 2.2 um core loss severe"
+    },
+    {
+      "architecture": "ReverseGrating_Opt250K10",
+      "combiner_min_eff": 0.3992338371882297,
+      "combiner_mean_eff": 0.47335367944981377,
+      "c24_roi_power_uW": 3.07679891642379,
+      "flux_gain_vs_h1_c24": 6488.0775006059,
+      "notes": "Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)"
+    },
+    {
+      "architecture": "ReverseGrating_Spaced15nm_K10",
+      "combiner_min_eff": 0.4025736606406238,
+      "combiner_mean_eff": 0.4721117808086718,
+      "c24_roi_power_uW": 3.068726575256367,
+      "flux_gain_vs_h1_c24": 6471.055271812851,
+      "notes": "Zero angular walkoff (common exit slit); naturally filters broadened diode/pulse to 0.05 nm; 362/364nm gap=0.51mm (needs V-groove fiber/mirrorlet array)"
+    }
+  ]
+}

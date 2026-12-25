@@ -1,0 +1,22 @@
+{
+  "timestamp_utc": "2026-12-23T06:13:47.791327Z",
+  "batch": "stageb",
+  "probe_count": 14,
+  "all_private_denied": true,
+  "probes": {
+    "public_plan": "allowed",
+    "public_csv_table": "allowed",
+    "private_truth_n48": "denied",
+    "private_truth_tier0": "denied",
+    "private_prior_sealed": "denied",
+    "historical_a_v2_truth": "denied",
+    "historical_a_v1_truth": "denied",
+    "observer_source": "denied",
+    "scorer_source": "denied",
+    "truth_gen_source": "denied",
+    "builder_source": "denied",
+    "import_observe_stage_b": "denied",
+    "import_gen_truth_vault": "denied",
+    "import_score_stage_b": "denied"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "M2__five__K15__zero__17": {
+    "acquisition_seconds": 0.17309379996731877,
+    "observation_sha256": "7d3ee76e78f18811e8866fabb77ae91a55a520e153b1531090d3485e59044e8b"
+  },
+  "M3__five__K15__full__00": {
+    "acquisition_seconds": 0.22074989997781813,
+    "observation_sha256": "387a358f5357b64774adbb8e058af1878f29a5d83906c627c6a1acb00c90be03"
+  }
+}

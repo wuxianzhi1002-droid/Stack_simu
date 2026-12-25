@@ -1,0 +1,1426 @@
+{
+  "records": {
+    "M1_BARC__BARC_Opt250_0p05nm__10": {
+      "sha256": "cf9434827f413dd68304247b7b3a35e5b08b60c8fe2280f412d876eeea34f0eb",
+      "ok": true,
+      "seconds": 8.412265100050718
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__11": {
+      "sha256": "1a388c0b48baca15546d3e35bb02275400f87d544c9609b4d44c7e32c910380e",
+      "ok": true,
+      "seconds": 6.282712399959564
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__12": {
+      "sha256": "48d18e692839cb4bfe0d0dbbcb2bd5ed4ab2308db7ebf47d63b8dbd04419efc6",
+      "ok": true,
+      "seconds": 5.639954400015995
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__13": {
+      "sha256": "ea45077fb2fd87a1cc6c618b3aad168a5dd21343296b483e19933fc24317a85c",
+      "ok": true,
+      "seconds": 5.999729899922386
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__14": {
+      "sha256": "fa907a3eec84fd672a8ba26b491e6fb5210ea128034f286a4c00019b192dc8e7",
+      "ok": true,
+      "seconds": 6.0244303999934345
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__15": {
+      "sha256": "11c99e4b58c391ea66848e220be756bfec29a87cbf61c4955bdcb99202811c57",
+      "ok": true,
+      "seconds": 6.618665799964219
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__16": {
+      "sha256": "284b892248d294bd986b79292aad072804e0e0b18c832b39ed0784a59f73e8b2",
+      "ok": true,
+      "seconds": 6.355885199969634
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__17": {
+      "sha256": "f7ff405de2487787161534a2d701a68000dac980178387eb653a2b85752609e9",
+      "ok": true,
+      "seconds": 7.524445400107652
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__18": {
+      "sha256": "1c14dea3504ca0e081d5de376c94173fd9be3f4da27c4a10be9ba953ad1238f0",
+      "ok": true,
+      "seconds": 6.817130600102246
+    },
+    "M1_BARC__BARC_Opt250_0p05nm__19": {
+      "sha256": "2039d2e317ef05560237c63da0e3f98406f76f6df51f9802398eb7963ed64ce9",
+      "ok": true,
+      "seconds": 6.905453700106591
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__10": {
+      "sha256": "5f86163986a3520ae0ccae61080471cc661a635f3ab7070a4385ddc905510f29",
+      "ok": true,
+      "seconds": 7.438296400010586
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__11": {
+      "sha256": "b30d800596b0740f9b35cbbd2753c0ec768c07f77f5ff097cbf16e9ab1337d73",
+      "ok": true,
+      "seconds": 6.775489400140941
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__12": {
+      "sha256": "2ebc39b665e33f8540db5a5febedd4297ba2f60ce7c1ae36ce2c9cc3ee5cbf66",
+      "ok": true,
+      "seconds": 5.6232292000204325
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__13": {
+      "sha256": "58ccd4528199e8ad62dd73326dc432cd7f06ab24105cb44aa97adcd0200873bc",
+      "ok": true,
+      "seconds": 6.002941200044006
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__14": {
+      "sha256": "6832fbd172361b06d0da45dabd7bb6afc54ddb878b6f463176af403de7a859fc",
+      "ok": true,
+      "seconds": 7.202819499885663
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__15": {
+      "sha256": "d86ab08d4e7414176461acab93a133846ec6fc93eb4a0907a7bdb9ada28b09fd",
+      "ok": true,
+      "seconds": 8.347770600114018
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__16": {
+      "sha256": "cc0a2dc2734b2b96f5776e0a6fc6b96654bf443d54a968a2dc39f740921aab80",
+      "ok": true,
+      "seconds": 5.729146500118077
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__17": {
+      "sha256": "c43e8e10ab8204867fb787afbdadce561a8b41c6160e24dac4df020a8cffd3c6",
+      "ok": true,
+      "seconds": 5.345524700125679
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__18": {
+      "sha256": "df7d545d5580a16291cbfeea3acbadd041ede7040f3ffafb85b0c85e961d586e",
+      "ok": true,
+      "seconds": 6.051778999855742
+    },
+    "M1_BARC__BARC_VisNIR_400_900_0p20nm__19": {
+      "sha256": "ea4f801df9c6c6a5cf4392a2923ca4a072fee9bbe8de003d10e13cc75bffe104",
+      "ok": true,
+      "seconds": 6.804836199851707
+    },
+    "M1__Opt250_0p05nm__00": {
+      "sha256": "1489903ac9da4ec83ed00b2d2071e30c75709c817cbdb55d495194dfd32c3521",
+      "ok": true,
+      "seconds": 9.91283560008742
+    },
+    "M1__Opt250_0p05nm__01": {
+      "sha256": "b1d989c7676e90e05792815bdc64bf3e02c22ae388aba9acbf6e0b971be32ec2",
+      "ok": true,
+      "seconds": 9.748499399982393
+    },
+    "M1__Opt250_0p05nm__02": {
+      "sha256": "58aa637cd01bc0c6c8f69adbda2ad449ef8ad65666eeedaf92a3fb3f212bc4d0",
+      "ok": true,
+      "seconds": 7.373447199817747
+    },
+    "M1__Opt250_0p05nm__03": {
+      "sha256": "ec8d933706b818e71d72f3fb93789e374becc22b6a5191f53add3708a3282bd1",
+      "ok": true,
+      "seconds": 8.435276699950919
+    },
+    "M1__Opt250_0p05nm__04": {
+      "sha256": "b299fd12a6db592d1b80fbf91a0a5eed62a6e32fa90d052d180a9da91ea987ec",
+      "ok": true,
+      "seconds": 9.082851599901915
+    },
+    "M1__Opt250_0p05nm__05": {
+      "sha256": "9e6f0b5b5c914b3ff69445405a30eb2e03e2c0382afc764b6af209f7384d925a",
+      "ok": true,
+      "seconds": 9.596041400218382
+    },
+    "M1__Opt250_0p05nm__06": {
+      "sha256": "0907d8d977fc48d74b8b415e79a33b292b07c837c9707e8c3d3badfab8911493",
+      "ok": true,
+      "seconds": 8.659078700002283
+    },
+    "M1__Opt250_0p05nm__07": {
+      "sha256": "74ccb603d0df4ae6fd62d532272e400c8e127fc496b9154ff8da86baaa35b852",
+      "ok": true,
+      "seconds": 9.282774700084701
+    },
+    "M1__Opt250_0p05nm__08": {
+      "sha256": "88a4ca4e81ae6c62664288b06f9d49fb9773f7ad5dace326550c631db6062f6f",
+      "ok": true,
+      "seconds": 9.370503099868074
+    },
+    "M1__Opt250_0p05nm__09": {
+      "sha256": "3d6c9b57db50ba540fbe243edbf03a787e2448701fc9e7f2172a8053b3c79097",
+      "ok": true,
+      "seconds": 12.281415999867022
+    },
+    "M1__Opt250_0p05nm__10": {
+      "sha256": "9d15a12e13e06f87f1335cfb3f8b2fe856a1f065019425272bee6520efdb45d8",
+      "ok": true,
+      "seconds": 10.932650399859995
+    },
+    "M1__Opt250_0p05nm__11": {
+      "sha256": "8cee0b2d2a4be7db2645076a387939ab4e8c3c93d8dac241561a4a069271dd54",
+      "ok": true,
+      "seconds": 9.444287899881601
+    },
+    "M1__Opt250_0p05nm__12": {
+      "sha256": "d4689d56914fc96d847bcb8f03effaef187431153ad6397901aee29505c99e0b",
+      "ok": true,
+      "seconds": 11.361677499953657
+    },
+    "M1__Opt250_0p05nm__13": {
+      "sha256": "bc3281df7b1ec14f0b781c0e61ab5b28d2512d9239ede6afc04e3d013e633943",
+      "ok": true,
+      "seconds": 10.64883890002966
+    },
+    "M1__Opt250_0p05nm__14": {
+      "sha256": "1f4004ea29e81eea6fe48ab583ba0c2d0d3797f527917c659fe9006186549df1",
+      "ok": true,
+      "seconds": 9.76133030001074
+    },
+    "M1__Opt250_0p05nm__15": {
+      "sha256": "538879429a9dd289a94aca3c8a44f812f55e2a86c5a1d3b4d80705595f2a1d54",
+      "ok": true,
+      "seconds": 9.829102599993348
+    },
+    "M1__Opt250_0p05nm__16": {
+      "sha256": "ae7e846e45d081b48eee8db588bd6b696f73efe367ef4f3d35fcc5996ddc48f0",
+      "ok": true,
+      "seconds": 8.981801300076768
+    },
+    "M1__Opt250_0p05nm__17": {
+      "sha256": "3171542c6ebed75f39d4742a7cd13202847744fac75e2a74875b8a099730a6ce",
+      "ok": true,
+      "seconds": 9.016102200141177
+    },
+    "M1__Opt250_0p05nm__18": {
+      "sha256": "4c2fe70fbe17843ed8bb1e27b44f1e7b17f0c922c812ba061ba4b345897c3d31",
+      "ok": true,
+      "seconds": 8.502041899831966
+    },
+    "M1__Opt250_0p05nm__19": {
+      "sha256": "c536b96431f84f475cf05f7ced26a8829fc2d0c2e1853d37bd30748b72071def",
+      "ok": true,
+      "seconds": 10.296752900118008
+    },
+    "M1__Opt250_0p05nm__20": {
+      "sha256": "ea144e19d6b3dcb8fc9ad39bf9d91816a8ed4d697b15401c712a8973479b3d05",
+      "ok": true,
+      "seconds": 8.332163699902594
+    },
+    "M1__Opt250_0p05nm__21": {
+      "sha256": "91c34f53454ed456dac91d302edf29473e4310fc978e1940a20a971f18aee464",
+      "ok": true,
+      "seconds": 12.409755199914798
+    },
+    "M1__Opt250_0p05nm__22": {
+      "sha256": "8895fbe31b053b7967d2cb79e737038ad614041f1e33ede6b22c1376eedeb4ff",
+      "ok": true,
+      "seconds": 9.401183600071818
+    },
+    "M1__Opt250_0p05nm__23": {
+      "sha256": "c542b566369ddb18c4e14274f2b4d6e01697f36f1d80fed8370a5b24bfbd653a",
+      "ok": true,
+      "seconds": 14.095448799896985
+    },
+    "M1__PureNIR_700_1650_0p05nm__00": {
+      "sha256": "cc4d39ad4865b7a6b1b5779c18fccc34e8fcea7edd77441892ee0ac4a7e07c74",
+      "ok": true,
+      "seconds": 10.479026899905875
+    },
+    "M1__PureNIR_700_1650_0p05nm__01": {
+      "sha256": "ee659d09e1d00cf21b1c3dac025aa244b02eff95154b9fb8291b86d079c003ca",
+      "ok": true,
+      "seconds": 10.194696599850431
+    },
+    "M1__PureNIR_700_1650_0p05nm__02": {
+      "sha256": "f57ecb23d59bb9ff0962bf90e8a5447d02bd6246a1584d8a45ed99902bc16e2d",
+      "ok": true,
+      "seconds": 9.863170900149271
+    },
+    "M1__PureNIR_700_1650_0p05nm__03": {
+      "sha256": "3b7999565ff6c94113532919f122d567cca7cdfa8e7d7c0b6d728cfa2038295b",
+      "ok": true,
+      "seconds": 10.942801899975166
+    },
+    "M1__PureNIR_700_1650_0p05nm__04": {
+      "sha256": "764d140901a881674967492e6917838b30915991ce83335a7b133b795d8d3ab8",
+      "ok": true,
+      "seconds": 10.021545700030401
+    },
+    "M1__PureNIR_700_1650_0p05nm__05": {
+      "sha256": "2054764fd5c7bac798f0b6926472423c076d910b9c8611a978d761cb1442f1be",
+      "ok": true,
+      "seconds": 9.701312700053677
+    },
+    "M1__PureNIR_700_1650_0p05nm__06": {
+      "sha256": "aa02210ce659ccbf03634b4fb3c65c66e912b8da810715446394a88de518e6b1",
+      "ok": true,
+      "seconds": 10.026589600136504
+    },
+    "M1__PureNIR_700_1650_0p05nm__07": {
+      "sha256": "2d8828a079e77f97d63ff18b4fce60592ec3c53572318e97c92f9932b6149b1d",
+      "ok": true,
+      "seconds": 8.625237799948081
+    },
+    "M1__PureNIR_700_1650_0p05nm__08": {
+      "sha256": "a33b8361ff76ea42b2dfecd62a9a7038b61a8e68ffbe16bdf5a67f0811cd486b",
+      "ok": true,
+      "seconds": 13.137584300013259
+    },
+    "M1__PureNIR_700_1650_0p05nm__09": {
+      "sha256": "b72b1820e78e4a8a57c0a98cd619e905cb9bf9ecbf28e14fc1e257869609ff16",
+      "ok": true,
+      "seconds": 9.822480699978769
+    },
+    "M1__PureNIR_700_1650_0p05nm__10": {
+      "sha256": "2aea3e0f9dbeaf2d8dd51c61faa1dcf6da10b93e65f39cd80c84845c5f6d52e5",
+      "ok": true,
+      "seconds": 9.215492400107905
+    },
+    "M1__PureNIR_700_1650_0p05nm__11": {
+      "sha256": "deb237ec7aa92af48b309880aaf5d4544e45fa22d35c1fe704dc864aa337e452",
+      "ok": true,
+      "seconds": 9.655904499813914
+    },
+    "M1__PureNIR_700_1650_0p05nm__12": {
+      "sha256": "906312fb39953234dff38e0fa495a3cd4868e3dde1cf69dfdd93aabcbc9d9568",
+      "ok": true,
+      "seconds": 9.610983800143003
+    },
+    "M1__PureNIR_700_1650_0p05nm__13": {
+      "sha256": "6a1874297846f9e3bc18c4e8256290554bdeb504775aa6feaaccab7ee1012df5",
+      "ok": true,
+      "seconds": 8.028292400063947
+    },
+    "M1__PureNIR_700_1650_0p05nm__14": {
+      "sha256": "be08710b2b3fc3eb6703157c7d5468235beabe6d30f5fee6f16989324165b812",
+      "ok": true,
+      "seconds": 7.246634399984032
+    },
+    "M1__PureNIR_700_1650_0p05nm__15": {
+      "sha256": "b859eed1bffa7d5687999ff11674b86eaab0b33f26bde71b4f5b9c45ba87ed2f",
+      "ok": true,
+      "seconds": 12.38169310009107
+    },
+    "M1__PureNIR_700_1650_0p05nm__16": {
+      "sha256": "b3b3c1629904b676df5025350e0a1846e6a4c7f4062e7de464919a3cfd57eafc",
+      "ok": true,
+      "seconds": 8.527636600192636
+    },
+    "M1__PureNIR_700_1650_0p05nm__17": {
+      "sha256": "47661c49d5770005ef66e810e7a9453427aebbb0f9b43590db57bf2d9f3b24e7",
+      "ok": true,
+      "seconds": 8.250795200001448
+    },
+    "M1__PureNIR_700_1650_0p05nm__18": {
+      "sha256": "8941d26fbe75932f8c9123768210a159a73662e758fd5be94280dc4a600c7a2d",
+      "ok": true,
+      "seconds": 9.52969260001555
+    },
+    "M1__PureNIR_700_1650_0p05nm__19": {
+      "sha256": "77536cf41bf22bc0930573ca5ce445d942f453843cc570f961b226006d307c17",
+      "ok": true,
+      "seconds": 7.577300700126216
+    },
+    "M1__PureNIR_700_1650_0p05nm__20": {
+      "sha256": "6a96b71f56dff6ec23b46bd2251ae0ddbb72b820ac436a7e55074d4c2e9ba7bd",
+      "ok": true,
+      "seconds": 9.715906100114807
+    },
+    "M1__PureNIR_700_1650_0p05nm__21": {
+      "sha256": "509ec104be02a41558d0be2b3f7b8d6a15f122112149cf07c957643437bb51da",
+      "ok": true,
+      "seconds": 6.710705599980429
+    },
+    "M1__PureNIR_700_1650_0p05nm__22": {
+      "sha256": "738e21f2b4a6e2b75f724d345d813e1bdb88bbb9bcbcd8f46abcca48a5bb9bd3",
+      "ok": true,
+      "seconds": 8.32152450014837
+    },
+    "M1__PureNIR_700_1650_0p05nm__23": {
+      "sha256": "4d7242726d9308ef2e8ab1eafac782d92d1ed8527defd7bd259d8ffa82a03fec",
+      "ok": true,
+      "seconds": 6.904516400070861
+    },
+    "M1__PureNIR_700_1650_0p50nm__00": {
+      "sha256": "674d7c1c5311f3d9d8d3a90558a0bcc61661dc54b04ea5e7b3a0975d37cec054",
+      "ok": true,
+      "seconds": 7.8302133998367935
+    },
+    "M1__PureNIR_700_1650_0p50nm__01": {
+      "sha256": "0cfa43a706377e125e1034296d547dcf32d9bdfd8b78b1cb84f465a56ffe7a08",
+      "ok": true,
+      "seconds": 7.35895140003413
+    },
+    "M1__PureNIR_700_1650_0p50nm__02": {
+      "sha256": "5029b92fd0d486460de62fb5364cf97a7d32859efb61495206a6542f7c3e34c9",
+      "ok": true,
+      "seconds": 6.4062934999819845
+    },
+    "M1__PureNIR_700_1650_0p50nm__03": {
+      "sha256": "efecb232798bd2576edda8d29fe26f27d855f69c09c5c465686b7faa6d6cccb9",
+      "ok": true,
+      "seconds": 6.9078347000759095
+    },
+    "M1__PureNIR_700_1650_0p50nm__04": {
+      "sha256": "cad3db181f699c4799d5ce5923b11e0b76a99b44d96ab18dbe129fc44a31721c",
+      "ok": true,
+      "seconds": 7.470843699993566
+    },
+    "M1__PureNIR_700_1650_0p50nm__05": {
+      "sha256": "576a27a06f56c3042e844150b7dca8719cf03010fc94b672a8f410ecdb4aad95",
+      "ok": true,
+      "seconds": 6.629581700079143
+    },
+    "M1__PureNIR_700_1650_0p50nm__06": {
+      "sha256": "5bdaf1b2d771ec0e9dd518a54a79e70909d849e6a2dbf4eaeb920059ce8f5737",
+      "ok": true,
+      "seconds": 7.109087999910116
+    },
+    "M1__PureNIR_700_1650_0p50nm__07": {
+      "sha256": "858789265356e5144c25fe1c593ac570546677e784f8d51621a56731ae121301",
+      "ok": true,
+      "seconds": 6.648480599978939
+    },
+    "M1__PureNIR_700_1650_0p50nm__08": {
+      "sha256": "7d0ce2d62d0a1059a5bfacdec117cef9c1c6e83e4519d8c172b6555c12e3788b",
+      "ok": true,
+      "seconds": 6.603015200002119
+    },
+    "M1__PureNIR_700_1650_0p50nm__09": {
+      "sha256": "21c80836a016e77be6417eb2264931d233259d9bb51c4c02196fefe26f20aefb",
+      "ok": true,
+      "seconds": 7.264515700051561
+    },
+    "M1__PureNIR_700_1650_0p50nm__10": {
+      "sha256": "21b81066ab8e98405bba6114c3a078fb2da743bcd60f098f0a7c2747713e7e90",
+      "ok": true,
+      "seconds": 6.684161099838093
+    },
+    "M1__PureNIR_700_1650_0p50nm__11": {
+      "sha256": "a2b574dff342915930f6e3eb660bcb27ebf59f291b7f80d192f93f903a20635f",
+      "ok": true,
+      "seconds": 7.212105399928987
+    },
+    "M1__PureNIR_700_1650_0p50nm__12": {
+      "sha256": "60d27d77d32795efb898018eb1947f5298685082beb943ae1b3cde234bd99055",
+      "ok": true,
+      "seconds": 6.664728499948978
+    },
+    "M1__PureNIR_700_1650_0p50nm__13": {
+      "sha256": "bddf5c9dee30384b90e7a7a2094e8ffbb152751c6bf35d1a8e58c68115435e88",
+      "ok": true,
+      "seconds": 8.16763209993951
+    },
+    "M1__PureNIR_700_1650_0p50nm__14": {
+      "sha256": "cebea0359a76cb7a162325a815d4f4a8d59c0c3fc4313fcf8b969ef06abc85bb",
+      "ok": true,
+      "seconds": 6.046494400128722
+    },
+    "M1__PureNIR_700_1650_0p50nm__15": {
+      "sha256": "c41447d6cc0c9ce0f91eaf6098346239472f5f8e49e4027a92f5edcf52341225",
+      "ok": true,
+      "seconds": 8.07032739999704
+    },
+    "M1__PureNIR_700_1650_0p50nm__16": {
+      "sha256": "66cf9e257f62e7b503838e6b833a62a5ad7564dec7e0ec71199b8a0dbc5a0f0d",
+      "ok": true,
+      "seconds": 6.1301488999743015
+    },
+    "M1__PureNIR_700_1650_0p50nm__17": {
+      "sha256": "3c896e9fbfee53570c728edbf3172bd82c2fbd8d32c27822e17d1126caeb6dad",
+      "ok": true,
+      "seconds": 6.542555700056255
+    },
+    "M1__PureNIR_700_1650_0p50nm__18": {
+      "sha256": "b1202dc3990a0a232940657a8446de6769cb6cda1c47f673761a07673a5e419a",
+      "ok": true,
+      "seconds": 6.548369800206274
+    },
+    "M1__PureNIR_700_1650_0p50nm__19": {
+      "sha256": "63a73fe6ce8caf967f13b4f35b8bf611476213d83026847017162456cf2797a6",
+      "ok": true,
+      "seconds": 6.777144599938765
+    },
+    "M1__PureNIR_700_1650_0p50nm__20": {
+      "sha256": "cbf73d59d543013b982d2e3dffe581d960c72d7939d7ce0abfe9c429cbb85c0a",
+      "ok": true,
+      "seconds": 12.381816399982199
+    },
+    "M1__PureNIR_700_1650_0p50nm__21": {
+      "sha256": "1473b655eccc03ffeb61b7f17760aff5b887b837524840b030031cce2dd8c813",
+      "ok": true,
+      "seconds": 6.651212899945676
+    },
+    "M1__PureNIR_700_1650_0p50nm__22": {
+      "sha256": "54bb1a178d232dea64749a54365d2d2245f968df7476d0e76320f70b30c8eab8",
+      "ok": true,
+      "seconds": 12.014592800056562
+    },
+    "M1__PureNIR_700_1650_0p50nm__23": {
+      "sha256": "9e7bc27fc84cc5b73947fb7c9b5e67526524831a154c7ee4bd4a29d1842055b2",
+      "ok": true,
+      "seconds": 7.263430299935862
+    },
+    "M1__VisNIR_400_900_0p05nm__00": {
+      "sha256": "ce6d21a31aba1b551c48714423cd7a807417e764ed2e535688c0743d9af2aa80",
+      "ok": true,
+      "seconds": 8.380032200133428
+    },
+    "M1__VisNIR_400_900_0p05nm__01": {
+      "sha256": "bfe4d3cb7ec19662e6de8f88aa73bbe5be5f58792984204aff69fcd4a0e0c8c4",
+      "ok": true,
+      "seconds": 8.34428509999998
+    },
+    "M1__VisNIR_400_900_0p05nm__02": {
+      "sha256": "e2f3909153c31c165cfbe5d3f43a1d5824476cb40648eedeb68d618134f67976",
+      "ok": true,
+      "seconds": 7.584423700114712
+    },
+    "M1__VisNIR_400_900_0p05nm__03": {
+      "sha256": "ac6e4ed1f919064cd0e2cb47d520639859aa086773c5b9db9878dbf2dcf7ff42",
+      "ok": true,
+      "seconds": 7.455139699857682
+    },
+    "M1__VisNIR_400_900_0p05nm__04": {
+      "sha256": "b3bfcd03fd0881311abf5afddb8541d9f0a5566445cea63c2144432fce5719ad",
+      "ok": true,
+      "seconds": 6.8624489000067115
+    },
+    "M1__VisNIR_400_900_0p05nm__05": {
+      "sha256": "6ec4041dd100ec36fc7e56f70d9cd1110e067cac920c61b83838bc7b34435a4b",
+      "ok": true,
+      "seconds": 7.4110652999952435
+    },
+    "M1__VisNIR_400_900_0p05nm__06": {
+      "sha256": "f171097c18471d02bdd3d75e5d5511803813910ba4d562410b8db5d7608aa536",
+      "ok": true,
+      "seconds": 6.832361200125888
+    },
+    "M1__VisNIR_400_900_0p05nm__07": {
+      "sha256": "e526600dffa702ea1ec407ae3cafbd11c8a82654c9d0739f548d404fad4449bc",
+      "ok": true,
+      "seconds": 8.223846800159663
+    },
+    "M1__VisNIR_400_900_0p05nm__08": {
+      "sha256": "2f0eac76f78d0cece79c6fe5134bce347af87ca4a8103ed913e464727af192f4",
+      "ok": true,
+      "seconds": 8.315612100064754
+    },
+    "M1__VisNIR_400_900_0p05nm__09": {
+      "sha256": "4d31ac9842157ad9c3a47d8b31abc192c0ab37d59f88d5c3b9b73351d78e1aed",
+      "ok": true,
+      "seconds": 6.573995699873194
+    },
+    "M1__VisNIR_400_900_0p05nm__10": {
+      "sha256": "02e87dc293d6632d4ee4e88e5b96d087616636bf8a12b27395e0e745df1dc441",
+      "ok": true,
+      "seconds": 8.821973900077865
+    },
+    "M1__VisNIR_400_900_0p05nm__11": {
+      "sha256": "0ca72a9f8ffbc8553ff42eb539163a1ef3e1682421fca3f0132f9273433a7333",
+      "ok": true,
+      "seconds": 6.527977799996734
+    },
+    "M1__VisNIR_400_900_0p05nm__12": {
+      "sha256": "4dcec84ab526bd8a9642bfb3bb18cd1d1d8700f3a2d6e42054fabc2cf64c7f4c",
+      "ok": true,
+      "seconds": 8.337433299981058
+    },
+    "M1__VisNIR_400_900_0p05nm__13": {
+      "sha256": "231f214d7386f1494ac8365d5cd84662995fa47162b796f4f1db06e9f7dea373",
+      "ok": true,
+      "seconds": 6.254554900107905
+    },
+    "M1__VisNIR_400_900_0p05nm__14": {
+      "sha256": "191f4a24c0a82a23151b6ffbeb3fd5aca6ee7ffea4b657c09b24677ec04b5242",
+      "ok": true,
+      "seconds": 7.301768400007859
+    },
+    "M1__VisNIR_400_900_0p05nm__15": {
+      "sha256": "6c67fb9db39e27c2bfca5e5453decddc473868d4a85ac21e2b210c1847a15ea6",
+      "ok": true,
+      "seconds": 6.129797300091013
+    },
+    "M1__VisNIR_400_900_0p05nm__16": {
+      "sha256": "f8bf339a2a93d97db3f9d9b769c60a5b84b0f6597c03c0339bb716ddb4429b0b",
+      "ok": true,
+      "seconds": 6.5660002999939024
+    },
+    "M1__VisNIR_400_900_0p05nm__17": {
+      "sha256": "b7331507b3eb3088f49624e847bc110af27a1d42c91c63cfa81b668e503a5179",
+      "ok": true,
+      "seconds": 6.506020099855959
+    },
+    "M1__VisNIR_400_900_0p05nm__18": {
+      "sha256": "e82ba7380284ac49ebecb39d525c2ed6e86d51793ea3776a4301b52e8f49f636",
+      "ok": true,
+      "seconds": 6.65700939996168
+    },
+    "M1__VisNIR_400_900_0p05nm__19": {
+      "sha256": "65e909fb457deeffbd682fa7451735a43974d3b1ac2e9b4446ab8ecd865d9d4d",
+      "ok": true,
+      "seconds": 7.102378800045699
+    },
+    "M1__VisNIR_400_900_0p05nm__20": {
+      "sha256": "105cf90ac6c4e949332904813b9f0569f4fa53341f886c599caa4df8c772b3bc",
+      "ok": true,
+      "seconds": 6.507284400053322
+    },
+    "M1__VisNIR_400_900_0p05nm__21": {
+      "sha256": "3eacede6880d3a5e1a242b38e83a68d2cd9accb6b3c9896fb1b6d2f1e83b2f8c",
+      "ok": true,
+      "seconds": 6.375057799974456
+    },
+    "M1__VisNIR_400_900_0p05nm__22": {
+      "sha256": "a564ae5b6ff91e5bde57aac727f63766381bdb194be324d15de2b852cb8cb02f",
+      "ok": true,
+      "seconds": 8.42300989991054
+    },
+    "M1__VisNIR_400_900_0p05nm__23": {
+      "sha256": "281bfd277fc0f3a943e9d8fdd0327735782701babe91c53fb649abb9ab5620fe",
+      "ok": true,
+      "seconds": 8.373528099851683
+    },
+    "M1__VisNIR_400_900_0p20nm__00": {
+      "sha256": "1c53af5f45c5b731446c23208611a43fa2381cff33c8cb9d78ca23e014892561",
+      "ok": true,
+      "seconds": 8.319447900168598
+    },
+    "M1__VisNIR_400_900_0p20nm__01": {
+      "sha256": "c39407cca948dc0bf2956351590b9fd37acadecfc3cec2fc7539fc96f50e02e1",
+      "ok": true,
+      "seconds": 7.049227700103074
+    },
+    "M1__VisNIR_400_900_0p20nm__02": {
+      "sha256": "868482c7f96a0d534b0a10e9c444033fbcb9d874a04a864f17c18a845227fefa",
+      "ok": true,
+      "seconds": 6.178471399936825
+    },
+    "M1__VisNIR_400_900_0p20nm__03": {
+      "sha256": "17496975cb99b1e8845b4909ebdc44cd2010d5c94709131142b444f07bd969ed",
+      "ok": true,
+      "seconds": 6.716596399899572
+    },
+    "M1__VisNIR_400_900_0p20nm__04": {
+      "sha256": "0026c552a0f452891827b997c20899b209762a6a5c534e83e997a3cf159ab868",
+      "ok": true,
+      "seconds": 6.918522099964321
+    },
+    "M1__VisNIR_400_900_0p20nm__05": {
+      "sha256": "5dc7018ac9fe3e915bab89d3fe9f908de3f76094f790ed8465994be951cd4b89",
+      "ok": true,
+      "seconds": 6.615633299807087
+    },
+    "M1__VisNIR_400_900_0p20nm__06": {
+      "sha256": "4e3694e48265b22316887318eba8893e5031dad6b5453746fd15fd7b79c37ec3",
+      "ok": true,
+      "seconds": 6.500301500083879
+    },
+    "M1__VisNIR_400_900_0p20nm__07": {
+      "sha256": "c6d7d6386dfa5a8b91b26e2eea411368156982fc7a2f3094fb8cf2700225956e",
+      "ok": true,
+      "seconds": 6.755543600069359
+    },
+    "M1__VisNIR_400_900_0p20nm__08": {
+      "sha256": "6bd2071aa7dec1c9d4142dab56cfe8cbffd5d818e681aac463478fcae4a9a3d6",
+      "ok": true,
+      "seconds": 7.022107299882919
+    },
+    "M1__VisNIR_400_900_0p20nm__09": {
+      "sha256": "888cf806ca75507c3d755d1402d1bc15facc0c759bb6be2165eb7198f88064b1",
+      "ok": true,
+      "seconds": 6.474606399890035
+    },
+    "M1__VisNIR_400_900_0p20nm__10": {
+      "sha256": "db7a2dafce02a95ad423f7f2bb1edec8816c19ca849c92bc4321f6271b924920",
+      "ok": true,
+      "seconds": 6.57505639991723
+    },
+    "M1__VisNIR_400_900_0p20nm__11": {
+      "sha256": "85e7b62e32ff62d480e51d816acbc2f0b096a24a94b913c6c2bc5d5e5a1f98b8",
+      "ok": true,
+      "seconds": 6.22257520002313
+    },
+    "M1__VisNIR_400_900_0p20nm__12": {
+      "sha256": "7be8c6d914e8773ccf5e50e8d5128d0667ff416eacaa9f5e5b99709c5cc3f9c8",
+      "ok": true,
+      "seconds": 6.737365099834278
+    },
+    "M1__VisNIR_400_900_0p20nm__13": {
+      "sha256": "b680eda1da456d24664f54302f60fadedd7c8e12aa89910f7781c6edcee4678a",
+      "ok": true,
+      "seconds": 6.094245499931276
+    },
+    "M1__VisNIR_400_900_0p20nm__14": {
+      "sha256": "4f57ad9131109473bb2c851dca75e9e29f6c0e3a73cf73afd9d017a3df5dd70c",
+      "ok": true,
+      "seconds": 7.29801579983905
+    },
+    "M1__VisNIR_400_900_0p20nm__15": {
+      "sha256": "d2239d8cb8330a5196a2e3ac9fe77d43288739cd9560b27f691a55223e55b016",
+      "ok": true,
+      "seconds": 6.5189211999531835
+    },
+    "M1__VisNIR_400_900_0p20nm__16": {
+      "sha256": "c8047fde15fe3697a51dea3300fe2a25232f9df621efba2d4925be9c75fd012f",
+      "ok": true,
+      "seconds": 6.701321099884808
+    },
+    "M1__VisNIR_400_900_0p20nm__17": {
+      "sha256": "e7447889988d6bff9663b6f81c4c60679ed8ad0d54af59b84465f8f5be3c6328",
+      "ok": true,
+      "seconds": 6.895273499889299
+    },
+    "M1__VisNIR_400_900_0p20nm__18": {
+      "sha256": "956f1beca4b14d263f1a7aefc1017110fb50361944554afadc358791363810ae",
+      "ok": true,
+      "seconds": 6.3604968001600355
+    },
+    "M1__VisNIR_400_900_0p20nm__19": {
+      "sha256": "daa664355986afb1003402844b76d49bfb7e9770cde9c6b6688abfd50a95dacd",
+      "ok": true,
+      "seconds": 7.77775779995136
+    },
+    "M1__VisNIR_400_900_0p20nm__20": {
+      "sha256": "389cdcd294f7a59cde6d60b3a70d318b123ab3f67315bc449f646453c3157f2c",
+      "ok": true,
+      "seconds": 6.3176066998858005
+    },
+    "M1__VisNIR_400_900_0p20nm__21": {
+      "sha256": "c11122868269e4e16a8c1e012489fdbc3bbbae10e5bdd4472cef860815657811",
+      "ok": true,
+      "seconds": 6.191854699980468
+    },
+    "M1__VisNIR_400_900_0p20nm__22": {
+      "sha256": "344670f83639d179848936bb148e09ac15e4e0ad708b86729a4723cc02fbb525",
+      "ok": true,
+      "seconds": 7.418336600065231
+    },
+    "M1__VisNIR_400_900_0p20nm__23": {
+      "sha256": "6d62f57a593c8dedd833921a4d7ba46813bb0df7882c6c9cc3c613d8a249355e",
+      "ok": true,
+      "seconds": 7.633319200016558
+    },
+    "M3__C1_K10__00": {
+      "sha256": "ff51e902eab57f3dff5f8183dbfdd93b8bc4ca4026e690c45ec9f7a9e3a2eedf",
+      "ok": true,
+      "seconds": 6.733659900026396
+    },
+    "M3__C1_K10__01": {
+      "sha256": "cba2bc6006a7c21eee91a8d88fd0c727ac75d361fa4780af0221e1f4f38edb4e",
+      "ok": true,
+      "seconds": 7.553817499894649
+    },
+    "M3__C1_K10__02": {
+      "sha256": "c9c6a57012d22f02ff4bd2b10636114c1ef10199ca2e3499ee1bc05fa9980174",
+      "ok": true,
+      "seconds": 6.738193100085482
+    },
+    "M3__C1_K10__03": {
+      "sha256": "97d509a015b9bdb6cb76e5d70ea2c6843d7569eda9dac78f1e33bb497f471dd4",
+      "ok": true,
+      "seconds": 6.9408344000112265
+    },
+    "M3__C1_K10__04": {
+      "sha256": "b2b077e8ba6794d87aa2021174a327b45b27921292a4d94b4bb4ff68995f2a06",
+      "ok": true,
+      "seconds": 7.034885699860752
+    },
+    "M3__C1_K10__05": {
+      "sha256": "cc7ab3647e745bb5b13fa74f88eb0f43d9f32308aecb31c33bd01be8523a40fa",
+      "ok": true,
+      "seconds": 6.922627399908379
+    },
+    "M3__C1_K10__06": {
+      "sha256": "c6d73441a12683ac9194df843a2dd453084828ad86c3347fe92b5775a6afb026",
+      "ok": true,
+      "seconds": 7.298429900081828
+    },
+    "M3__C1_K10__07": {
+      "sha256": "473796ae5b8b214da8772125ee58ab4d0532d11e669956da2db3e726d1b3d7d7",
+      "ok": true,
+      "seconds": 7.3627845998853445
+    },
+    "M3__C1_K10__08": {
+      "sha256": "82012dee7cae3c45d1f7c47fb72528f05b7c51da3b17a0038471bfd8183f025c",
+      "ok": true,
+      "seconds": 6.912331399973482
+    },
+    "M3__C1_K10__09": {
+      "sha256": "dddd1487fa44ab527dabb60861db2684ff27d21cc4d011fbf888a07f9719c6bc",
+      "ok": true,
+      "seconds": 7.716643499908969
+    },
+    "M3__C1_K10__10": {
+      "sha256": "4b295b3bce75de6adf54eab86e346baa5e02704e0c823caff4bbe8bcf351c6cc",
+      "ok": true,
+      "seconds": 8.995710500050336
+    },
+    "M3__C1_K10__11": {
+      "sha256": "05e03cb11b03125c88e6c6fa6e2ca1e4ea6fb5e7a6bee010acb9d3d9b87ce563",
+      "ok": true,
+      "seconds": 9.042653000215068
+    },
+    "M3__C1_K10__12": {
+      "sha256": "9fabbf146fd57c60afc7f8c36933c64e085d63d2926b27055a822909ef4f226e",
+      "ok": true,
+      "seconds": 9.14443019987084
+    },
+    "M3__C1_K10__13": {
+      "sha256": "ce296ea8bae144caa40cac0f888c08e96353ec138edf6eb22e9e73e5b9d51954",
+      "ok": true,
+      "seconds": 8.725937499897555
+    },
+    "M3__C1_K10__14": {
+      "sha256": "c13310faa3cd3bd34939a8e34b414140a52fbca0ade6d2d57077e1518d9a48e1",
+      "ok": true,
+      "seconds": 9.161554200109094
+    },
+    "M3__C1_K10__15": {
+      "sha256": "af7a7837c383505ff4b50b182efc85fd14016197fb6fd3fb43f4fa1673175c9b",
+      "ok": true,
+      "seconds": 9.533573699882254
+    },
+    "M3__C1_K10__16": {
+      "sha256": "85f253e832194cea31b6256f48e7dbd75bc2368386e23d3c88e14ae8ae994d90",
+      "ok": true,
+      "seconds": 9.835561100160703
+    },
+    "M3__C1_K10__17": {
+      "sha256": "24ce0bcb00d6116f71a8b00e5eb9806bbed9e335f6f699a28fad6f2c53768f28",
+      "ok": true,
+      "seconds": 6.750573200173676
+    },
+    "M3__C1_K10__18": {
+      "sha256": "ed2d37375c6546482237874d03abae8fdaacb23d65b231ccf171104d721f63a5",
+      "ok": true,
+      "seconds": 7.022890399908647
+    },
+    "M3__C1_K10__19": {
+      "sha256": "cef1c399cb0a0ca652b751d6e5761d1837c1d8b8b17e0fb3f69e0045cc1f9889",
+      "ok": true,
+      "seconds": 7.438700400060043
+    },
+    "M3__C1_K10__20": {
+      "sha256": "30f522256d236c580de598364afb99d66d987f5849f48e68a393e367c988046a",
+      "ok": true,
+      "seconds": 8.068563800072297
+    },
+    "M3__C1_K10__21": {
+      "sha256": "9f353d88665cdb68b6cc33e800e9ffcc85e1bad8518c6bf5d830a0cc6a5f68ba",
+      "ok": true,
+      "seconds": 6.869785299990326
+    },
+    "M3__C1_K10__22": {
+      "sha256": "9a3e0cf1782141f526c115600d213a839856bdb08009ef60ad2de24ce75af026",
+      "ok": true,
+      "seconds": 7.268724600085989
+    },
+    "M3__C1_K10__23": {
+      "sha256": "69a56ecc44fc3c517bbb553fa8772b6105bd9a8754c49e53a424cb8f4d80a79b",
+      "ok": true,
+      "seconds": 7.617188400123268
+    },
+    "M3__C1_K8__00": {
+      "sha256": "9fc6532e5687416e3adade06b454a59370ac6a9a7a8a9fc62f51128bb4e0562b",
+      "ok": true,
+      "seconds": 6.896122500067577
+    },
+    "M3__C1_K8__01": {
+      "sha256": "4406374521aed1b3becc5c47c634f4fc26e6ec65a3d55935d0f13a12923d5cc0",
+      "ok": true,
+      "seconds": 8.298598000081256
+    },
+    "M3__C1_K8__02": {
+      "sha256": "a0357dd05cf10467d5795e4613d4909a252db0c843a0e60df0049d884661dba4",
+      "ok": true,
+      "seconds": 6.56610619998537
+    },
+    "M3__C1_K8__03": {
+      "sha256": "153833baf603501408ee973d1e0e60e74b724ade8e24747c964b72e7d58edfe6",
+      "ok": true,
+      "seconds": 7.240324900019914
+    },
+    "M3__C1_K8__04": {
+      "sha256": "189d3c072bae0e6e965028a1940eada193f45b0bc61e59a1b64c2f3f3bfa7dca",
+      "ok": true,
+      "seconds": 6.320868199924007
+    },
+    "M3__C1_K8__05": {
+      "sha256": "5e7e70771206f064ff1224fc2761a34e8bae7d95fa6a4c3c7156f34000fdb6b7",
+      "ok": true,
+      "seconds": 6.282745300093666
+    },
+    "M3__C1_K8__06": {
+      "sha256": "dc32cb3ec0abf79785581e16b5afef7859d88cbc56a9d752c17dc0abec16d057",
+      "ok": true,
+      "seconds": 6.923426300054416
+    },
+    "M3__C1_K8__07": {
+      "sha256": "b62dae1cf43fdd3064f54dd78ec59c066eac9d19fd2d909d3091eed4e4864b97",
+      "ok": true,
+      "seconds": 5.967906899983063
+    },
+    "M3__C1_K8__08": {
+      "sha256": "01dc4c47e200e5d1d26b94adaef9408ac7f34bb1bb9116c6a189367ed775ff5b",
+      "ok": true,
+      "seconds": 6.325106100179255
+    },
+    "M3__C1_K8__09": {
+      "sha256": "d54ee9d7dab9b648b4432bb8ec5b924e0592aa70f6736fef61b51c370b75b822",
+      "ok": true,
+      "seconds": 5.937244199914858
+    },
+    "M3__C1_K8__10": {
+      "sha256": "63507bd1399ac1f54406a9463789ace0ae5a4ef4f880d915758b716408c36177",
+      "ok": true,
+      "seconds": 6.877224199939519
+    },
+    "M3__C1_K8__11": {
+      "sha256": "ad06c2cb122da59111eeb464678a3a958c9855a61163a592988a7ae9e19a9cf0",
+      "ok": true,
+      "seconds": 6.585244699846953
+    },
+    "M3__C1_K8__12": {
+      "sha256": "d854127409c24e707dedd0fec83a125d99a206a8b5476cfd7f4bba09c3d501f0",
+      "ok": true,
+      "seconds": 6.844102100003511
+    },
+    "M3__C1_K8__13": {
+      "sha256": "d31c09cb10c53ff9a6d88bdc65cf37e8bab33fe970aca9ed6ba7efd0322f919f",
+      "ok": true,
+      "seconds": 6.125418200157583
+    },
+    "M3__C1_K8__14": {
+      "sha256": "137952f4b0bb04459f898d83cf83e4b29cf9e37161250645eaaf152eba060491",
+      "ok": true,
+      "seconds": 6.584630700061098
+    },
+    "M3__C1_K8__15": {
+      "sha256": "f03293cbf9ff40c08e203ee302616ea5b8aae5373a509c4632e7c177b5c4d520",
+      "ok": true,
+      "seconds": 7.728253900073469
+    },
+    "M3__C1_K8__16": {
+      "sha256": "27eaa523f91c98bcf33b54c8ea3e7cb9ac182ab05f9adcf8f48da866cc55a8e0",
+      "ok": true,
+      "seconds": 6.410417899955064
+    },
+    "M3__C1_K8__17": {
+      "sha256": "cc6d55e9ca2dbfb74d5437a3429c2a2b12b2fa101b9c76a807aaf6c8bf30a939",
+      "ok": true,
+      "seconds": 6.1774399999994785
+    },
+    "M3__C1_K8__18": {
+      "sha256": "6e76a33d593b671fadf2c57333f70e4282127b35fdc35dba144be785f670b898",
+      "ok": true,
+      "seconds": 6.059945699991658
+    },
+    "M3__C1_K8__19": {
+      "sha256": "b85e65c0e352f2482b0cfa8e14113af0db6cde355fdeeaf539c79433309492f2",
+      "ok": true,
+      "seconds": 6.121023900108412
+    },
+    "M3__C1_K8__20": {
+      "sha256": "b698438f371e9a21c57a747b92ed6e35feb2a582f9d3611b3f750a53fbfd21be",
+      "ok": true,
+      "seconds": 5.974463499849662
+    },
+    "M3__C1_K8__21": {
+      "sha256": "0fbd05491f0a9d26c2fe8a04a4d2382e81b913fdf520580afd69b12a0dd3de81",
+      "ok": true,
+      "seconds": 6.397442399989814
+    },
+    "M3__C1_K8__22": {
+      "sha256": "d3e336834590044c5d9a2d0041eec4736ecc872faa4344d30e21f7b55b96d2c9",
+      "ok": true,
+      "seconds": 6.308662600116804
+    },
+    "M3__C1_K8__23": {
+      "sha256": "bcf32f953e933ca37ae9c95239ff1df023d295b11ce023f0fb8fe0b846088218",
+      "ok": true,
+      "seconds": 6.236794400028884
+    },
+    "M3__C2_K10_0p05nm__00": {
+      "sha256": "f66ddd2e68494202a8e6ca1104b141ad26ce54834aba2b0559282cde65927500",
+      "ok": true,
+      "seconds": 7.328129700152203
+    },
+    "M3__C2_K10_0p05nm__01": {
+      "sha256": "d57d101a8edc6578aebc52ec9bfbc3d589fdb8cd96c1fd0ef643acae50b2505a",
+      "ok": true,
+      "seconds": 7.177572699962184
+    },
+    "M3__C2_K10_0p05nm__02": {
+      "sha256": "077abc396e80faf52f21610cf09ffc65c120fdf08b669023270f3b72a3ecd92b",
+      "ok": true,
+      "seconds": 8.887817800045013
+    },
+    "M3__C2_K10_0p05nm__03": {
+      "sha256": "783d096059ab849581f86d32b10b9f70e4565794b2e4e961cadb20118760df7a",
+      "ok": true,
+      "seconds": 7.7483747999649495
+    },
+    "M3__C2_K10_0p05nm__04": {
+      "sha256": "4cab6585d82838bdec0425b455f70b5d1f5e5fb63aed5631ba052949d557677c",
+      "ok": true,
+      "seconds": 8.201362099964172
+    },
+    "M3__C2_K10_0p05nm__05": {
+      "sha256": "e7092afcb8103998a7530efcfeeb24d53a623a9f579129b1216f4dc7547b4478",
+      "ok": true,
+      "seconds": 7.498854900011793
+    },
+    "M3__C2_K10_0p05nm__06": {
+      "sha256": "c607ecbf6c88c00f85519ee5013f98b3a81bfbcf75c00570d60c48216127c637",
+      "ok": true,
+      "seconds": 6.784135399851948
+    },
+    "M3__C2_K10_0p05nm__07": {
+      "sha256": "9a852855dd65c9e2feadf11bc6690d79e4859e40fe78540264eb9c96c4b48dc4",
+      "ok": true,
+      "seconds": 6.468576600076631
+    },
+    "M3__C2_K10_0p05nm__08": {
+      "sha256": "2fb23fd79da2b92e2f37629b6af850ecafd52fefb5ee7e1c6d3603e9f141ebc3",
+      "ok": true,
+      "seconds": 7.823439799947664
+    },
+    "M3__C2_K10_0p05nm__09": {
+      "sha256": "8aee2e9d5c3558dbb25b12a903f6bb9de6b10d82d65456560f7c6fe605609a3c",
+      "ok": true,
+      "seconds": 6.823547600070015
+    },
+    "M3__C2_K10_0p05nm__10": {
+      "sha256": "821e7d6c5785c89378eedf960aae28e568e2e8a6519d0ff81320b47e5148a18c",
+      "ok": true,
+      "seconds": 7.861195500008762
+    },
+    "M3__C2_K10_0p05nm__11": {
+      "sha256": "a25863e7f9bb301ac9c29d736c53cd3f76d3870ce0afbbb68fab04cbfb57f6c9",
+      "ok": true,
+      "seconds": 6.423099499894306
+    },
+    "M3__C2_K10_0p05nm__12": {
+      "sha256": "40ad281dc18a4da245b8167e96ff08c39ac0dddbe496a751be8d72ad878e883e",
+      "ok": true,
+      "seconds": 6.6804702000226825
+    },
+    "M3__C2_K10_0p05nm__13": {
+      "sha256": "31f519f1f70435427df21e2ce333c2d7e1e574ac8872f29df6dee88fefc2ec5e",
+      "ok": true,
+      "seconds": 6.901276799850166
+    },
+    "M3__C2_K10_0p05nm__14": {
+      "sha256": "50d6c55939d6bdc3bdffa439d15b3ca181417d96e949e9389eb60689ac0f3f5d",
+      "ok": true,
+      "seconds": 6.885430699912831
+    },
+    "M3__C2_K10_0p05nm__15": {
+      "sha256": "f20dce70c63c7dfe85d09da6bd54fe81e6645e0dd4e5e8805beb784613b4eac8",
+      "ok": true,
+      "seconds": 7.284691400127485
+    },
+    "M3__C2_K10_0p05nm__16": {
+      "sha256": "d9438a5c7d24f85f4a7217fa8eae22944f4763e291b557f0d3cdd8faa5016bbb",
+      "ok": true,
+      "seconds": 7.093775200191885
+    },
+    "M3__C2_K10_0p05nm__17": {
+      "sha256": "dce57eed81b59542e8fc243aaa3604add0889c99671ab5009a5723ddb0b30db6",
+      "ok": true,
+      "seconds": 7.263182000024244
+    },
+    "M3__C2_K10_0p05nm__18": {
+      "sha256": "b06a8a6de7ac34dc0b80fd6b4542bc0c6d59e003065eade235c5502afbbd747e",
+      "ok": true,
+      "seconds": 6.8337626999709755
+    },
+    "M3__C2_K10_0p05nm__19": {
+      "sha256": "39a89aebe5df92a1c02c9b6a6031d4fa3db7fb64a0a5f2cb1996e74de00e3c1d",
+      "ok": true,
+      "seconds": 7.206198599888012
+    },
+    "M3__C2_K10_0p05nm__20": {
+      "sha256": "4aa1d18a21bcf608dd5869d373328ec196c826c4b005711d51f00c09b01d746d",
+      "ok": true,
+      "seconds": 7.990420799935237
+    },
+    "M3__C2_K10_0p05nm__21": {
+      "sha256": "76ada0147f727273088aae0864ef1efb7f4effebe7ee23342caeb11345a9294c",
+      "ok": true,
+      "seconds": 6.847931100055575
+    },
+    "M3__C2_K10_0p05nm__22": {
+      "sha256": "c5a657b233f133c7beb38def32fda2bfa8059a3d906be0ac66074336444abbe8",
+      "ok": true,
+      "seconds": 8.469321700045839
+    },
+    "M3__C2_K10_0p05nm__23": {
+      "sha256": "31fddd4784b589158f076e96515b3bed845b2cfeea96df1f35007f6caff83e6e",
+      "ok": true,
+      "seconds": 6.843820000067353
+    },
+    "M3__C2_K10_zoned__00": {
+      "sha256": "958b0ec8329c2e7714974f1cfcedf5c66264d23f4965b1b414e55c9a821691fa",
+      "ok": true,
+      "seconds": 6.683645599987358
+    },
+    "M3__C2_K10_zoned__01": {
+      "sha256": "e4b75926cd6c0751e5e2e1dcdfaa1b7fea72552cd31dba011111c2db1cf64103",
+      "ok": true,
+      "seconds": 7.391727400012314
+    },
+    "M3__C2_K10_zoned__02": {
+      "sha256": "8cba49bcfb17b2eb9e5b9f9ddff4f2755a6064227b886776741c399297f44902",
+      "ok": true,
+      "seconds": 7.287157400045544
+    },
+    "M3__C2_K10_zoned__03": {
+      "sha256": "9eed42ce7c7624bb88a4f4a6bfa181c2fdcb56093f9007429c87f863c8d7b0de",
+      "ok": true,
+      "seconds": 6.426303700078279
+    },
+    "M3__C2_K10_zoned__04": {
+      "sha256": "ce52a190f7ff8abf913b9e0cba7f7acff80d135bf1cef871ecd23c22636fc85b",
+      "ok": true,
+      "seconds": 7.1267464000266045
+    },
+    "M3__C2_K10_zoned__05": {
+      "sha256": "5e686a9c0d753678f248cc3ce50a320f0bd7cd8a5bbf945449b94776a57c6351",
+      "ok": true,
+      "seconds": 7.933004399994388
+    },
+    "M3__C2_K10_zoned__06": {
+      "sha256": "2b8edd5a149fbd0a59c746762654e70cde94c81ab1b81e5985d1b3f3a428f6b8",
+      "ok": true,
+      "seconds": 6.486335400026292
+    },
+    "M3__C2_K10_zoned__07": {
+      "sha256": "d92aabd495758cd490e99a395f81891ea61d783a24d8ade0210a401665ff7eeb",
+      "ok": true,
+      "seconds": 5.9724441999569535
+    },
+    "M3__C2_K10_zoned__08": {
+      "sha256": "9432ba3fb05e2754dcb295858e79f92a3f8f77fa16f26f3f50ba9ccdf5bb806c",
+      "ok": true,
+      "seconds": 8.024743699934334
+    },
+    "M3__C2_K10_zoned__09": {
+      "sha256": "0bb67ed4fe645fc799ea7ac21d72f5a7a89e52b325f5684cbbcc9b0101783055",
+      "ok": true,
+      "seconds": 6.7263394999317825
+    },
+    "M3__C2_K10_zoned__10": {
+      "sha256": "7e2b181a0f905a17e4bd9cde4a735ce09e5247c496148663b7d66c4980eea6f5",
+      "ok": true,
+      "seconds": 7.590641099959612
+    },
+    "M3__C2_K10_zoned__11": {
+      "sha256": "0c8360c21e70762ca57d43c41b7560b169c7408271b3ff26efeb911ab3ac907d",
+      "ok": true,
+      "seconds": 6.406469699926674
+    },
+    "M3__C2_K10_zoned__12": {
+      "sha256": "a409b0c226d9e57e55d27a41d87384d48dcb4e317b4cb71974601912659339bc",
+      "ok": true,
+      "seconds": 7.548771400004625
+    },
+    "M3__C2_K10_zoned__13": {
+      "sha256": "a82c2f8acf34bab4122c36abee11e7fd2b70c2a6ff94e318e253fb6810fdb414",
+      "ok": true,
+      "seconds": 6.623818199848756
+    },
+    "M3__C2_K10_zoned__14": {
+      "sha256": "906dba2e5cd14936635137d4c4ef4c8a7a09d24525710ac5cb52b048a5a06bfd",
+      "ok": true,
+      "seconds": 8.003564999904484
+    },
+    "M3__C2_K10_zoned__15": {
+      "sha256": "9a87c3ed7fec2a9a770d9238e496879d1f53d07e1dbe289f83e0537af7e173ff",
+      "ok": true,
+      "seconds": 7.100980200106278
+    },
+    "M3__C2_K10_zoned__16": {
+      "sha256": "b80f316d9e7db351e4845f7ca8b9b158473d383c9cd415668acfe2d4163197eb",
+      "ok": true,
+      "seconds": 6.970161699922755
+    },
+    "M3__C2_K10_zoned__17": {
+      "sha256": "dc27409f3cf6e61bcf7bf7d8ce58fb41703e0555f539beb2d2fcc30ae57ef1bf",
+      "ok": true,
+      "seconds": 6.564573400188237
+    },
+    "M3__C2_K10_zoned__18": {
+      "sha256": "9c22ab069cd12bb6f37c798279a672e04a946522622b8816090db1f8495e0f0e",
+      "ok": true,
+      "seconds": 9.435293599963188
+    },
+    "M3__C2_K10_zoned__19": {
+      "sha256": "8f63cd8fec19884fdd58a8dbac1f8774aeb481e1b42d83de0dc380c3220534f0",
+      "ok": true,
+      "seconds": 6.86649030004628
+    },
+    "M3__C2_K10_zoned__20": {
+      "sha256": "ed25e77925ad83a9790011fd6c74bcdb792b11baf6a8167d7aabde295ba9755b",
+      "ok": true,
+      "seconds": 6.552141500171274
+    },
+    "M3__C2_K10_zoned__21": {
+      "sha256": "d871db5424923b7ac7b08ae99f1d8d6af46679474216da7a332c473616a1eba0",
+      "ok": true,
+      "seconds": 6.915175300091505
+    },
+    "M3__C2_K10_zoned__22": {
+      "sha256": "4ae18ef0c281df77c1e06f5646cfe0fdcda54580e47f2d7a5803c69dd152d1f6",
+      "ok": true,
+      "seconds": 7.440290400059894
+    },
+    "M3__C2_K10_zoned__23": {
+      "sha256": "9d88fbd7635636a5cb11f61bbade7e0e398a27cfe15e6b5eedea06ee32dc7475",
+      "ok": true,
+      "seconds": 6.100161800161004
+    },
+    "M3__C2_K8_0p05nm__00": {
+      "sha256": "12c3e459c85053d15cac695a818f0578419aaa87827c6661d57d039fb2af6575",
+      "ok": true,
+      "seconds": 6.9438022000249475
+    },
+    "M3__C2_K8_0p05nm__01": {
+      "sha256": "4b01b6db70868a872cb2b66f2bc307df2afb88504f73cc56c911dd5181b25ac1",
+      "ok": true,
+      "seconds": 8.191119099967182
+    },
+    "M3__C2_K8_0p05nm__02": {
+      "sha256": "c6c8d1492cbd74b55ad255c3491c08987815b557e33e27f0800bc22516a7298e",
+      "ok": true,
+      "seconds": 9.536856099963188
+    },
+    "M3__C2_K8_0p05nm__03": {
+      "sha256": "7b8f96162c1ddea0607e1b7fcd118318459b6dd846675d3e0def80a563be79a3",
+      "ok": true,
+      "seconds": 7.613320699892938
+    },
+    "M3__C2_K8_0p05nm__04": {
+      "sha256": "76dd158b5f4a673040d9c688e39bf6c7b13bd2f32f27ccc5696adb51fdd1a36e",
+      "ok": true,
+      "seconds": 8.10749699990265
+    },
+    "M3__C2_K8_0p05nm__05": {
+      "sha256": "1942033a80a24491779b8e2a576a7a2344fc3aaca681ec80b968933467d7d402",
+      "ok": true,
+      "seconds": 7.313323300099
+    },
+    "M3__C2_K8_0p05nm__06": {
+      "sha256": "1168a5eadfc2a9f3c2fea510f8fc98c8259e2c8ab2859b691cb229a5e0f8d922",
+      "ok": true,
+      "seconds": 7.1757748001255095
+    },
+    "M3__C2_K8_0p05nm__07": {
+      "sha256": "c2e67f1607b6fc4906aae456b77795e31f6721d668846850d27ff544f446606f",
+      "ok": true,
+      "seconds": 6.477647700114176
+    },
+    "M3__C2_K8_0p05nm__08": {
+      "sha256": "6ebdf70c5d150ac70fe17d91ce6617bd945e59fffc271d7de06ac2f3f6ae5fd8",
+      "ok": true,
+      "seconds": 7.41815960011445
+    },
+    "M3__C2_K8_0p05nm__09": {
+      "sha256": "e9f6e9720038d678229840f0ce54e2ad64a734f8df88503aac7a6d460aeb480b",
+      "ok": true,
+      "seconds": 7.157895899843425
+    },
+    "M3__C2_K8_0p05nm__10": {
+      "sha256": "f2bdcb5b5be5f5b70fa4d7f5312dca4c96997c54d6798d41a8d8c22ff4118140",
+      "ok": true,
+      "seconds": 8.287911599967629
+    },
+    "M3__C2_K8_0p05nm__11": {
+      "sha256": "1ffa89fc50436d1226907e457beff89cff27134de5284a4a252bdf2d26436f40",
+      "ok": true,
+      "seconds": 7.4893662999384105
+    },
+    "M3__C2_K8_0p05nm__12": {
+      "sha256": "314682c1c14abbe517a92c1ffbbb610174f57eac4911043cf8a3a0e7d4f2e427",
+      "ok": true,
+      "seconds": 7.212763699935749
+    },
+    "M3__C2_K8_0p05nm__13": {
+      "sha256": "89be9ae052f53fe5a2ec7f169e545ac53ff9dbd45ec0a75c6262e30bdfb09f11",
+      "ok": true,
+      "seconds": 9.32864179997705
+    },
+    "M3__C2_K8_0p05nm__14": {
+      "sha256": "4af2148550957205878ed7762497f84eb5387522c000550399e69350363c2df2",
+      "ok": true,
+      "seconds": 7.596490100026131
+    },
+    "M3__C2_K8_0p05nm__15": {
+      "sha256": "f2e264ffe63c8627acb1fc3f63ba08eb958831c2414ed8eb8e4d568445dabf03",
+      "ok": true,
+      "seconds": 8.746316800126806
+    },
+    "M3__C2_K8_0p05nm__16": {
+      "sha256": "ee3f7b299fc91a20cac53fcc6e6b2bfa487a0b7b1955868139766bb42f5130f7",
+      "ok": true,
+      "seconds": 7.897407199954614
+    },
+    "M3__C2_K8_0p05nm__17": {
+      "sha256": "c61d82108a75184a2e9a71265dede7e826b005a334ea1d0ca614f28d4418ede5",
+      "ok": true,
+      "seconds": 7.141467599896714
+    },
+    "M3__C2_K8_0p05nm__18": {
+      "sha256": "8da08d319835e85505d022611a0feb193c12ce38204177e02d870f9e28d24458",
+      "ok": true,
+      "seconds": 8.58863199991174
+    },
+    "M3__C2_K8_0p05nm__19": {
+      "sha256": "d27b1f8d6b4970722a6ad9d59d2dd11b0a82638694555e449042884b55796e90",
+      "ok": true,
+      "seconds": 8.908783399965614
+    },
+    "M3__C2_K8_0p05nm__20": {
+      "sha256": "a2b361a07535540337f2f6d7254d76485f830111f5ec0c6c0ad6ee8773c9e89d",
+      "ok": true,
+      "seconds": 9.15975569980219
+    },
+    "M3__C2_K8_0p05nm__21": {
+      "sha256": "0cb263635ceb1450514b09d55c577fa43efad8e7d3aaf0873e1b81f85bccfe2e",
+      "ok": true,
+      "seconds": 9.05148719996214
+    },
+    "M3__C2_K8_0p05nm__22": {
+      "sha256": "e31470b71ab5eda136a9007cc9ef990f86009a7153e6c811e75c5223e29523aa",
+      "ok": true,
+      "seconds": 9.350834400160238
+    },
+    "M3__C2_K8_0p05nm__23": {
+      "sha256": "2709e96866eae540fd079827e15c1e3ab4956233b4e43e6b4a70614a642c05d4",
+      "ok": true,
+      "seconds": 8.185353900073096
+    },
+    "M3__C2_K8_zoned__00": {
+      "sha256": "2c1ac65db376fdd141abea597688fa0a5a8f66b66d506860ee0761695f39e563",
+      "ok": true,
+      "seconds": 8.12539830012247
+    },
+    "M3__C2_K8_zoned__01": {
+      "sha256": "e6635f2d38b1c02f2852d0c39f8f86501bb598d86883b81e3c50acea046faf87",
+      "ok": true,
+      "seconds": 7.279553500004113
+    },
+    "M3__C2_K8_zoned__02": {
+      "sha256": "c4dbabe3ecdeeed1c1c7928defd3ecf56f56ac19644819750a4df6f0cfcabf69",
+      "ok": true,
+      "seconds": 8.175256200134754
+    },
+    "M3__C2_K8_zoned__03": {
+      "sha256": "90f3f4cc963104fe7970a3a5e1583365d1c4f25ebb0b5cde42393741931ff753",
+      "ok": true,
+      "seconds": 6.105833999812603
+    },
+    "M3__C2_K8_zoned__04": {
+      "sha256": "13542ef00ee147f0ec0730407cff8df0009daf9f962cd48528bcd5abffc861cd",
+      "ok": true,
+      "seconds": 6.859994600061327
+    },
+    "M3__C2_K8_zoned__05": {
+      "sha256": "5b501a138f9f16ed8d331ade709e5a3e5808fee159a8be4d1504af78c6d98d6b",
+      "ok": true,
+      "seconds": 7.494931299937889
+    },
+    "M3__C2_K8_zoned__06": {
+      "sha256": "70b7fa1adff61394ee6e3fc7a54b5d9a2f6e8584b5aa88af85647d13f5263bcd",
+      "ok": true,
+      "seconds": 6.541846599895507
+    },
+    "M3__C2_K8_zoned__07": {
+      "sha256": "5fb2addaf59050bc7ef0f0508a4662c8578354c45eb81c2a795410c66d2c40a8",
+      "ok": true,
+      "seconds": 7.1659884001128376
+    },
+    "M3__C2_K8_zoned__08": {
+      "sha256": "35f4dcbfc22dbd6e07ce7922254e41ead541cc60c90b8aa4275f914270b65166",
+      "ok": true,
+      "seconds": 6.654400599887595
+    },
+    "M3__C2_K8_zoned__09": {
+      "sha256": "a8ec9e54d17ce8057351f3f57fdca7c490c14fd7bf6bdbcfc762abb09e0c5e04",
+      "ok": true,
+      "seconds": 6.789261300116777
+    },
+    "M3__C2_K8_zoned__10": {
+      "sha256": "1b3a265c9e0a9319d0628d393081cd47228b69fb04cc5591956aac8203f9ef97",
+      "ok": true,
+      "seconds": 6.4300965999718755
+    },
+    "M3__C2_K8_zoned__11": {
+      "sha256": "b5138ca22709300a58e58169af0d94fc7ee7ac45b09173bb76e9954c6e40eb20",
+      "ok": true,
+      "seconds": 6.68363400013186
+    },
+    "M3__C2_K8_zoned__12": {
+      "sha256": "2f7602072111aa4b87e5190d4697fa4634a5bcce1375ad97b69e83a720e5a91c",
+      "ok": true,
+      "seconds": 6.2428145001176745
+    },
+    "M3__C2_K8_zoned__13": {
+      "sha256": "50168137d8e7e9baf94eee8c86daf002fb53e981992863b045490093efbefd4b",
+      "ok": true,
+      "seconds": 6.382854500086978
+    },
+    "M3__C2_K8_zoned__14": {
+      "sha256": "f44f44ad9f2e8d73aa96c16b23a40fe0087a8152c2dc479e8fca5486041278ee",
+      "ok": true,
+      "seconds": 6.4287451999261975
+    },
+    "M3__C2_K8_zoned__15": {
+      "sha256": "9e8685a11d2b7b8bad56c84ee9772daf245d44255dc8f108f7c8f2793afe64fb",
+      "ok": true,
+      "seconds": 7.94606119999662
+    },
+    "M3__C2_K8_zoned__16": {
+      "sha256": "c1f388e63f59d820c06ff9a3ba59752e47920dffe42a0f1fb2f4fa48e491b3bf",
+      "ok": true,
+      "seconds": 7.303606899920851
+    },
+    "M3__C2_K8_zoned__17": {
+      "sha256": "51c69a38fd57a56558bbdcf95a8533451c8fc0de73b1026e09abe254e69a392a",
+      "ok": true,
+      "seconds": 7.259747500065714
+    },
+    "M3__C2_K8_zoned__18": {
+      "sha256": "90995222a372a3d478cdfc5ddab4e463ea9accb14f76d94c470827210c193b6a",
+      "ok": true,
+      "seconds": 9.392088799970224
+    },
+    "M3__C2_K8_zoned__19": {
+      "sha256": "97d6c5e2fdf5a2b4b529195a048ff8766d205905ef2e26764cba7a633d776cdf",
+      "ok": true,
+      "seconds": 10.046889800112695
+    },
+    "M3__C2_K8_zoned__20": {
+      "sha256": "43d1df48e9eda5bf88f633d02e88b8894adfc63d7b073e09f9ba563885ad77cd",
+      "ok": true,
+      "seconds": 8.675723900087178
+    },
+    "M3__C2_K8_zoned__21": {
+      "sha256": "0cf7883d9bb3ec06e067ba21b67b89ebd2004e7bd6586f28591114929084f578",
+      "ok": true,
+      "seconds": 8.063501299824566
+    },
+    "M3__C2_K8_zoned__22": {
+      "sha256": "62d1dec8e900c15d101559800e085a6d9bd2d7fad07a39e28f04c3af71dd7f71",
+      "ok": true,
+      "seconds": 9.004781199852005
+    },
+    "M3__C2_K8_zoned__23": {
+      "sha256": "1c049b46f1edddc5204fa93bb26a799d8bb932e6eb4c92f61bd352a6c24456ac",
+      "ok": true,
+      "seconds": 7.787871999898925
+    }
+  },
+  "observation_seal_sha256": "8aa44c7fba2b22a8524b6889b2735fc39390883ba9fa77f0bc53f5ad9a9a3a3c",
+  "count": 284
+}

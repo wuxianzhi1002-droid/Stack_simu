@@ -1,0 +1,8 @@
+executed_count=48 skipped_count=0
+=== TIER-0 PRE-CHECK SUMMARY (405 nm/OD5 + CSV Table Kernel) ===
+  4b_K10       T0_C2_cal  : C2=8/8, C3_geom=8/8, joint_all=8/8 (interior=6/6), max5ROI=1.783e-10 nm, rms=3.41e-13, qdiff=5.25e-13, t=7.1s
+  4b_K10       T0_C3_plus : C2=0/8, C3_geom=8/8, joint_all=6/8 (interior=6/6), max5ROI=5.844e-02 nm, rms=6.59e-05, qdiff=5.04e-13, t=6.1s
+  4b_K10       T0_C3_minus: C2=0/8, C3_geom=8/8, joint_all=6/8 (interior=6/6), max5ROI=5.895e-02 nm, rms=6.60e-05, qdiff=5.09e-13, t=7.1s
+  5a_K8_margin T0_C2_cal  : C2=8/8, C3_geom=8/8, joint_all=8/8 (interior=6/6), max5ROI=3.613e-07 nm, rms=1.77e-10, qdiff=6.04e-12, t=55.5s
+  5a_K8_margin T0_C3_plus : C2=0/8, C3_geom=8/8, joint_all=6/8 (interior=6/6), max5ROI=2.876e-01 nm, rms=6.00e-04, qdiff=6.04e-12, t=28.3s
+  5a_K8_margin T0_C3_minus: C2=0/8, C3_geom=8/8, joint_all=6/8 (interior=6/6), max5ROI=4.164e-01 nm, rms=6.54e-04, qdiff=6.05e-12, t=15.9s

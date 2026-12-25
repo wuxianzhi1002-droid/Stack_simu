@@ -1,0 +1,12 @@
+{
+  "batch": "tier0",
+  "route": "4b",
+  "design_key": "4b_K10",
+  "scenario": "T0_C3_plus",
+  "demod_cond_max": 1.656643872781433,
+  "saturation_failure": false,
+  "missing_channel": false,
+  "track_mismatch": false,
+  "psd_violation": false,
+  "simpson_refinement_complex": 9.720674651251429e-14
+}

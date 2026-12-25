@@ -1,0 +1,16 @@
+﻿design_center_nm,sku,manufacturer_min_nm,manufacturer_max_nm,output_mW_design_bin,manufacturer_FWHM_nm,source,excluded
+413,Coherent OBIS 413LX,410,420,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+445,Coherent OBIS 445LX standard power bin,440,450,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+450,Roithner SPL445-50-3,440,460,50,2.0,https://roithner-laser.com/datasheets/ld_fiber/spl445-50-3.pdf,False
+488,Coherent OBIS 488LX,483,493,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+515,ams OSRAM PLT5 520DB_P,510,530,10,1.0,https://look.ams-osram.com/m/3f42112f48699091/original/PLT5-520DB_P.pdf,False
+520,"candidate bin, ams OSRAM PLT5 520B family",515,530,50,,https://ams-osram.com/products/lasers/color-lasers-eel/osram-metal-can-to56-plt5-520b,False
+633,Coherent OBIS 633LX,629,636,20,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+638,Roithner RLT635-30MGS table,628,648,30,2.0,https://www.roithner-laser.com/datasheets/ld_div/rlt635-30mgs.pdf,False
+660,Coherent OBIS 660LX,652,665,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+685,Coherent OBIS 685LX,675,695,40,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+785,Coherent OBIS 785LX,775,795,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+808,Coherent OBIS 808LX,798,818,50,,https://www.coherent.com/resources/file/view/key/obis-family-ds,False
+830,Roithner S83500MG,820,840,500,,https://www.roithner-laser.com/datasheets/ld_div/s83500mg_rev1_0.pdf,False
+850,"Roithner RLT850-50MGS, supplier table typical 840",830,850,50,2.0,https://www.roithner-laser.com/datasheets/ld_div/rlt850-50mgs.pdf,True
+905,AeroDIODE 905LD-1 SM/PM NI FP,902,908,300,1.0,https://www.aerodiode.com/wp-content/uploads/2025/08/905-nm-laser-diode-model-1-300-mW-Datasheet.pdf,False

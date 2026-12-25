@@ -1,0 +1,11 @@
+{
+  "observations": 144,
+  "spectral_channels": 1248,
+  "min_5a_spacing_nm": 20.0,
+  "max_power_lambda_normalization_error": 2.220446049250313e-16,
+  "max_power_domain_rel_error": 1.596500709410975e-13,
+  "max_photon_domain_rel_error": 1.5987211554602254e-13,
+  "max_qe_versus_responsivity_rel_error": 3.3341429584387004e-16,
+  "max_frame_grid_refinement_complex": 6.311726686110671e-10,
+  "max_demod_condition": 1.656643872781433
+}

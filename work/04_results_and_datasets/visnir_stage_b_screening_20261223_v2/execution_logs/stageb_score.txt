@@ -1,0 +1,7 @@
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+executed_count=1296 skipped_count=0
+Scored 1680 Stage B case-protocol rows across 54 cells.
+=== PRIMARY CONFIRMATORY FAMILY (Holm-Bonferroni FWER alpha=0.05) ===
+  M1_Track1_Tier1_A01_4b_vs_5a: 4b=46/48 (95.8%) vs 5a=41/48 (85.4%), diff=+10.4% CI=[0.0, 20.8], p_mcnemar=0.1797, p_holm=0.3594
+  M2_Track1_Tier2_A01_4b_vs_5a: 4b=24/48 (50.0%) vs 5a=20/48 (41.7%), diff=+8.3% CI=[-10.4, 27.1], p_mcnemar=0.5413, p_holm=0.5413

@@ -1,0 +1,29 @@
+{
+  "code": {
+    "public.py": "3fdeae15598c18f106f6461db9e1c9a933bcea3ed9f63ca1e2870da32c7584a8",
+    "seal.py": "646c5e4217e7188f498b89e928547f754c130ab38eb6ab1316aca2861accdb61",
+    "observer.py": "f60161aa8263d4968f4200486e4b71527ba4898f6b8de6b2d54ad3c897c49c99",
+    "calibrated.py": "eb326d4f7e62a6ea814358ca2b31ae491ab49fa325353f179ffaf2d007316e61",
+    "solver.py": "19c286c01415ae023ddfb3679f649f35b4f1869b100efd064cd56d3a2a870574",
+    "scorer.py": "794bf0bdc35ae063d230bc86ca335636671dc0b17ce6e2edb51f9fb5b17cd636"
+  },
+  "environment": {
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+    "os": "Windows-11-10.0.26100-SP0",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "blas_config": "Build Dependencies:\n  blas:\n    detection method: pkgconfig\n    found: true\n    include directory: D:/Users/Sage/anaconda3/Library/include\n    lib directory: D:/Users/Sage/anaconda3/Library/lib\n    name: mkl-sdl\n    openblas configuration: unknown\n    pc file directory: C:\\b\\abs_c1ywpu18ar\\croot\\numpy_and_numpy_base_1708638681471\\_h_env\\Library\\lib\\pkgconfig\n    version: '2023.1'\n  lapack:\n    detection method: internal\n    found: true\n    include directory: unknown\n    lib directory: unknown\n    name: dep1583119523984\n    openblas configuration: unknown\n    pc file directory: unknown\n    version: 1.26.4\nCompilers:\n  c:\n    commands: cl.exe\n    linker: link\n    name: msvc\n    version: 19.29.30154\n  c++:\n    commands: cl.exe\n    linker: link\n    name: msvc\n    version: 19.29.30154\n  cython:\n    commands: cython\n    linker: cython\n    name: cython\n    version: 3.0.8\nMachine Information:\n  build:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\n  host:\n    cpu: x86_64\n    endian: little\n    family: x86_64\n    system: windows\nPython Information:\n  path: C:\\b\\abs_c1ywpu18ar\\croot\\numpy_and_numpy_base_1708638681471\\_h_env\\python.exe\n  version: '3.12'\nSIMD Extensions:\n  baseline:\n  - SSE\n  - SSE2\n  - SSE3\n  found:\n  - SSSE3\n  - SSE41\n  - POPCNT\n  - SSE42\n  - AVX\n  - F16C\n  - FMA3\n  - AVX2\n  not found:\n  - AVX512F\n  - AVX512CD\n  - AVX512_SKX\n  - AVX512_CLX\n  - AVX512_CNL\n  - AVX512_ICL\n\n",
+    "pycache": true,
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "BLIS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "frozen_science_sha256": "6040e07cae16640bf2a4f9a8d1a1d7b64a1c59d038da6b4e5297828a66b51f9b",
+  "review_attachment_sha256": "d358de3d8e8ea78808f1e2d9d7500ddf4263860d6114f0169cdc72688bc4ea29",
+  "run_id": "bc837dc8c8dc62c928727144052e1613f3a991788494bba59ed8cf4cb03ce0fe"
+}

@@ -1,0 +1,389 @@
+{
+  "architecture": "5a_K8_margin_serial_4step_CW_combiner",
+  "wavelengths_nm": [
+    413.0,
+    445.0,
+    488.0,
+    515.0,
+    638.0,
+    685.0,
+    808.0,
+    905.0
+  ],
+  "sku_catalog": [
+    {
+      "wavelength_nm": 413.0,
+      "sku": "Coherent OBIS 413LX",
+      "rated_power_mW": 50.0,
+      "min_nm": 410.0,
+      "max_nm": 420.0
+    },
+    {
+      "wavelength_nm": 445.0,
+      "sku": "Coherent OBIS 445LX standard power bin",
+      "rated_power_mW": 50.0,
+      "min_nm": 440.0,
+      "max_nm": 450.0
+    },
+    {
+      "wavelength_nm": 488.0,
+      "sku": "Coherent OBIS 488LX",
+      "rated_power_mW": 50.0,
+      "min_nm": 483.0,
+      "max_nm": 493.0
+    },
+    {
+      "wavelength_nm": 515.0,
+      "sku": "ams OSRAM PLT5 520DB_P",
+      "rated_power_mW": 10.0,
+      "min_nm": 510.0,
+      "max_nm": 530.0
+    },
+    {
+      "wavelength_nm": 638.0,
+      "sku": "Roithner RLT635-30MGS table",
+      "rated_power_mW": 30.0,
+      "min_nm": 628.0,
+      "max_nm": 648.0
+    },
+    {
+      "wavelength_nm": 685.0,
+      "sku": "Coherent OBIS 685LX",
+      "rated_power_mW": 40.0,
+      "min_nm": 675.0,
+      "max_nm": 695.0
+    },
+    {
+      "wavelength_nm": 808.0,
+      "sku": "Coherent OBIS 808LX",
+      "rated_power_mW": 50.0,
+      "min_nm": 798.0,
+      "max_nm": 818.0
+    },
+    {
+      "wavelength_nm": 905.0,
+      "sku": "AeroDIODE 905LD-1 SM/PM NI FP",
+      "rated_power_mW": 300.0,
+      "min_nm": 902.0,
+      "max_nm": 908.0
+    }
+  ],
+  "wall_time_s": 1.0,
+  "n_pzt_steps_per_line": 4,
+  "total_steps": 32,
+  "sample_NA": 0.0125,
+  "roi_radius_um": 100.0,
+  "roi_area_m2": 3.1415926535897924e-08,
+  "kohler_field_area_m2": 3.8484510006474966e-07,
+  "eta_illum_after_combiner": [
+    0.25193999520816607,
+    0.25194,
+    0.25194,
+    0.25194,
+    0.25194,
+    0.25194,
+    0.25194,
+    0.25194
+  ],
+  "return_optics_transmission": 0.384,
+  "detector_model": "Hamamatsu_S1337_16BQ_Caliber_II_plus_24bit_TIA_ADC",
+  "adc_bits": 24,
+  "tia_temp_K": 298.15,
+  "frontends": {
+    "FS": {
+      "description": "Free-space 7-stage cascaded dichroic combiner baseline",
+      "combiner_efficiency": [
+        0.9897267445177561,
+        0.959996538981116,
+        0.9289462322243988,
+        0.9011138913384277,
+        0.876082964157813,
+        0.8498004635985379,
+        0.824639016750201,
+        0.8079796537898358
+      ],
+      "t_switch_s": 0.005,
+      "t_blank_s": 0.002,
+      "t_pzt_settle_s": 0.008,
+      "t_tia_adc_s": 0.001,
+      "t_overhead_s": 0.0005,
+      "switch_repeatability_rel_rms": 0.0,
+      "speckle_static_fraction": 0.85,
+      "speckle_roi_corr_um": 120.0,
+      "speckle_wl_corr_nm": 15.0,
+      "speckle_frame_rho": 0.7,
+      "speckle_tau_c_s": 0.4,
+      "source_provenance": "L2_dichroic_cascade_module_b1_and_stage_a_v2",
+      "overhead_total_s": 0.36000000000000004,
+      "t_exp_per_step_s": 0.019999999999999997,
+      "total_exposure_s": 0.6399999999999999,
+      "per_line_duty_cycle": 0.07999999999999999,
+      "max_sample_field_power_mW": [
+        12.467587563559864,
+        12.093076401545119,
+        11.701935687330751,
+        2.2702663378380348,
+        6.621610259697581,
+        8.563949151960626,
+        10.387977694002283,
+        61.06871819274337
+      ],
+      "desired_inst_sample_field_mW": [
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631
+      ],
+      "actual_inst_sample_field_mW": [
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631
+      ],
+      "attenuation_factors": [
+        0.03784119806127542,
+        0.03901310424853375,
+        0.0403171289729229,
+        0.20781193927592007,
+        0.0712498065931942,
+        0.05509005739845526,
+        0.045416775452970036,
+        0.007725533862523816
+      ],
+      "catalog_power_capped_channels": [],
+      "time_avg_sample_irradiance_W_m2": 784.5873785742227,
+      "track1_irradiance_rel_diff_vs_4b": 0.0
+    },
+    "F1": {
+      "description": "Dual-branch SM/PM fiber (413-515 nm + 638-905 nm) combined by 1 dichroic mirror",
+      "combiner_efficiency": [
+        0.49637626081364017,
+        0.5034736375096436,
+        0.5101246676841588,
+        0.5131517185807297,
+        0.5209305649841945,
+        0.5224794356820482,
+        0.5248957173650423,
+        0.5259104631367295
+      ],
+      "t_switch_s": 0.005,
+      "t_blank_s": 0.002,
+      "t_pzt_settle_s": 0.008,
+      "t_tia_adc_s": 0.001,
+      "t_overhead_s": 0.0005,
+      "switch_repeatability_rel_rms": 0.001,
+      "speckle_static_fraction": 0.9,
+      "speckle_roi_corr_um": 120.0,
+      "speckle_wl_corr_nm": 15.0,
+      "speckle_frame_rho": 0.8,
+      "speckle_tau_c_s": 0.6,
+      "source_provenance": "L2_dual_branch_PM_fiber_plus_1DM_model",
+      "overhead_total_s": 0.36000000000000004,
+      "t_exp_per_step_s": 0.019999999999999997,
+      "total_exposure_s": 0.6399999999999999,
+      "per_line_duty_cycle": 0.07999999999999999,
+      "max_sample_field_power_mW": [
+        6.252851638541796,
+        6.342257411708981,
+        6.426040438817348,
+        1.2928344397922906,
+        3.9372973962635385,
+        5.265338761029409,
+        6.612111351647437,
+        39.74936462480029
+      ],
+      "desired_inst_sample_field_mW": [
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631
+      ],
+      "actual_inst_sample_field_mW": [
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631
+      ],
+      "attenuation_factors": [
+        0.07545172628611849,
+        0.0743880955490634,
+        0.07341821994910934,
+        0.3649256515898212,
+        0.11982545458381841,
+        0.08960267738722386,
+        0.0713521635145202,
+        0.011869081551170417
+      ],
+      "catalog_power_capped_channels": [],
+      "time_avg_sample_irradiance_W_m2": 784.5873785742227,
+      "track1_irradiance_rel_diff_vs_4b": 0.0
+    },
+    "F3": {
+      "description": "Active 1x8 MMF mechanical optical switch + piezo/mechanical mode scrambler",
+      "combiner_efficiency": [
+        0.7203021895177741,
+        0.7266774026540688,
+        0.7331355040300348,
+        0.7362926044667412,
+        0.7454509768593015,
+        0.7475725021021126,
+        0.7512769147107583,
+        0.7530722032704302
+      ],
+      "t_switch_s": 0.01,
+      "t_blank_s": 0.002,
+      "t_pzt_settle_s": 0.008,
+      "t_tia_adc_s": 0.001,
+      "t_overhead_s": 0.0005,
+      "switch_repeatability_rel_rms": 0.0046,
+      "speckle_static_fraction": 0.45,
+      "speckle_roi_corr_um": 80.0,
+      "speckle_wl_corr_nm": 5.0,
+      "speckle_frame_rho": 0.3,
+      "speckle_tau_c_s": 0.04,
+      "source_provenance": "L2_module_b1_MMF_1xN_mechanical_switch_repeatability_0p46pct",
+      "overhead_total_s": 0.4,
+      "t_exp_per_step_s": 0.01875,
+      "total_exposure_s": 0.6,
+      "per_line_duty_cycle": 0.075,
+      "max_sample_field_power_mW": [
+        9.073646508776976,
+        9.153955241233303,
+        9.23530794426635,
+        1.8550155876935075,
+        5.634267573297972,
+        7.5337366471842495,
+        9.463835294611423,
+        56.91870326758565
+      ],
+      "desired_inst_sample_field_mW": [
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939
+      ],
+      "actual_inst_sample_field_mW": [
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939,
+        0.5032410136948939
+      ],
+      "attenuation_factors": [
+        0.05546182708441493,
+        0.05497525391298425,
+        0.05449098359598569,
+        0.2712866765290175,
+        0.08931791171577709,
+        0.06679832827485167,
+        0.05317516609586733,
+        0.008841399835288977
+      ],
+      "catalog_power_capped_channels": [],
+      "time_avg_sample_irradiance_W_m2": 784.5873785742227,
+      "track1_irradiance_rel_diff_vs_4b": 0.0
+    },
+    "F4": {
+      "description": "Passive 8x1 MMF combiner (1/8 splitting loss) + high-speed intra-exposure scrambler",
+      "combiner_efficiency": [
+        0.0900377736897218,
+        0.0908346753317586,
+        0.09164193800375438,
+        0.09203657555834267,
+        0.09318137210741269,
+        0.09344656276276407,
+        0.09390961433884483,
+        0.09413402540880379
+      ],
+      "t_switch_s": 0.005,
+      "t_blank_s": 0.002,
+      "t_pzt_settle_s": 0.008,
+      "t_tia_adc_s": 0.001,
+      "t_overhead_s": 0.0005,
+      "switch_repeatability_rel_rms": 0.001,
+      "speckle_static_fraction": 0.25,
+      "speckle_roi_corr_um": 65.0,
+      "speckle_wl_corr_nm": 4.0,
+      "speckle_frame_rho": 0.1,
+      "speckle_tau_c_s": 0.01,
+      "source_provenance": "L2_module_b1_MMF_passive_8x1_combiner_with_fast_scrambler",
+      "overhead_total_s": 0.36000000000000004,
+      "t_exp_per_step_s": 0.019999999999999997,
+      "total_exposure_s": 0.6399999999999999,
+      "per_line_duty_cycle": 0.07999999999999999,
+      "max_sample_field_power_mW": [
+        1.1342058135971225,
+        1.144244405154163,
+        1.1544134930332939,
+        0.23187694846168852,
+        0.7042834466622465,
+        0.9417170808980312,
+        1.1829794118264285,
+        7.114837908448208
+      ],
+      "desired_inst_sample_field_mW": [
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631,
+        0.4717884503389631
+      ],
+      "actual_inst_sample_field_mW": [
+        0.5060615220357166,
+        0.5060615220357166,
+        0.5060615220357166,
+        0.23187694846168852,
+        0.5060615220357166,
+        0.5060615220357166,
+        0.5060615220357166,
+        0.5060615220357166
+      ],
+      "attenuation_factors": [
+        0.4461813861020052,
+        0.4422669840081372,
+        0.43837110800395124,
+        1.0,
+        0.7185480851978745,
+        0.5373816959475038,
+        0.42778557004166023,
+        0.07112762490833638
+      ],
+      "catalog_power_capped_channels": [
+        515
+      ],
+      "time_avg_sample_irradiance_W_m2": 784.5873785742227,
+      "track1_irradiance_rel_diff_vs_4b": 0.0
+    }
+  },
+  "arm_power_split": {
+    "sample_arm_fraction_of_incident": 0.48,
+    "reference_arm_fraction_of_incident": 0.48,
+    "visibility_overlap_factor": 0.96
+  }
+}

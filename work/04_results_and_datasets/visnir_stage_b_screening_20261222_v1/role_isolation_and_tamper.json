@@ -1,0 +1,69 @@
+{
+  "verified_utc": "2026-12-22T10:41:45.372441Z",
+  "batch": "stageb",
+  "verification_order": [
+    "1_frozen_historical_baselines",
+    "2_protocol_and_inputs_manifest",
+    "3_pre_obs_truth_commitment_and_utc_chain",
+    "4_observation_seal_and_6field_npz_whitelist",
+    "5_fit_seal_and_12probe_isolation_audit",
+    "6_in_memory_single_byte_tamper_rejection",
+    "7_open_private_truth_vault_and_score"
+  ],
+  "utc_timestamp_chain": {
+    "truth_commitment_pre_obs": "2026-12-22T08:33:39.537201Z",
+    "observation_seal": "2026-12-22T09:58:50.344586Z",
+    "fit_seal": "2026-12-22T10:41:40.938790Z",
+    "monotonic_verified": true
+  },
+  "runtime_isolation_probe": {
+    "timestamp_utc": "2026-12-22T10:41:40.166623Z",
+    "batch": "stageb",
+    "probe_count": 14,
+    "all_private_denied": true,
+    "probes": {
+      "public_plan": "allowed",
+      "public_csv_table": "allowed",
+      "private_truth_n48": "denied",
+      "private_truth_tier0": "denied",
+      "private_prior_sealed": "denied",
+      "historical_a_v2_truth": "denied",
+      "historical_a_v1_truth": "denied",
+      "observer_source": "denied",
+      "scorer_source": "denied",
+      "truth_gen_source": "denied",
+      "builder_source": "denied",
+      "import_observe_stage_b": "denied",
+      "import_gen_truth_vault": "denied",
+      "import_score_stage_b": "denied"
+    }
+  },
+  "tamper_rejection": {
+    "observation_npz": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 2432
+    },
+    "fit_json": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 853
+    },
+    "truth_vault": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 6774
+    },
+    "protocol_exec": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 6028
+    },
+    "calibration_csv": {
+      "intact": "accepted",
+      "single_byte_in_memory": "rejected",
+      "byte_offset": 60773
+    }
+  },
+  "scope_disclaimer": "Python process audit hook and SHA-256 cryptographic commitment chain over independent 4-process execution; OS account and administrator privileges are shared on the local host."
+}

@@ -1,0 +1,24 @@
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+[fit stageb s=6] 8/162 M1_T1_Tier1__5a_K8_margin__14 rms=1.18e-03 qd=- trf=True t=19.2s
+[fit stageb s=6] 16/162 M2_T1_Tier2__4b_K10__30 rms=5.97e-03 qd=- trf=True t=5.3s
+[fit stageb s=6] 24/162 M2_T1_Tier2__5a_K8_margin__46 rms=6.84e-03 qd=- trf=True t=39.2s
+[fit stageb s=6] 32/162 M3_T2_Tier1__5a_K8_margin__14 rms=1.27e-03 qd=- trf=True t=8.5s
+[fit stageb s=6] 40/162 M3_T2_same8__5a_same8__12 rms=1.49e-03 qd=- trf=True t=20.4s
+[fit stageb s=6] 48/162 M4_drift__5a_K8_margin__additive_common__1pm__44 rms=4.98e-03 qd=- trf=True t=15.5s
+[fit stageb s=6] 56/162 M4_drift__4b_K10__additive_common__5pm__28 rms=1.30e-03 qd=4.93e-13 trf=True t=8.1s
+[fit stageb s=6] 64/162 M4_drift__5a_K8_margin__axis_scale__1pm__12 rms=2.39e-03 qd=- trf=True t=5.2s
+[fit stageb s=6] 72/162 M4_drift__5a_K8_margin__axis_scale__2pm__44 rms=3.38e-03 qd=- trf=True t=9.1s
+[fit stageb s=6] 80/162 M4_drift__4b_K10__channel_independent_zero_mean__1pm__28 rms=1.32e-03 qd=4.81e-13 trf=True t=7.2s
+[fit stageb s=6] 88/162 M4_drift__5a_K8_margin__channel_independent_zero_mean__2pm__12 rms=2.19e-03 qd=- trf=True t=11.3s
+[fit stageb s=6] 96/162 M4_drift__5a_K8_margin__channel_independent_zero_mean__5pm__44 rms=1.94e-03 qd=- trf=True t=13.5s
+[fit stageb s=6] 104/162 M4_drift__4b_K10__joint__2pm__28 rms=1.67e-03 qd=4.86e-13 trf=True t=8.2s
+[fit stageb s=6] 112/162 M4_drift__5a_K8_margin__joint__5pm__12 rms=3.01e-03 qd=- trf=True t=16.9s
+[fit stageb s=6] 120/162 M5_fiber__5a_K8_margin__FS__sp1pct__44 rms=5.42e-03 qd=- trf=True t=20.9s
+[fit stageb s=6] 128/162 M5_fiber__5a_K8_margin__F1__sp1pct__28 rms=4.83e-03 qd=5.30e-12 trf=True t=27.1s
+[fit stageb s=6] 136/162 M5_fiber__5a_K8_margin__F3__sp1pct__12 rms=5.13e-03 qd=- trf=True t=9.6s
+[fit stageb s=6] 144/162 M5_fiber__5a_K8_margin__F4__sp0pct__44 rms=2.16e-03 qd=- trf=True t=14.9s
+[fit stageb s=6] 152/162 M6_4b_src__4b_K10__Xenon_Arc_75W__14 rms=1.61e-03 qd=- trf=True t=8.0s
+[fit stageb s=6] 160/162 M6_4b_src__4b_K10__Halogen_QTH_3200K__30 rms=1.49e-03 qd=- trf=True t=6.0s
+[fit stageb s=6] 162/162 M6_4b_src__4b_K10__Halogen_QTH_3200K__46 rms=1.25e-03 qd=- trf=True t=4.1s
+executed_count=162 skipped_count=0 failed_count=0

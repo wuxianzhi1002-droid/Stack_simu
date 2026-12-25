@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-23T05:03:51.389757Z",
+  "files": {
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/build_inputs_and_protocol.py": "59d8f33a6365f827131ce0d5253b4e1bda74115bd6446e003c17e9de8a476ca5",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/csv_response_kernel.py": "47d5507b904be5783d9bc83456a7476a935286263d5fa347aa56d5f36fd82d2c",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/gen_truth_vault.py": "937a5a6e65ee0068d251f55d0eba450bd37a7fd2d8aa9c3b427c231f582838e8",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/observe_stage_b.py": "e241079bd80be3c76afad03e952dbf1defd010901092fbff579e895ac03bfa7d",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/render_figures_and_manifest.py": "1c8e0cc16142e0dddf312964ed19eb5ec1de7878968780c573e5f79eb0cfd883",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/score_stage_b.py": "f728db99217e08be3514fb47d88db83480ca82f6e79266d2b3293a9eeebab39e",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/solve_stage_b.py": "6a1344b8b230fba275586ab66ce1735169916f004aaee7f6433e0e3c15569f9e",
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/stage_b_config.py": "c38d12517c9f9ed20046cec20d8834891af5c7d3519f284256fb732e7af60eb8",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/calibration_4b_lsf_table.csv": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/calibration_5a_extinction_matrix.csv": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/calibration_5a_spectrum_table.csv": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/calibration_coating_table.csv": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/filter_405nm_od5_table.csv": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/hardware_4b_spectrometer.json": "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/hardware_5a_cw_frontends.json": "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/inputs_manifest.json": "ead8d7ab85e36adc7642b74e88c6aa555e09f68921a4239b87c7580b907e52af",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/sources_4b_radiance_table.csv": "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/speckle_4d_factors.npz": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/speckle_4d_kernels.json": "2bbe76f6925c3576734cc1da5e6c94536b4d9653c325d3326aee98a1dfe82e59",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/inputs/uv_405nm_od5_verification.json": "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/protocol_stage_b_exec_v3.json": "a25292b02ff4a8f2e59499938ae01b4db89139e3bf991cf3301d2b92e0e89b2c",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/development/pre_snapshot.json": "3e1f48d99c8c8561803d331bbff39eaa37afd7ca54889d47e71ffdd506c34aa8"
+  },
+  "source_sha256": "e121c77f3b9b1af534c3dae73f8bde92d8691c0393615043a416dd071f299061"
+}

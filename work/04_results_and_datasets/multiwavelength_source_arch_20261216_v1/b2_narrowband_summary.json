@@ -1,0 +1,872 @@
+{
+  "elapsed_s": 197.52797940000892,
+  "n_seeds": 20,
+  "max_saturation_count": 0,
+  "slm_vs_broadened_etalon": [
+    {
+      "linewidth_fwhm_nm": 0.0001,
+      "v_rf_289nm": 0.9995391197632797,
+      "v_rf_368nm": 0.9998371682946507,
+      "v_rf_488nm": 0.9999496971879115,
+      "v_rf_597nm": 0.9999779535565098
+    },
+    {
+      "linewidth_fwhm_nm": 0.05,
+      "v_rf_289nm": 1.2518781039721718e-12,
+      "v_rf_368nm": 3.4268448513018473e-12,
+      "v_rf_488nm": 3.453868235786678e-06,
+      "v_rf_597nm": 0.004039351136512252
+    },
+    {
+      "linewidth_fwhm_nm": 0.1,
+      "v_rf_289nm": 1.0992724219158876e-12,
+      "v_rf_368nm": 9.577354771992452e-13,
+      "v_rf_488nm": 7.460221961244824e-13,
+      "v_rf_597nm": 2.680079068035028e-10
+    }
+  ],
+  "mc_groups": [
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "SLM_1e-4nm_vs_nom0p05",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 10,
+      "gap_abs_median_nm": 1.6154578788558638,
+      "gap_abs_q95_nm": 4.639167887044235,
+      "max_film_abs_median_nm": 9.39038255721197,
+      "max_film_abs_q95_nm": 12.249383974078231,
+      "PMMA_abs_median_nm": 4.726297418439309,
+      "PSS_abs_median_nm": 8.849957534636046,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.2,
+      "geom_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "SLM_1e-4nm_vs_nom0p05",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 10,
+      "gap_abs_median_nm": 1.5651936565390656,
+      "gap_abs_q95_nm": 4.287913340777292,
+      "max_film_abs_median_nm": 2.5193112435016722,
+      "max_film_abs_q95_nm": 3.329488210149815,
+      "PMMA_abs_median_nm": 1.173883031800809,
+      "PSS_abs_median_nm": 1.7855717489835188,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.3,
+      "geom_wilson_95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "SLM_1e-4nm_ideal_matched",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 10,
+      "gap_abs_median_nm": 1.19113495458123,
+      "gap_abs_q95_nm": 4.565068127178758,
+      "max_film_abs_median_nm": 5.12272250104343,
+      "max_film_abs_q95_nm": 11.166668772207391,
+      "PMMA_abs_median_nm": 4.313401258857201,
+      "PSS_abs_median_nm": 0.7674687723295683,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.5,
+      "geom_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "SLM_1e-4nm_ideal_matched",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 10,
+      "gap_abs_median_nm": 1.3577840740168767,
+      "gap_abs_q95_nm": 5.12718359669861,
+      "max_film_abs_median_nm": 1.5307710081881147,
+      "max_film_abs_q95_nm": 2.0853913883802058,
+      "PMMA_abs_median_nm": 0.4185659015460086,
+      "PSS_abs_median_nm": 0.7844650750701065,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.4,
+      "geom_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ],
+      "four_film_lt1_rate": 0.2,
+      "four_film_lt1_wilson_95": [
+        0.05668215145437519,
+        0.5098375284633583
+      ],
+      "four_film_lt1_and_geom_rate": 0.1,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "Broadened_0p05nm_matched",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 10,
+      "gap_abs_median_nm": 0.2650247953326357,
+      "gap_abs_q95_nm": 1.032347460738947,
+      "max_film_abs_median_nm": 2.081281806787451,
+      "max_film_abs_q95_nm": 2.9013294699737404,
+      "PMMA_abs_median_nm": 0.8116950461819386,
+      "PSS_abs_median_nm": 1.6860102343674344,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "Broadened_0p05nm_matched",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 10,
+      "gap_abs_median_nm": 0.34453151992863695,
+      "gap_abs_q95_nm": 0.8923221938239577,
+      "max_film_abs_median_nm": 0.6050166466306708,
+      "max_film_abs_q95_nm": 1.0243209929984705,
+      "PMMA_abs_median_nm": 0.1652168256703348,
+      "PSS_abs_median_nm": 0.272038925826811,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "four_film_lt1_rate": 0.8,
+      "four_film_lt1_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.16818032970623614,
+        0.6873262302663417
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "Broadened_0p10nm_matched",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 10,
+      "gap_abs_median_nm": 0.2797023618583694,
+      "gap_abs_q95_nm": 1.0514777933934736,
+      "max_film_abs_median_nm": 2.1761582276331826,
+      "max_film_abs_q95_nm": 2.9935767820497623,
+      "PMMA_abs_median_nm": 0.7854153267588924,
+      "PSS_abs_median_nm": 1.67356524022974,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.5958499732047615,
+        0.9821237869049271
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.2775327998628892
+      ]
+    },
+    {
+      "study": "etalon_collapse",
+      "arch_tag": "Broadened_0p10nm_matched",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 10,
+      "gap_abs_median_nm": 0.3386388844717203,
+      "gap_abs_q95_nm": 0.9033336842200866,
+      "max_film_abs_median_nm": 0.5788006611787591,
+      "max_film_abs_q95_nm": 1.0119310908067376,
+      "PMMA_abs_median_nm": 0.16575985635117263,
+      "PSS_abs_median_nm": 0.2856725828240405,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 1.0,
+      "geom_wilson_95": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "four_film_lt1_rate": 0.8,
+      "four_film_lt1_wilson_95": [
+        0.4901624715366418,
+        0.9433178485456248
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.5,
+      "strict_wilson_95": [
+        0.236593090512564,
+        0.7634069094874361
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5a_Broad0p05_Seq_PD_1s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.41360299965020886,
+      "gap_abs_q95_nm": 1.2722293597065004,
+      "max_film_abs_median_nm": 2.1073579830344045,
+      "max_film_abs_q95_nm": 3.288263868270481,
+      "PMMA_abs_median_nm": 0.5830651858568476,
+      "PSS_abs_median_nm": 1.7811589100659022,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5a_Broad0p05_Seq_PD_1s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.441556097250384,
+      "gap_abs_q95_nm": 1.12144108518919,
+      "max_film_abs_median_nm": 0.5747904027628348,
+      "max_film_abs_q95_nm": 1.0104299073365346,
+      "PMMA_abs_median_nm": 0.2366927712980047,
+      "PSS_abs_median_nm": 0.2720531622186191,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.9,
+      "four_film_lt1_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "four_film_lt1_and_geom_rate": 0.75,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5a_MMF_Speckle3pct_1s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.573007517601809,
+      "gap_abs_q95_nm": 1.1974055155775438,
+      "max_film_abs_median_nm": 3.525106517299058,
+      "max_film_abs_q95_nm": 6.077161706150996,
+      "PMMA_abs_median_nm": 2.2083439768888002,
+      "PSS_abs_median_nm": 1.3778072556987206,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5a_MMF_Speckle3pct_1s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.4298132423841139,
+      "gap_abs_q95_nm": 0.9902168297884376,
+      "max_film_abs_median_nm": 0.5555794427592442,
+      "max_film_abs_q95_nm": 0.9872418474351377,
+      "PMMA_abs_median_nm": 0.24800058459613972,
+      "PSS_abs_median_nm": 0.3547026002565623,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.95,
+      "geom_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "four_film_lt1_rate": 0.95,
+      "four_film_lt1_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "four_film_lt1_and_geom_rate": 0.9,
+      "strict_pass_rate": 0.45,
+      "strict_wilson_95": [
+        0.2581978582556243,
+        0.6579146575496577
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5b_Broad0p05_Sim_Spec_1s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.4210257444583476,
+      "gap_abs_q95_nm": 1.3128702961779484,
+      "max_film_abs_median_nm": 1.8804634126464848,
+      "max_film_abs_q95_nm": 3.053295944069663,
+      "PMMA_abs_median_nm": 0.5866248643438237,
+      "PSS_abs_median_nm": 1.695700958828406,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.75,
+      "geom_wilson_95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.05,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5b_Broad0p05_Sim_Spec_1s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.3752691710445788,
+      "gap_abs_q95_nm": 1.1288231516978444,
+      "max_film_abs_median_nm": 0.5670945178331754,
+      "max_film_abs_q95_nm": 1.0078144092435675,
+      "PMMA_abs_median_nm": 0.20897252977188785,
+      "PSS_abs_median_nm": 0.2615406491209069,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "four_film_lt1_rate": 0.9,
+      "four_film_lt1_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.21880653237281708,
+        0.6134184992377468
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5b_Conv0p071nm_Uncal_1s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.7128599102017574,
+      "gap_abs_q95_nm": 1.6151632989718228,
+      "max_film_abs_median_nm": 8.030872085961983,
+      "max_film_abs_q95_nm": 11.92620295360827,
+      "PMMA_abs_median_nm": 4.504463908891694,
+      "PSS_abs_median_nm": 7.878764978075762,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "four_film_lt1_rate": 0.0,
+      "four_film_lt1_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "Mode5b_Conv0p071nm_Uncal_1s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.4364590729508677,
+      "gap_abs_q95_nm": 1.6057224092570266,
+      "max_film_abs_median_nm": 1.5797973995841232,
+      "max_film_abs_q95_nm": 2.3560417925824604,
+      "PMMA_abs_median_nm": 0.7703830480161002,
+      "PSS_abs_median_nm": 1.5797973995841232,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.9,
+      "geom_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "four_film_lt1_rate": 0.25,
+      "four_film_lt1_wilson_95": [
+        0.11186170140766569,
+        0.468700877618744
+      ],
+      "four_film_lt1_and_geom_rate": 0.25,
+      "strict_pass_rate": 0.05,
+      "strict_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H1_EQ99X_Mono_PMMA_20s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.40090137044757057,
+      "gap_abs_q95_nm": 1.272265217927071,
+      "max_film_abs_median_nm": 2.2986580324918,
+      "max_film_abs_q95_nm": 2.882784230002852,
+      "PMMA_abs_median_nm": 0.5275603650961624,
+      "PSS_abs_median_nm": 1.8162236396497926,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H1_EQ99X_Mono_PMMA_20s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.420168462326842,
+      "gap_abs_q95_nm": 1.127609676392183,
+      "max_film_abs_median_nm": 0.5789080678059593,
+      "max_film_abs_q95_nm": 0.9939291747805824,
+      "PMMA_abs_median_nm": 0.2357092069204647,
+      "PSS_abs_median_nm": 0.2604463097652956,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.95,
+      "four_film_lt1_wilson_95": [
+        0.763868806553258,
+        0.9911185511992047
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.3,
+      "strict_wilson_95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H1_EQ99X_Mono_HSQ_20s",
+      "top_material": "HSQ",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.4630713795776842,
+      "gap_abs_q95_nm": 1.3500063300632803,
+      "max_film_abs_median_nm": 1.5847412130590044,
+      "max_film_abs_q95_nm": 2.0627491108245457,
+      "PMMA_abs_median_nm": 0.45048848093762217,
+      "PSS_abs_median_nm": 1.40429604694525,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.75,
+      "geom_wilson_95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "four_film_lt1_rate": 0.2,
+      "four_film_lt1_wilson_95": [
+        0.08065766257979809,
+        0.4160174322518936
+      ],
+      "four_film_lt1_and_geom_rate": 0.15,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H1_EQ99X_Mono_HSQ_20s",
+      "top_material": "HSQ",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.4578459325372819,
+      "gap_abs_q95_nm": 1.2660361874026194,
+      "max_film_abs_median_nm": 0.5023792192194705,
+      "max_film_abs_q95_nm": 0.7953312725565056,
+      "PMMA_abs_median_nm": 0.2708188780801848,
+      "PSS_abs_median_nm": 0.2737651685682634,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.8,
+      "geom_wilson_95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "four_film_lt1_rate": 1.0,
+      "four_film_lt1_wilson_95": [
+        0.8388748419471806,
+        1.0
+      ],
+      "four_film_lt1_and_geom_rate": 0.8,
+      "strict_pass_rate": 0.4,
+      "strict_wilson_95": [
+        0.21880653237281708,
+        0.6134184992377468
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H3b_Pulsed_RIN1p5_PMMA_1s",
+      "top_material": "PMMA",
+      "regime": "A01",
+      "n": 20,
+      "gap_abs_median_nm": 0.3830394557198247,
+      "gap_abs_q95_nm": 1.2572347694444375,
+      "max_film_abs_median_nm": 2.2361423851296465,
+      "max_film_abs_q95_nm": 3.1355910213697595,
+      "PMMA_abs_median_nm": 0.6355875987065609,
+      "PSS_abs_median_nm": 1.894153948359925,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.75,
+      "geom_wilson_95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "four_film_lt1_rate": 0.05,
+      "four_film_lt1_wilson_95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "four_film_lt1_and_geom_rate": 0.0,
+      "strict_pass_rate": 0.0,
+      "strict_wilson_95": [
+        0.0,
+        0.16112515805281938
+      ]
+    },
+    {
+      "study": "head_to_head_mc",
+      "arch_tag": "H3b_Pulsed_RIN1p5_PMMA_1s",
+      "top_material": "PMMA",
+      "regime": "A11",
+      "n": 20,
+      "gap_abs_median_nm": 0.48181095993982126,
+      "gap_abs_q95_nm": 1.143032632258212,
+      "max_film_abs_median_nm": 0.5900696670413446,
+      "max_film_abs_q95_nm": 1.0265002398066252,
+      "PMMA_abs_median_nm": 0.236705655350395,
+      "PSS_abs_median_nm": 0.27525591233009195,
+      "fringe_skip_rate": 0.0,
+      "geom_pass_rate": 0.85,
+      "geom_wilson_95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "four_film_lt1_rate": 0.9,
+      "four_film_lt1_wilson_95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "four_film_lt1_and_geom_rate": 0.75,
+      "strict_pass_rate": 0.35,
+      "strict_wilson_95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ]
+    }
+  ],
+  "full_decision_matrix": [
+    {
+      "route_id": "4a_SLD_VisNIR_Spec",
+      "architecture": "商用多颗SLD合束(405-1050nm) + 5路光谱仪(0.05nm) + 公共8步PZT",
+      "band_coverage": "405-1050 nm (缺<400nm UV)",
+      "t_total_s": 1.0,
+      "snr_regime": "散粒主导 (>99%, mW级SLD)",
+      "speckle_risk": "高(单横模SLD, 需>1e4态去散斑)",
+      "hw_complexity": "中-高(缺<380nm SLD, 需405nm GaN SLD)",
+      "A01_four_film_lt1_rate": 0.0,
+      "A01_four_film_lt1_ci95": [
+        0.0,
+        0.16112515805281938
+      ],
+      "A01_geom_pass_rate": 0.15,
+      "A01_geom_ci95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "A01_gap_median_nm": 2.5513774966867686,
+      "A01_max_film_median_nm": 8.125253702561672,
+      "A11_geom_pass_rate": 0.2,
+      "A11_strict_pass_rate": 0.1,
+      "A11_strict_ci95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "A11_four_film_lt1_rate": 0.7,
+      "A11_gap_median_nm": 1.8595547457920247,
+      "A11_max_film_median_nm": 0.8709603439771065
+    },
+    {
+      "route_id": "4b_EQ99X_Spec_2s",
+      "architecture": "EQ-99X宽带源(289-597nm) + 5路光谱仪(0.05nm) + 公共8步x75nm PZT",
+      "band_coverage": "289-597 nm (Opt250全覆盖)",
+      "t_total_s": 2.0,
+      "snr_regime": "近散粒/低读出(消除了Fellgett)",
+      "speckle_risk": "极低(非相干EQ-99X)",
+      "hw_complexity": "中(需5光纤0.05nm紫外-可见光谱仪)",
+      "A01_four_film_lt1_rate": 0.05,
+      "A01_four_film_lt1_ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "A01_geom_pass_rate": 0.75,
+      "A01_geom_ci95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "A01_gap_median_nm": 0.6453130473929036,
+      "A01_max_film_median_nm": 2.549952835813327,
+      "A11_geom_pass_rate": 0.8,
+      "A11_strict_pass_rate": 0.35,
+      "A11_strict_ci95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ],
+      "A11_four_film_lt1_rate": 0.95,
+      "A11_gap_median_nm": 0.4312537951918216,
+      "A11_max_film_median_nm": 0.579884418959022
+    },
+    {
+      "route_id": "5a_Combiner_Seq_PD",
+      "architecture": "多路展宽窄带合束(0.05nm) + 分时电控点亮 + C24自由空间5路PD + 4步PZT",
+      "band_coverage": "289-597 nm (Opt250全覆盖)",
+      "t_total_s": 1.0,
+      "snr_regime": "散粒主导(C24增益+mW级窄带源)",
+      "speckle_risk": "可控(自由空间PD无MMF散斑; 若用MMF须扰模)",
+      "hw_complexity": "高(10路紫外-可见展宽光源+合束+电控调制)",
+      "A01_four_film_lt1_rate": 0.05,
+      "A01_four_film_lt1_ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "A01_geom_pass_rate": 0.8,
+      "A01_geom_ci95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "A01_gap_median_nm": 0.41360299965020886,
+      "A01_max_film_median_nm": 2.1073579830344045,
+      "A11_geom_pass_rate": 0.85,
+      "A11_strict_pass_rate": 0.3,
+      "A11_strict_ci95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ],
+      "A11_four_film_lt1_rate": 0.9,
+      "A11_gap_median_nm": 0.441556097250384,
+      "A11_max_film_median_nm": 0.5747904027628348
+    },
+    {
+      "route_id": "5b_Combiner_Sim_Spec",
+      "architecture": "多路展宽窄带合束(0.05nm) + 同时常亮 + 5路光谱仪 + 公共8步x75nm PZT",
+      "band_coverage": "289-597 nm (Opt250全覆盖)",
+      "t_total_s": 1.0,
+      "snr_regime": "全散粒主导(无Fellgett, 8步并行)",
+      "speckle_risk": "中-高(须科勒匀光/扰模消空间相干散斑)",
+      "hw_complexity": "极高(10路窄带合束 + 0.05nm 5路光谱仪)",
+      "A01_four_film_lt1_rate": 0.05,
+      "A01_four_film_lt1_ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "A01_geom_pass_rate": 0.75,
+      "A01_geom_ci95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "A01_gap_median_nm": 0.4210257444583476,
+      "A01_max_film_median_nm": 1.8804634126464848,
+      "A11_geom_pass_rate": 0.9,
+      "A11_strict_pass_rate": 0.4,
+      "A11_strict_ci95": [
+        0.21880653237281708,
+        0.6134184992377468
+      ],
+      "A11_four_film_lt1_rate": 0.9,
+      "A11_gap_median_nm": 0.3752691710445788,
+      "A11_max_film_median_nm": 0.5670945178331754
+    },
+    {
+      "route_id": "H1_EQ99X_Mono_20s",
+      "architecture": "现行基准H1: EQ-99X + 0.05nm单色仪(eta=0.30) + 5路PD + 4步PZT",
+      "band_coverage": "289-597 nm (Opt250全覆盖)",
+      "t_total_s": 20.0,
+      "snr_regime": "读出主导(TIA 1 GOhm占~94%方差)",
+      "speckle_risk": "无(非相干EQ-99X)",
+      "hw_complexity": "低-中(工程最成熟, 测速20s较慢)",
+      "A01_four_film_lt1_rate": 0.05,
+      "A01_four_film_lt1_ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "A01_geom_pass_rate": 0.8,
+      "A01_geom_ci95": [
+        0.5839825677481065,
+        0.9193423374202019
+      ],
+      "A01_gap_median_nm": 0.40090137044757057,
+      "A01_max_film_median_nm": 2.2986580324918,
+      "A11_geom_pass_rate": 0.85,
+      "A11_strict_pass_rate": 0.3,
+      "A11_strict_ci95": [
+        0.1454772448676043,
+        0.5189728183535235
+      ],
+      "A11_four_film_lt1_rate": 0.95,
+      "A11_gap_median_nm": 0.420168462326842,
+      "A11_max_film_median_nm": 0.5789080678059593
+    },
+    {
+      "route_id": "H3b_TunablePulse_1s",
+      "architecture": "现行快测H3b: 可调脉冲/OPO源(0.05nm, RIN 1.5%+16bit监测) + C24 5路PD",
+      "band_coverage": "289-597 nm (Opt250全覆盖)",
+      "t_total_s": 1.0,
+      "snr_regime": "散粒+监测残差主导",
+      "speckle_risk": "低(自由空间PD+脉冲时域/空域平均)",
+      "hw_complexity": "高(高重频UV-Vis可调谐OPO/激光)",
+      "A01_four_film_lt1_rate": 0.05,
+      "A01_four_film_lt1_ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "A01_geom_pass_rate": 0.75,
+      "A01_geom_ci95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "A01_gap_median_nm": 0.3830394557198247,
+      "A01_max_film_median_nm": 2.2361423851296465,
+      "A11_geom_pass_rate": 0.85,
+      "A11_strict_pass_rate": 0.35,
+      "A11_strict_ci95": [
+        0.18119182410108206,
+        0.5671457233147638
+      ],
+      "A11_four_film_lt1_rate": 0.9,
+      "A11_gap_median_nm": 0.48181095993982126,
+      "A11_max_film_median_nm": 0.5900696670413446
+    }
+  ]
+}

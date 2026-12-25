@@ -1,0 +1,72 @@
+{
+  "key": "M1_T1_Tier1__4b_K10__10",
+  "inputs": {
+    "obs_npz_sha256": "04c043002b5e492cda372666fa3076b9aeae26c97c6c9188267eb7e466ee0be8",
+    "protocol_sha256": "40aeb97ffb5033df51eafefd3ab56d98f7a7ea780f17ad3da8c19430a7911327",
+    "inputs_manifest_sha256": "60b6e85a4d005dda19d63db71811a991e8e2b62e309f18ed85b14afbe276f283",
+    "plan_sha256": "793a84de5167cef3a4988dafcba7bae83d4357993b94615621760f31fdc35e8e"
+  },
+  "seed": 1082764380,
+  "elapsed_s": 4.8058686999138445,
+  "search_attempts": 1,
+  "de_budget_exhausted_all": true,
+  "de_nfev_total": 2624,
+  "A01": {
+    "parameters": [
+      104.36469390075243,
+      0.0001131572544890267,
+      -0.008131080945119188,
+      28.194322065474434,
+      10.275820081435876,
+      56.7700280961007,
+      44.799862981197606,
+      0.19938951775141414
+    ],
+    "source": "DE",
+    "trf_accepted": true,
+    "trf_status": 4,
+    "used_fallback": false,
+    "rmse_weighted": 0.1156550803589034,
+    "raw_rms": 0.0011565637942555344,
+    "refined_rms": 0.1156550803589034,
+    "refinement_peak": null,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "P2p0": {
+    "parameters": [
+      104.36470869138164,
+      0.00011312697681417164,
+      -0.008129146482139221,
+      28.87155604189442,
+      10.765167805943337,
+      55.72873238895998,
+      44.77521290158169,
+      0.1994224339970065
+    ],
+    "source": "prior_profile",
+    "trf_accepted": true,
+    "trf_status": 4,
+    "used_fallback": false,
+    "rmse_map": 0.18059532609035042,
+    "raw_rms": 0.0013157297342956138,
+    "active_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

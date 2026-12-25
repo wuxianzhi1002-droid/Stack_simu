@@ -1,0 +1,10 @@
+Isolation probes (14): all_private_denied=True
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+[fit tier0 s=0] 1/6 T0__4b_K10__T0_C2_cal__00 rms=1.47e-13 qd=4.03e-13 trf=True t=7.3s
+[fit tier0 s=0] 2/6 T0__4b_K10__T0_C3_plus__00 rms=3.40e-05 qd=3.73e-13 trf=True t=4.6s
+[fit tier0 s=0] 3/6 T0__4b_K10__T0_C3_minus__00 rms=3.40e-05 qd=4.05e-13 trf=True t=6.5s
+[fit tier0 s=0] 4/6 T0__5a_K8_margin__T0_C2_cal__00 rms=1.05e-10 qd=2.17e-12 trf=True t=59.9s
+[fit tier0 s=0] 5/6 T0__5a_K8_margin__T0_C3_plus__00 rms=3.49e-04 qd=2.21e-12 trf=True t=12.8s
+[fit tier0 s=0] 6/6 T0__5a_K8_margin__T0_C3_minus__00 rms=3.92e-04 qd=2.22e-12 trf=True t=12.5s
+executed_count=6 skipped_count=0 failed_count=0

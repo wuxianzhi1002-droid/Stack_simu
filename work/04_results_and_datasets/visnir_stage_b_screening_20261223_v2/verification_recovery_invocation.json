@@ -1,0 +1,9 @@
+{
+  "command": "powershell -NoProfile -ExecutionPolicy Bypass -File work/02_analysis_code/visnir_stage_b_screening_20261223_v2/verify_roundoff_recovery.ps1",
+  "started_utc": "2026-12-23T06:19:44.955231Z",
+  "ended_utc": "2026-12-23T06:19:54.270584Z",
+  "executed_count": 1296,
+  "skipped_count": 0,
+  "source_sha256": "4d62b6e6273de912155a8ba6df4c6ec4bac5d2bc793cae71a2aa007884e141ba",
+  "frozen_python_source_sha256": "66f9d583c3e1281accf0eb81c68b9c8ed2eee8fa0b6822a3776c61a7dc83ef01"
+}

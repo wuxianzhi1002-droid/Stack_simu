@@ -1,0 +1,428 @@
+{
+  "tier0": {
+    "created_utc": "2026-12-23T05:21:00.905371Z",
+    "distinct_cases": 4,
+    "executions": 8,
+    "observation_seal_sha256": "67499881b52e4def46dfd1647ab8a80a07656d6af3cf5bd573d6a5c3ef879a93",
+    "orders": {
+      "reverse": {
+        "T0__5a_K8_margin__T0_C2_cal__03": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__4b_K10__T0_C3_minus__02": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__5a_K8_margin__T0_C3_plus__01": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__4b_K10__T0_C2_cal__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        }
+      },
+      "shuffled": {
+        "T0__5a_K8_margin__T0_C2_cal__03": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__5a_K8_margin__T0_C3_plus__01": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__4b_K10__T0_C2_cal__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "T0__4b_K10__T0_C3_minus__02": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        }
+      }
+    },
+    "max_abs_diff": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  },
+  "stage_b": {
+    "created_utc": "2026-12-23T05:27:16.254169Z",
+    "distinct_cases": 14,
+    "executions": 28,
+    "observation_seal_sha256": "6714b35ce6ac95add6908351ec8a2a3e36c8f9926f73fcdd85e86fe32633ff02",
+    "orders": {
+      "reverse": {
+        "M6_4b_src__4b_K10__Xenon_Arc_75W__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_same8__4b_same8__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_Tier1__4b_K10__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M6_4b_src__4b_K10__Halogen_QTH_3200K__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M5_fiber__5a_K8_margin__F3__sp1pct__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M4_drift__4b_K10__joint__2pm__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_same8__5a_same8__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_Tier1__5a_K8_margin__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M1_T1_Tier1__4b_K10__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__5a_K8_margin__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__5a_K8_margin__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__4b_K10__38": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__4b_K10__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__4b_K10__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        }
+      },
+      "shuffled": {
+        "M2_T1_Tier2__4b_K10__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__4b_K10__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M1_T1_Tier1__4b_K10__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M5_fiber__5a_K8_margin__F3__sp1pct__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__4b_K10__38": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_same8__4b_same8__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_same8__5a_same8__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M4_drift__4b_K10__joint__2pm__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M6_4b_src__4b_K10__Xenon_Arc_75W__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__5a_K8_margin__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_Tier1__5a_K8_margin__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M3_T2_Tier1__4b_K10__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M2_T1_Tier2__5a_K8_margin__24": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        },
+        "M6_4b_src__4b_K10__Halogen_QTH_3200K__00": {
+          "fields_max_abs_diff": {
+            "cross_cal_e": 0.0,
+            "frames_e": 0.0,
+            "opd_nom_nm": 0.0,
+            "r_hat": 0.0,
+            "sigma_r": 0.0,
+            "wave_nm": 0.0
+          },
+          "private_realizations_identical": true
+        }
+      }
+    },
+    "max_abs_diff": 0.0,
+    "tolerance": 1e-15,
+    "passed": true
+  }
+}

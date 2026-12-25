@@ -1,0 +1,1154 @@
+{
+  "T0__4b_K10__T0_C2_cal__00": {
+    "key": "T0__4b_K10__T0_C2_cal__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__01": {
+    "key": "T0__4b_K10__T0_C2_cal__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__02": {
+    "key": "T0__4b_K10__T0_C2_cal__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__03": {
+    "key": "T0__4b_K10__T0_C2_cal__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__04": {
+    "key": "T0__4b_K10__T0_C2_cal__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__05": {
+    "key": "T0__4b_K10__T0_C2_cal__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__06": {
+    "key": "T0__4b_K10__T0_C2_cal__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C2_cal__07": {
+    "key": "T0__4b_K10__T0_C2_cal__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__00": {
+    "key": "T0__4b_K10__T0_C3_plus__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__01": {
+    "key": "T0__4b_K10__T0_C3_plus__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__02": {
+    "key": "T0__4b_K10__T0_C3_plus__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__03": {
+    "key": "T0__4b_K10__T0_C3_plus__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__04": {
+    "key": "T0__4b_K10__T0_C3_plus__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__05": {
+    "key": "T0__4b_K10__T0_C3_plus__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__06": {
+    "key": "T0__4b_K10__T0_C3_plus__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_plus__07": {
+    "key": "T0__4b_K10__T0_C3_plus__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__00": {
+    "key": "T0__4b_K10__T0_C3_minus__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__01": {
+    "key": "T0__4b_K10__T0_C3_minus__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__02": {
+    "key": "T0__4b_K10__T0_C3_minus__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__03": {
+    "key": "T0__4b_K10__T0_C3_minus__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__04": {
+    "key": "T0__4b_K10__T0_C3_minus__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__05": {
+    "key": "T0__4b_K10__T0_C3_minus__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__06": {
+    "key": "T0__4b_K10__T0_C3_minus__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__4b_K10__T0_C3_minus__07": {
+    "key": "T0__4b_K10__T0_C3_minus__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "4b",
+    "design_key": "4b_K10",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__00": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__01": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__02": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__03": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__04": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__05": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__06": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C2_cal__07": {
+    "key": "T0__5a_K8_margin__T0_C2_cal__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C2_cal",
+    "pert_cal": 0.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__00": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__01": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__02": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__03": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__04": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__05": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__06": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_plus__07": {
+    "key": "T0__5a_K8_margin__T0_C3_plus__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_plus",
+    "pert_cal": 1.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__00": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__00",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "00",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__01": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__01",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "01",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__02": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__02",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "02",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__03": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__03",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "03",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__04": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__04",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "04",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__05": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__05",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "05",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__06": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__06",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "06",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  },
+  "T0__5a_K8_margin__T0_C3_minus__07": {
+    "key": "T0__5a_K8_margin__T0_C3_minus__07",
+    "batch": "tier0",
+    "module": "Tier0",
+    "route": "5a",
+    "design_key": "5a_K8_margin",
+    "scenario": "T0_C3_minus",
+    "pert_cal": -1.0,
+    "specimen_id": "07",
+    "protocols": [
+      "T0"
+    ],
+    "wave_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ]
+  }
+}

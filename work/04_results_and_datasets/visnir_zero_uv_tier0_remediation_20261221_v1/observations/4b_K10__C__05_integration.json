@@ -1,0 +1,109 @@
+{
+  "key": "4b_K10__C__05",
+  "refinement_max_r": 8.654785316970574e-14,
+  "refinement_max_frame_rel": 2.468033692014711e-14,
+  "demod_condition_numbers": [
+    1.656643872781433,
+    1.6522418806574448,
+    1.639171235203952,
+    1.4217165506014793,
+    1.4657442935690457,
+    1.5703458167509712,
+    1.577990480982375,
+    1.44920142254894,
+    1.4447317988880193,
+    1.4403523926689685
+  ],
+  "spectral": [
+    {
+      "wavelength_nm": 406.0,
+      "power_lambda": 1.0000000000000002,
+      "power_wavenumber": 0.9999999999999938,
+      "photon_lambda": 2.0438771906098186e+18,
+      "photon_wavenumber": 2.0438771906098053e+18,
+      "response_A_W": 0.17980411022464515,
+      "response_from_photons_A_W": 0.17980411022464515
+    },
+    {
+      "wavelength_nm": 409.0,
+      "power_lambda": 0.9999999999999999,
+      "power_wavenumber": 0.9999999999999974,
+      "photon_lambda": 2.0589790480724654e+18,
+      "photon_wavenumber": 2.0589790480724603e+18,
+      "response_A_W": 0.18220403199999943,
+      "response_from_photons_A_W": 0.18220403199999946
+    },
+    {
+      "wavelength_nm": 414.0,
+      "power_lambda": 0.9999999999999999,
+      "power_wavenumber": 1.0000000000000022,
+      "photon_lambda": 2.0841496309101788e+18,
+      "photon_wavenumber": 2.0841496309101834e+18,
+      "response_A_W": 0.18620403199999944,
+      "response_from_photons_A_W": 0.18620403199999946
+    },
+    {
+      "wavelength_nm": 464.0,
+      "power_lambda": 0.9999999999999999,
+      "power_wavenumber": 0.9999999999999938,
+      "photon_lambda": 2.3358554592873144e+18,
+      "photon_wavenumber": 2.3358554592873e+18,
+      "response_A_W": 0.22620403199999944,
+      "response_from_photons_A_W": 0.22620403199999947
+    },
+    {
+      "wavelength_nm": 475.0,
+      "power_lambda": 0.9999999999999999,
+      "power_wavenumber": 1.0000000000000089,
+      "photon_lambda": 2.391230741530284e+18,
+      "photon_wavenumber": 2.3912307415303055e+18,
+      "response_A_W": 0.23500403199999942,
+      "response_from_photons_A_W": 0.23500403199999945
+    },
+    {
+      "wavelength_nm": 659.0,
+      "power_lambda": 1.0,
+      "power_wavenumber": 1.0000000000000122,
+      "photon_lambda": 3.317508189958143e+18,
+      "photon_wavenumber": 3.317508189958183e+18,
+      "response_A_W": 0.345525397014925,
+      "response_from_photons_A_W": 0.3455253970149251
+    },
+    {
+      "wavelength_nm": 670.0,
+      "power_lambda": 1.0,
+      "power_wavenumber": 0.999999999999988,
+      "photon_lambda": 3.3728834722011126e+18,
+      "photon_wavenumber": 3.372883472201072e+18,
+      "response_A_W": 0.35209256119402943,
+      "response_from_photons_A_W": 0.35209256119402954
+    },
+    {
+      "wavelength_nm": 890.0,
+      "power_lambda": 1.0,
+      "power_wavenumber": 0.9999999999999933,
+      "photon_lambda": 4.4803891170605087e+18,
+      "photon_wavenumber": 4.4803891170604795e+18,
+      "response_A_W": 0.47500251999999965,
+      "response_from_photons_A_W": 0.47500251999999965
+    },
+    {
+      "wavelength_nm": 894.0,
+      "power_lambda": 1.0,
+      "power_wavenumber": 1.0000000000000349,
+      "photon_lambda": 4.50052558333068e+18,
+      "photon_wavenumber": 4.5005255833308365e+18,
+      "response_A_W": 0.47700251999999965,
+      "response_from_photons_A_W": 0.47700251999999976
+    },
+    {
+      "wavelength_nm": 898.0,
+      "power_lambda": 1.0,
+      "power_wavenumber": 1.00000000000002,
+      "photon_lambda": 4.52066204960085e+18,
+      "photon_wavenumber": 4.52066204960094e+18,
+      "response_A_W": 0.47900251999999965,
+      "response_from_photons_A_W": 0.47900251999999965
+    }
+  ]
+}

@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>验证 B｜C24 三维光路与探测仿真</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<style>
+:root{color-scheme:dark;--bg:#090d16;--panel:#111a2b;--line:#2a394e;--text:#f2f6fc;--sub:#a2b1c5;--muted:#8c9eb5;--cyan:#70edff;--gold:#ffc96a;--rose:#ff78c5;--violet:#bf9bff}
+*{box-sizing:border-box}
+body{margin:0;background:#090d16;color:var(--text);font:13px/1.5 Inter,"Noto Sans SC","Microsoft YaHei UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+button[aria-pressed=true],button[aria-selected=true]{color:#baf7ff;background:#133440;border-color:#43818f}
+[hidden]{display:none!important}
+.wrapper{width:min(100%,1680px);min-height:760px;margin:auto;padding:18px 22px 15px;background:radial-gradient(ellipse at 48% -25%,#1d304e 0%,transparent 61%)}
+.glass-panel{background:linear-gradient(153deg,rgba(19,29,47,.93),rgba(13,20,34,.9));border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(12px);min-width:0}
+.mast{padding:16px 18px 13px;margin-bottom:13px}
+.mast-row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+.mast h1{font-size:clamp(24px,2.5vw,38px);line-height:1.12;letter-spacing:-.045em;font-weight:750}
+.section-title h2{font-size:15px;font-weight:700;letter-spacing:.008em}
+.metric h3{font-size:12px;font-weight:650}
+.kicker{font:700 11px/1.3 "Cascadia Mono",Consolas,monospace;letter-spacing:.13em;color:var(--cyan);margin-bottom:5px}
+.status{display:flex;gap:6px;flex-wrap:wrap}
+.badge{display:inline-flex;align-items:center;gap:6px;border:1px solid #365064;border-radius:999px;padding:4px 9px;color:#c5e6ef;font-size:11px}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px #5ef0fb65}
+.badge.caution{border-color:#6b543c;color:#f8d29b}
+.badge.caution::before{background:var(--gold)}
+.presets,.buttons{display:flex;flex-wrap:wrap;gap:5px}
+.presets{margin-top:12px}
+button{border:1px solid #34455b;border-radius:7px;background:#131f31;color:#cbd8e7;padding:5px 9px;white-space:nowrap}
+button:hover{background:#23354a;color:white}
+.presets button{padding:6px 11px}
+.dashboard{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;align-items:stretch}
+.controls{grid-column:span 3;padding:13px 14px}
+.scene{grid-column:span 5;overflow:hidden;display:flex;flex-direction:column}
+.analysis{grid-column:span 4;padding:13px 12px;display:flex;flex-direction:column;gap:9px}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sub{font-size:11px;color:var(--sub)}
+.range{margin-top:10px}
+.range-head{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+output,.mono{font-family:"Cascadia Mono",Consolas,monospace;font-variant-numeric:tabular-nums}
+.range-head output{color:var(--cyan);font-size:11px;white-space:nowrap}
+input[type=range]{appearance:none;display:block;width:100%;height:5px;margin:8px 0 5px;border-radius:10px;background:#273b50;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:#76efff;border:2px solid #172b3b;box-shadow:0 0 10px #47d6f7b0}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#76efff;border:2px solid #172b3b;box-shadow:0 0 10px #47d6f7b0}
+.scale{display:flex;justify-content:space-between;color:var(--muted);font-size:9px}
+fieldset{border:0;border-top:1px solid #2a394c;margin:12px 0 0;padding:6px 0 0;min-width:0}
+legend{padding:0 7px 0 0;color:#c7d5e6;font-weight:650;font-size:11px}
+.wave-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.wave-grid button{padding:3px 1px;font:11px/1.6 Consolas,monospace}
+.tol-buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.tol-buttons button{padding:4px 2px;font-size:11px}
+.control-note{color:var(--sub);font-size:10px;min-height:15px;margin-top:3px}
+.switches{display:flex;flex-wrap:wrap;gap:6px 13px;margin-top:4px}
+.switches label,.inline-check{display:inline-flex;align-items:center;gap:5px;color:#cbd8e7;font-size:11px;white-space:nowrap;cursor:pointer}
+input[type=checkbox]{width:13px;height:13px;margin:0;accent-color:#6be9fc}
+.scene-head{padding:12px 11px 7px}
+.views{margin-top:7px}
+.views button,.tabs button{font-size:11px;padding:4px 6px}
+.viewport{position:relative;flex:1;min-height:385px;isolation:isolate;overflow:hidden;background:#0a1424}
+.viewport canvas{position:absolute;inset:0;display:block;touch-action:none;cursor:grab}
+.viewport canvas:active{cursor:grabbing}
+.legend{position:absolute;top:8px;left:8px;z-index:2;display:grid;grid-template-columns:repeat(2,max-content);gap:3px 8px;padding:5px 8px;background:#090f1de8;border:1px solid #2a394e;border-radius:8px;font-size:10px;pointer-events:none}
+.legend span::before{display:inline-block;content:"";width:9px;height:2px;margin:0 4px 3px 0;background:var(--ray);box-shadow:0 0 8px var(--ray)}
+.label-3d{position:absolute;white-space:nowrap;pointer-events:none;border:1px solid #486078;border-radius:5px;background:#090d16e8;padding:0 4px;color:#eaf3ff;font:10px/1.5 "Cascadia Mono",Consolas,"Microsoft YaHei",monospace;transform:translate(-50%,-100%);z-index:1}
+.label-3d.focus{color:#ffe1a0;border-color:#9c713b}
+.scale-bar{position:absolute;bottom:10px;right:10px;font-size:10px;color:#d0deef;text-align:center;z-index:2;pointer-events:none}
+.scale-bar span{display:block;height:5px;border:solid #bdcee1;border-width:0 1px 1px}
+.scene-foot{padding:7px 10px;background:#101b2d;border-top:1px solid #293a50;min-height:44px;color:#aebed2;font-size:10px}
+.scene-error{position:absolute;inset:45% 12px auto;color:#f7cb9b;text-align:center}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.panel-live{min-width:0}
+.canvas-frame{height:clamp(248px,25.5vw,320px);background:#0a1424;border:1px solid #29394d;border-radius:9px;overflow:hidden}
+.canvas-frame canvas{display:block;width:100%;height:100%}
+.canvas-frame.phase{height:clamp(235px,23vw,286px)}
+.caption{margin-top:5px;color:var(--sub);font-size:10px;min-height:29px}
+.phase-table{width:100%;border-collapse:collapse;font:10px/1.35 "Cascadia Mono",Consolas,"Microsoft YaHei",monospace;margin-top:5px;font-variant-numeric:tabular-nums}
+.phase-table th,.phase-table td{padding:3px 1px;border-bottom:1px solid #26384c;text-align:right;white-space:nowrap}
+.phase-table th:first-child,.phase-table td:first-child{text-align:left}
+.phase-table th{color:#afc5dc}
+.phase-table .step-current{color:var(--cyan);background:#123344}
+.metrics{margin-top:12px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.metric{padding:9px 10px 8px;border-radius:10px}
+.metric h3{color:#d3e1f0;font-size:11px}
+.metric strong{display:block;color:#dcfaff;font-size:clamp(13px,1.2vw,18px);font-family:"Cascadia Mono",Consolas,monospace;margin:2px 0;line-height:1.25;overflow-wrap:anywhere}
+.metric p{font-size:10px;color:var(--sub)}
+.metric button{padding:0 3px;font-size:10px}
+.clearances,.footer{padding:7px 0 0;color:var(--sub);font-size:10px}
+.clearances strong{color:#dae6f5}
+.footer{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;border-top:1px solid #273449;margin-top:8px}
+@media(max-width:1050px){.dashboard{grid-template-columns:repeat(8,minmax(0,1fr))}.controls{grid-column:span 3}.scene{grid-column:span 5}.analysis{grid-column:span 8}.canvas-frame{height:310px}.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.wrapper{padding:10px}.mast{padding:12px}.dashboard{display:flex;flex-direction:column;gap:8px}.viewport{min-height:350px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.controls,.analysis{padding:11px}.mast-row{gap:9px}.presets button{padding:5px 7px;font-size:11px}.canvas-frame,.canvas-frame.phase{height:258px}}
+</style>
+</head>
+<body>
+<div class="wrapper min-w-0">
+<header class="mast glass-panel">
+  <div class="mast-row">
+    <div><p class="kicker">验证 B · OPT250 / K10</p><h1>C24 三维光路与探测仿真</h1></div>
+    <div class="status"><span class="badge">C24 · 唯一通过名义几何门禁</span><span class="badge caution">整机 L2 待验收</span></div>
+  </div>
+  <nav class="presets" aria-label="仿真预设">
+    <button type="button" data-preset="nominal">名义</button>
+    <button type="button" data-preset="pzt">四步 PZT 自动</button>
+    <button type="button" data-preset="tilt">双轴倾角</button>
+    <button type="button" data-preset="sweep">K10 波长扫描</button>
+    <button type="button" data-preset="compare">收紧 / 宽松公差对照</button>
+  </nav>
+</header>
+<main class="dashboard">
+  <aside class="controls glass-panel" aria-labelledby="parameters">
+    <div class="section-title"><h2 id="parameters">仿真参数</h2><span class="sub" id="mode-status">名义</span></div>
+    <div class="range">
+      <div class="range-head"><label for="gap">ROI 0 名义腔长 L₀</label><output id="gap-out" for="gap"></output></div>
+      <input id="gap" type="range" min="50" max="150" step=".1" value="100">
+      <div class="scale"><span>50 µm</span><span>150 µm</span></div>
+    </div>
+    <div class="range">
+      <div class="range-head"><label for="bx">X 向腔长坡度 βₓ</label><output id="bx-out" for="bx"></output></div>
+      <input id="bx" type="range" min="-.02" max=".02" step=".0001" value="0">
+    </div>
+    <div class="range">
+      <div class="range-head"><label for="by">Y 向腔长坡度 βᵧ</label><output id="by-out" for="by"></output></div>
+      <input id="by" type="range" min="-.02" max=".02" step=".0001" value="0">
+    </div>
+    <div class="range">
+      <div class="range-head"><label for="dz">参考臂轴向偏置 ΔZ<sub>arm</sub></label><output id="dz-out" for="dz"></output></div>
+      <input id="dz" type="range" min="-5" max="5" step=".01" value="0">
+    </div>
+    <fieldset>
+      <legend>PZT 四步相移</legend>
+      <div class="range-head"><label for="step">步号 m</label><output id="step-out" for="step"></output><label class="inline-check"><input id="auto" type="checkbox"> 自动步进</label></div>
+      <input id="step" type="range" min="0" max="3" step="1" value="0">
+      <div class="scale"><span>0</span><span>1</span><span>2</span><span>3</span></div>
+    </fieldset>
+    <fieldset>
+      <legend>K10 波长 / nm</legend>
+      <div class="wave-grid" id="waves"></div>
+      <p class="control-note" id="wave-note"></p>
+    </fieldset>
+    <fieldset>
+      <legend>装调公差预设</legend>
+      <div class="tol-buttons">
+        <button type="button" data-tol="nom">名义 0</button><button type="button" data-tol="fine">收紧</button><button type="button" data-tol="wide">宽松</button>
+      </div>
+      <p class="control-note" id="tol-note"></p>
+    </fieldset>
+    <fieldset>
+      <legend>三维显示</legend>
+      <div class="switches"><label><input type="checkbox" id="labels" checked> 浮动标签</label><label><input type="checkbox" id="mounts" checked> 镜座与 PZT 包络</label></div>
+      <div class="switches"><label><input type="checkbox" id="motion"> 微动放大</label></div>
+    </fieldset>
+  </aside>
+  <section class="scene glass-panel" aria-labelledby="scene-title">
+    <div class="scene-head">
+      <div class="section-title"><h2 id="scene-title">三维光路</h2><span class="sub">右手坐标 · mm</span></div>
+      <nav class="views buttons" aria-label="三维视角">
+        <button type="button" data-view="iso">全局等轴测</button><button type="button" data-view="xy">XY</button><button type="button" data-view="xz">XZ</button><button type="button" data-view="arms">双臂</button><button type="button" data-view="pd">24× 接收特写</button>
+      </nav>
+    </div>
+    <div class="viewport" id="viewport" role="region" aria-label="可旋转缩放的 C24 三维光路">
+      <div class="legend" aria-label="光路图例">
+        <span style="--ray:var(--gold)">照明</span><span style="--ray:var(--cyan)">样品双程</span>
+        <span style="--ray:var(--rose)">参考双程</span><span style="--ray:var(--violet)">接收</span>
+      </div>
+      <div class="scale-bar" id="scale-bar"><span></span><b></b></div>
+      <p class="scene-error" id="scene-error" role="status" hidden></p>
+    </div>
+    <p class="scene-foot" id="scene-note"></p>
+  </section>
+  <section class="analysis glass-panel" aria-labelledby="diagnostics">
+    <div class="section-title"><h2 id="diagnostics">实时探测</h2><span class="sub" id="live-mode">浏览器演示</span></div>
+    <div class="tabs" role="tablist" aria-label="探测图">
+      <button type="button" id="tab-a" role="tab" aria-selected="true" aria-controls="panel-a">A · TO-18 接收面</button>
+      <button type="button" id="tab-b" role="tab" aria-selected="false" aria-controls="panel-b" tabindex="-1">B · 四步相移与 r̂</button>
+    </div>
+    <div class="panel-live" id="panel-a" role="tabpanel" aria-labelledby="tab-a">
+      <div class="canvas-frame"><canvas id="canvas-a" aria-label="毫米比例的五只探测器、动态光斑和估算接收"></canvas></div>
+      <p class="caption" id="detector-caption"></p>
+    </div>
+    <div class="panel-live" id="panel-b" role="tabpanel" aria-labelledby="tab-b" hidden>
+      <div class="canvas-frame phase"><canvas id="canvas-b" aria-label="局部腔长差、四步强度和五路复振幅"></canvas></div>
+      <table class="phase-table" aria-label="五路局部腔长和四步归一化强度">
+        <thead><tr><th>ROI</th><th>腔长 / µm</th><th data-step-col="0">I₀</th><th data-step-col="1">I₁</th><th data-step-col="2">I₂</th><th data-step-col="3">I₃</th></tr></thead>
+        <tbody id="phase-rows"></tbody>
+      </table>
+      <p class="caption">13 路标称薄膜复振幅 · 0.05 nm 线宽 · 无噪声归一化演示。</p>
+    </div>
+  </section>
+</main>
+<section class="metrics" aria-label="仿真遥测与冻结工程基准">
+  <article class="metric glass-panel"><h3>当前波长 · K10</h3><strong id="metric-wave"></strong><p id="metric-wave-note"></p></article>
+  <article class="metric glass-panel"><h3>PZT OPD · 演示</h3><strong id="metric-opd"></strong><p id="metric-opd-note"></p></article>
+  <article class="metric glass-panel"><h3>局部腔长 · 演示</h3><strong id="metric-gap"></strong><p id="metric-gap-note"></p></article>
+  <article class="metric glass-panel"><h3>名义掩膜联合自接收 · 冻结</h3><strong id="metric-mask"></strong><p>面源 20k/芯 · 14 λ、两档 NA 最低</p></article>
+  <article class="metric glass-panel"><h3>600 nm P95 衍射 · 冻结</h3><strong id="metric-p95"></strong><p id="metric-p95-note"></p><p id="metric-p95-both"></p></article>
+  <article class="metric glass-panel"><h3>400 nm 相对 FTS v3 通量 · 冻结</h3><strong id="metric-flux"></strong><p>介质 / 金属 · ROI 0 · NA 0.0125</p></article>
+</section>
+<div class="clearances"><strong>冻结净空下界 / mm</strong> <span id="clearances"></span> · <button type="button" id="focus-clearance">定位最紧净空</button></div>
+<footer class="footer"><p>几何与工程基准取自验证 B _v5 封存坐标。正式 L2 验收以 Optiland 0.6.1 与 Python 冻结模型为准。</p><p>UV 使用伪色 · 需能加载 Three.js r128 / OrbitControls CDN</p></footer>
+</div>
+<script type="application/json" id="frozen-c24">__FROZEN_C24__</script>
+<script type="application/json" id="c24-constants">__C24_CONSTANTS__</script>
+<script id="c24-app">
+"use strict";
+
+const el = id => document.getElementById(id);
+const all = selector => [...document.querySelectorAll(selector)];
+const frozen = JSON.parse(el("frozen-c24").textContent);
+const data = JSON.parse(el("c24-constants").textContent);
+const centers = {...frozen.centers, Wafer:data.wafer};
+const rayColors = [0xffc96a,0x70edff,0xff78c5,0xbf9bff];
+const roiColors = ["#f6f8ff","#70edff","#84e6b1","#ffc96a","#ff9ecf"];
+const roiNames = ["0","−X","+X","−Y","+Y"];
+const tolNames = {nom:"名义",fine:"收紧",wide:"宽松"};
+const tolLimits = {nom:"名义位姿 · 0 µm / 0°",fine:"各轴 ±5 µm / ±0.001°",wide:"各轴 ±50 µm / ±0.02°"};
+const presetNames = {nominal:"名义",pzt:"PZT 自动",tilt:"双轴倾角",sweep:"K10 自动扫描",compare:"公差自动对照"};
+const defaults = {gap:100,bx:0,by:0,dz:0,step:0,wave:532,tol:"nom",motion:false,auto:false};
+const state = {...defaults, labels:true, mounts:true, tab:"a", view:"iso", preset:"nominal"};
+const fmt = (n,d) => n.toFixed(d);
+const signed = (n,d) => (n < 0 ? "−" : "+") + fmt(Math.abs(n),d);
+const percent = (n,d=3) => fmt(100*n,d) + "%";
+const radians = degrees => degrees*Math.PI/180;
+let animationTimer;
+let optics;
+let live;
+
+function wavelengthColor(wave) {
+  if (wave < 380) {
+    const factor = (wave-289)/(380-289);
+    return [Math.round(149-23*factor),Math.round(111-23*factor),255];
+  }
+  if (wave < 490) return [54,Math.round(95+1.4*(wave-380)),255];
+  if (wave < 545) return [57,239,Math.round(255-2.8*(wave-490))];
+  return [Math.round(62+3.6*(wave-545)),Math.round(240-1.45*(wave-545)),66];
+}
+
+function diskFactor(x) {
+  if (Math.abs(x)<1e-12) return 1;
+  // Disk average 2J1(x)/x via Simpson quadrature after u = sin(t).
+  const n = 64, dt = Math.PI/(2*n);
+  let sum = 1;
+  for (let i=1;i<n;i++) {
+    const t = i*dt;
+    sum += (i%2 ? 4 : 2)*Math.cos(t)**2*Math.cos(x*Math.sin(t));
+  }
+  return 4*sum*dt/(3*Math.PI);
+}
+
+function phaseData() {
+  const {wave,gap,bx,by,dz,step} = state;
+  const {cosCav,paths} = data.cavity[wave];
+  const sx = Math.tan(radians(bx)), sy = Math.tan(radians(by));
+  const radius = 1e6*data.roiRadius*Math.hypot(sx,sy);
+  const dzNm = dz*1000;
+  const q = 4*Math.PI*cosCav/wave;
+  const angular = paths.map((p,j) => diskFactor(j*q*radius));
+  const pztOpd = step*wave/4;
+  const rows = data.roi.map(([x,y]) => {
+    const lengthNm = 1000*gap+1e6*(x*sx+y*sy);
+    let re = 0, im = 0;
+    for (const [j,[a,b]] of paths.entries()) {
+      const opd = 2*j*lengthNm*cosCav-2*dzNm;
+      const phi = 2*Math.PI*opd/wave;
+      const coherence = Math.exp(-(Math.PI**2/(4*Math.log(2)))*(data.linewidth*opd/wave**2)**2);
+      const weight = coherence*angular[j];
+      re += weight*(a*Math.cos(phi)-b*Math.sin(phi));
+      im += weight*(a*Math.sin(phi)+b*Math.cos(phi));
+    }
+    const dc = (1+re*re+im*im)/2;
+    const intensities = [0,1,2,3].map(m => dc+re*Math.cos(m*Math.PI/2)+im*Math.sin(m*Math.PI/2));
+    const demod = [(intensities[0]-intensities[2])/2,(intensities[1]-intensities[3])/2];
+    return {lengthNm, intensities, demod, dc};
+  });
+  return {rows,pztOpd,sx,sy};
+}
+
+function circleFraction(radius, aperture, distance) {
+  if (distance >= radius+aperture) return 0;
+  if (distance <= Math.abs(radius-aperture)) return Math.min(1,(aperture/radius)**2);
+  const a = Math.acos((distance**2+radius**2-aperture**2)/(2*distance*radius));
+  const b = Math.acos((distance**2+aperture**2-radius**2)/(2*distance*aperture));
+  const triangle = Math.sqrt(Math.max(0,(-distance+radius+aperture)*(distance+radius-aperture)*
+                                          (distance-radius+aperture)*(distance+radius+aperture)))/2;
+  return (radius**2*a+aperture**2*b-triangle)/(Math.PI*radius**2);
+}
+
+function spotData() {
+  const maxP95 = data.diffraction[600][state.tol].case?.bias ?? 0;
+  const commonOffset = maxP95*frozen.M;
+  const tip = 2*data.oaps.OAP5.focal*frozen.M;
+  const imageRadius = Math.hypot(frozen.M*data.roiRadius, .61*state.wave*1e-6*frozen.M/data.na);
+  return data.roi.map(([x,y],i) => {
+    const pupilDirection = radians(140+10*i);
+    const poseX = commonOffset*(1-.055*i)*Math.cos(pupilDirection);
+    const poseY = commonOffset*(1-.055*i)*Math.sin(pupilDirection);
+    const sample = [poseX+tip*live.sx,poseY+tip*live.sy];
+    const reference = [poseX,poseY];
+    const overlapA = circleFraction(imageRadius,data.activeDiameter/2,Math.hypot(...sample));
+    const overlapB = circleFraction(imageRadius,data.activeDiameter/2,Math.hypot(...reference));
+    const contrast = live.rows[i].intensities[state.step]/Math.max(...live.rows[i].intensities,.01);
+    return {x:x*frozen.M,y:y*frozen.M,sample,reference,overlap:(overlapA+overlapB)/2,contrast,radius:imageRadius};
+  });
+}
+
+function refresh() {
+  live = phaseData();
+  for (const key of ["gap","bx","by","dz","step","auto","labels","mounts","motion"]) {
+    const node = el(key);
+    if (node.type === "checkbox") node.checked = state[key];
+    else node.value = state[key];
+  }
+  el("gap-out").value = fmt(state.gap,1)+" µm";
+  el("bx-out").value = signed(state.bx,4)+"°";
+  el("by-out").value = signed(state.by,4)+"°";
+  el("dz-out").value = signed(state.dz,2)+" µm";
+  el("step-out").value = String(state.step);
+  el("mode-status").textContent = presetNames[state.preset] ?? "自定义";
+  el("wave-note").textContent = state.wave<380 ? "紫外伪色" : "可见波长近似色";
+  el("tol-note").textContent = tolLimits[state.tol];
+  all("[data-preset]").forEach(b => b.setAttribute("aria-pressed",String(b.dataset.preset===state.preset)));
+  all("[data-wave]").forEach(b => b.setAttribute("aria-pressed",String(+b.dataset.wave===state.wave)));
+  all("[data-tol]").forEach(b => b.setAttribute("aria-pressed",String(b.dataset.tol===state.tol)));
+  all("[data-step-col]").forEach(cell => cell.classList.toggle("step-current",+cell.dataset.stepCol===state.step));
+  const phase = live.rows.map((row,i) => {
+    const tr = document.createElement("tr");
+    const cells = ["ROI "+i,fmt(row.lengthNm/1000,4),...row.intensities.map(n=>fmt(n,3))];
+    cells.forEach((content,c) => {
+      const td = document.createElement("td");
+      td.textContent = content;
+      if (c===state.step+2) td.className = "step-current";
+      tr.append(td);
+    });
+    return tr;
+  });
+  el("phase-rows").replaceChildren(...phase);
+  const lengths = live.rows.map(row=>row.lengthNm);
+  const outer = lengths.slice(1).map(n=>n-lengths[0]);
+  el("metric-wave").textContent = state.wave+" nm";
+  el("metric-wave-note").textContent = (data.wavelengths.indexOf(state.wave)+1)+"/10 · "+el("wave-note").textContent;
+  el("metric-opd").textContent = fmt(live.pztOpd,2)+" nm";
+  el("metric-opd-note").textContent = "镜面行程 "+fmt(live.pztOpd/2,2)+" nm · m="+state.step;
+  el("metric-gap").textContent = fmt(lengths[0]/1000,3)+" µm";
+  el("metric-gap-note").textContent = "ROI 0 · 外圈差 "+signed(Math.min(...outer),1)+" 至 "+signed(Math.max(...outer),1)+" nm";
+  const p95 = data.diffraction[600][state.tol];
+  el("metric-p95").textContent = percent(p95.self)+" / "+percent(p95.cross);
+  el("metric-p95-note").textContent = tolNames[state.tol]+" "+(p95.case?.key ?? "位姿")+" · 最低自接收 / 最大邻道";
+  el("metric-p95-both").textContent = ["fine","wide"].map(k => {
+    const v = data.diffraction[600][k];
+    return tolNames[k]+" "+percent(v.self)+"/"+percent(v.cross);
+  }).join(" · ");
+  const notice = state.motion ?
+    "微动示意：坡度 ×300，参考轴向位移 ×1000，腔高 ×38，膜厚 ×6500。" :
+    "拖动旋转 · 滚轮缩放 · 右键平移。箭头指示传播方向，双程共线。";
+  const viewNote = {
+    iso:"分束立方体为光胶 UV 熔石英，内置 45° 半透膜。",
+    xy:"俯视晶圆基准面，右向 +X，上方 +Y。",
+    xz:"侧视下潜折返，R1 至 R2 轴向距离 100 mm。",
+    arms:"RF / Comp_RF 等厚 3 mm；参考臂闭环 PZT 沿 −X 步进。",
+    pd:"R2 出射沿 −Y。五只 TO-18 的中心按冻结成像坐标排列。",
+    clearance:"黄色线段连接参考镜座端面与 PZT 扫掠包络端面。"
+  };
+  el("scene-note").textContent = notice + " " + viewNote[state.view];
+  optics?.update();
+  redraw();
+}
+
+function reschedule() {
+  clearInterval(animationTimer);
+  if (state.preset==="sweep") {
+    animationTimer = setInterval(() => {
+      state.wave = data.wavelengths[(data.wavelengths.indexOf(state.wave)+1)%data.wavelengths.length];
+      refresh();
+    },900);
+  } else if (state.preset==="compare") {
+    animationTimer = setInterval(() => {
+      state.tol = state.tol==="fine" ? "wide" : "fine";
+      refresh();
+    },2500);
+  } else if (state.auto) {
+    animationTimer = setInterval(() => {
+      state.step = (state.step+1)%4;
+      refresh();
+    },650);
+  }
+}
+
+function selectTab(tab,focus=false) {
+  state.tab = tab;
+  for (const key of ["a","b"]) {
+    const active = key===tab;
+    el("tab-"+key).setAttribute("aria-selected",String(active));
+    el("tab-"+key).tabIndex = active ? 0 : -1;
+    el("panel-"+key).hidden = !active;
+  }
+  if (focus) el("tab-"+tab).focus();
+  redraw();
+}
+
+const presetValues = {
+  nominal:{view:"iso",tab:"a"},
+  pzt:{auto:true,motion:true,view:"arms",tab:"b"},
+  tilt:{bx:.016,by:-.012,motion:true,view:"arms",tab:"b"},
+  sweep:{wave:289,view:"iso",tab:"a"},
+  compare:{tol:"fine",view:"pd",tab:"a"},
+};
+
+function applyPreset(preset) {
+  Object.assign(state,defaults,presetValues[preset],{preset});
+  selectTab(state.tab);
+  optics?.view(state.view);
+  reschedule();
+  refresh();
+}
+
+function change(key,value) {
+  state[key] = value;
+  if (!["labels","mounts","motion"].includes(key)) {
+    state.preset = "";
+    if (key==="step") state.auto = false;
+    reschedule();
+  }
+  refresh();
+}
+
+function installControls() {
+  for (const wave of data.wavelengths) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.wave = wave;
+    button.textContent = wave;
+    button.setAttribute("aria-label",wave+" nm");
+    button.addEventListener("click",()=>change("wave",wave));
+    el("waves").append(button);
+  }
+  for (const key of ["gap","bx","by","dz","step"]) el(key).addEventListener("input",event=>change(key,+event.target.value));
+  for (const key of ["auto","labels","mounts","motion"]) el(key).addEventListener("change",event=>change(key,event.target.checked));
+  all("[data-preset]").forEach(b=>b.addEventListener("click",()=>applyPreset(b.dataset.preset)));
+  all("[data-tol]").forEach(b=>b.addEventListener("click",()=>change("tol",b.dataset.tol)));
+  all("[data-view]").forEach(b=>b.addEventListener("click",()=>{
+    state.view = b.dataset.view;
+    optics?.view(state.view);
+    refresh();
+  }));
+  el("focus-clearance").addEventListener("click",()=>{
+    state.view = "clearance";
+    optics?.view(state.view);
+    refresh();
+    el("viewport").scrollIntoView({block:"nearest"});
+  });
+  for (const key of ["a","b"]) {
+    el("tab-"+key).addEventListener("click",()=>selectTab(key));
+    el("tab-"+key).addEventListener("keydown",event=>{
+      if (["ArrowLeft","ArrowRight","Home","End"].includes(event.key)) {
+        event.preventDefault();
+        const next = event.key==="Home" ? "a" : event.key==="End" ? "b" : key==="a" ? "b" : "a";
+        selectTab(next,true);
+      }
+    });
+  }
+  const sizes = new ResizeObserver(redraw);
+  all(".canvas-frame").forEach(node=>sizes.observe(node));
+  el("metric-mask").textContent = percent(data.maskMin,2);
+  el("metric-flux").textContent = fmt(data.flux.Diel,3)+"× / "+fmt(data.flux.Metal,3)+"×";
+  const kinds = ["非共端光束","实体","镜坯对光束","镜座对光束"];
+  el("clearances").textContent = frozen.checks.map((rows,i)=>kinds[i]+" "+fmt(rows[0][0],5)).join(" / ");
+}
+
+function fitCanvas(id) {
+  const canvas = el(id);
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  if (!w || !h) return;
+  const dpr = Math.min(devicePixelRatio||1,2.5);
+  const bw = Math.round(w*dpr), bh = Math.round(h*dpr);
+  if (canvas.width!==bw || canvas.height!==bh) {
+    canvas.width = bw;
+    canvas.height = bh;
+  }
+  const ctx = canvas.getContext("2d");
+  ctx.setTransform(bw/w,0,0,bh/h,0,0);
+  ctx.clearRect(0,0,w,h);
+  return {ctx,w,h};
+}
+
+function textAt(ctx,text,x,y,color="#b8c9dc",font=11,align="left") {
+  ctx.fillStyle = color;
+  ctx.font = font+"px Consolas, 'Microsoft YaHei', sans-serif";
+  ctx.textAlign = align;
+  ctx.textBaseline = "middle";
+  ctx.fillText(text,x,y);
+}
+
+function segment(ctx,x,y,xx,yy,color,width=1) {
+  ctx.beginPath();
+  ctx.moveTo(x,y);
+  ctx.lineTo(xx,yy);
+  ctx.strokeStyle = color;
+  ctx.lineWidth = width;
+  ctx.stroke();
+}
+
+function circle(ctx,x,y,r,stroke,fill=null) {
+  ctx.beginPath();
+  ctx.arc(x,y,r,0,2*Math.PI);
+  ctx.lineWidth = 1;
+  if (fill) {ctx.fillStyle=fill;ctx.fill();}
+  if (stroke) {ctx.strokeStyle=stroke;ctx.stroke();}
+}
+
+function drawDetector() {
+  const frame = fitCanvas("canvas-a");
+  if (!frame) return;
+  const {ctx,w,h} = frame;
+  const spot = spotData();
+  const zoom = Math.min((w-22)/25,(h-43)/23);
+  const ox = w/2, oy = (h-11)/2;
+  const x = v=>ox+v*zoom, y = v=>oy-v*zoom;
+  const rgb = wavelengthColor(state.wave).join(",");
+  for (let t=-10;t<=10;t+=2) {
+    segment(ctx,x(t),y(-10),x(t),y(10),t===0?"#4a617b":"#1b2b40");
+    segment(ctx,x(-10),y(t),x(10),y(t),t===0?"#4a617b":"#1b2b40");
+  }
+  for (const s of spot) {
+    circle(ctx,x(s.x),y(s.y),2.7*zoom,"#7287a4","#34465d22");
+    circle(ctx,x(s.x),y(s.y),data.activeDiameter*zoom/2,"#395c78");
+  }
+  for (const [i,s] of spot.entries()) {
+    for (const [j,shift] of [s.sample,s.reference].entries()) {
+      const px = x(s.x+shift[0]), py = y(s.y+shift[1]), r = s.radius*zoom;
+      const g = ctx.createRadialGradient(px,py,0,px,py,r);
+      g.addColorStop(0,"rgba("+rgb+","+(0.32+s.contrast*.26)+")");
+      g.addColorStop(.78,"rgba("+rgb+",.16)");
+      g.addColorStop(1,"rgba("+rgb+",.015)");
+      ctx.setLineDash(j===0 ? [] : [3,3]);
+      circle(ctx,px,py,r,j===0 ? "#70edff98" : "#ff78c5ba",g);
+      ctx.setLineDash([]);
+    }
+    circle(ctx,x(s.x),y(s.y),2,roiColors[i],roiColors[i]);
+    textAt(ctx,"PD"+i+" "+fmt(100*s.overlap,0)+"%",x(s.x),y(s.y)+11,roiColors[i],10,"center");
+  }
+  textAt(ctx,"像面 u / v",10,13,"#c5d7ec",10);
+  textAt(ctx,"+v",x(0)+4,y(10),"#899db8",10);
+  textAt(ctx,"+u",x(10)+3,y(0),"#899db8",10);
+  const by = h-13, start = w-12-5*zoom;
+  segment(ctx,start,by,w-12,by,"#b4c9de");
+  segment(ctx,start,by-3,start,by+3,"#b4c9de");
+  segment(ctx,w-12,by-3,w-12,by+3,"#b4c9de");
+  textAt(ctx,"5 mm",start-5,by,"#b4c9de",10,"right");
+  textAt(ctx,"实线 样品 / 虚线 参考",10,by,"#afc5db",10);
+  el("detector-caption").textContent =
+    "TO-18 Ø"+fmt(data.bodyDiameter,1)+" mm · 中心节距 "+fmt(data.pitch,3)+" mm · 管间净空 "+
+    fmt(frozen.cancheck[0][0],2)+" mm。百分比为 Ø5.0 mm 有效面与演示光斑的几何重叠。"+
+    (state.tol==="nom" ? "" : " 公差移位按 600 nm P95 量级示意。");
+}
+
+function drawPhase() {
+  const frame = fitCanvas("canvas-b");
+  if (!frame) return;
+  const {ctx,w,h} = frame;
+  const split = Math.floor(w*.51);
+  const rows = live.rows;
+  textAt(ctx,"相移强度 Iₘ",9,14,"#dcecff");
+  textAt(ctx,"复平面 r̂",split+9,14,"#dcecff");
+  segment(ctx,split,26,split,h-14,"#294059");
+  const margin = 22, maxIntensity = Math.max(1.2,...rows.flatMap(r=>r.intensities));
+  const x = phase=>margin+phase/(1.5*Math.PI)*(split-margin-12);
+  const y = value=>(h*.58)-value/maxIntensity*(h*.58-34);
+  for (let m=0;m<4;m++) {
+    const px = x(m*Math.PI/2);
+    segment(ctx,px,30,px,y(0),m===state.step ? "#69f1ff" : "#233a54");
+    textAt(ctx,"I"+"₀₁₂₃"[m],px,y(0)+10,m===state.step?"#8ff6ff":"#9ab0c9",10,"center");
+  }
+  segment(ctx,margin,y(0),split-12,y(0),"#526984");
+  textAt(ctx,"0",margin-6,y(0),"#9ab0c9",10,"right");
+  for (const [i,r] of rows.entries()) {
+    let prev;
+    for (let j=0;j<=72;j++) {
+      const t = j*1.5*Math.PI/72;
+      const point = [x(t),y(r.dc+r.demod[0]*Math.cos(t)+r.demod[1]*Math.sin(t))];
+      if (prev) segment(ctx,...prev,...point,roiColors[i],1);
+      prev = point;
+    }
+    for (let m=0;m<4;m++) circle(ctx,x(m*Math.PI/2),y(r.intensities[m]),m===state.step?3.2:1.7,null,roiColors[i]);
+  }
+  const midX = (split+w)/2, midY = h*.38+10;
+  const radius = Math.min((w-split)/2-16,h*.29);
+  const maxR = 1;
+  segment(ctx,midX-radius,midY,midX+radius,midY,"#617b98");
+  segment(ctx,midX,midY-radius,midX,midY+radius,"#617b98");
+  circle(ctx,midX,midY,radius,"#283e58");
+  circle(ctx,midX,midY,radius/2,"#22344b");
+  textAt(ctx,"Re",midX+radius+2,midY-8,"#9ab0c9",9);
+  textAt(ctx,"Im",midX+4,midY-radius,"#9ab0c9",9);
+  for (const [i,r] of rows.entries()) {
+    const [re,im] = r.demod;
+    const px = midX+re*radius/maxR, py = midY-im*radius/maxR;
+    segment(ctx,midX,midY,px,py,roiColors[i]+"a0");
+    circle(ctx,px,py,Math.max(2,6-i*.85),roiColors[i]);
+  }
+  const baseY = h*.76;
+  const delta = rows.map(r=>r.lengthNm-rows[0].lengthNm);
+  const max = Math.max(1,...delta.map(Math.abs));
+  textAt(ctx,"外圈腔长差 / nm",9,baseY-12,"#a9bfd6",10);
+  for (const [i,d] of delta.entries()) {
+    const px = 26+i*(w-52)/4;
+    textAt(ctx,roiNames[i],px,baseY+24,roiColors[i],10,"center");
+    textAt(ctx,signed(d,1),px,baseY+38,roiColors[i],9,"center");
+    segment(ctx,px-7,baseY+8,px-7+14*Math.abs(d)/max,baseY+8,roiColors[i],2);
+  }
+}
+
+function redraw() {
+  if (!live) return;
+  if (state.tab==="a") drawDetector();
+  else drawPhase();
+}
+
+function makeScene() {
+  if (!globalThis.THREE?.OrbitControls) {
+    const fallback = el("scene-error");
+    fallback.hidden = false;
+    fallback.textContent = "Three.js / OrbitControls 未加载。探测画布与参数控件仍可用。";
+    return null;
+  }
+  const T = globalThis.THREE;
+  const host = el("viewport");
+  const scene = new T.Scene();
+  scene.background = new T.Color(0x0a1424);
+  const camera = new T.OrthographicCamera(-100,100,100,-100,.01,5000);
+  camera.up.set(0,0,1);
+  let renderer;
+  try {
+    renderer = new T.WebGLRenderer({antialias:true,alpha:false});
+  } catch {
+    const fallback = el("scene-error");
+    fallback.hidden = false;
+    fallback.textContent = "WebGL 不可用。探测画布与参数控件仍可用。";
+    return null;
+  }
+  renderer.outputEncoding = T.sRGBEncoding;
+  renderer.domElement.setAttribute("aria-label","C24 三维光路 WebGL 画布");
+  host.prepend(renderer.domElement);
+  const controls = new T.OrbitControls(camera,renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = .16;
+  controls.zoomSpeed = .9;
+  controls.minZoom = .12;
+  controls.maxZoom = 90;
+  scene.add(new T.HemisphereLight(0xc8eaff,0x374765,1.0));
+  const lamp = new T.DirectionalLight(0xffffff,1.1);
+  lamp.position.set(90,-100,130);
+  scene.add(lamp);
+
+  const vec = a=>new T.Vector3(...a);
+  const at = name=>vec(centers[name]);
+  const unitZ = vec([0,0,1]), unitY = vec([0,1,0]);
+  const materials = {
+    mirror:new T.MeshPhongMaterial({color:0x82a8d2,shininess:78,side:T.DoubleSide}),
+    coated:new T.MeshPhongMaterial({color:0xc4e7f9,shininess:120,side:T.DoubleSide}),
+    mount:new T.MeshBasicMaterial({color:0x56738f,transparent:true,opacity:.12,depthWrite:false}),
+    glass:new T.MeshPhongMaterial({color:0x55d9eb,transparent:true,opacity:.25,side:T.DoubleSide,shininess:110,depthWrite:false}),
+    film:new T.MeshBasicMaterial({color:0xa3cfff,transparent:true,opacity:.4,side:T.DoubleSide,depthWrite:false}),
+    dark:new T.MeshPhongMaterial({color:0x536380,shininess:55,side:T.DoubleSide}),
+    pzt:new T.MeshPhongMaterial({color:0x725286,shininess:74}),
+    housing:new T.MeshPhongMaterial({color:0x64748c,shininess:92}),
+  };
+  const mounts = new T.Group(), labels = [], spectral = [], motion = new T.Group();
+  scene.add(mounts,motion);
+
+  function mesh(geo,mat,pos,parent=scene) {
+    const m = new T.Mesh(geo,mat);
+    m.position.copy(pos);
+    parent.add(m);
+    return m;
+  }
+  function line(points,color,opacity=1,parent=scene) {
+    const geo = new T.BufferGeometry().setFromPoints(points);
+    const m = new T.LineBasicMaterial({color,transparent:opacity<1,opacity});
+    const l = new T.Line(geo,m);
+    parent.add(l);
+    return l;
+  }
+  function outline(object,color,opacity=.62) {
+    const edges = new T.EdgesGeometry(object.geometry,24);
+    const mat = new T.LineBasicMaterial({color,opacity,transparent:true});
+    object.add(new T.LineSegments(edges,mat));
+  }
+  function box(center,size,material,parent=scene,edge=0x8aabc8) {
+    const object = mesh(new T.BoxGeometry(...size),material,center,parent);
+    if (edge!==null) outline(object,edge);
+    return object;
+  }
+  function cylinder(center,axis,r,front,back,material,parent=scene,edge=null) {
+    const pos = center.clone().addScaledVector(axis,(front+back)/2);
+    const object = mesh(new T.CylinderGeometry(r,r,back-front,48),material,pos,parent);
+    object.quaternion.setFromUnitVectors(unitY,axis);
+    if (edge!==null) {
+      for (const y of [-(back-front)/2,(back-front)/2]) {
+        const rim = [];
+        for (let i=0;i<=48;i++) {
+          const a = i*Math.PI/24;
+          rim.push(vec([r*Math.cos(a),y,r*Math.sin(a)]));
+        }
+        line(rim,edge,.65,object);
+      }
+    }
+    return object;
+  }
+  function label(text,where,group="common",special=false) {
+    const node = document.createElement("span");
+    node.className = "label-3d"+(special?" focus":"");
+    node.textContent = text;
+    host.append(node);
+    labels.push({node,where,group,special});
+  }
+  function disk(center,normal,r,material,parent=scene) {
+    const object = mesh(new T.CircleGeometry(r,64),material,center,parent);
+    object.quaternion.setFromUnitVectors(unitZ,normal);
+    return object;
+  }
+
+  // World X, Y and Z remain the frozen right-handed axes.
+  const grid = new T.GridHelper(950,38,0x426887,0x21354c);
+  grid.rotation.x = Math.PI/2;
+  grid.position.set(60,-90,0);
+  grid.material.transparent = true;
+  grid.material.opacity = .26;
+  scene.add(grid);
+  const origin = vec([0,0,0]);
+  for (const [axis,color,name] of [[vec([1,0,0]),0xf18a86,"+X"],[vec([0,1,0]),0x90e6bd,"+Y"],[vec([0,0,1]),0x92baff,"+Z"]]) {
+    scene.add(new T.ArrowHelper(axis,origin,80,color,7,4));
+    label(name,axis.clone().multiplyScalar(91),"axes");
+  }
+  label("Z = 0 晶圆基准面",vec([0,-55,0]),"axes");
+  const names = {EQ99X:"EQ-99X 光源",OAP1:"OAP1",FS:"FS 场阑",OAP2:"OAP2",AS:"AS 孔阑",
+    M_illum:"M_illum",OAP3:"OAP3",BS:"CubeBS · 25.4 mm",RF:"RF · 3 mm / 0°",
+    CompRF:"Comp_RF · 3 mm",Ref:"M_ref",OAP4:"OAP4",OAP5:"OAP5",Mask:"五孔掩膜 · Ø200 µm",
+    R1:"OAP_R1 · 25.4 mm",R2:"OAP_R2 · 609.6 mm",PD:"5 × TO-18",Wafer:"微腔 / 多层膜晶圆"};
+  const arms = new Set(["BS","RF","CompRF","Ref","Wafer"]);
+  for (const [name,text] of Object.entries(names).sort(([a],[b])=>Number(b==='PD')-Number(a==='PD'))) {
+    label(text,at(name).add(vec([0,0,name==="OAP2"?27:name==="Wafer"?8:14])),
+          name==="PD" ? "pd" : arms.has(name) ? "arms" : "common");
+  }
+
+  for (const [name,spec] of Object.entries(data.mounts)) {
+    const pos = vec(spec.center ?? centers[name]).add(vec(spec.offset ?? [0,0,0]));
+    if (spec.size) box(pos,spec.size,materials.mount,mounts,0x6081aa);
+    else cylinder(pos,vec(spec.axis),spec.r,spec.front,spec.back,materials.mount,mounts,0x6081aa);
+  }
+
+  // Parabolic patches use the frozen parent paraboloid and off-axis aperture.
+  function parabolicPatch(center,spec,r,material,offset=0) {
+    const basis = spec.basis.map(vec);
+    const axial = vec(spec.axis);
+    function point(x,y) {
+      const z = -(2*spec.patch*x+x*x+y*y)/(4*spec.parent);
+      return basis[0].clone().multiplyScalar(x).addScaledVector(basis[1],y)
+        .addScaledVector(basis[2],z).addScaledVector(axial,offset);
+    }
+    const vertices = [0,0,0], indices = [];
+    const n = 56, rings = 6, rim = [];
+    vertices.splice(0,3,...point(0,0).toArray());
+    for (let ring=1;ring<=rings;ring++) {
+      for (let i=0;i<n;i++) {
+        const t=i*2*Math.PI/n, rho=r*ring/rings;
+        const p=point(rho*Math.cos(t),rho*Math.sin(t));
+        vertices.push(...p.toArray());
+        if (ring===rings) rim.push(p);
+        const cur=1+(ring-1)*n+i, next=1+(ring-1)*n+(i+1)%n;
+        if (ring===1) indices.push(0,cur,next);
+        else indices.push(cur-n,cur,next,next, next-n,cur-n);
+      }
+    }
+    const geo = new T.BufferGeometry();
+    geo.setAttribute("position",new T.Float32BufferAttribute(vertices,3));
+    geo.setIndex(indices);
+    geo.computeVertexNormals();
+    const m = mesh(geo,material,center);
+    line([...rim,rim[0]],offset===0 ? 0xbadcf2 : 0x6687aa,.8,m);
+  }
+  for (const [name,spec] of Object.entries(data.oaps)) {
+    const center = at(name);
+    parabolicPatch(center,spec,spec.outer,materials.mirror);
+    parabolicPatch(center,spec,spec.clear,materials.coated,-.026);
+    parabolicPatch(center,spec,spec.outer,materials.dark,spec.depth);
+  }
+
+  const normal = name=>vec(data.normals[name]);
+  cylinder(at("EQ99X"),normal("EQ99X"),2,0,3,materials.coated,scene,0xffce83);
+  for (const [name,clear] of [["FS",data.fsDiameter/2],["AS",data.na*data.oaps.OAP3.focal]]) {
+    const g = mesh(new T.RingGeometry(clear,5,48),materials.dark,at(name));
+    g.quaternion.setFromUnitVectors(unitZ,normal(name));
+  }
+  cylinder(at("M_illum"),normal("M_illum").negate(),12.7,0,6,materials.mirror,scene,0xbadcf2);
+  disk(at("M_illum"),normal("M_illum"),11.43,materials.coated);
+  const c = data.cubeSide;
+  box(at("BS"),[c,c,c],materials.glass,scene,0x8be5ff);
+  const coating = mesh(new T.PlaneGeometry(c*Math.SQRT2,c),materials.film,at("BS"));
+  const coatingTangent = vec([1,0,-1]).normalize();
+  const coatingFrame = new T.Matrix4().makeBasis(coatingTangent,unitY,normal("BS"));
+  coating.quaternion.setFromRotationMatrix(coatingFrame);
+  outline(coating,0xd6f4ff);
+  for (const [name,r] of [["RF",15],["CompRF",12.7]]) {
+    cylinder(at(name),normal(name),r,-data.windowThickness/2,data.windowThickness/2,materials.glass,scene,0x79cde6);
+    if (name==="RF") {
+      const edge = mesh(new T.RingGeometry(12.7,12.77,64),materials.film,at(name));
+      edge.quaternion.setFromUnitVectors(unitZ,normal(name));
+    }
+  }
+  const ref = new T.Group();
+  ref.position.copy(at("Ref"));
+  scene.add(ref);
+  cylinder(vec([0,0,0]),normal("Ref"),12.7,-.01,6.01,materials.mirror,ref,0xbadcf2);
+  const stage = vec(data.mounts.PZT.center);
+  box(stage,data.pztSize,materials.pzt,scene,0xc8a0f1);
+  label("闭环 PZT · 40 × 40 × 30 mm",stage.clone().add(vec([0,0,22])),"arms");
+  const clamp = data.clearanceWitness.map(vec);
+  line(clamp,0xffc96a,1);
+  for (const point of clamp) mesh(new T.SphereGeometry(.16,16,12),new T.MeshBasicMaterial({color:0xffe1a0}),point);
+  const gapCenter = clamp[0].clone().lerp(clamp[1],.5);
+  const gapLeader = gapCenter.clone().add(vec([0,0,24]));
+  line([gapCenter,gapLeader],0xffc96a,.75);
+  label("0.98000 mm · 参考镜座 / PZT 包络",gapLeader,"arms",true);
+
+  const mask = new T.Shape();
+  mask.absarc(0,0,data.maskBodyRadius,0,2*Math.PI,false);
+  for (const offset of data.maskOffsets) {
+    const hole = new T.Path();
+    hole.absarc(offset[0],offset[2],data.roiRadius,0,2*Math.PI,true);
+    mask.holes.push(hole);
+  }
+  const maskMesh = mesh(new T.ExtrudeGeometry(mask,{depth:2,bevelEnabled:false,curveSegments:32}),materials.dark,at("Mask"));
+  maskMesh.rotation.x = Math.PI/2;
+  const pd = at("PD");
+  for (const [i,offset] of data.detectorOffsets.entries()) {
+    const center = pd.clone().add(vec(offset));
+    cylinder(center,vec([0,-1,0]),data.bodyDiameter/2,0,data.canDepth,materials.housing,scene,0x97abc3);
+    const face = new T.MeshBasicMaterial({color:roiColors[i],transparent:true,opacity:.58,side:T.DoubleSide});
+    disk(center.clone().add(vec([0,.01,0])),vec([0,1,0]),data.activeDiameter/2,face);
+    label("PD"+i,center.clone().add(vec([0,0,2.4])),"pd-detail");
+  }
+
+  const wafer = new T.Group();
+  wafer.position.copy(origin);
+  scene.add(wafer);
+  // The freeze has a nominal sample plane and ROI coordinates. The small wafer disk is a depiction.
+  const waferMat = new T.MeshPhongMaterial({color:0x405a89,side:T.DoubleSide,transparent:true,opacity:.78});
+  disk(origin,unitZ,12.7,waferMat,wafer);
+  for (const [i,[x,y]] of data.roi.entries()) {
+    disk(vec([x,y,.006]),unitZ,data.roiRadius,new T.MeshBasicMaterial({color:roiColors[i],side:T.DoubleSide}),wafer);
+  }
+  const cavityWall = cylinder(origin,unitZ,5,0,1,materials.glass,motion,0x67cff0);
+  const stack = new T.Group();
+  motion.add(stack);
+  const filmColors = [0x7ceeff,0x89a8f7,0xb49bff,0xefa3db];
+  let z = 0;
+  for (const [i,thickness] of Object.values(data.film).entries()) {
+    const dz = thickness*1e-6*6500;
+    const mat = new T.MeshPhongMaterial({color:filmColors[i],transparent:true,opacity:.62});
+    cylinder(origin,unitZ,6,z,z+dz,mat,stack);
+    z += dz;
+  }
+  const motionLine = line([origin,origin],0xff78c5,1,motion);
+
+  function beam(path,color) {
+    for (let i=0;i<path.length-1;i++) {
+      const name = path[i], next = path[i+1];
+      const a = at(name), b = at(next);
+      const direction = b.clone().sub(a);
+      const axis = direction.clone().normalize();
+      const r0 = frozen.radii[name] ?? .25, r1 = frozen.radii[next] ?? .25;
+      const visual = new T.MeshBasicMaterial({color,transparent:true,opacity:.21,depthWrite:false});
+      const body = mesh(new T.CylinderGeometry(r1,r0,direction.length(),16,1,true),visual,a.clone().lerp(b,.5));
+      body.quaternion.setFromUnitVectors(unitY,axis);
+      line([a,b],color,.94);
+      const bright = new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:.82});
+      const piece = new T.Line(new T.BufferGeometry().setFromPoints([a.clone().lerp(b,.56),a.clone().lerp(b,.77)]),bright);
+      scene.add(piece);
+      spectral.push(bright);
+      if (direction.length()>7) {
+        const arrowSize = Math.min(8,direction.length()*.20);
+        scene.add(new T.ArrowHelper(axis,a.clone().lerp(b,.43),arrowSize,color,arrowSize*.40,arrowSize*.32));
+      }
+    }
+  }
+  const incoming = frozen.paths[0].slice(0,-1);
+  const sample = ["BS","RF","Wafer"];
+  const reference = frozen.paths[1];
+  beam(incoming,rayColors[0]);
+  beam(sample,rayColors[1]);
+  beam(reference,rayColors[2]);
+  beam(frozen.paths[2],rayColors[3]);
+  for (const [path,color] of [[sample,rayColors[1]],[reference,rayColors[2]]]) {
+    for (let i=1;i<path.length;i++) {
+      const a=at(path[i]), b=at(path[i-1]), dir=b.clone().sub(a);
+      if (dir.length()>7) scene.add(new T.ArrowHelper(dir.normalize(),a.clone().lerp(b,.30),6,color,2.7,2.2));
+    }
+  }
+
+  const poses = {
+    iso:{target:[65,-115,-189],direction:[1,-1,1],height:665,width:715,scale:100},
+    xy:{target:[70,-105,-160],direction:[0,0,1],height:890,width:690,scale:100,up:[0,1,0]},
+    xz:{target:[122,0,-175],direction:[0,-1,0],height:504,width:645,scale:100},
+    arms:{target:[-34,-2,-48],direction:[.65,-1,.75],height:126,width:166,scale:20},
+    pd:{target:centers.PD,direction:[.16,.98,.16],height:27,width:32,scale:5},
+    clearance:{target:gapCenter.toArray(),direction:[.24,-1,.31],height:52,width:64,scale:10},
+  };
+  let pose = poses.iso;
+  let width = 1, height = 1;
+  function resize() {
+    width = Math.max(1,host.clientWidth);
+    height = Math.max(1,host.clientHeight);
+    renderer.setPixelRatio(Math.min(devicePixelRatio||1,2.25));
+    renderer.setSize(width,height,false);
+    renderer.domElement.style.width = width+"px";
+    renderer.domElement.style.height = height+"px";
+    const aspect = width/height;
+    const span = Math.max(pose.height,pose.width/aspect)/2;
+    camera.left = -span*aspect;
+    camera.right = span*aspect;
+    camera.top = span;
+    camera.bottom = -span;
+    camera.updateProjectionMatrix();
+  }
+
+  function view(name) {
+    pose = {...poses[name]};
+    controls.target.copy(vec(pose.target));
+    // Approach the Z pole from -Y so OrbitControls retains +Y at the top of XY.
+    const direction = name==="xy" ? vec([0,-.00001,1]).normalize() : vec(pose.direction).normalize();
+    camera.position.copy(controls.target).addScaledVector(direction,980);
+    camera.zoom = 1;
+    controls.update();
+    if (["iso","xy","xz"].includes(name)) {
+      const points = Object.values(frozen.shapes).flat().map(vec);
+      points.push(...Object.values(centers).map(vec));
+      const right = vec([1,0,0]).applyQuaternion(camera.quaternion);
+      const up = vec([0,1,0]).applyQuaternion(camera.quaternion);
+      const xs = points.map(p=>p.dot(right)), ys = points.map(p=>p.dot(up));
+      const left = Math.min(...xs), rightEdge = Math.max(...xs);
+      const bottom = Math.min(...ys), top = Math.max(...ys);
+      const dx = (rightEdge+left)/2-controls.target.dot(right);
+      const dy = (top+bottom)/2-controls.target.dot(up);
+      const translation = right.multiplyScalar(dx).addScaledVector(up,dy);
+      controls.target.add(translation);
+      camera.position.add(translation);
+      pose.width = (rightEdge-left)*1.13+24;
+      pose.height = (top-bottom)*1.13+32;
+    }
+    resize();
+    controls.update();
+    all("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===name)));
+  }
+
+  function update() {
+    mounts.visible = state.mounts;
+    motionLine.visible = state.motion;
+    const rgb = wavelengthColor(state.wave);
+    for (const m of spectral) m.color.setRGB(...rgb.map(c=>c/255)).convertSRGBToLinear();
+    const refShift = (state.dz/1000+live.pztOpd/2e6)*(state.motion?1000:1);
+    ref.position.copy(at("Ref")).addScaledVector(normal("Ref"),refShift);
+    const factor = state.motion?300:1;
+    stack.rotation.set(Math.atan(factor*live.sy),-Math.atan(factor*live.sx),0);
+    const cavityHeight = state.gap/1000*(state.motion?38:1);
+    cavityWall.position.z = cavityHeight/2;
+    cavityWall.scale.y = cavityHeight;
+    stack.position.z = cavityHeight;
+    stack.scale.z = state.motion ? 1 : 1/6500;
+    const refCenter = at("Ref");
+    motionLine.geometry.attributes.position.setXYZ(0,...refCenter.toArray());
+    motionLine.geometry.attributes.position.setXYZ(1,...ref.position.toArray());
+    motionLine.geometry.attributes.position.needsUpdate = true;
+    motionLine.geometry.computeBoundingSphere();
+  }
+
+  function showLabels() {
+    const pixelsPerMm = height*camera.zoom/(camera.top-camera.bottom);
+    const selected = pixelsPerMm>35 ? 1 : pixelsPerMm>8 ? 5 : pixelsPerMm>4 ? 10 : pixelsPerMm>1 ? 20 : 100;
+    const scale = el("scale-bar");
+    scale.firstElementChild.style.width = selected*pixelsPerMm+"px";
+    scale.lastElementChild.textContent = selected+" mm";
+    const occupied = [];
+    for (const {node,where,group,special} of labels.slice().sort((a,b)=>Number(b.special)-Number(a.special))) {
+      const p = where.clone().project(camera);
+      const x = (p.x*.5+.5)*width, y = (-p.y*.5+.5)*height;
+      const small = state.view==="pd" || state.view==="clearance";
+      const showDetail = state.view==="pd" || pixelsPerMm>8;
+      const relevant = group==="pd-detail" ? showDetail : state.view==="pd" ? false :
+        state.view==="arms" || state.view==="clearance" ? ["arms","axes"].includes(group) : true;
+      const labelWidth = Math.min(207,node.textContent.length*6.3+10);
+      const overflow = x-labelWidth/2<2 || x+labelWidth/2>width-2 || y<17 || y>height-5;
+      const obstructed = (!special && x<175 && y<47) || occupied.some(([xx,yy,ww])=>Math.abs(xx-x)<(ww+labelWidth)/2 && Math.abs(yy-y)<14);
+      node.hidden = !state.labels || !relevant || p.z < -1 || p.z > 1 || overflow || obstructed || (small && group==="axes");
+      if (!node.hidden) {
+        node.style.left = x+"px";
+        node.style.top = y+"px";
+        occupied.push([x,y,labelWidth]);
+      }
+    }
+  }
+
+  const observer = new ResizeObserver(resize);
+  observer.observe(host);
+  renderer.setAnimationLoop(()=>{
+    controls.update();
+    renderer.render(scene,camera);
+    showLabels();
+  });
+  return {view,update};
+}
+
+installControls();
+optics = makeScene();
+applyPreset("nominal");
+</script>
+</body>
+</html>
