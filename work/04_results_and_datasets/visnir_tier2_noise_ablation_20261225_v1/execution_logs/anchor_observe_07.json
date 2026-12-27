@@ -1,0 +1,20 @@
+{
+  "argv": [
+    "D:\\Users\\wuxianzhi\\anaconda3\\python.exe",
+    "-B",
+    "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu\\work\\02_analysis_code\\visnir_tier2_noise_ablation_20261225_v1\\worker.py",
+    "anchor",
+    "observe",
+    "7",
+    "8"
+  ],
+  "cwd": "D:\\激光干涉仪\\simulation\\Lumerical_simulation\\STACK_simu",
+  "started_utc": "2026-12-25T06:34:24.564710Z",
+  "expected_count": 24,
+  "source_sha256": "ca924239abe1b0c7a4adb55bbabc2d29533ba380f9d07acfaaa340a7418e20f8",
+  "exit_code": 0,
+  "executed_count": 24,
+  "skipped_count": 0,
+  "ended_utc": "2026-12-25T06:34:48.117920Z",
+  "log_sha256": "d7a843686c57cf49c6c244e5e8037b0b6f6ba07876a8a4a1b5ebfaf9856e9221"
+}

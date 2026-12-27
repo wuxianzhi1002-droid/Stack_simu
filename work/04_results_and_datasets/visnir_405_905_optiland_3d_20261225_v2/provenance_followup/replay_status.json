@@ -1,0 +1,30 @@
+{
+  "utc_start": "2026-12-27T01:51:07.074913+00:00",
+  "utc_end": "2026-12-27T02:17:49.117878+00:00",
+  "status": {
+    "m4": 0,
+    "5a_etalon_neg": 0,
+    "5a_etalon_pos": 0,
+    "m3": 0,
+    "m1": 0,
+    "m2": 0,
+    "spectral": 0,
+    "combiner": 0,
+    "4b_gate": 0,
+    "m5": 0,
+    "4b_projection": 0,
+    "5a_projection": 0,
+    "5a_air_pos": 0,
+    "5a_both_neg": 0,
+    "5a_both_pos": 0,
+    "5a_gate": 0,
+    "4b_thermal": 0,
+    "5a_air_neg": 0,
+    "contract": 0,
+    "redlines": 0,
+    "retry": 0,
+    "gates": 0,
+    "figures": 0,
+    "report": 0
+  }
+}

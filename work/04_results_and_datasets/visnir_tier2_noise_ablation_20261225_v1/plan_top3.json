@@ -1,0 +1,7298 @@
+{
+  "forward__top3__4b_K10__00": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__00",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "00",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__01": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__01",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "01",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__02": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__02",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "02",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__03": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__03",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "03",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__04": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__04",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "04",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__05": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__05",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "05",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__06": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__06",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "06",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__07": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__07",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "07",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__08": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__08",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "08",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__09": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__09",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "09",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__10": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__10",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "10",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__11": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__11",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "11",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__12": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__12",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "12",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__13": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__13",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "13",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__14": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__14",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "14",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__15": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__15",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "15",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__16": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__16",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "16",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__17": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__17",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "17",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__18": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__18",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "18",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__19": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__19",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "19",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__20": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__20",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "20",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__21": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__21",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "21",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__22": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__22",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "22",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__23": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__23",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "23",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__24": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__24",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "24",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__25": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__25",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "25",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__26": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__26",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "26",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__27": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__27",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "27",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__28": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__28",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "28",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__29": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__29",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "29",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__30": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__30",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "30",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__31": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__31",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "31",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__32": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__32",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "32",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__33": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__33",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "33",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__34": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__34",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "34",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__35": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__35",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "35",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__36": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__36",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "36",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__37": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__37",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "37",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__38": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__38",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "38",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__39": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__39",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "39",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__40": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__40",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "40",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__41": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__41",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "41",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__42": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__42",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "42",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__43": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__43",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "43",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__44": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__44",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "44",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__45": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__45",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "45",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__46": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__46",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "46",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__4b_K10__47": {
+    "spec": {
+      "key": "M1_T1_Tier1__4b_K10__47",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "47",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__00": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__00",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "00",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__01": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__01",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "01",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__02": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__02",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "02",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__03": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__03",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "03",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__04": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__04",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "04",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__05": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__05",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "05",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__06": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__06",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "06",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__07": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__07",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "07",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__08": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__08",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "08",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__09": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__09",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "09",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__10": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__10",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "10",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__11": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__11",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "11",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__12": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__12",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "12",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__13": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__13",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "13",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__14": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__14",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "14",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__15": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__15",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "15",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__16": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__16",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "16",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__17": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__17",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "17",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__18": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__18",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "18",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__19": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__19",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "19",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__20": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__20",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "20",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__21": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__21",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "21",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__22": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__22",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "22",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__23": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__23",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "23",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__24": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__24",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "24",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__25": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__25",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "25",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__26": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__26",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "26",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__27": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__27",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "27",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__28": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__28",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "28",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__29": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__29",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "29",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__30": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__30",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "30",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__31": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__31",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "31",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__32": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__32",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "32",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__33": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__33",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "33",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__34": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__34",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "34",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__35": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__35",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "35",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__36": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__36",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "36",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__37": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__37",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "37",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__38": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__38",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "38",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__39": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__39",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "39",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__40": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__40",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "40",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__41": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__41",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "41",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__42": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__42",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "42",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__43": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__43",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "43",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__44": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__44",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "44",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__45": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__45",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "45",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__46": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__46",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "46",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "forward__top3__5a_K8_margin__47": {
+    "spec": {
+      "key": "M1_T1_Tier1__5a_K8_margin__47",
+      "batch": "stageb",
+      "module": "M1_Track1_Tier1",
+      "tier_name": "Tier1_typical",
+      "env_group": "M1_Tier1",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "47",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "forward",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 0
+  },
+  "reverse__top3__4b_K10__00": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__00",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "00",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__01": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__01",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "01",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__02": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__02",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "02",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__03": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__03",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "03",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__04": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__04",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "04",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__05": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__05",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "05",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__06": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__06",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "06",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__07": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__07",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "07",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__08": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__08",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "08",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__09": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__09",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "09",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__10": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__10",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "10",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__11": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__11",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "11",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__12": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__12",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "12",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__13": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__13",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "13",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__14": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__14",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "14",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__15": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__15",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "15",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__16": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__16",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "16",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__17": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__17",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "17",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__18": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__18",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "18",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__19": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__19",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "19",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__20": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__20",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "20",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__21": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__21",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "21",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__22": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__22",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "22",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__23": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__23",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "23",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__24": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__24",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "24",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__25": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__25",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "25",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__26": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__26",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "26",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__27": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__27",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "27",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__28": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__28",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "28",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__29": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__29",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "29",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__30": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__30",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "30",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__31": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__31",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "31",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__32": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__32",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "32",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__33": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__33",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "33",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__34": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__34",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "34",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__35": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__35",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "35",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__36": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__36",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "36",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__37": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__37",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "37",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__38": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__38",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "38",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__39": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__39",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "39",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__40": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__40",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "40",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__41": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__41",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "41",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__42": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__42",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "42",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__43": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__43",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "43",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__44": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__44",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "44",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__45": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__45",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "45",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__46": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__46",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "46",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__4b_K10__47": {
+    "spec": {
+      "key": "M2_T1_Tier2__4b_K10__47",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "4b",
+      "design_key": "4b_K10",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "47",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__00": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__00",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "00",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__01": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__01",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "01",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__02": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__02",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "02",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__03": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__03",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "03",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__04": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__04",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "04",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__05": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__05",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "05",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__06": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__06",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "06",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__07": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__07",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "07",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__08": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__08",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "08",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__09": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__09",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "09",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__10": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__10",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "10",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__11": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__11",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "11",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__12": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__12",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "12",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__13": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__13",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "13",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__14": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__14",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "14",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__15": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__15",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "15",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__16": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__16",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "16",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__17": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__17",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "17",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__18": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__18",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "18",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__19": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__19",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "19",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__20": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__20",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "20",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__21": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__21",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "21",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__22": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__22",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "22",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__23": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__23",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "23",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__24": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__24",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "24",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__25": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__25",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "25",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__26": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__26",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "26",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__27": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__27",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "27",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__28": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__28",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "28",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__29": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__29",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "29",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__30": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__30",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "30",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__31": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__31",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "31",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__32": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__32",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "32",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__33": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__33",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "33",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__34": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__34",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "34",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__35": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__35",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "35",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__36": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__36",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "36",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__37": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__37",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "37",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__38": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__38",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "38",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__39": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__39",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "39",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__40": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__40",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "40",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__41": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__41",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "41",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__42": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__42",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "42",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__43": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__43",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "43",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__44": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__44",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "44",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__45": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__45",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "45",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__46": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__46",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "46",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  },
+  "reverse__top3__5a_K8_margin__47": {
+    "spec": {
+      "key": "M2_T1_Tier2__5a_K8_margin__47",
+      "batch": "stageb",
+      "module": "M2_Track1_Tier2",
+      "tier_name": "Tier2_joint_stress",
+      "env_group": "M2_Tier2",
+      "track": "track1_irradiance_exposure",
+      "route": "5a",
+      "design_key": "5a_K8_margin",
+      "source_4b": "EQ99X_LDLS",
+      "frontend_5a": "FS",
+      "specimen_id": "47",
+      "protocols": [
+        "A01",
+        "P2p0"
+      ],
+      "wave_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ]
+    },
+    "direction": "reverse",
+    "group": "top3",
+    "factors": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "base_tier": 1
+  }
+}

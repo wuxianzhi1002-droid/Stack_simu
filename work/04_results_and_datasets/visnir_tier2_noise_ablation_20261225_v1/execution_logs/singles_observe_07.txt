@@ -1,0 +1,25 @@
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+12/264 forward__F07_PZT__4b_K10__08
+24/264 forward__F04_D1__4b_K10__17
+36/264 forward__F02_E2__4b_K10__26
+48/264 forward__F09_WlDrift__4b_K10__34
+60/264 forward__F06_RF__4b_K10__43
+72/264 forward__F03b_B3_3ppm_common__5a_K8_margin__04
+84/264 forward__F01_B1b__5a_K8_margin__13
+96/264 forward__F08_Lamp__5a_K8_margin__21
+108/264 forward__F05_B2__5a_K8_margin__30
+120/264 forward__F03_B3_full__5a_K8_margin__39
+132/264 forward__F10_Speckle__5a_K8_margin__47
+144/264 reverse__F07_PZT__4b_K10__08
+156/264 reverse__F04_D1__4b_K10__17
+168/264 reverse__F02_E2__4b_K10__26
+180/264 reverse__F09_WlDrift__4b_K10__34
+192/264 reverse__F06_RF__4b_K10__43
+204/264 reverse__F03b_B3_3ppm_common__5a_K8_margin__04
+216/264 reverse__F01_B1b__5a_K8_margin__13
+228/264 reverse__F08_Lamp__5a_K8_margin__21
+240/264 reverse__F05_B2__5a_K8_margin__30
+252/264 reverse__F03_B3_full__5a_K8_margin__39
+264/264 reverse__F10_Speckle__5a_K8_margin__47
+executed_count=264 skipped_count=0

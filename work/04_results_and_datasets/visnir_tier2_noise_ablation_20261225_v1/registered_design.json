@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-12-25T06:34:22.032167Z",
+  "factor_order": [
+    "F01_B1b",
+    "F02_E2",
+    "F03_B3_full",
+    "F03b_B3_3ppm_common",
+    "F04_D1",
+    "F05_B2",
+    "F06_RF",
+    "F07_PZT",
+    "F08_Lamp",
+    "F09_WlDrift",
+    "F10_Speckle"
+  ],
+  "ten_factors": [
+    "F01_B1b",
+    "F02_E2",
+    "F03_B3_full",
+    "F04_D1",
+    "F05_B2",
+    "F06_RF",
+    "F07_PZT",
+    "F08_Lamp",
+    "F09_WlDrift",
+    "F10_Speckle"
+  ],
+  "factor_field_map": {
+    "F01_B1b": [
+      "膜层折射率与消光系数",
+      [
+        "b1b_tier"
+      ]
+    ],
+    "F02_E2": [
+      "参考臂反射损失",
+      [
+        "e2_tier"
+      ]
+    ],
+    "F03_B3_full": [
+      "空气折射率全变化",
+      [
+        "b3_tier",
+        "b3_mode"
+      ]
+    ],
+    "F03b_B3_3ppm_common": [
+      "空气折射率三百万分率共模",
+      [
+        "b3_tier",
+        "b3_mode"
+      ]
+    ],
+    "F04_D1": [
+      "五区取样位置偏移",
+      [
+        "d1_tier"
+      ]
+    ],
+    "F05_B2": [
+      "腔长与倾角振动漂移",
+      [
+        "b2_tier"
+      ]
+    ],
+    "F06_RF": [
+      "窗口温度与厚度变化",
+      [
+        "rf_delta_T_K_max",
+        "rf_delta_d_nm_max"
+      ]
+    ],
+    "F07_PZT": [
+      "压电步进误差",
+      [
+        "pzt_scale_err",
+        "pzt_jitter_nm",
+        "pzt_hyst_rel",
+        "pzt_creep_nm"
+      ]
+    ],
+    "F08_Lamp": [
+      "光源强度波动",
+      [
+        "lamp_fluct_rms"
+      ]
+    ],
+    "F09_WlDrift": [
+      "波长漂移",
+      [
+        "wl_drift_pm"
+      ]
+    ],
+    "F10_Speckle": [
+      "散斑",
+      [
+        "speckle_pct"
+      ]
+    ]
+  },
+  "rank_rule": "Signed count: forward baseline minus changed, reverse changed minus baseline, descending; tie by registered factor order.",
+  "top3_rule": "Use each route's unprioritized forward Top 3 for both directions and both prior fits; exclude F03b from all Top 3 lists.",
+  "dominant_rule": "Priority execution, saturation, missing channel, demodulation, track mismatch, PSD, TRF rejection or fallback, fringe jump; otherwise largest threshold-normalized exceedance among failed center/5ROI/film/tilt with ties resolved in that order.",
+  "pairing": "Original direction-specific environment, observation and solver tags reused per specimen and route.",
+  "thresholds": {
+    "abs_L0_nm_lt": 1,
+    "max_tilt_deg_lt": 0.002,
+    "max_5roi_nm_le": 2.5,
+    "max_film_abs_nm_lt": 5,
+    "fringe_jump_abs_L0_nm_gt": 100
+  },
+  "seeds": {
+    "truth": 2026122201,
+    "observation": 2026122202,
+    "solver": 2026122203
+  }
+}

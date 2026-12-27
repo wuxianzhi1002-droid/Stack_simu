@@ -1,0 +1,7 @@
+{
+  "delta_air_K": 0.027,
+  "delta_etalon_K": -0.039,
+  "max_abs_diff": 5.551115123125783e-16,
+  "time_rowwise_s": 8.017963099991903,
+  "time_shared_s": 1.4829539000056684
+}

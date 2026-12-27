@@ -1,0 +1,78 @@
+{
+  "route": "5a",
+  "degeneration_max_abs": 5.776628133126712e-15,
+  "degeneration_pass": true,
+  "closure_metrics": {
+    "center_nm": 0.0,
+    "max_tilt_deg": 5.843208449087839e-16,
+    "film_nm": 9.237055564881302e-14,
+    "five_roi_nm": 2.549580657923356e-12,
+    "ref_arm_nm": 1.0758964131741418e-15,
+    "signed_L0_nm": 0.0,
+    "signed_film_nm": [
+      -9.237055564881302e-14,
+      5.5067062021407764e-14,
+      2.842170943040401e-14,
+      -7.105427357601002e-15
+    ]
+  },
+  "closure_starts": [
+    {
+      "start": [
+        100.005,
+        2e-05,
+        -2e-05,
+        33.0,
+        8.0,
+        44.0,
+        36.0,
+        0.003
+      ],
+      "fit": [
+        100.0,
+        1.9638596160506988e-16,
+        5.843208449087839e-16,
+        29.999999999999908,
+        10.000000000000055,
+        40.00000000000003,
+        39.99999999999999,
+        1.075896413174142e-18
+      ],
+      "res_rms": 3.841664719727635e-14,
+      "status": 3,
+      "accepted": true,
+      "nfev": 9,
+      "optimality": 3.095780058518776e-08
+    },
+    {
+      "start": [
+        99.99,
+        -4e-05,
+        3e-05,
+        28.0,
+        12.0,
+        39.0,
+        45.0,
+        -0.006
+      ],
+      "fit": [
+        100.0,
+        -3.3011437185916323e-16,
+        -1.116244292566089e-15,
+        30.000000000000014,
+        9.999999999999913,
+        40.000000000000064,
+        39.99999999999999,
+        9.509337238183842e-18
+      ],
+      "res_rms": 4.401638075551419e-14,
+      "status": 3,
+      "accepted": true,
+      "nfev": 9,
+      "optimality": 3.4761799819215276e-08
+    }
+  ],
+  "closure_pass": true,
+  "calibration": "Stage B M1 Track1 Tier1 specimen 00 public observation cross_cal_e and sigma_r",
+  "nominal_forward": "4b uses all five physical LSFs; 5a uses Stage B five-mode laser spectrum"
+}

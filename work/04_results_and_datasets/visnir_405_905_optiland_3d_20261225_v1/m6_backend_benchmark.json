@@ -1,0 +1,47 @@
+{
+  "host_platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 158 Stepping 13, GenuineIntel",
+  "optiland_version": "0.6.1",
+  "optiland_available_backends": [
+    "numpy"
+  ],
+  "torch_available": false,
+  "torch_version": null,
+  "cuda_available": false,
+  "cuda_device": null,
+  "note": "Local machine has no PyTorch/CUDA installed; honest CPU NumPy benchmark recorded with zero remote GPU usage.",
+  "benchmarks": [
+    {
+      "backend": "numpy_cpu",
+      "n_rays_total": 1000,
+      "median_ms": 18.596200039610267,
+      "min_ms": 18.205600092187524,
+      "max_ms": 19.115400034934282,
+      "throughput_mrays_per_s": 0.05377442691893939
+    },
+    {
+      "backend": "numpy_cpu",
+      "n_rays_total": 10000,
+      "median_ms": 51.043199840933084,
+      "min_ms": 48.85470005683601,
+      "max_ms": 55.489900056272745,
+      "throughput_mrays_per_s": 0.19591248258657754
+    },
+    {
+      "backend": "numpy_cpu",
+      "n_rays_total": 60000,
+      "median_ms": 322.75579986162484,
+      "min_ms": 306.48350017145276,
+      "max_ms": 330.49349999055266,
+      "throughput_mrays_per_s": 0.18589906060781497
+    },
+    {
+      "backend": "numpy_cpu",
+      "n_rays_total": 100000,
+      "median_ms": 580.4284999612719,
+      "min_ms": 550.4908999428153,
+      "max_ms": 589.8580001667142,
+      "throughput_mrays_per_s": 0.17228650903026355
+    }
+  ]
+}

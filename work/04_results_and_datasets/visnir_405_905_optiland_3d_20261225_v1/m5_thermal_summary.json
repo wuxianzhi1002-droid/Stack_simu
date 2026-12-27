@@ -1,0 +1,72 @@
+{
+  "K10_4b_406_898nm": {
+    "wavelengths_nm": [
+      406.0,
+      409.0,
+      414.0,
+      464.0,
+      475.0,
+      659.0,
+      670.0,
+      890.0,
+      894.0,
+      898.0
+    ],
+    "jacobian_rank": 8,
+    "jacobian_step_rel_diff": 2.752400475195727e-07,
+    "disp_residual_max_nm_per_K": 3.7082084246988813,
+    "disp_residual_std_nm_per_K": 2.8415847623392287,
+    "gap_err_nm_per_K": 3.245148431838527,
+    "max_film_err_nm_per_K": 13.591068289423683,
+    "extra_dz_nm_per_K": 0.8107422826188045,
+    "redline_dT_K_for_0p5nm_film": 0.03678886672868024,
+    "redline_dT_K_for_1p0nm_gap": 0.30815231444851154,
+    "redline_dT_K_strict": 0.03678886672868024
+  },
+  "K8_5a_413_905nm": {
+    "wavelengths_nm": [
+      413.0,
+      445.0,
+      488.0,
+      515.0,
+      638.0,
+      685.0,
+      808.0,
+      905.0
+    ],
+    "jacobian_rank": 8,
+    "jacobian_step_rel_diff": 2.1190193482057904e-07,
+    "disp_residual_max_nm_per_K": 3.7679501377209164,
+    "disp_residual_std_nm_per_K": 2.290211524693898,
+    "gap_err_nm_per_K": 4.661849300895449,
+    "max_film_err_nm_per_K": 14.91831951554146,
+    "extra_dz_nm_per_K": 0.416501930792003,
+    "redline_dT_K_for_0p5nm_film": 0.03351583933291648,
+    "redline_dT_K_for_1p0nm_gap": 0.2145071484416967,
+    "redline_dT_K_strict": 0.03351583933291648
+  },
+  "v5_ctrl_250_600nm": {
+    "wavelengths_nm": [
+      289.0,
+      298.0,
+      302.0,
+      362.0,
+      364.0,
+      368.0,
+      473.0,
+      488.0,
+      532.0,
+      597.0
+    ],
+    "jacobian_rank": 8,
+    "jacobian_step_rel_diff": 4.7513003611974364e-07,
+    "disp_residual_max_nm_per_K": 8.217985684005654,
+    "disp_residual_std_nm_per_K": 5.260231831712051,
+    "gap_err_nm_per_K": 0.42789259311507166,
+    "max_film_err_nm_per_K": 11.212582471665211,
+    "extra_dz_nm_per_K": 2.327697654492566,
+    "redline_dT_K_for_0p5nm_film": 0.04459276007677326,
+    "redline_dT_K_for_1p0nm_gap": 2.3370350786396377,
+    "redline_dT_K_strict": 0.04459276007677326
+  }
+}

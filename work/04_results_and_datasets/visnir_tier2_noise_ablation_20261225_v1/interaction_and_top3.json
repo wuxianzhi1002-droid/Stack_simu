@@ -1,0 +1,178 @@
+{
+  "top3_selected": {
+    "4b": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "5a": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ]
+  },
+  "effects": [
+    {
+      "route": "4b",
+      "prior": "A01",
+      "tier1_pass": 46,
+      "tier2_pass": 25,
+      "joint_loss_count": 21,
+      "joint_loss_pp": 43.75,
+      "joint_loss_bootstrap95_pp": [
+        31.25,
+        56.25
+      ],
+      "ten_forward_sum_count": 15,
+      "ten_forward_sum_pp": 31.25,
+      "ten_forward_sum_bootstrap95_pp": [
+        8.333333333333332,
+        54.166666666666664
+      ],
+      "nonadditive_residual_count": 6,
+      "nonadditive_residual_pp": 12.5,
+      "nonadditive_residual_bootstrap95_pp": [
+        -10.416666666666668,
+        35.41666666666667
+      ],
+      "top3_forward_pass": 29,
+      "top3_forward_loss_pp": 35.41666666666667,
+      "top3_explanation_pct": 80.95238095238095,
+      "top3_explanation_bootstrap95_pct": [
+        50.0,
+        123.52941176470588
+      ],
+      "top3_reverse_pass": 41,
+      "top3_reverse_gain_pp": 33.33333333333333,
+      "top3_recovery_pct": 76.19047619047619,
+      "top3_recovery_bootstrap95_pct": [
+        53.84615384615385,
+        100.0
+      ],
+      "ratio_bootstrap_n_positive_denominator": 10000
+    },
+    {
+      "route": "4b",
+      "prior": "P2p0",
+      "tier1_pass": 48,
+      "tier2_pass": 38,
+      "joint_loss_count": 10,
+      "joint_loss_pp": 20.833333333333336,
+      "joint_loss_bootstrap95_pp": [
+        10.416666666666668,
+        31.25
+      ],
+      "ten_forward_sum_count": 8,
+      "ten_forward_sum_pp": 16.666666666666664,
+      "ten_forward_sum_bootstrap95_pp": [
+        6.25,
+        29.166666666666668
+      ],
+      "nonadditive_residual_count": 2,
+      "nonadditive_residual_pp": 4.166666666666666,
+      "nonadditive_residual_bootstrap95_pp": [
+        -10.416666666666668,
+        18.75
+      ],
+      "top3_forward_pass": 43,
+      "top3_forward_loss_pp": 10.416666666666668,
+      "top3_explanation_pct": 50.0,
+      "top3_explanation_bootstrap95_pct": [
+        14.261904761904782,
+        120.0
+      ],
+      "top3_reverse_pass": 41,
+      "top3_reverse_gain_pp": 6.25,
+      "top3_recovery_pct": 30.0,
+      "top3_recovery_bootstrap95_pct": [
+        -37.5,
+        70.0
+      ],
+      "ratio_bootstrap_n_positive_denominator": 10000
+    },
+    {
+      "route": "5a",
+      "prior": "A01",
+      "tier1_pass": 46,
+      "tier2_pass": 15,
+      "joint_loss_count": 31,
+      "joint_loss_pp": 64.58333333333334,
+      "joint_loss_bootstrap95_pp": [
+        50.0,
+        79.16666666666666
+      ],
+      "ten_forward_sum_count": 48,
+      "ten_forward_sum_pp": 100.0,
+      "ten_forward_sum_bootstrap95_pp": [
+        60.416666666666664,
+        143.75
+      ],
+      "nonadditive_residual_count": -17,
+      "nonadditive_residual_pp": -35.41666666666667,
+      "nonadditive_residual_bootstrap95_pp": [
+        -81.25,
+        4.166666666666666
+      ],
+      "top3_forward_pass": 23,
+      "top3_forward_loss_pp": 47.91666666666667,
+      "top3_explanation_pct": 74.19354838709677,
+      "top3_explanation_bootstrap95_pct": [
+        48.83579126488939,
+        107.40740740740742
+      ],
+      "top3_reverse_pass": 27,
+      "top3_reverse_gain_pp": 25.0,
+      "top3_recovery_pct": 38.70967741935484,
+      "top3_recovery_bootstrap95_pct": [
+        20.0,
+        57.14285714285714
+      ],
+      "ratio_bootstrap_n_positive_denominator": 10000
+    },
+    {
+      "route": "5a",
+      "prior": "P2p0",
+      "tier1_pass": 48,
+      "tier2_pass": 32,
+      "joint_loss_count": 16,
+      "joint_loss_pp": 33.33333333333333,
+      "joint_loss_bootstrap95_pp": [
+        20.833333333333336,
+        47.91666666666667
+      ],
+      "ten_forward_sum_count": 24,
+      "ten_forward_sum_pp": 50.0,
+      "ten_forward_sum_bootstrap95_pp": [
+        27.031250000000046,
+        81.25
+      ],
+      "nonadditive_residual_count": -8,
+      "nonadditive_residual_pp": -16.666666666666664,
+      "nonadditive_residual_bootstrap95_pp": [
+        -52.083333333333336,
+        12.5
+      ],
+      "top3_forward_pass": 32,
+      "top3_forward_loss_pp": 33.33333333333333,
+      "top3_explanation_pct": 100.0,
+      "top3_explanation_bootstrap95_pct": [
+        59.09090909090909,
+        169.23076923076923
+      ],
+      "top3_reverse_pass": 38,
+      "top3_reverse_gain_pp": 12.5,
+      "top3_recovery_pct": 37.5,
+      "top3_recovery_bootstrap95_pct": [
+        0.0,
+        66.66666666666666
+      ],
+      "ratio_bootstrap_n_positive_denominator": 10000
+    }
+  ],
+  "bootstrap": {
+    "n": 10000,
+    "seed": 2026122299,
+    "method": "paired percentile, stratified by specimen"
+  },
+  "dominant_rule": "Priority execution, saturation, missing channel, demodulation, track mismatch, PSD, TRF rejection or fallback, fringe jump; otherwise largest threshold-normalized exceedance among failed center/5ROI/film/tilt with ties resolved in that order."
+}

@@ -1,0 +1,235 @@
+{
+  "truth_commitment": {
+    "created_utc": "2026-12-23T05:20:01.764567Z",
+    "stage": "PROCESS_1_PRE_OBSERVATION_TRUTH_COMMITMENT",
+    "contains_truth_values": false,
+    "code_and_inputs_freeze_sha256": "99fc3d43b9f8cb91841fd5b2a78e5a76f7215cae84daa68142735a180c62714d",
+    "final_python_sha256": {
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/build_inputs_and_protocol.py": "c3175c8a54fe73f1e267b8053245cdf9e02267628c7cf8a3ce73b608fc5b4b48",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/csv_response_kernel.py": "47d5507b904be5783d9bc83456a7476a935286263d5fa347aa56d5f36fd82d2c",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/G_replay.py": "bc88f4f22075067181ac45fa08bb400ef37257aa1b6d0118b327b1649303c9b5",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/gen_truth_vault.py": "3eedf44cab51737c7dc2f263c3ab96d9676fcd81ddf23c8f4912622e27d3fef3",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/observe_stage_b.py": "7c54e32e02bdc1d1d54540671245c22a82d22ce77759292020fc28544cb940b2",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/render_figures_and_manifest.py": "99574ee9ed2c1f651552170ea92905dc092617a3bb1fae0b162690978bca8e2a",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/run_clean.py": "99e44cb2c4d7f691bf8da89c7cfec69c882d22234d3c311f0f5541f4f3c5c6e8",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/score_stage_b.py": "e7440a5b8dfe5a8fe1964011160983fb9bf3fe8f27415eacb55e2670851e6b27",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/solve_stage_b.py": "52f7d6f53082e0ca6cdeddf8eeee089eb846756f98702a4dff0cc3158131d702",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/stage_b_config.py": "c38d12517c9f9ed20046cec20d8834891af5c7d3519f284256fb732e7af60eb8",
+      "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/verify_and_report.py": "dc42ca4eb892609e2451a9477bb676ca8cd7367f1e7f90a15556c6b12e584113"
+    },
+    "source_sha256": "66f9d583c3e1281accf0eb81c68b9c8ed2eee8fa0b6822a3776c61a7dc83ef01",
+    "protocol_sha256": "e9274b5b72c2414e57002b42101434bfc4761d3f788e54592b5aa47c5996b8f3",
+    "inputs_manifest_sha256": "4460418e4c03190ccb8a5375354e520cf170a99f07fc1737518f596b467547a4",
+    "pre_snapshot_sha256": "24427df85efad5af18d0a0f691ec954c3c4b912595b8677376a8ec485585f088",
+    "master_seed_commitment_sha256": "d35bb11143bca822aee5253e62f8aee6b04d499a0e8e752254552bf0c1715129",
+    "n_tier0": 8,
+    "n_stage_b": 48,
+    "strata_by_id_public": {
+      "00": "nominal_interior",
+      "01": "nominal_interior",
+      "02": "nominal_interior",
+      "03": "nominal_interior",
+      "04": "nominal_interior",
+      "05": "nominal_interior",
+      "06": "nominal_interior",
+      "07": "nominal_interior",
+      "08": "nominal_interior",
+      "09": "nominal_interior",
+      "10": "nominal_interior",
+      "11": "nominal_interior",
+      "12": "nominal_interior",
+      "13": "nominal_interior",
+      "14": "nominal_interior",
+      "15": "nominal_interior",
+      "16": "near_gap_and_film_boundary",
+      "17": "near_gap_and_film_boundary",
+      "18": "near_gap_and_film_boundary",
+      "19": "near_gap_and_film_boundary",
+      "20": "near_gap_and_film_boundary",
+      "21": "near_gap_and_film_boundary",
+      "22": "near_gap_and_film_boundary",
+      "23": "near_gap_and_film_boundary",
+      "24": "near_gap_and_film_boundary",
+      "25": "near_gap_and_film_boundary",
+      "26": "near_gap_and_film_boundary",
+      "27": "near_gap_and_film_boundary",
+      "28": "large_tilt_and_arm_stress",
+      "29": "large_tilt_and_arm_stress",
+      "30": "large_tilt_and_arm_stress",
+      "31": "large_tilt_and_arm_stress",
+      "32": "large_tilt_and_arm_stress",
+      "33": "large_tilt_and_arm_stress",
+      "34": "large_tilt_and_arm_stress",
+      "35": "large_tilt_and_arm_stress",
+      "36": "large_tilt_and_arm_stress",
+      "37": "large_tilt_and_arm_stress",
+      "38": "recipe_weak_and_strong_extremes",
+      "39": "recipe_weak_and_strong_extremes",
+      "40": "recipe_weak_and_strong_extremes",
+      "41": "recipe_weak_and_strong_extremes",
+      "42": "recipe_weak_and_strong_extremes",
+      "43": "recipe_weak_and_strong_extremes",
+      "44": "recipe_weak_and_strong_extremes",
+      "45": "recipe_weak_and_strong_extremes",
+      "46": "recipe_weak_and_strong_extremes",
+      "47": "recipe_weak_and_strong_extremes"
+    },
+    "preregistered_n24_ids": [
+      "00",
+      "02",
+      "04",
+      "06",
+      "08",
+      "10",
+      "12",
+      "14",
+      "16",
+      "18",
+      "20",
+      "22",
+      "24",
+      "26",
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38",
+      "40",
+      "42",
+      "44",
+      "46"
+    ],
+    "tier0_specimens_n8_path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/private_truth_vault/tier0_specimens_n8.json",
+    "tier0_specimens_n8_sha256": "fa1f7d6392227684f37be705e5bc12d85dab566f556895d76063299f78cb0d52",
+    "truth_specimens_n48_path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/private_truth_vault/truth_specimens_n48.json",
+    "truth_specimens_n48_sha256": "d7ce5f1295d875d879d0c361ff8a21ce7b52de570c9989c85e21720fded23001",
+    "prior_p2p0_sealed_path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/private_truth_vault/prior_p2p0_sealed.json",
+    "prior_p2p0_sealed_sha256": "2a91d87d8bcd51c8cad0e3eee1b0f55190583367426b16804c3cf0b62a7b4061",
+    "blind_prior_p2p0_public_path": "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/blind_prior_p2p0_public.json",
+    "blind_prior_p2p0_public_sha256": "751edefaf8d98ccd4914f8938432a61db150c1a259c840ffcd5094e4f7451cc4",
+    "commitment_sha256": "e4fb3817287b3f75cb9b6e80a0acbcfc39d1ef83306275abc76d19b26f6d5fda"
+  },
+  "rng_substreams": [
+    "process_specimen_geometry_and_films",
+    "independent_prior_calibration_center",
+    "B1b_film_nk",
+    "E2_reflectance_loss",
+    "B3_air_index",
+    "D1_roi_alignment",
+    "B2_vibration_and_drift",
+    "RF_window_temperature",
+    "wavelength_common_and_scale",
+    "wavelength_channel_independent",
+    "PZT_step_trajectory",
+    "speckle_static_and_dynamic",
+    "photon_shot_noise",
+    "detector_readout_and_TIA_ADC",
+    "solver_blind_initialization"
+  ],
+  "cholesky_shapes": {
+    "4b__broadband__10": [
+      300,
+      300
+    ],
+    "4b__broadband__8": [
+      240,
+      240
+    ],
+    "5a__FS__8": [
+      160,
+      160
+    ],
+    "5a__F1__8": [
+      160,
+      160
+    ],
+    "5a__F3__8": [
+      160,
+      160
+    ],
+    "5a__F4__8": [
+      160,
+      160
+    ]
+  },
+  "calibration_csv_sha256": {
+    "calibration_4b_lsf_table.csv": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+    "calibration_5a_spectrum_table.csv": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+    "calibration_5a_extinction_matrix.csv": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+    "calibration_coating_table.csv": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+    "filter_405nm_od5_table.csv": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a"
+  },
+  "speckle_factors_sha256": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+  "levels": {
+    "B1b": [
+      [
+        0.005,
+        0.0001
+      ],
+      [
+        0.01,
+        0.0003
+      ],
+      [
+        0.05,
+        0.001
+      ]
+    ],
+    "E2": [
+      0.002,
+      0.005,
+      0.015
+    ],
+    "B3": [
+      1.0,
+      3.0,
+      10.0
+    ],
+    "D1": [
+      [
+        1.0,
+        0.001,
+        0.1
+      ],
+      [
+        3.0,
+        0.003,
+        0.3
+      ],
+      [
+        10.0,
+        0.01,
+        1.0
+      ]
+    ],
+    "B2a": [
+      [
+        0.2,
+        0.1
+      ],
+      [
+        0.5,
+        0.3
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "B2b": [
+      [
+        0.0002,
+        0.0001
+      ],
+      [
+        0.0005,
+        0.0003
+      ],
+      [
+        0.002,
+        0.001
+      ]
+    ]
+  }
+}

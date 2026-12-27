@@ -1,0 +1,26 @@
+{
+  "max_pol_orth_trans_err": 1.9695356456850277e-13,
+  "max_ledger_remult_rel_err": 0.0,
+  "pol_and_ledger_passed_lt_1e12": true,
+  "min_pol_overlap_all": 1.0000000000000218,
+  "eta_illum_kohler_pre_bs_ag_range": [
+    0.4562731279524252,
+    0.5600880361011228
+  ],
+  "eta_illum_wafer_pre_flt_ag_range": [
+    0.20625596316935454,
+    0.2590767588745912
+  ],
+  "ratio_eta_illum_kohler_vs_0p141_mean": 3.7619564779853607,
+  "ratio_eta_illum_wafer_vs_0p141_mean": 1.729841041033563,
+  "return_trans_diel_ag_range": [
+    0.39088495533138323,
+    0.44537730474332404
+  ],
+  "ratio_return_diel_vs_0p306_mean": 1.403147166443806,
+  "ratio_return_metal_vs_0p306_mean": 1.1258860880857071,
+  "slit_coupling_direct_200um_ar": 0.12584349193186795,
+  "ratio_slit_direct_vs_0p35": 0.3595528340910513,
+  "slit_coupling_anamorphic_50um_ar": 0.4904271244966093,
+  "ratio_slit_anamorphic_vs_0p35": 1.4012203557045981
+}

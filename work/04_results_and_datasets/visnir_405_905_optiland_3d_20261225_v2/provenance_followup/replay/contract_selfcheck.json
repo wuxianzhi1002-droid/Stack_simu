@@ -1,0 +1,9 @@
+{
+  "key_count": 55,
+  "lsf_density_max_area_error": 2.220446049250313e-16,
+  "max_raw_sum": 0.2284292124160378,
+  "max_filtered_sum": 2.456274346494302e-06,
+  "spectrometer_same_window_and_alignment": true,
+  "route_closure_passed": true,
+  "pmma_redline_records_per_route": 48
+}

@@ -1,0 +1,199 @@
+{
+  "deliverable_id": "visnir_405_905_optiland_3d_20261225_v1",
+  "sealed_utc": "2026-12-25T09:16:51.781599+00:00",
+  "excludes": [
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/manifest_sha256.json"
+  ],
+  "file_count": 47,
+  "pycache_count": 0,
+  "files": {
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/config_and_base.py": {
+      "sha256": "6d15b8fee226bee41f660b6f62363795642f758d7f7c935443b7880ef62ea3f9",
+      "size_bytes": 8673
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/host_optiland_3d.py": {
+      "sha256": "d18945999a712e0286759da4ecdc7850c9741c192e47de3ba583eca6b17152bb",
+      "size_bytes": 28641
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/laser_combiner_3d.py": {
+      "sha256": "c283d7d0a7a282b4bdabac085081bcebd13d922f46330160614343cf80f10678",
+      "size_bytes": 12984
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/make_figures.py": {
+      "sha256": "aee325b72d9848c32774f7e423b7f5f6c61faa95e8dcdb312fb1db9019a2f5e7",
+      "size_bytes": 25050
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/REPRODUCE.md": {
+      "sha256": "211526872ea97e7666af8fc3698d94c2c4ba1f7d1ae691667a8760aea0c3b5f1",
+      "size_bytes": 5544
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/run_m1_m2_m3.py": {
+      "sha256": "ee138d9cd8262b7e9b2434a9f51faf1d01a0315c9b96d56f834dce25f6c3c36c",
+      "size_bytes": 46497
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/run_m4_m5_m6.py": {
+      "sha256": "99b196a766515737bc64d334a9baab958f5a724b74d73b001800f6ccd9074d80",
+      "size_bytes": 46802
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/seal_and_audit.py": {
+      "sha256": "638c98a63bb4a5f6f8c38d782a3d79d49a852c9cfab388cc18f4536be9876b61",
+      "size_bytes": 6788
+    },
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v1/spectrometer_3d.py": {
+      "sha256": "0760b0493e1d63075f3e6ec35637fa5dc21cc7a6d84ac247531a0198359769b2",
+      "size_bytes": 32681
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/audit_summary.json": {
+      "sha256": "99231f7ade35176f0aa8d2b6ecb5445f37085e9853b819694b9baf5e4e32c394",
+      "size_bytes": 21117
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/figures/fig1_405_905_layout_and_clearance.png": {
+      "sha256": "e5151824853013e1f2d92c9b0ee6f7a71577bc8478a29ec68abaea866e102a12",
+      "size_bytes": 484211
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/figures/fig2_wideband_rms_and_flux_compare.png": {
+      "sha256": "a1f090c41d4ba143beadb7e887ca39d082041360dd8cb78bfeb2d1183465c834",
+      "size_bytes": 487059
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/figures/fig3_grating_dispersion_and_second_order.png": {
+      "sha256": "5259ee2fe9461ed46360557009f0f498cc10a064b97654db8ce8d2c6f562bef2",
+      "size_bytes": 652860
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/figures/fig4_tolerance_p95_diffraction_crosstalk.png": {
+      "sha256": "5ec78ff3866fa41a6d0a34e3cfd1d45c7500a06ad6a3e18ca9a381b807f93393",
+      "size_bytes": 506594
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/figures/fig5_ghost_thermal_and_pzt_tip_tilt.png": {
+      "sha256": "6b32dcd31828db72b7102169dce070e5232e1692bc60e0551cc20b898d75a1b7",
+      "size_bytes": 638269
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/frozen_input_hashes.json": {
+      "sha256": "b9f5dfa6fd31d90fcd4ef5b05e0a76129ebdb58e1e2656e32e68e19ca034d6e1",
+      "size_bytes": 86788
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_crosscheck_unfolded_vs_physical.csv": {
+      "sha256": "fb8703bac21e9201263a6c4182039dc4df42d72bd03a5fb50726ff8467b6d9a4",
+      "size_bytes": 4188
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_extended_nominal.csv": {
+      "sha256": "14131535df895ac6877e406e03d7dbdb08dda0bb1e309e373d33604e170592c0",
+      "size_bytes": 13362
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_filter_aoi_audit.json": {
+      "sha256": "8b147d1fe430ffbbb57900a1945f1cb4c9ab20eaa2238d3c85ab9ecda3e10663",
+      "size_bytes": 15141
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_imaging_convergence.csv": {
+      "sha256": "e78544c6f430dad586f8587fcb919568794157685e58494c14e1151cd42c5c8f",
+      "size_bytes": 179655
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_m2_m3_summary.json": {
+      "sha256": "135214690637a0fa702120f63516fb2bdd59b1a0908eacb0266059955e3ae6db",
+      "size_bytes": 3966
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m1_v5_ctrl_focus_compare.csv": {
+      "sha256": "d05dec702734d017edb1f430382dd9548d407caf008672dca487321619cfd3e4",
+      "size_bytes": 90056
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_efficiency_vs_prior.csv": {
+      "sha256": "d5ce9f6afd9900ed620883647563fe2e0c65d63d266247f039a2aa5612b5882e",
+      "size_bytes": 22196
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_interface_ledger.csv": {
+      "sha256": "e9d098cde399d211a5f08c873e557f409701d4f69c11c77385a3958a78ebc1ea",
+      "size_bytes": 39741
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_laser_combiner_audit.json": {
+      "sha256": "14389c067383d2b5566c888771586677da337e9341a95b66854745af25f3c5ee",
+      "size_bytes": 14921
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_laser_combiner_per_line.csv": {
+      "sha256": "0a8623da8dc97e57340bfe82c35e89188919a9720104c4b88479c1ba827cdbf8",
+      "size_bytes": 3645
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_laser_combiner_summary.csv": {
+      "sha256": "22df34746414e590a9aab2a5f314ea0358305d16a90110ba3f5ba50492b75ab7",
+      "size_bytes": 1164
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_polarization_flux.csv": {
+      "sha256": "b3f872f5fe28b099e48f76f2ef6605c7b4be33e864b169e3b3254703586954e3",
+      "size_bytes": 115767
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_spectrometer_channels.csv": {
+      "sha256": "1ea7f413e88d1d4318d4b9f04b69752d4c7563c2ecb26f7e91020bf7f5ff5eda",
+      "size_bytes": 12190
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_spectrometer_second_order.csv": {
+      "sha256": "23402e19e11a224da4ea022a1dd228ada43ae93f6c9fa44781a5eae5f877a0e6",
+      "size_bytes": 1392
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m2_spectrometer_summary.json": {
+      "sha256": "14dddaa5353278eebfd75ef557acd9185ff39f008b93f1a79ea7d34224e8bde2",
+      "size_bytes": 137482
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m3_clearance_audit.json": {
+      "sha256": "79e780a499e96417fbbbfe0f9c74b416f29fa96e53679b0025ed55683a8b2684",
+      "size_bytes": 772270
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m3_clearance_top10.csv": {
+      "sha256": "268ff4670a4ebfce8c7e9fcd00296cc9826c0e97f4f9cd1543b4a5afd0475707",
+      "size_bytes": 15251
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m4_diffraction_crosstalk.csv": {
+      "sha256": "c369df8b97e1d6bebb2661837e63ff0c07ec05b1998d472079dd72ebc443b71a",
+      "size_bytes": 109011
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m4_diffraction_matrices_1024.json": {
+      "sha256": "64156b2b7890422e5f0d4fbc29c8b18e835cdfab668685382cd054f2ae3e8a1f",
+      "size_bytes": 51885
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m4_m5_m6_summary.json": {
+      "sha256": "7bc9d209e0690af4c25fca872e009d7dc9fdb59b4bd396b6ea43141c2fc796f0",
+      "size_bytes": 13633
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m4_p95_poses.json": {
+      "sha256": "2611298e40dd94262277e12a08c4fed412efcc4254a6fcade581e96937530810",
+      "size_bytes": 50180
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m4_tolerance_mc.csv": {
+      "sha256": "c0cb5ca4013e08e4a30fe2ae8c323cee358abc989f3717654d1db179eb81dd11",
+      "size_bytes": 288698
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_ghost_branches.csv": {
+      "sha256": "c86da1a0ea1b34184d01e7b011b5113955154cf9e9a287e763ab69c2047e5697",
+      "size_bytes": 107010
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_pzt_tip_tilt_demod.csv": {
+      "sha256": "dda453f0d1ce795328e04f7007798435c6b5d6d320cc0a8e81cc037eda5cb87e",
+      "size_bytes": 45721
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_pzt_tip_tilt_visibility.csv": {
+      "sha256": "c71c9e52e53b86a5fb679f66e2cb77eec95ebda97c6a468ae29e7b5b0af005b4",
+      "size_bytes": 156907
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_summary.json": {
+      "sha256": "f3d816c0f8e91cfb30e9f7a6c66e0448a6caa0ea8058b422fab95478fb351422",
+      "size_bytes": 8302
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_thermal_redline.csv": {
+      "sha256": "99bdc3c9d9bf581f88ff3a8fa0a323ba75d0acf7dd26caeb279829c1ddd4fe4c",
+      "size_bytes": 3829
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m5_thermal_summary.json": {
+      "sha256": "5510c2604fc3fd46cb612d562e569fb9f5f56729dbddeacc577cad7e6110c4c5",
+      "size_bytes": 2052
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/m6_backend_benchmark.json": {
+      "sha256": "74586967d976cceb5ef98b8a98a77ef482000cc07bb3149d1f92263a773f24b8",
+      "size_bytes": 1435
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/optical_transfer_contract_405_905_v1.json": {
+      "sha256": "12863cd0f80a67776c70b3c25cbb0080ba48b9b59d98574a7ec195191e7b4ea3",
+      "size_bytes": 50750
+    },
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v1/optical_transfer_contract_405_905_v1.npz": {
+      "sha256": "192836cecb8dbcb8e148c2fcf58123f5ffc45596845f1d7a5bf1446c7b04953e",
+      "size_bytes": 65108
+    }
+  }
+}

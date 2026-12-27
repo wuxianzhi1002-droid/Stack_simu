@@ -1,0 +1,27 @@
+[
+  {
+    "file": "fig1_三维处方与净空.png",
+    "text_or_legend_count": 35,
+    "overlap": []
+  },
+  {
+    "file": "fig2_名义成像与通量.png",
+    "text_or_legend_count": 36,
+    "overlap": []
+  },
+  {
+    "file": "fig3_光栅线型与二阶.png",
+    "text_or_legend_count": 52,
+    "overlap": []
+  },
+  {
+    "file": "fig4_装调公差与串扰.png",
+    "text_or_legend_count": 41,
+    "overlap": []
+  },
+  {
+    "file": "fig5_鬼像差温与偏摆.png",
+    "text_or_legend_count": 46,
+    "overlap": []
+  }
+]

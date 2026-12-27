@@ -2,7 +2,7 @@
 type: code_note
 status: reviewed
 created: 2026-10-14
-updated: 2026-12-23
+updated: 2026-12-27
 sources:
   - ../../work/02_analysis_code/
   - ../组会汇报/notes.md
@@ -10,6 +10,37 @@ tags: [code-index, simulation, inverse, GPU, maintenance]
 ---
 
 # analysis_code 完整代码功能索引
+
+## 2026-12-27 · 405–905 nm 多波长相移干涉 Optiland 0.6.1 三维光机、公差与第二层接口套件 `v2`（独立 L2 终审附条件通过：`visnir_405_905_optiland_3d_20261225_v2`）
+
+代码路径相对 `work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/`，输出路径相对 `work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/`，正式 L2 评估报告见 `wiki/04_Experiments/VisNIR_405_905_Optiland_3D_Optomechanical_20261227_Report.md`。本套件在归档 Optiland `0.6.1`（`external_fts_high_throughput_optiland_20261208_v2/runtime/site-packages`）单线程 CPU 环境下闭环条目 51 四项阻断项，含首轮 136 项清单（`ca2e90e1...`）与二阶段取证补遗 `provenance_followup/` 140 项清单（`74238709...`），经条目 53 独立只读终审**附条件通过 L2**（注：统一只读验真入口为 `provenance_followup/seal_followup.py verify`；原 `runtime_lock.py` 首轮重建存在未定义 `began` 缺陷已记入报告附录；登记本索引前原代 `wiki/` 快照已通过只读验真，原 `v1` 目录只读保留未动）。
+
+| 文件 | 功能与调用入口 | 输入、依赖与输出 | 验证与边界备注 |
+|---|---|---|---|
+| `runtime_lock.py` / `dependency_probe.py` | 锁定归档 Optiland `0.6.1`、单线程 BLAS、`NUMBA_CACHE_DIR` 隔离、冻结基线快照与依赖探针 | 冻结目录与运行库 → `runtime_environment_lock.json`、`runtime_dependencies_{optics,stage}.json`、`execution_logs/` | `0.6.1` 源码树 SHA `0b2b8efc...`；注 `snapshot_before` 重建缺 `began` 定义 |
+| `config_and_base.py` / `host_optiland_3d.py` | 18+1 波长（400–905 nm）、HPFS 7980 色散与改折返光胶立方体三维展开/物理坐标双模型（含 `405 nm/OD5` 与 `B2 0.5 mm` 窗） | 冻结基线与材料参数 → 追迹核心对象与矢量偏振接口 | 展开 vs 物理坐标最大光程差 `1.99e-13 mm`（至 BS 出射面） |
+| `spectrometer_3d.py` / `spectral_audit.py` | 1200 线/mm 原生 `PlaneGrating` + 环面镜三维光谱仪、4,096 共样中心差分色散、统一二维像窗二阶衍射与焦面前 1 mm 分段 `LP550` 核验 | 光源/滤片表与五芯几何 → `spectrometer_response.npz`、`m2_spectrometer_{channels,second_order}.csv` | 898 nm 色散 `0.14458 mm/nm`（步长差 `1.19e-9`），同窗二阶 `13.3%–21.0% → ~2e-6` |
+| `laser_combiner_3d.py` | 八线激光合束前端 `FS`（7 级二向色镜）与 `F1`（双支路光纤 + 单片二向色镜）共同 OAP2 入面配准与 200 组三档公差 | 共同 OAP2 参考面与 6-DoF 扰动 → `laser_oap2_alignment.json`、`m2_laser_combiner_*` | F1 名义跨度 `0.377 µm`、中档 `5.83 µm`；FS 需最高 `4.46 mm` 逐线补偿 |
+| `run_m1_m2_m3.py` / `run_m4_m5_m6.py` | 执行 M1（成像/收敛/AOI）、M2（偏振/通量账本）、M3（凸包净空）、M4（100 组公差 + 1024² 衍射含跨四波长固定姿态）、M5（鬼像/PZT 6·4·32 步/旧 HSQ 对照） | 主机与后端模型 → `m1–m5` 全部 CSV/JSON | 实体净空 `2.874 mm`、四主类 `2.447 mm`、TO-18 `0.600 mm` 单列 |
+| `build_contract.py` / `check_contract.py` | 组装并自检标准化 55 键第一层传递契约（含两臂独立复传递、显式 `roi_to_core_map`、全 5 芯 LSF、M4 固定姿态与步级算子） | M1–M5 实算结果 → `optical_transfer_contract_405_905_v2.{npz,json}`、`contract_selfcheck.json` | 55 键逐项对账通过；绝对幅值与鬼像数组尚未接入完整第二层 |
+| `stage_models.py` / `layer2_contract_adapter.py` / `run_layer2_gate.py` / `score_film_redline.py` / `retry_thermal_fit.py` | 对接现行 4L PMMA（口径 II）Stage B 模型，执行单位退化、双路线无噪闭合、4 试样正负双窗差温三机制双门槛扫描及隔离注入 | v2 契约 + Stage B 冻结标定与材料 → `layer2_gate_*.json`、`layer2_injections_*.csv`、`pmma_thermal_*` | 退化 `<6e-15`、闭合 `<5e-12 nm`；4b 纯空间串扰 `5.96 nm`；`5a` 两重试点已留档 |
+| `make_figures.py` / `write_results.py` / `seal_manifest.py` / `verify_readonly.py` / `REPRODUCE.md` | 生成 5 幅 300 dpi 图件（含防遮挡检测）、数据摘要 `RESULTS.md` 与首轮 136 项封存 | 全套结果 → `figures/fig1–fig5.png`、`RESULTS.md`、`audit_summary.json`、`manifest_sha256.json` | 注：新增 `provenance_followup/` 后根目录 `verify_readonly.py` 由下条统一入口替代 |
+| `provenance_followup/{replay,run_production,compare_replay,gate_tables,seal_followup}.py` | 二阶段生产前全依赖快照（37,222 + 3,389 项）、24 阶段隔离复现、74 项逐文件比对及**双代统一禁写只读验真入口**（`seal_followup.py verify`） | 首轮封存与冻结依赖 → `provenance_followup/{PROVENANCE_REPORT.md,BLOCKER_CHECKS.md,replay_after.json,followup_manifest_sha256.json}` | 24/24 退出 `0`，65 字节一致/2 计时差/6 末位差/1 文本差，双代只读验真退出 `0` |
+
+## 2026-12-25 · 多波长相移干涉联合压力（Tier-2）10 因素双向消融归因套件（`visnir_tier2_noise_ablation_20261225_v1`）
+
+代码路径相对 `work/02_analysis_code/visnir_tier2_noise_ablation_20261225_v1/`，输出路径相对 `work/04_results_and_datasets/visnir_tier2_noise_ablation_20261225_v1/`，归因结论已整合写入正式报告 `wiki/04_Experiments/VisNIR_Grating_vs_Eight_Laser_Screening_20261223_Report.md`（§2.2、§3.5、§4、§5）。本套件只读复用 `visnir_stage_b_screening_20261223_v2` 的观测核、求解核、48 真值、校准 CSV 与冻结 Cholesky 散斑因子，完成 2,496 份公开观测 / 4,992 套盲拟合与 7,640 项全量封存（`manifest_sha256.json` 自身 SHA-256 `2fa73a27...`，上游 5,946 项文件 0 改动），已通过主控独立 L2 内审（尚未送外部审稿）。
+
+| 文件 | 功能与调用入口 | 输入、依赖与输出 | 验证与边界备注 |
+|---|---|---|---|
+| `design.py` | 事前登记 10 项消融因子 + 3 ppm 共模对照、排序/并列与前三项选择规则 | 上游协议与常量 → `registered_design.json`、`plan_{anchor,singles,top3}.json` | 先于观测冻结排序与门槛规则 |
+| `worker.py` | 单分片观测生成与角色隔离盲求解子进程（复用 `20261223_v2` 观测/求解核） | 排程 JSON、真值库、校准 CSV、Cholesky 因子 → `observations/*.npz`、`fits/*.json` | 继承白名单审计钩子与单线程 BLAS 校验 |
+| `grading.py` | 现行统一达标标准（`<1 nm / <0.002° / ≤2.5 nm / <5 nm`）与唯一主导失效分类 | 拟合与真值 → 逐例评分字典 | 全分母保留；旧触边仅单列诊断 |
+| `audit.py` | 上游前后快照、`G_anchor` 位级锚点对齐、`G_replay` 8 例逆序重放、封存与清单复验 | 观测/拟合封存与上游目录 → `G_anchor_*.json`、`G_replay.json`、`frozen_input_audit.json`、`manifest_sha256.json` | 锚点与重放最大差均 `0.0`，7,640/7,640 零偏差 |
+| `summarize.py` | 4,992 条评分汇总、Wilson CI、精确 McNemar 检验、10,000 次分层配对自举与空气折射率拆解 | `fits/*.json` 与真值 → `case_scores.csv`、`combination_summary.csv`、`factor_rankings.csv`、`top5_failure_decomposition.csv`、`interaction_and_top3.json`、`air_split_paired.csv` | 主控独立重算 104 组 / 4,992 行 0 偏差 |
+| `figures.py` | 绘制 3 幅 300 dpi 直白中文科研图件并执行自动化文字/图例防遮挡审计 | 汇总 CSV/JSON → `figures/fig1–fig3.png`、`figure_layout_audit.json` | 3 幅图均 0 碰撞、0 出界、0 图例遮挡 |
+| `ablation_report.py` | 生成工程结果摘要表 `RESULTS.md` | 汇总 CSV/JSON → `RESULTS.md` | 数据事实层汇总；决策型正式报告由主控独立撰写 |
+| `run.py` / `REPRODUCE.md` | 分阶段与全量驱动入口（`anchor / ablation / report / all / manifest-check`）与复现文档 | 命令行参数（`--shards 8`）→ `invocation.json`、`execution_logs/` 与全量封存 | `sys.dont_write_bytecode=True`，0 `__pycache__` |
 
 ## 2026-12-23 · 多波长相移干涉 阶段 B v2（正式 L2 验收通过，附局部舍入补验例外）：确定性 Cholesky 散斑、M3 协方差配平与全链路封存套件（`visnir_stage_b_screening_20261223_v2`）
 

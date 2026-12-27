@@ -1,0 +1,38 @@
+{
+  "fig1_tier2_ablation_pareto.png": {
+    "visible_text_count": 39,
+    "text_collisions": [],
+    "outside_canvas": [],
+    "legend_plot_overlaps": [],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_px": 4620,
+    "height_px": 2430
+  },
+  "fig2_failure_mode_and_error_q95.png": {
+    "visible_text_count": 101,
+    "text_collisions": [],
+    "outside_canvas": [],
+    "legend_plot_overlaps": [],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_px": 4110,
+    "height_px": 2850
+  },
+  "fig3_prior_2nm_and_b3_air_split.png": {
+    "visible_text_count": 163,
+    "text_collisions": [],
+    "outside_canvas": [],
+    "legend_plot_overlaps": [],
+    "dpi": [
+      299.9994,
+      299.9994
+    ],
+    "width_px": 4770,
+    "height_px": 3930
+  }
+}

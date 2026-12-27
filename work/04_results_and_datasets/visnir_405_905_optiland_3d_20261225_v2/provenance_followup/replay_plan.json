@@ -1,0 +1,227 @@
+{
+  "utc_start": "2026-12-27T01:51:07.074913+00:00",
+  "command": [
+    "D:\\Users\\wuxianzhi\\anaconda3\\python.exe",
+    "-B",
+    "-u",
+    "work\\02_analysis_code\\visnir_405_905_optiland_3d_20261225_v2\\provenance_followup\\run_production.py"
+  ],
+  "old_inputs_used_for_layer2": "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/optical_transfer_contract_405_905_v2.npz",
+  "script_inputs": {
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/provenance_followup/compare_replay.py": [
+      9418,
+      "0109aca3783622e13966f475c07473ca971bfedb86f71825a0caa5d388250b95"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/provenance_followup/gate_tables.py": [
+      10425,
+      "174c64cabc204bc0d9f261726c812d6bcfc780d58f33c0962983148feb01179d"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/provenance_followup/replay.py": [
+      14314,
+      "b2f25007c4fc38f9b0950463bb1de0ca03f950da9256189a7fe7abe763454987"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/provenance_followup/run_production.py": [
+      3619,
+      "405f75adc184ba4c29c7114968787fd9d48700c6e95c46dd8552299c48dd758b"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/provenance_followup/seal_followup.py": [
+      10247,
+      "4cef64da71f26c85704c70fa6a10dcc47cd763d0a3aafc27db38eedd3f8658ae"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/build_contract.py": [
+      9304,
+      "975c834d61c8ec81d31fb8edf9769d80ee2c62eaafa2667ee778c331405abd9b"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/check_contract.py": [
+      2434,
+      "28c7c3de17cff662433f30fc944bd4a0553ca456830ef7f91bab05077d37a157"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/config_and_base.py": [
+      8744,
+      "84e7104763ecb523305dc5ac1f78c58fb66f2891dc349d727240ecf3057daf83"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/dependency_probe.py": [
+      2024,
+      "308101d2d87f9eab1d14874e488d76838978cb4af4b35793c217f40bcf11b839"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/host_optiland_3d.py": [
+      28694,
+      "f850d9b6f2f64470d105d775d0c7319621a620aaeec01ee0b54a9e1be46fd913"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/laser_combiner_3d.py": [
+      16365,
+      "a06f6025de994f799fd610eb73511b9887f0e456cad8488269fd465f0ef34ec7"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/layer2_contract_adapter.py": [
+      11236,
+      "708644b1cf0a68abac57ebf58020e09150ee77d050d21a39d41a441582e28bc7"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/make_figures.py": [
+      10261,
+      "79d807dcfcc3e8ca4744d1a320cef999efd682ad16e44e068f768b5161828a11"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/retry_thermal_fit.py": [
+      1411,
+      "03907d1a2d4728da4c09d00496af66d7bbc55db24c05ca0965da724f79789577"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/runtime_lock.py": [
+      6208,
+      "c78ae26101639edb04d84d340f321a6fb40fca412721c233610632ca21c28ec6"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_layer2_gate.py": [
+      12189,
+      "52f7c9bed9657a8e1ff1e04f6fa59098a6124feab57f3a5c79882dea41454ac1"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_m1_m2_m3.py": [
+      45346,
+      "db20daa1c29d5358c6a4fae6c6e5c4993c6e4a208f128e854e512de1cc66e272"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_m4_m5_m6.py": [
+      37024,
+      "a79d558e415d875816c5c1da17f9a8a24ff673b40d46ad0a15f4074b212969f4"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/score_film_redline.py": [
+      2093,
+      "91af27012e7b5046f3d49d58b2df10b7e657a6a754725d8f05f9705aea60eba9"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/seal_manifest.py": [
+      3885,
+      "6675963de30d42b54d9329e8b0b0f8b25c55e4a9c660435abbb7f1c8b6d16c0e"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/spectral_audit.py": [
+      9303,
+      "8f60c95eaaebc4550a9075a6f4b541ab546d5e6fe1e66b1a7b89cdc68453d11e"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/spectrometer_3d.py": [
+      21178,
+      "f9fb163c7dc3c6a85473f748afde0f3230fb3e862a5000aa5b0362ef7b0f8167"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/stage_models.py": [
+      523,
+      "2b6659c59c4528ebc3a6ae737b06e5fe2b17055ddfff79f2a507c55b91717428"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/verify_readonly.py": [
+      3979,
+      "47a6750edf86ddc4a3712769a30a834cd50bb8d424b933c7be4065833122c55d"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/write_results.py": [
+      13349,
+      "a8c27f14cb31258f323c19266e98cd6638a21c72f074d37d1d413b794c415733"
+    ]
+  },
+  "early": {
+    "m1": [
+      "run_m1_m2_m3.py",
+      "M1"
+    ],
+    "m4": [
+      "run_m4_m5_m6.py",
+      "M4"
+    ],
+    "5a_both_neg": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "both",
+      "-1"
+    ],
+    "5a_air_neg": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "air_only",
+      "-1"
+    ],
+    "5a_both_pos": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "both",
+      "1"
+    ],
+    "5a_air_pos": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "air_only",
+      "1"
+    ],
+    "5a_etalon_neg": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "etalon_only",
+      "-1"
+    ],
+    "5a_etalon_pos": [
+      "run_layer2_gate.py",
+      "5a",
+      "--thermal-slice",
+      "etalon_only",
+      "1"
+    ],
+    "m2": [
+      "run_m1_m2_m3.py",
+      "M2"
+    ],
+    "m3": [
+      "run_m1_m2_m3.py",
+      "M3"
+    ],
+    "m5": [
+      "run_m4_m5_m6.py",
+      "M5_ghosts",
+      "M5_hsq",
+      "M5_pzt"
+    ],
+    "spectral": [
+      "spectral_audit.py"
+    ],
+    "combiner": [
+      "laser_combiner_3d.py"
+    ],
+    "4b_thermal": [
+      "run_layer2_gate.py",
+      "4b",
+      "--thermal-only"
+    ],
+    "4b_gate": [
+      "run_layer2_gate.py",
+      "4b"
+    ],
+    "5a_gate": [
+      "run_layer2_gate.py",
+      "5a"
+    ],
+    "4b_projection": [
+      "run_layer2_gate.py",
+      "4b",
+      "--projection-check"
+    ],
+    "5a_projection": [
+      "run_layer2_gate.py",
+      "5a",
+      "--projection-check"
+    ]
+  },
+  "dependent": {
+    "contract": [
+      "build_contract.py"
+    ],
+    "redlines": [
+      "score_film_redline.py"
+    ],
+    "retry": [
+      "retry_thermal_fit.py"
+    ],
+    "gates": [
+      "check_contract.py"
+    ],
+    "figures": [
+      "make_figures.py"
+    ],
+    "report": [
+      "write_results.py"
+    ]
+  }
+}

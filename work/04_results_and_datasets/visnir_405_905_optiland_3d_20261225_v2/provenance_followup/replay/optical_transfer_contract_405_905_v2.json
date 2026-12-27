@@ -1,0 +1,75 @@
+{
+  "schema": "405-905/v2",
+  "axis_order": {
+    "H_A,H_B": [
+      "NA",
+      "M",
+      "ROI",
+      "W18"
+    ],
+    "lsf_density_5x10x401": [
+      "core",
+      "K10",
+      "offset"
+    ],
+    "lsf_absolute_x_mm_5x10x401": [
+      "core",
+      "K10",
+      "wavelength lattice, may be decreasing in x"
+    ],
+    "centers_xy_mm": [
+      "defocus_-0.5/0/+0.5",
+      "core",
+      "K10",
+      "x/y"
+    ],
+    "dispersion_mm_per_nm": [
+      "defocus_-0.5/0/+0.5",
+      "core",
+      "K10",
+      "h=0.1/0.05 nm"
+    ],
+    "m4_nominal_and_p95": [
+      "NA",
+      "M",
+      "nominal/tight/medium/wide",
+      "wavelength",
+      "emitter",
+      "receiver"
+    ],
+    "m4_joint": [
+      "NA",
+      "M",
+      "tight/medium/wide",
+      "wavelength",
+      "emitter",
+      "receiver"
+    ],
+    "order_raw,order_lp550": [
+      "long/short pair",
+      "blaze/0.25 eta1",
+      "emitter core",
+      "receiver core"
+    ]
+  },
+  "mapping": "Assumed ordered five-fiber harness; wafer center,-X,+X,-Y,+Y to slit core 0..4 from -1 to +1 mm. Global B1 input positions and local slit positions are numeric arrays.",
+  "power_reference": "H amplitudes in sqrt(pW/nm) for the EQ99X unit-termination calculation from the source to B1 fiber entrance or B2 PD plane; the A film/microcavity response is excluded. Absolute H already includes common illumination and return losses. Stage B calibrated normalized modulation uses only phase after dividing H_A conj(H_B) by its nominal modulus. No second illumination/return loss multiplication.",
+  "phase": "B minus A positive propagation phase is in H_B; sample-reference interference factor H_A conj(H_B). Coating phase and polarization-dependent scatter are uncalibrated.",
+  "validity": "H at W18 and nominal NA/M only. LSF at K10 only. M4 at four wavelengths only. No extrapolation. Rows of spatial collection matrices need not sum to one. A valid zero may be no finite sample hit; unavailable items use explicit validity masks or absent coordinates.",
+  "m4": "Per-wavelength and joint rank-95 estimates are deterministic points, not random trajectories. Joint matrices share one 24-component pose chosen by worst centroid over four wavelengths.",
+  "orders": "Power relative to that receiver's first order in the common +/-2 by 24 pixel window, before/after segmented LP550. 812/406 is stress outside the K10 received channels.",
+  "ghost": "Power ratio against unit-termination same-arm reference. RF_front uses Stage B external etalon; RF_rear merges into sample microcavity first reflection. Neither is added again. Other branch phases not calibrated. Zero capture is finite-sample zero.",
+  "temperature": "Air-replacement OPD uses 2d(n-1); Stage B RF etalon uses 2dn and separate glass-II material coefficients. Positive difference is sample RF warmer.",
+  "pzt_trace_values_columns": [
+    "NA",
+    "wavelength_nm",
+    "peak_tilt_urad",
+    "step",
+    "roi",
+    "nominal_opd_nm",
+    "opd_nm",
+    "visibility",
+    "shear_um"
+  ],
+  "pzt": "Signed ramp scenarios use transverse lever x/y in object frame. One 32-step sequence uses shared ramp versus a fresh origin for each quartet."
+}

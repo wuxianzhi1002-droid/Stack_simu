@@ -1,5 +1,17 @@
 # Sources
 
+## 2026-12-27 · 405–905 nm 多波长相移干涉 Optiland 0.6.1 三维光机、公差与第二层接口 `v2`（独立 L2 终审附条件通过：`visnir_405_905_optiland_3d_20261225_v2`）
+
+- **状态说明：** 经 `光学仿真审核专家` 独立只读 L2 终审（条目 53）裁决**附条件通过（限本机 CPU、冻结代理模型与列明工况）**；放行受限第二层名义算子闭合与隔离敏感度研究，完整端到端含空间混合/鬼像/绝对功率链联算及 GPU/Colab 等价性待补齐对应门禁。原 `v1`（47 项，SHA-256 `f217a11c...`，条目 51 驳回）完整只读留档。**冻结 Wiki 原代快照说明：** 登记本条目前已完成全树只读验真（`2026-12-27T02:22:11Z` 退出 `0`，原代 `wiki/sources.md` SHA-256 `c8dd928c...` 已记入 `runtime_environment_lock.json`），本次登记不改动 `work/` 下任何封存文件。
+- [正式 L2 评估报告（主控撰写，含条目 53 全部披露与放行门禁）](04_Experiments/VisNIR_405_905_Optiland_3D_Optomechanical_20261227_Report.md)
+- 代码与统一只读验真入口：`work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/`（首轮 21 份 `.py` + `REPRODUCE.md` + `provenance_followup/` 5 份补遗脚本，0 `__pycache__`；统一只读验真入口 `provenance_followup/seal_followup.py verify`）；数据、55 键契约 `optical_transfer_contract_405_905_v2.{npz,json}`、首轮清单（`manifest_sha256.json`，136 项，自身 SHA-256 `ca2e90e129c22db30019f6ac050032759d2ef64263f1687291db1521fe73dbf6`）、补遗清单（`provenance_followup/followup_manifest_sha256.json`，140 项，自身 SHA-256 `74238709d272e91c2c1ba15976ee6b0e4eca14d87b48cc86e635334e40e33674`）、`PROVENANCE_REPORT.md`、`BLOCKER_CHECKS.md` 与 5 幅 300 dpi 图件位于 `work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/`。
+
+## 2026-12-25 · 多波长相移干涉联合压力（Tier-2）10 因素双向消融归因（`visnir_tier2_noise_ablation_20261225_v1`）
+
+- **状态说明：** 经科研仿真主控独立内审通过（L2 合成模型双向扰动消融，`n=48`，2,496 份观测 / 4,992 套拟合；`G_anchor` 与 `G_replay` 最大差 `0.0`，上游 5,946 项零变更，104 组评分重算 0 偏差；尚未送交 `光学仿真审核专家` 外部审计）。
+- [正式报告整合章节（§2.2 完整 15 项噪声清单与 §3.5 十因素双向归因）](04_Experiments/VisNIR_Grating_vs_Eight_Laser_Screening_20261223_Report.md)
+- 代码与复现入口：`work/02_analysis_code/visnir_tier2_noise_ablation_20261225_v1/`（8 份 `.py` 脚本与 `REPRODUCE.md`，0 `__pycache__`）；数据、自检与 3 幅 300 dpi 图件位于 `work/04_results_and_datasets/visnir_tier2_noise_ablation_20261225_v1/`（含 `registered_design.json`、`case_scores.csv`、`combination_summary.csv`、`interaction_and_top3.json`、`air_split_paired.csv`、`G_anchor_observe.json`、`G_anchor_solve.json`、`G_replay.json`、`RESULTS.md` 及 `manifest_sha256.json` 7,640 项，自身 SHA-256 `2fa73a27752eebc49d429b14517fc77c4ac3b880f52aae6e7c6d4b8055e0ae0b`）。
+
 ## 2026-12-23 · 多波长相移干涉 阶段 B v2（正式 L2 验收通过，附末端舍入补验局部例外）：4L PMMA 零紫外双路线 `n=48` 工程筛选（`visnir_stage_b_screening_20261223_v2`）
 
 - **状态说明：** 经 `光学仿真审核专家` 独立只读终审（条目 45）裁决**通过正式 L2（限冻结模型内 `n=48` 双路线工程筛选）**，签认末端 $2\times 2$ 协方差矩阵尺度舍入补验（`verify_roundoff_recovery.ps1`，仓外独立复验退出码 `0`；原冻结清洁入口登记退出码 `1`）为本版局部例外，彻底关闭事项 43 全部实质阻断项。

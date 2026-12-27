@@ -1,0 +1,661 @@
+{
+  "utc": "2026-12-25T08:34:32.693417Z",
+  "selected": {
+    "4b": [
+      "F10_Speckle",
+      "F07_PZT",
+      "F01_B1b"
+    ],
+    "5a": [
+      "F06_RF",
+      "F07_PZT",
+      "F01_B1b"
+    ]
+  },
+  "ranking_rule": "Signed count: forward baseline minus changed, reverse changed minus baseline, descending; tie by registered factor order.",
+  "selection_rule": "Use each route's unprioritized forward Top 3 for both directions and both prior fits; exclude F03b from all Top 3 lists.",
+  "registration_sha256": "4feafdc2a12cec0a619786679551cf272209bdfe479425cc4f329421b6fcdaf8",
+  "fit_seal_sha256": "20974a40975f2b23a7a94c4194f557e93da5df42ef44f6282946be0b8dd18f1b",
+  "ranks": [
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 1,
+      "group": "F10_Speckle",
+      "delta_count": -10
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 2,
+      "group": "F07_PZT",
+      "delta_count": -4
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 3,
+      "group": "F01_B1b",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 4,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 5,
+      "group": "F03_B3_full",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 6,
+      "group": "F04_D1",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 7,
+      "group": "F05_B2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 8,
+      "group": "F06_RF",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 9,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 10,
+      "group": "F09_WlDrift",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 1,
+      "group": "F07_PZT",
+      "delta_count": -3
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 2,
+      "group": "F04_D1",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 3,
+      "group": "F10_Speckle",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 4,
+      "group": "F01_B1b",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 5,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 6,
+      "group": "F03_B3_full",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 7,
+      "group": "F05_B2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 8,
+      "group": "F06_RF",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 9,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 10,
+      "group": "F09_WlDrift",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 1,
+      "group": "F06_RF",
+      "delta_count": -17
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 2,
+      "group": "F07_PZT",
+      "delta_count": -7
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 3,
+      "group": "F01_B1b",
+      "delta_count": -6
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 4,
+      "group": "F04_D1",
+      "delta_count": -6
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 5,
+      "group": "F10_Speckle",
+      "delta_count": -6
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 6,
+      "group": "F03_B3_full",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 7,
+      "group": "F05_B2",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 8,
+      "group": "F09_WlDrift",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 9,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 10,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 1,
+      "group": "F06_RF",
+      "delta_count": -11
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 2,
+      "group": "F04_D1",
+      "delta_count": -4
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 3,
+      "group": "F10_Speckle",
+      "delta_count": -3
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 4,
+      "group": "F07_PZT",
+      "delta_count": -2
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 5,
+      "group": "F01_B1b",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 6,
+      "group": "F03_B3_full",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 7,
+      "group": "F05_B2",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 8,
+      "group": "F09_WlDrift",
+      "delta_count": -1
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 9,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "forward",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 10,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 1,
+      "group": "F10_Speckle",
+      "delta_count": 7
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 2,
+      "group": "F04_D1",
+      "delta_count": 4
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 3,
+      "group": "F07_PZT",
+      "delta_count": 3
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 4,
+      "group": "F09_WlDrift",
+      "delta_count": 3
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 5,
+      "group": "F03_B3_full",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 6,
+      "group": "F08_Lamp",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 7,
+      "group": "F01_B1b",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 8,
+      "group": "F06_RF",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 9,
+      "group": "F02_E2",
+      "delta_count": -1
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "A01",
+      "rank": 10,
+      "group": "F05_B2",
+      "delta_count": -1
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 1,
+      "group": "F04_D1",
+      "delta_count": 4
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 2,
+      "group": "F09_WlDrift",
+      "delta_count": 2
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 3,
+      "group": "F05_B2",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 4,
+      "group": "F01_B1b",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 5,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 6,
+      "group": "F03_B3_full",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 7,
+      "group": "F06_RF",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 8,
+      "group": "F07_PZT",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 9,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "4b",
+      "prior": "P2p0",
+      "rank": 10,
+      "group": "F10_Speckle",
+      "delta_count": -1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 1,
+      "group": "F06_RF",
+      "delta_count": 9
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 2,
+      "group": "F10_Speckle",
+      "delta_count": 9
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 3,
+      "group": "F01_B1b",
+      "delta_count": 3
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 4,
+      "group": "F04_D1",
+      "delta_count": 3
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 5,
+      "group": "F07_PZT",
+      "delta_count": 3
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 6,
+      "group": "F03_B3_full",
+      "delta_count": 2
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 7,
+      "group": "F05_B2",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 8,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 9,
+      "group": "F09_WlDrift",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "A01",
+      "rank": 10,
+      "group": "F02_E2",
+      "delta_count": -2
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 1,
+      "group": "F06_RF",
+      "delta_count": 6
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 2,
+      "group": "F04_D1",
+      "delta_count": 5
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 3,
+      "group": "F01_B1b",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 4,
+      "group": "F05_B2",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 5,
+      "group": "F09_WlDrift",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 6,
+      "group": "F10_Speckle",
+      "delta_count": 1
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 7,
+      "group": "F02_E2",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 8,
+      "group": "F03_B3_full",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 9,
+      "group": "F08_Lamp",
+      "delta_count": 0
+    },
+    {
+      "direction": "reverse",
+      "route": "5a",
+      "prior": "P2p0",
+      "rank": 10,
+      "group": "F07_PZT",
+      "delta_count": -1
+    }
+  ]
+}

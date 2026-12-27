@@ -1,0 +1,98 @@
+{
+  "M1": {
+    "n_wavelengths_main": 18,
+    "boundary_wavelengths_nm": [
+      400.0,
+      905.0
+    ],
+    "max_20k_vs_60k_rms_diff_um": 8.772774149523599e-05,
+    "max_20k_vs_60k_centroid_diff_um": 0.00019293060975260275,
+    "opt_v1_max_rms_NA0125_M1_um": 1.1288177182834407,
+    "opt_v1_max_rms_NA0150_M1_um": 1.3571401157328926,
+    "opt_v1_max_rms_NA0150_M24_um": 1.7839410309233377,
+    "v5_ctrl_max_rms_NA0150_M1_um": 2.5960043534601778,
+    "crosscheck_max_pos_diff_mm": 7.105427357601002e-14,
+    "crosscheck_max_dir_diff": 2.886579864025407e-15,
+    "crosscheck_max_opd_diff_mm": 1.9895196601282805e-13,
+    "crosscheck_passed": true,
+    "lp405_collimated_NA0125_mean_aoi_deg": 0.17153978875215883,
+    "lp405_collimated_NA0125_p95_aoi_deg": 0.3548552130148814,
+    "lp405_collimated_NA0125_max_aoi_deg": 0.6805318521692157,
+    "lp405_collimated_NA0125_neff165_dlam_p95_nm": -0.0028027215849107945,
+    "lp405_collimated_NA0125_neff165_sub400_total": 2.4383684825490797e-05
+  },
+  "M2": {
+    "max_pol_orth_trans_err": 1.9695356456850277e-13,
+    "max_ledger_remult_rel_err": 0.0,
+    "pol_and_ledger_passed_lt_1e12": true,
+    "min_pol_overlap_all": 1.0000000000000218,
+    "eta_illum_kohler_pre_bs_ag_range": [
+      0.4562731279524252,
+      0.5600880361011228
+    ],
+    "eta_illum_wafer_pre_flt_ag_range": [
+      0.20625596316935454,
+      0.2590767588745912
+    ],
+    "ratio_eta_illum_kohler_vs_0p141_mean": 3.7619564779853607,
+    "ratio_eta_illum_wafer_vs_0p141_mean": 1.729841041033563,
+    "return_trans_diel_ag_range": [
+      0.39088495533138323,
+      0.44537730474332404
+    ],
+    "ratio_return_diel_vs_0p306_mean": 1.403147166443806,
+    "ratio_return_metal_vs_0p306_mean": 1.1258860880857071,
+    "slit_coupling_direct_200um_ar": 0.12584349193186795,
+    "ratio_slit_direct_vs_0p35": 0.3595528340910513,
+    "slit_coupling_anamorphic_50um_ar": 0.4904271244966093,
+    "ratio_slit_anamorphic_vs_0p35": 1.4012203557045981,
+    "grating_unit_test_err": 2.482534153247273e-16,
+    "spec_fwhm_nm_min": 0.1449999999999999,
+    "spec_fwhm_nm_max": 0.3899999999999999,
+    "spec_max_smile_um": 4.137689025839109,
+    "spec_max_keystone_um": 59.8768248073549,
+    "spec_max_adj_spatial_xt": 0.02880859375,
+    "second_order_raw_max_ratio_890_898": 0.11186692747555924,
+    "second_order_lp550_max_ratio_890_898": 1.202878413349054e-06,
+    "laser_combiner_medium_FS_pupil_p95_mm": 0.10160578909783964,
+    "laser_combiner_medium_F1_pupil_p95_mm": 0.08233223471503968
+  },
+  "M3": {
+    "v5_ctrl_pd_c24": {
+      "cat0_beam_beam": 14.813612488498805,
+      "cat1_solid_solid": 0.9799999999999898,
+      "cat2_glass_beam": 10.402453612860626,
+      "cat3_mount_beam": 1.065710295292007,
+      "cat4_to18_can_can": 0.5999999999999801,
+      "max_z_optical_non_rf_mm": -40.3,
+      "pass_optical_le_minus15mm": true,
+      "max_z_mount_mm": -22.050297529382007,
+      "pass_mount_le_minus3mm": true,
+      "pass_all_4cats_ge_2mm": false
+    },
+    "opt_v1_fiber_b1": {
+      "cat0_beam_beam": 19.49999995798096,
+      "cat1_solid_solid": 2.873847923068652,
+      "cat2_glass_beam": 13.493870730966394,
+      "cat3_mount_beam": 2.4472280641809636,
+      "cat4_to18_can_can": null,
+      "max_z_optical_non_rf_mm": -40.3,
+      "pass_optical_le_minus15mm": true,
+      "max_z_mount_mm": -21.91515978410031,
+      "pass_mount_le_minus3mm": true,
+      "pass_all_4cats_ge_2mm": true
+    },
+    "opt_v1_pd_c24": {
+      "cat0_beam_beam": 14.813612488498805,
+      "cat1_solid_solid": 2.873847923068652,
+      "cat2_glass_beam": 10.402453612860626,
+      "cat3_mount_beam": 2.4472280641809636,
+      "cat4_to18_can_can": 0.5999999999999801,
+      "max_z_optical_non_rf_mm": -40.3,
+      "pass_optical_le_minus15mm": true,
+      "max_z_mount_mm": -21.91515978410031,
+      "pass_mount_le_minus3mm": true,
+      "pass_all_4cats_ge_2mm": true
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "n_wavelengths_main": 18,
+  "boundary_wavelengths_nm": [
+    400.0,
+    905.0
+  ],
+  "max_20k_vs_60k_rms_diff_um": 8.772774149523599e-05,
+  "max_20k_vs_60k_centroid_diff_um": 0.00019293060975260275,
+  "opt_v1_max_rms_NA0125_M1_um": 1.1288177182834407,
+  "opt_v1_max_rms_NA0150_M1_um": 1.3571401157328926,
+  "opt_v1_max_rms_NA0150_M24_um": 1.7839410309233377,
+  "v5_ctrl_max_rms_NA0150_M1_um": 2.5960043534601778,
+  "crosscheck_max_pos_diff_mm": 7.105427357601002e-14,
+  "crosscheck_max_dir_diff": 2.886579864025407e-15,
+  "crosscheck_max_opd_diff_mm": 1.9895196601282805e-13,
+  "crosscheck_passed": true,
+  "lp405_collimated_NA0125_mean_aoi_deg": 0.17153978875215883,
+  "lp405_collimated_NA0125_p95_aoi_deg": 0.3548552130148814,
+  "lp405_collimated_NA0125_max_aoi_deg": 0.6805318521692157,
+  "lp405_collimated_NA0125_neff165_dlam_p95_nm": -0.0028530555686617776,
+  "lp405_collimated_NA0125_neff165_sub400_total": 2.4383685543297274e-05
+}

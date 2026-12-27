@@ -1,0 +1,80 @@
+{
+  "grating_6step": {
+    "peak_0urad": {
+      "min_visibility": 0.9990184030440373,
+      "max_spurious_tilt_urad": 0.021917493374289325,
+      "max_spurious_tilt_deg": 1.2557798678527238e-06,
+      "max_piston_err_nm": 0.008972019648707303
+    },
+    "peak_2urad": {
+      "min_visibility": 0.9990138048910225,
+      "max_spurious_tilt_urad": 1.1931853443531844,
+      "max_spurious_tilt_deg": 6.836448440830124e-05,
+      "max_piston_err_nm": 0.008996026989039316
+    },
+    "peak_5urad": {
+      "min_visibility": 0.9989896708845141,
+      "max_spurious_tilt_urad": 2.982710032821508,
+      "max_spurious_tilt_deg": 0.00017089669639199965,
+      "max_piston_err_nm": 0.009296860729591854
+    },
+    "peak_10urad": {
+      "min_visibility": 0.998903485786129,
+      "max_spurious_tilt_urad": 5.963610184520374,
+      "max_spurious_tilt_deg": 0.0003416896942342516,
+      "max_piston_err_nm": 0.011949462762888878
+    }
+  },
+  "laser_4step": {
+    "peak_0urad": {
+      "min_visibility": 0.9999999603559179,
+      "max_spurious_tilt_urad": 3.907029947053177e-05,
+      "max_spurious_tilt_deg": 2.2385632639736853e-09,
+      "max_piston_err_nm": 0.008818729655614959
+    },
+    "peak_2urad": {
+      "min_visibility": 0.999995313397441,
+      "max_spurious_tilt_urad": 1.333871965926243,
+      "max_spurious_tilt_deg": 7.642523405839167e-05,
+      "max_piston_err_nm": 0.008749432590569208
+    },
+    "peak_5urad": {
+      "min_visibility": 0.9999709168935632,
+      "max_spurious_tilt_urad": 3.3345027749629654,
+      "max_spurious_tilt_deg": 0.00019105293578003922,
+      "max_piston_err_nm": 0.008645061631485023
+    },
+    "peak_10urad": {
+      "min_visibility": 0.9998837901439327,
+      "max_spurious_tilt_urad": 6.667668675293266,
+      "max_spurious_tilt_deg": 0.00038202927428588864,
+      "max_piston_err_nm": 0.008470307164494515
+    }
+  },
+  "laser_shared32": {
+    "peak_0urad": {
+      "min_visibility": 0.9999999603559179,
+      "max_spurious_tilt_urad": 3.907029947053177e-05,
+      "max_spurious_tilt_deg": 2.2385632639736853e-09,
+      "max_piston_err_nm": 0.008818729655614959
+    },
+    "peak_2urad": {
+      "min_visibility": 0.9999989979849973,
+      "max_spurious_tilt_urad": 1.9355346945278473,
+      "max_spurious_tilt_deg": 0.0001108979690975887,
+      "max_piston_err_nm": 0.008718178998182809
+    },
+    "peak_5urad": {
+      "min_visibility": 0.9999939454619632,
+      "max_spurious_tilt_urad": 4.838804875134677,
+      "max_spurious_tilt_deg": 0.00027724309723254427,
+      "max_piston_err_nm": 0.008566927398390028
+    },
+    "peak_10urad": {
+      "min_visibility": 0.9990031643851618,
+      "max_spurious_tilt_urad": 9.67733517486432,
+      "max_spurious_tilt_deg": 0.000554470462453222,
+      "max_piston_err_nm": 0.008313975702071296
+    }
+  }
+}

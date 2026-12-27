@@ -1,0 +1,105 @@
+{
+  "planned_order": [
+    "forward__baseline__4b_K10__00",
+    "reverse__baseline__5a_K8_margin__38",
+    "forward__F03_B3_full__4b_K10__24",
+    "reverse__F03b_B3_3ppm_common__5a_K8_margin__16",
+    "forward__F10_Speckle__5a_K8_margin__28",
+    "reverse__F10_Speckle__4b_K10__47",
+    "forward__top3__5a_K8_margin__01",
+    "reverse__top3__4b_K10__26"
+  ],
+  "executed_reverse_order": [
+    {
+      "case_id": "reverse__top3__4b_K10__26",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "forward__top3__5a_K8_margin__01",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "reverse__F10_Speckle__4b_K10__47",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "forward__F10_Speckle__5a_K8_margin__28",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "reverse__F03b_B3_3ppm_common__5a_K8_margin__16",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "forward__F03_B3_full__4b_K10__24",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "reverse__baseline__5a_K8_margin__38",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    },
+    {
+      "case_id": "forward__baseline__4b_K10__00",
+      "six_field_max_abs_diff": {
+        "cross_cal_e": 0.0,
+        "frames_e": 0.0,
+        "opd_nom_nm": 0.0,
+        "r_hat": 0.0,
+        "sigma_r": 0.0,
+        "wave_nm": 0.0
+      }
+    }
+  ],
+  "max_abs_diff": 0.0,
+  "tolerance": 1e-15,
+  "passed": true
+}

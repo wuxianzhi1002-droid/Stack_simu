@@ -1,0 +1,246 @@
+{
+  "ghosts": {
+    "max_ghost_ar005_b1_all": 0.0050503775157192945,
+    "max_mod_ar005_b1_all": 0.14213201631890396,
+    "max_ghost_ar005_b1_with_8deg_apc": 0.0050503775157192945,
+    "max_ghost_ar005_b2_all": 0.005050377515719295,
+    "by_branch_b1_ar005": {
+      "BS_in_back": {
+        "ghost_power_ratio": 0.00018927115162094233,
+        "coherent_mod_bound": 0.02751517047891525
+      },
+      "BS_out_internal": {
+        "ghost_power_ratio": 1.4590298142687875e-05,
+        "coherent_mod_bound": 0.007639449755758035
+      },
+      "CompRF_front_0deg": {
+        "ghost_power_ratio": 0.000990761598464607,
+        "coherent_mod_bound": 0.06295273142492253
+      },
+      "CompRF_front_1deg_tilt": {
+        "ghost_power_ratio": 0.00031015145691066007,
+        "coherent_mod_bound": 0.03522223484736084
+      },
+      "CompRF_front_1deg_wedge": {
+        "ghost_power_ratio": 0.0006999946076108641,
+        "coherent_mod_bound": 0.052914822407747496
+      },
+      "CompRF_rear_0deg": {
+        "ghost_power_ratio": 0.0011386722898079102,
+        "coherent_mod_bound": 0.06748843722617705
+      },
+      "CompRF_rear_1deg_tilt": {
+        "ghost_power_ratio": 0.00038516382307096175,
+        "coherent_mod_bound": 0.039251182049510905
+      },
+      "CompRF_rear_1deg_wedge": {
+        "ghost_power_ratio": 8.108712064651875e-06,
+        "coherent_mod_bound": 0.0056951600731329315
+      },
+      "Fiber_end_0deg": {
+        "ghost_power_ratio": 0.0009933489880350056,
+        "coherent_mod_bound": 0.06303487885401242
+      },
+      "Fiber_end_4deg": {
+        "ghost_power_ratio": 0.0,
+        "coherent_mod_bound": 0.0
+      },
+      "Fiber_end_8deg": {
+        "ghost_power_ratio": 0.0,
+        "coherent_mod_bound": 0.0
+      },
+      "RF_front": {
+        "ghost_power_ratio": 0.0038686753102616074,
+        "coherent_mod_bound": 0.1243973522268317
+      },
+      "RF_rear": {
+        "ghost_power_ratio": 0.0050503775157192945,
+        "coherent_mod_bound": 0.14213201631890396
+      }
+    },
+    "by_branch_b2_ar005": {
+      "B2_win_front_0deg": {
+        "ghost_power_ratio": 3.580917124153087e-05,
+        "coherent_mod_bound": 0.011968152947139482
+      },
+      "B2_win_front_3deg": {
+        "ghost_power_ratio": 0.0,
+        "coherent_mod_bound": 0.0
+      },
+      "B2_win_rear_0deg": {
+        "ghost_power_ratio": 3.545197475839676e-05,
+        "coherent_mod_bound": 0.011908312182403812
+      },
+      "B2_win_rear_3deg": {
+        "ghost_power_ratio": 0.0,
+        "coherent_mod_bound": 0.0
+      },
+      "BS_in_back": {
+        "ghost_power_ratio": 0.00018927115162094217,
+        "coherent_mod_bound": 0.02751517047891524
+      },
+      "BS_out_internal": {
+        "ghost_power_ratio": 1.459029814268789e-05,
+        "coherent_mod_bound": 0.007639449755758039
+      },
+      "CompRF_front_0deg": {
+        "ghost_power_ratio": 0.0009907615984646066,
+        "coherent_mod_bound": 0.06295273142492251
+      },
+      "CompRF_front_1deg_tilt": {
+        "ghost_power_ratio": 0.00031015145691066045,
+        "coherent_mod_bound": 0.03522223484736086
+      },
+      "CompRF_front_1deg_wedge": {
+        "ghost_power_ratio": 0.0006999946076108643,
+        "coherent_mod_bound": 0.0529148224077475
+      },
+      "CompRF_rear_0deg": {
+        "ghost_power_ratio": 0.0011386722898079102,
+        "coherent_mod_bound": 0.06748843722617705
+      },
+      "CompRF_rear_1deg_tilt": {
+        "ghost_power_ratio": 0.0003851638230709625,
+        "coherent_mod_bound": 0.03925118204951094
+      },
+      "CompRF_rear_1deg_wedge": {
+        "ghost_power_ratio": 8.10871206465191e-06,
+        "coherent_mod_bound": 0.005695160073132944
+      },
+      "RF_front": {
+        "ghost_power_ratio": 0.003868675310261609,
+        "coherent_mod_bound": 0.12439735222683172
+      },
+      "RF_rear": {
+        "ghost_power_ratio": 0.005050377515719295,
+        "coherent_mod_bound": 0.14213201631890396
+      }
+    }
+  },
+  "thermal_redline": {
+    "K10_4b_406_898nm": {
+      "wavelengths_nm": [
+        406.0,
+        409.0,
+        414.0,
+        464.0,
+        475.0,
+        659.0,
+        670.0,
+        890.0,
+        894.0,
+        898.0
+      ],
+      "jacobian_rank": 8,
+      "jacobian_step_rel_diff": 2.752400475195727e-07,
+      "disp_residual_max_nm_per_K": 3.7082084246988813,
+      "disp_residual_std_nm_per_K": 2.8415847623392287,
+      "gap_err_nm_per_K": 3.245148431838527,
+      "max_film_err_nm_per_K": 13.591068289423683,
+      "extra_dz_nm_per_K": 0.8107422826188045,
+      "redline_dT_K_for_0p5nm_film": 0.03678886672868024,
+      "redline_dT_K_for_1p0nm_gap": 0.30815231444851154,
+      "redline_dT_K_strict": 0.03678886672868024
+    },
+    "K8_5a_413_905nm": {
+      "wavelengths_nm": [
+        413.0,
+        445.0,
+        488.0,
+        515.0,
+        638.0,
+        685.0,
+        808.0,
+        905.0
+      ],
+      "jacobian_rank": 8,
+      "jacobian_step_rel_diff": 2.1190193482057904e-07,
+      "disp_residual_max_nm_per_K": 3.7679501377209164,
+      "disp_residual_std_nm_per_K": 2.290211524693898,
+      "gap_err_nm_per_K": 4.661849300895449,
+      "max_film_err_nm_per_K": 14.91831951554146,
+      "extra_dz_nm_per_K": 0.416501930792003,
+      "redline_dT_K_for_0p5nm_film": 0.03351583933291648,
+      "redline_dT_K_for_1p0nm_gap": 0.2145071484416967,
+      "redline_dT_K_strict": 0.03351583933291648
+    },
+    "v5_ctrl_250_600nm": {
+      "wavelengths_nm": [
+        289.0,
+        298.0,
+        302.0,
+        362.0,
+        364.0,
+        368.0,
+        473.0,
+        488.0,
+        532.0,
+        597.0
+      ],
+      "jacobian_rank": 8,
+      "jacobian_step_rel_diff": 4.7513003611974364e-07,
+      "disp_residual_max_nm_per_K": 8.217985684005654,
+      "disp_residual_std_nm_per_K": 5.260231831712051,
+      "gap_err_nm_per_K": 0.42789259311507166,
+      "max_film_err_nm_per_K": 11.212582471665211,
+      "extra_dz_nm_per_K": 2.327697654492566,
+      "redline_dT_K_for_0p5nm_film": 0.04459276007677326,
+      "redline_dT_K_for_1p0nm_gap": 2.3370350786396377,
+      "redline_dT_K_strict": 0.04459276007677326
+    }
+  },
+  "pzt_tip_tilt": {
+    "grating_6step": {
+      "peak_0urad": {
+        "min_visibility": 0.9990184030440373,
+        "max_spurious_tilt_urad": 0.021917493374289325,
+        "max_spurious_tilt_deg": 1.2557798678527238e-06,
+        "max_piston_err_nm": 0.008972019648707303
+      },
+      "peak_2urad": {
+        "min_visibility": 0.9990138048910225,
+        "max_spurious_tilt_urad": 1.1931853443531844,
+        "max_spurious_tilt_deg": 6.836448440830124e-05,
+        "max_piston_err_nm": 0.008996026989039316
+      },
+      "peak_5urad": {
+        "min_visibility": 0.9989896708845141,
+        "max_spurious_tilt_urad": 2.982710032821508,
+        "max_spurious_tilt_deg": 0.00017089669639199965,
+        "max_piston_err_nm": 0.009296860729591854
+      },
+      "peak_10urad": {
+        "min_visibility": 0.998903485786129,
+        "max_spurious_tilt_urad": 5.963610184520374,
+        "max_spurious_tilt_deg": 0.0003416896942342516,
+        "max_piston_err_nm": 0.011949462762888878
+      }
+    },
+    "laser_4step": {
+      "peak_0urad": {
+        "min_visibility": 0.9999999603559179,
+        "max_spurious_tilt_urad": 3.907029947053177e-05,
+        "max_spurious_tilt_deg": 2.2385632639736853e-09,
+        "max_piston_err_nm": 0.008818729655614959
+      },
+      "peak_2urad": {
+        "min_visibility": 0.999995313397441,
+        "max_spurious_tilt_urad": 1.333871965926243,
+        "max_spurious_tilt_deg": 7.642523405839167e-05,
+        "max_piston_err_nm": 0.008749432590569208
+      },
+      "peak_5urad": {
+        "min_visibility": 0.9999709168935632,
+        "max_spurious_tilt_urad": 3.3345027749629654,
+        "max_spurious_tilt_deg": 0.00019105293578003922,
+        "max_piston_err_nm": 0.008645061631485023
+      },
+      "peak_10urad": {
+        "min_visibility": 0.9998837901439327,
+        "max_spurious_tilt_urad": 6.667668675293266,
+        "max_spurious_tilt_deg": 0.00038202927428588864,
+        "max_piston_err_nm": 0.008470307164494515
+      }
+    }
+  }
+}

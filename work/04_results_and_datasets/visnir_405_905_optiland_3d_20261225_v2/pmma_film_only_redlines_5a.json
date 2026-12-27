@@ -1,0 +1,242 @@
+[
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "air_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.046875,
+    "upper_fail_abs_K": 0.0484375,
+    "first_failure_film_nm": 0.5168050212609074
+  },
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "air_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0484375,
+    "upper_fail_abs_K": 0.05,
+    "first_failure_film_nm": 0.5129074237645028
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "air_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0109375,
+    "upper_fail_abs_K": 0.011875,
+    "first_failure_film_nm": 0.5398979170665843
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "air_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.01,
+    "upper_fail_abs_K": 0.0109375,
+    "first_failure_film_nm": 0.5027135909016085
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "air_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0296875,
+    "upper_fail_abs_K": 0.03125,
+    "first_failure_film_nm": 0.5063016831903191
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "air_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0296875,
+    "upper_fail_abs_K": 0.03125,
+    "first_failure_film_nm": 0.5058952650789976
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "air_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.2125,
+    "upper_fail_abs_K": 0.225,
+    "first_failure_film_nm": 0.5075922223580278
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "air_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.2375,
+    "upper_fail_abs_K": 0.25,
+    "first_failure_film_nm": 0.5235161685106817
+  },
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "both",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0484375,
+    "upper_fail_abs_K": 0.05,
+    "first_failure_film_nm": 0.5047866048906826
+  },
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "both",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.05,
+    "upper_fail_abs_K": 0.053125,
+    "first_failure_film_nm": 0.503295442440205
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "both",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0184375,
+    "upper_fail_abs_K": 0.019375,
+    "first_failure_film_nm": 0.5115897153219553
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "both",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0184375,
+    "upper_fail_abs_K": 0.019375,
+    "first_failure_film_nm": 0.5255723900943483
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "both",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0375,
+    "upper_fail_abs_K": 0.0390625,
+    "first_failure_film_nm": 0.5100874084424731
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "both",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0375,
+    "upper_fail_abs_K": 0.0390625,
+    "first_failure_film_nm": 0.5092102604353599
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "both",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0390625,
+    "upper_fail_abs_K": 0.040625,
+    "first_failure_film_nm": 0.5138510108137382
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "both",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.04375,
+    "upper_fail_abs_K": 0.0453125,
+    "first_failure_film_nm": 0.5071058174590632
+  },
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "etalon_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.60625,
+    "upper_fail_abs_K": 0.625,
+    "first_failure_film_nm": 0.5237105549391998
+  },
+  {
+    "route": "5a",
+    "case": "StageB_endpoint_27",
+    "mode": "etalon_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.3875,
+    "upper_fail_abs_K": 0.4,
+    "first_failure_film_nm": 0.5163838259838514
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "etalon_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.025,
+    "upper_fail_abs_K": 0.0265625,
+    "first_failure_film_nm": 0.5050858978614787
+  },
+  {
+    "route": "5a",
+    "case": "StageB_high_condition_44",
+    "mode": "etalon_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.025,
+    "upper_fail_abs_K": 0.0265625,
+    "first_failure_film_nm": 0.5022089479434442
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "etalon_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.15625,
+    "upper_fail_abs_K": 0.1625,
+    "first_failure_film_nm": 0.5185061743207626
+  },
+  {
+    "route": "5a",
+    "case": "nominal_30_10_40_40",
+    "mode": "etalon_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.15625,
+    "upper_fail_abs_K": 0.1625,
+    "first_failure_film_nm": 0.5043758643485106
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "etalon_only",
+    "sign": -1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.0453125,
+    "upper_fail_abs_K": 0.046875,
+    "first_failure_film_nm": 0.5100252305616948
+  },
+  {
+    "route": "5a",
+    "case": "tilted_60_18_65_65",
+    "mode": "etalon_only",
+    "sign": 1,
+    "gate": "film_0p5_only",
+    "lower_pass_abs_K": 0.046875,
+    "upper_fail_abs_K": 0.0484375,
+    "first_failure_film_nm": 0.5057581337631518
+  }
+]

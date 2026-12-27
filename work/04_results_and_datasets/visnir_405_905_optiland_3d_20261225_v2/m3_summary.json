@@ -1,0 +1,38 @@
+{
+  "v5_ctrl_pd_c24": {
+    "cat0_beam_beam": 14.813612488498805,
+    "cat1_solid_solid": 0.9799999999999898,
+    "cat2_glass_beam": 10.402453612860626,
+    "cat3_mount_beam": 1.065710295292007,
+    "cat4_to18_can_can": 0.5999999999999801,
+    "max_z_optical_non_rf_mm": -40.3,
+    "pass_optical_le_minus15mm": true,
+    "max_z_mount_mm": -22.050297529382007,
+    "pass_mount_le_minus3mm": true,
+    "pass_all_4cats_ge_2mm": false
+  },
+  "opt_v1_fiber_b1": {
+    "cat0_beam_beam": 19.49999995798096,
+    "cat1_solid_solid": 2.873847923068652,
+    "cat2_glass_beam": 13.493870730966394,
+    "cat3_mount_beam": 2.4472280641809636,
+    "cat4_to18_can_can": null,
+    "max_z_optical_non_rf_mm": -40.3,
+    "pass_optical_le_minus15mm": true,
+    "max_z_mount_mm": -21.91515978410031,
+    "pass_mount_le_minus3mm": true,
+    "pass_all_4cats_ge_2mm": true
+  },
+  "opt_v1_pd_c24": {
+    "cat0_beam_beam": 14.813612488498805,
+    "cat1_solid_solid": 2.873847923068652,
+    "cat2_glass_beam": 10.402453612860626,
+    "cat3_mount_beam": 2.4472280641809636,
+    "cat4_to18_can_can": 0.5999999999999801,
+    "max_z_optical_non_rf_mm": -40.3,
+    "pass_optical_le_minus15mm": true,
+    "max_z_mount_mm": -21.91515978410031,
+    "pass_mount_le_minus3mm": true,
+    "pass_all_4cats_ge_2mm": true
+  }
+}

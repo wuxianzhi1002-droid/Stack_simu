@@ -1,0 +1,550 @@
+{
+  "algorithm": "SHA-256",
+  "self_excluded": true,
+  "files": {
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/build_contract.py": [
+      9304,
+      "975c834d61c8ec81d31fb8edf9769d80ee2c62eaafa2667ee778c331405abd9b"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/check_contract.py": [
+      2434,
+      "28c7c3de17cff662433f30fc944bd4a0553ca456830ef7f91bab05077d37a157"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/config_and_base.py": [
+      8744,
+      "84e7104763ecb523305dc5ac1f78c58fb66f2891dc349d727240ecf3057daf83"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/dependency_probe.py": [
+      2024,
+      "308101d2d87f9eab1d14874e488d76838978cb4af4b35793c217f40bcf11b839"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/host_optiland_3d.py": [
+      28694,
+      "f850d9b6f2f64470d105d775d0c7319621a620aaeec01ee0b54a9e1be46fd913"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/laser_combiner_3d.py": [
+      16365,
+      "a06f6025de994f799fd610eb73511b9887f0e456cad8488269fd465f0ef34ec7"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/layer2_contract_adapter.py": [
+      11236,
+      "708644b1cf0a68abac57ebf58020e09150ee77d050d21a39d41a441582e28bc7"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/make_figures.py": [
+      10261,
+      "79d807dcfcc3e8ca4744d1a320cef999efd682ad16e44e068f768b5161828a11"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/REPRODUCE.md": [
+      2301,
+      "1863fb4494f3584eb32a242b1702adcf67056e8cb79b3fa1ae206228bd80210a"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/retry_thermal_fit.py": [
+      1411,
+      "03907d1a2d4728da4c09d00496af66d7bbc55db24c05ca0965da724f79789577"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_layer2_gate.py": [
+      12189,
+      "52f7c9bed9657a8e1ff1e04f6fa59098a6124feab57f3a5c79882dea41454ac1"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_m1_m2_m3.py": [
+      45346,
+      "db20daa1c29d5358c6a4fae6c6e5c4993c6e4a208f128e854e512de1cc66e272"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/run_m4_m5_m6.py": [
+      37024,
+      "a79d558e415d875816c5c1da17f9a8a24ff673b40d46ad0a15f4074b212969f4"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/runtime_lock.py": [
+      6208,
+      "c78ae26101639edb04d84d340f321a6fb40fca412721c233610632ca21c28ec6"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/score_film_redline.py": [
+      2093,
+      "91af27012e7b5046f3d49d58b2df10b7e657a6a754725d8f05f9705aea60eba9"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/seal_manifest.py": [
+      3885,
+      "6675963de30d42b54d9329e8b0b0f8b25c55e4a9c660435abbb7f1c8b6d16c0e"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/spectral_audit.py": [
+      9303,
+      "8f60c95eaaebc4550a9075a6f4b541ab546d5e6fe1e66b1a7b89cdc68453d11e"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/spectrometer_3d.py": [
+      21178,
+      "f9fb163c7dc3c6a85473f748afde0f3230fb3e862a5000aa5b0362ef7b0f8167"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/stage_models.py": [
+      523,
+      "2b6659c59c4528ebc3a6ae737b06e5fe2b17055ddfff79f2a507c55b91717428"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/verify_readonly.py": [
+      3979,
+      "47a6750edf86ddc4a3712769a30a834cd50bb8d424b933c7be4065833122c55d"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/write_results.py": [
+      13349,
+      "a8c27f14cb31258f323c19266e98cd6638a21c72f074d37d1d413b794c415733"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/audit_summary.json": [
+      8654,
+      "eda097c62cd65cedceb4ea5a1abbe885184728c8c74a10eed4e4bc74743b400b"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/contract_selfcheck.json": [
+      281,
+      "d503efb0811dd2dd219c355af614a91db911e4e871a44e7f2bf5799a95760d03"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T140316674829Z_laser_combiner_3d.log": [
+      736,
+      "79359862cb0858e483ddb840c32ca6ce3fc592e1be83bddaa79b35b0061665bf"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T140316674829Z_spectral_audit.log": [
+      731,
+      "786cf5b62a7777d13df80980ff5c54218839239711728e8f5c77a8e5c3b2b746"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T140408253034Z_run_m1_m2_m3.log": [
+      3901,
+      "64c3047dff4c77139f0347f157a332b37588805fd62f7e33f9a5d5d2394b7089"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T140408253034Z_run_m4_m5_m6.log": [
+      1407,
+      "2a05a6d9a31e5a4986fb50c4a0c80629576f7e8bda3b2a1ac44eab24ed97ffdf"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141022485697Z_run_m4_m5_m6.log": [
+      797,
+      "cac7b673584aa7de2d97cb2dbae5504ec075968d2884ca459f59ed571c3f1071"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141048607927Z_run_layer2_gate.log": [
+      927,
+      "f83392c22172fc6d52cb59e50af89a9a367b1af473dbe1c2c8adfd59e27ebd7d"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141114737886Z_run_layer2_gate.log": [
+      2194,
+      "219ef26980f9f4e4daf89bb446204f98bd25286ba2bade9fd09a8b54d1374aa7"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141226878359Z_run_layer2_gate.log": [
+      3688,
+      "4a36053e895365654b7bc9ba1953b17b906216da0af520631124c28e4f35110e"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141226897729Z_run_layer2_gate.log": [
+      2199,
+      "cdfbff29a76bfb699b37167e8488730f378410517542d2e7ca483f98386c328a"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141501125976Z_build_contract.log": [
+      2554,
+      "6d7d57b56c47f47b04fafb5023756e9ddd801213a25d0883a89b8ee09d3b7481"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141653591486Z_build_contract.log": [
+      687,
+      "a07c2e7d5490f7741fed3aee3cca0600864e4a9105a9afe7274b9c5e58af84c5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141658540366Z_run_layer2_gate.log": [
+      2670,
+      "510be97f335a0644fd319adc5cf50a4ccf441195b4e404e68b9e4b59fea6a883"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141658549205Z_run_layer2_gate.log": [
+      2674,
+      "06afb7993ca6ee3120980c7149b879683e3e9044924e433cdb9c6abbb3185854"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141706239557Z_make_figures.log": [
+      1177,
+      "e5120e7c392db896b93c7de0b3b7fd584dc19164e0028b24fffbbdfab650a59f"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141746227106Z_make_figures.log": [
+      685,
+      "b8eae8e44f384d4952a5c2d80ce2557d90f0d5df40d379a968efe2a9988a754b"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141746236722Z_run_layer2_gate.log": [
+      1516,
+      "65711f861b4dee6357e229525539ee3a26b42745013c7ae1c94599b114bd8655"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141808298188Z_dependency_probe.log": [
+      715,
+      "4b42fe542c2fd2847e8344aed1e9cd1306b2e016bcc1eccc4c24abc8987f24e3"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141808302570Z_dependency_probe.log": [
+      890,
+      "223196e1e21bfac42629132890fde5804a2194ba874e67e39cac86a307454b39"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T141924970019Z_10860_run_layer2_gate.log": [
+      1320,
+      "124b2bec4119d3323a112ffd60cfd92672c8f08586fd25fc7caba27d93683fa7"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142139946169Z_26972_build_contract.log": [
+      687,
+      "dd9aa4827673273c96311aee91201716a4e531d1d578e23dbc102ca9b087907e"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142247309244Z_14932_run_layer2_gate.log": [
+      1446,
+      "bc2352e8b4c0d7735bae09661e63b612760633861a6444540c7b241edd6a6591"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142247316171Z_19412_run_layer2_gate.log": [
+      1411,
+      "0b0b9a48e5b79d92ccfba00c307e18589a1315975dcfefe5bebb770f2859bf49"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142323425569Z_1232_run_layer2_gate.log": [
+      957,
+      "ef7c35eaaa997dd24b70d4734f9282505b3104767178e5da99a9c86be7503d07"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142323425569Z_6656_run_layer2_gate.log": [
+      956,
+      "708db4dd6e844cc4a86e7e8fde0b6d785b9f236f26955ef2e45869099410f2a9"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434878860Z_17500_run_layer2_gate.log": [
+      1083,
+      "d3017f205a7ac48f01938931c50f9f38c928754d021bd99d7078571a770278e5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434897539Z_18136_run_layer2_gate.log": [
+      1082,
+      "0f74433304b9ef8c675687af8cd942c7d1519396be35a0efa6b0504b8cc22a3c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434924476Z_21952_run_layer2_gate.log": [
+      1364,
+      "f2aa67596bae52fbc01758db9d8646f93d0991f4f40fface4348127027ea96e0"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434925473Z_7848_run_layer2_gate.log": [
+      1086,
+      "c2debc1ddda09ba36e38fc5dda18e39adc0de32ca3cd270c2960d863067273be"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434927468Z_19068_run_layer2_gate.log": [
+      1090,
+      "4f8e3368e5fbe088cd99e2057dfd2323ad1e7475c013e2adc5b7641ae814fdbc"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142434956950Z_26984_run_layer2_gate.log": [
+      1089,
+      "fead61b67424dc9e05e29312e83caf139a545fd4cb11365192fdb0bae99a8b3f"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T142708581278Z_13708_run_layer2_gate.log": [
+      1388,
+      "d0482fc1f2dac79b11c8befcde8c9d2a6dccbb88f7c243ba4df89db55756b00c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T143859836295Z_26528_make_figures.log": [
+      864,
+      "b59132b5af993d28bdf5208d79af5563cd000c6c8f7a9926b81a6493533b3b0b"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T144024195586Z_26696_score_film_redline.log": [
+      870,
+      "558addc69f989d90dc09a347928a424078d38aef41b43e0f1346a754f6dc8db3"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T144025186986Z_27636_check_contract.log": [
+      866,
+      "bc2c201152810b4edaf087c721f6ddd03fa7bfa851320bc9672ce5085c5ffd80"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T144029522838Z_3948_write_results.log": [
+      865,
+      "c81cd1e41a11f673eda856db78f645fa5304622f777a316cce413e23006ddf12"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T144112321490Z_17332_retry_thermal_fit.log": [
+      1108,
+      "4d994175127264d84817e698864c941dcced633437f1085f666f39c974e55661"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/execution_logs/20261225T144204695122Z_18216_write_results.log": [
+      865,
+      "239e849dbf5dfced1d5b30eed90d2dc850c1fef0de4cc4d5eb0092281023d7b5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figure_layout_checks.json": [
+      528,
+      "9484515fb746e81d3642d7083b976621b1916bab2021efe3306049be49b6a49a"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figures/fig1_三维处方与净空.png": [
+      197334,
+      "034dd65cf00b2320cff50b1a156fead59bfd39140b644af9d96cf1d84f5e4c2c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figures/fig2_名义成像与通量.png": [
+      337649,
+      "60ced93f0aeeabd2b3adf023425bb4a3018bd884fd771f84f369feea317f3886"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figures/fig3_光栅线型与二阶.png": [
+      412305,
+      "c278d182c6a89263a7a3603c3ba55e756fb734a80bf36e5471ccc48fb259763c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figures/fig4_装调公差与串扰.png": [
+      307577,
+      "536aaa5ad51e15b78d0162cfeed196272ca2213021847a026c0440c32bc99bdc"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/figures/fig5_鬼像差温与偏摆.png": [
+      298145,
+      "b5f1275569bfb92193d43b48b387f4670899f3e2da5dcc1ce49c7c4d0adfc1e2"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/laser_oap2_alignment.json": [
+      5822,
+      "42b04b4d0e0ffdd2b65c928adfe78ed65b18e102ff0edb5e9bed47cf9f0df174"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_gate_4b.json": [
+      1785,
+      "87fc62a7d28778de716f2250a883d68749ed5a768fd8b24d768287a3c29bca37"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_gate_5a.json": [
+      1818,
+      "386a379c1864ec5c2adaad7a3d8667773703b240703a00c7e35e92e42995a203"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_injections_4b.csv": [
+      12496,
+      "b87dab738e67146d35385d5b7b220d12674d95dc853375a640d20ac9ef3573e9"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_injections_5a.csv": [
+      8860,
+      "c77ccb610fd75e2ad1a3dda0ab3d33c2c5530e178dd492804f73ce26c7e09608"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_crosscheck_unfolded_vs_physical.csv": [
+      4188,
+      "fb8703bac21e9201263a6c4182039dc4df42d72bd03a5fb50726ff8467b6d9a4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_extended_nominal.csv": [
+      13362,
+      "14131535df895ac6877e406e03d7dbdb08dda0bb1e309e373d33604e170592c0"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_filter_aoi_audit.json": [
+      16714,
+      "29c964757e72bf51fbf36d4ed172c86459fee582bfcb3a0226ab2c2cd9607cd5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_imaging_convergence.csv": [
+      179655,
+      "e78544c6f430dad586f8587fcb919568794157685e58494c14e1151cd42c5c8f"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_summary.json": [
+      964,
+      "5bb0e98c7ab6b1572d095786c5872abd2a1688f59d56d9f2a9e2866efc51c1c4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m1_v5_ctrl_focus_compare.csv": [
+      90056,
+      "d05dec702734d017edb1f430382dd9548d407caf008672dca487321619cfd3e4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_efficiency_vs_prior.csv": [
+      22196,
+      "d5ce9f6afd9900ed620883647563fe2e0c65d63d266247f039a2aa5612b5882e"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_interface_ledger.csv": [
+      39741,
+      "e9d098cde399d211a5f08c873e557f409701d4f69c11c77385a3958a78ebc1ea"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_laser_combiner_audit.json": [
+      14915,
+      "ee1ac359190103638649bfc503b7827caaa47c2e55456aaf4784ec517fc73821"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_laser_combiner_per_line.csv": [
+      3632,
+      "d59a3620db3e46786d5da8349c30ab9955117f7650e14204877cb5bbd3995baf"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_laser_combiner_summary.csv": [
+      1164,
+      "583bf78361cf26855c1a8f7b0438413f11c0dee39ecdce042c755b591c3afff0"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_polarization_flux.csv": [
+      115767,
+      "b3f872f5fe28b099e48f76f2ef6605c7b4be33e864b169e3b3254703586954e3"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_spectrometer_channels.csv": [
+      34868,
+      "e7e616d33432963208d0c8fa636876cf8256949fff990316f880587dfd4fce9c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_spectrometer_second_order.csv": [
+      4071,
+      "f14d2406fdfb385bfa3915558d962c44f2849c7aae8a1c05cc3010b7688ae1fa"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_spectrometer_summary.json": [
+      11168,
+      "0938cb65ab6b8152c3f680a202fc82fb853ab0fa7cbee67e628c8ca20d0154e4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m2_summary.json": [
+      932,
+      "e425075143214465c442979f4d153d01dd68f07f972c178f6478d302b362ba21"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m3_clearance_audit.json": [
+      773464,
+      "4fab4bfbbe96e8f79c0453ed05309e8155853a3f5aa2aade12607b6733edd43d"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m3_clearance_top10.csv": [
+      15251,
+      "268ff4670a4ebfce8c7e9fcd00296cc9826c0e97f4f9cd1543b4a5afd0475707"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m3_summary.json": [
+      1324,
+      "3c4ffa54ff9665e87b8ec48db05921dad35034ac276701cce529146b46c10a16"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_diffraction_crosstalk.csv": [
+      109011,
+      "c369df8b97e1d6bebb2661837e63ff0c07ec05b1998d472079dd72ebc443b71a"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_diffraction_matrices_1024.json": [
+      51885,
+      "64156b2b7890422e5f0d4fbc29c8b18e835cdfab668685382cd054f2ae3e8a1f"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_joint_same_pose.json": [
+      55994,
+      "df8caa5971c20205fc3bd2505af70dfe1b76158d83fdc499aa22bf1ed7566fd8"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_mc_quantiles.json": [
+      5813,
+      "34c1f2b94bc52bcb5417dea83d27a12c27c3d694055be2c0635767f9c0e2ee76"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_p95_poses.json": [
+      50180,
+      "2611298e40dd94262277e12a08c4fed412efcc4254a6fcade581e96937530810"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_summary.json": [
+      3936,
+      "1543f97203ff6e68e908629a49a439d822df57a6c610431004763d87fd323369"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m4_tolerance_mc.csv": [
+      288698,
+      "c0cb5ca4013e08e4a30fe2ae8c323cee358abc989f3717654d1db179eb81dd11"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_ghost_branches.csv": [
+      107010,
+      "c86da1a0ea1b34184d01e7b011b5113955154cf9e9a287e763ab69c2047e5697"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_ghosts_summary.json": [
+      3798,
+      "48df9b93428cab393f3d5cd44851d42e795bb47e09f31bcc5136e8fac8ccda1e"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_hsq_summary.json": [
+      2052,
+      "5510c2604fc3fd46cb612d562e569fb9f5f56729dbddeacc577cad7e6110c4c5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_pzt_steps.csv": [
+      993357,
+      "772ebf8ffad3cf3ecfd01e8e3e5eb3cb4caaf8e4fb49b728a016f8a940053bbb"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_pzt_summary.json": [
+      2865,
+      "7ed58eeaba948260d5107c8fe60a71aac399fec1a2f8ce615d974ebc59c3cd21"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_pzt_tip_tilt_demod.csv": [
+      66273,
+      "f5d4dee77aa9e260693902dbd83d9fa22293c8414f9430c26097905b715499a4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_pzt_tip_tilt_visibility.csv": [
+      156907,
+      "c71c9e52e53b86a5fb679f66e2cb77eec95ebda97c6a468ae29e7b5b0af005b4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_thermal_redline.csv": [
+      3829,
+      "99bdc3c9d9bf581f88ff3a8fa0a323ba75d0acf7dd26caeb279829c1ddd4fe4c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/m5_thermal_summary.json": [
+      2052,
+      "5510c2604fc3fd46cb612d562e569fb9f5f56729dbddeacc577cad7e6110c4c5"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/optical_transfer_contract_405_905_v2.json": [
+      3156,
+      "de6166207d338f210cc5641fe63549807ad8382d33dc31e4e1142b159eccbca0"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/optical_transfer_contract_405_905_v2.npz": [
+      583902,
+      "ba5e51a7bdc55f393c3a4d17575e881363b083feb562be30634015e4034cc704"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_film_only_redlines_4b.json": [
+      5769,
+      "0c64ab6f9a7204bc67ab9542387583e5b6a2466c4c18c85b1fb79d9d5d45a0e1"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_film_only_redlines_5a.json": [
+      5912,
+      "22d1b0c4693299147fb566c356ab192414b8b6351095b72d398f2dd77eb496ce"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_cases_4b.json": [
+      1053,
+      "a8ccc231109a03ae58460bbbaf9b5759110b8d8e290a305b1f5083c4011479d1"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_cases_5a.json": [
+      1052,
+      "976887539aa5b0c1fb73153a5d03bdb0ada883f824076ed1bf623d44da92d6ea"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_4b.json": [
+      46132,
+      "c66bf8bbd7ef7ea52e4e51c2e4063cccdd1953adbee5810985dfecb7be9420ec"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a.json": [
+      58085,
+      "c3fd0a5a2ec6fa3095db65c8596175da246665e296faf09638702906883b88d3"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_air_only_+1.json": [
+      9496,
+      "311ac5fad2e445b2091890c63185f7c299cedf02f5d3ef661a27425574878cbf"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_air_only_-1.json": [
+      10571,
+      "c34e8e29eeba013b290adb5ef9e187ac860ef8c37a2093d6643798a6abab462f"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_both_+1.json": [
+      10590,
+      "b27b1bb2f442250c486abe8b62b87d53c1eb7595a29ca404577ee2679656294c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_both_-1.json": [
+      10558,
+      "fe6a43eb905a4a46f1d56c57a972e8b83d77e8125bad58b1dea7c5c5e49e6374"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_etalon_only_+1.json": [
+      8426,
+      "654ed5447c76e149fc586dded64772615c334fb952e1c1a9cbeeae7a748b8602"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_redlines_5a_etalon_only_-1.json": [
+      8459,
+      "73088b91092cfa027a799cfc003236383e589dae2221e21d36e141f4a076c5cb"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_4b.csv": [
+      195737,
+      "5f587c0b1fa412aded8ddabf0a46e9a4f3d63bc003252fd9210a0076bba0c94e"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a.csv": [
+      218839,
+      "afbb505e01646ab5d0e8cb28e81d1cc8ca12ea677727de9561244f43b0c3ed5c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_air_only_+1.csv": [
+      36630,
+      "f0c9851be89ae73f912861a2ddb01e1e9088d06661f639d459a6f03484815428"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_air_only_-1.csv": [
+      38993,
+      "5d83eac208574e0da11e6dd6ab0c82f741948230d509018e5e623cb6809ac6e2"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_both_+1.csv": [
+      38864,
+      "61445eb802ceb57ddc4e918d32535b4bd66da0c2d66f0627df81ce8402a381cc"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_both_-1.csv": [
+      38754,
+      "76b55d8eeadb2890f34e091c9fa8683c05b639611838e49547334b0af303853a"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_etalon_only_+1.csv": [
+      34421,
+      "67ae4d5f8b2f1e14a1a202ff51c550f2fca7dc9ce257514cb855629ba65cf419"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_sweep_5a_etalon_only_-1.csv": [
+      34630,
+      "febc324d24314437f0c0947db7cf095291b1d819cff3d1c611b4f5c6b31bbda4"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_trf_retries_5a.json": [
+      2372,
+      "d926ace379690f1b738731167936201ed1b728aa1b694b18a54f922b3d3e3a94"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/projection_equivalence_4b.json": [
+      175,
+      "cc320cc282e40f0a2fd6e003f3ace45cdf2e7b47c47dd13d0d29085bb2940074"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/projection_equivalence_5a.json": [
+      174,
+      "9e8a71421090764aef938363dd52bba22e709c438845df902ff56e763dcf00aa"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/RESULTS.md": [
+      11750,
+      "4eeecea9c5e0c0ff7053ed80079100669c8db2b8c1d7e79fbdad3f90ca774812"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/runtime_dependencies_optics.json": [
+      219522,
+      "83cf9ba61088ae005221bdd53465aec90c993d0838d2fb4931a40eb24850531b"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/runtime_dependencies_stage.json": [
+      224093,
+      "0e5d602af4beb9cf7f29306b8bc91e77f435b655ef149ba79b4884b554f7ab34"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/runtime_environment_lock.json": [
+      10018741,
+      "372005a2c617d7f3e2417aa83cc12f056a826714516194f8999f1f028ee402c8"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/spectrometer_response.npz": [
+      167549,
+      "8980b959fd1289f8b0d74f9e43e3d82fd4d0ea2350888c14eb977eb57accfb14"
+    ]
+  }
+}

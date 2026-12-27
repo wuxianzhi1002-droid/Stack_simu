@@ -1,0 +1,37 @@
+blind_read_probes_denied=5 threadpools=[{'filepath': 'D:\\Users\\wuxianzhi\\anaconda3\\Library\\bin\\mkl_rt.2.dll', 'prefix': 'mkl_rt', 'user_api': 'blas', 'internal_api': 'mkl', 'version': '2023.1-Product', 'num_threads': 1, 'threading_layer': 'intel'}]
+D:\Users\wuxianzhi\anaconda3\Lib\site-packages\scipy\interpolate\_cubic.py:313: RuntimeWarning: overflow encountered in divide
+  whmean = (w1/mk[:-1] + w2/mk[1:]) / (w1 + w2)
+8/264 forward__F03b_B3_3ppm_common__4b_K10__05 5.65s
+16/264 forward__F02_E2__4b_K10__11 4.74s
+24/264 forward__F10_Speckle__4b_K10__16 4.71s
+32/264 forward__F08_Lamp__4b_K10__22 6.09s
+40/264 forward__F06_RF__4b_K10__28 5.72s
+48/264 forward__F04_D1__4b_K10__34 4.12s
+56/264 forward__F03_B3_full__4b_K10__40 4.73s
+64/264 forward__F01_B1b__4b_K10__46 4.67s
+72/264 forward__F09_WlDrift__5a_K8_margin__03 30.80s
+80/264 forward__F07_PZT__5a_K8_margin__09 22.73s
+88/264 forward__F05_B2__5a_K8_margin__15 27.95s
+96/264 forward__F03b_B3_3ppm_common__5a_K8_margin__21 24.20s
+104/264 forward__F02_E2__5a_K8_margin__27 11.97s
+112/264 forward__F10_Speckle__5a_K8_margin__32 40.42s
+120/264 forward__F08_Lamp__5a_K8_margin__38 12.71s
+128/264 forward__F06_RF__5a_K8_margin__44 43.52s
+136/264 reverse__F04_D1__4b_K10__02 7.99s
+144/264 reverse__F03_B3_full__4b_K10__08 12.27s
+152/264 reverse__F01_B1b__4b_K10__14 8.18s
+160/264 reverse__F09_WlDrift__4b_K10__19 5.87s
+168/264 reverse__F07_PZT__4b_K10__25 8.34s
+176/264 reverse__F05_B2__4b_K10__31 10.80s
+184/264 reverse__F03b_B3_3ppm_common__4b_K10__37 4.39s
+192/264 reverse__F02_E2__4b_K10__43 5.02s
+200/264 reverse__F10_Speckle__5a_K8_margin__00 37.79s
+208/264 reverse__F08_Lamp__5a_K8_margin__06 9.02s
+216/264 reverse__F06_RF__5a_K8_margin__12 10.37s
+224/264 reverse__F04_D1__5a_K8_margin__18 25.49s
+232/264 reverse__F03_B3_full__5a_K8_margin__24 34.38s
+240/264 reverse__F01_B1b__5a_K8_margin__30 36.40s
+248/264 reverse__F09_WlDrift__5a_K8_margin__35 25.84s
+256/264 reverse__F07_PZT__5a_K8_margin__41 34.17s
+264/264 reverse__F05_B2__5a_K8_margin__47 26.86s
+executed_count=264 skipped_count=0

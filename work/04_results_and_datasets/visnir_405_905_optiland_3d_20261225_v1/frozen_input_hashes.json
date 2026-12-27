@@ -1,0 +1,1495 @@
+{
+  "created_utc": "2026-12-25T08:52:17.866885+00:00",
+  "status": "verified_after_run",
+  "directories": [
+    "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5",
+    "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5",
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs"
+  ],
+  "before": {
+    "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "file_count": 42,
+      "files": {
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/base.py": {
+          "sha256": "85f67f8731491c4846129d907f1fb680e5d1fb4e2fcd49164ed5dd2907a7b719",
+          "size_bytes": 1992
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.py": {
+          "sha256": "2d5b1b951eadf1b5eb28bc151e37eff84873a7d34401af7dd5fe8f9408922851",
+          "size_bytes": 4106
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/certify.py": {
+          "sha256": "8394868e27837b1b6ce54369a60e7b3e70295567f0dcefc1809950867fc9d954",
+          "size_bytes": 2222
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/control.py": {
+          "sha256": "d824ceb0b23e2d7727b99a82911f135010b48c245f383c42f4c5a46eac39be8f",
+          "size_bytes": 1834
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/diffraction.py": {
+          "sha256": "6cd339970f937bec06a6453371e55d809b8d7720b663cfeb50bf0353ae686bd1",
+          "size_bytes": 1438
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/dispersion.py": {
+          "sha256": "c44def55308baf01d3ce73660542537c9f8f1f3c7bd72a19b8a08c0817083a3e",
+          "size_bytes": 1396
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/envelopes.py": {
+          "sha256": "c72f87806a7f241cced78330fb8428c74cec7cd8933dd8df21a81a34cb5fedac",
+          "size_bytes": 2347
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fast.py": {
+          "sha256": "a5707ae3cb403948d985156be1c562d17d73f0e06143e50eb6248b529dae4c68",
+          "size_bytes": 1687
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/flux.py": {
+          "sha256": "3e51dbc3614c3214e95b00550baa33118ecd9d344279a8660df6162ae6a61080",
+          "size_bytes": 2042
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fold.py": {
+          "sha256": "7865f16b63234d1eb19046dd264e68a964e6c979f52b5fda6745ad764ac36248",
+          "size_bytes": 3806
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fold_check.py": {
+          "sha256": "3657ccc1fa6f871506532b3bfefaa3227ae0835362acd725b48f06b8dba6824d",
+          "size_bytes": 3096
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/geometry_model.py": {
+          "sha256": "b65f48c69de52ee99b177515a9670a69f1331f23d9baf2b0767472684f438af4",
+          "size_bytes": 3910
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/ghost.py": {
+          "sha256": "568ccfc6f5941c37959c1ad2a004ff67fe74f29442bdb66b680a08877670a928",
+          "size_bytes": 2043
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/hit_model.py": {
+          "sha256": "08e5e41597bc3496b1c76c8e049d922a9667b2d745d10e5bbdf13befdd5769bb",
+          "size_bytes": 974
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/illum.py": {
+          "sha256": "5b5195ed74d64824c41fb7e9d908998fe2f67a3ad1e0bccdb0b8fb231ec9a79b",
+          "size_bytes": 1382
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/mechanics.py": {
+          "sha256": "34ecdc2cc7958d3f5d150f38cdcb2b09c459fb3e2a742c38bcf09f42eb33aaa6",
+          "size_bytes": 3181
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/new_control.py": {
+          "sha256": "eb5de23b005e95bf9e56c449bb250ade820b41dd595d92421fbb4a10feac8b51",
+          "size_bytes": 1833
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/nominal.py": {
+          "sha256": "96b6101d0e1e66a35cf422fe843b5121214b70d376543ba77953a676a604c26c",
+          "size_bytes": 1515
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/plots.py": {
+          "sha256": "84a70b0fdae28864ce949ce96f665a185a75f5ccc708c3fea4caa62810c54407",
+          "size_bytes": 4978
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/plots_final.py": {
+          "sha256": "8f4999a61e344eed8e93c68ac3d1b7f3790afa098e36fd40392a484b9c656af8",
+          "size_bytes": 5363
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/precise.py": {
+          "sha256": "aba5f32932a0455b33ab8d65412312d61a40b65b603ca00e425794eda1a4a639",
+          "size_bytes": 4623
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/ray_power.py": {
+          "sha256": "f04e9af3f27dbf36f5a61bb7616bda9e9a283011aa2adcce902a3df5f3f2174b",
+          "size_bytes": 5438
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/REPRODUCE.md": {
+          "sha256": "c50d4a7e56bd415acdbc7390eba0bce8cb4ea492e894cf00522b43edac0688b8",
+          "size_bytes": 6088
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/review.py": {
+          "sha256": "a0205b0413101675dfc07b1aec65de468731bea295f6f945ab0349a64db62452",
+          "size_bytes": 2064
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/source_check.py": {
+          "sha256": "7b53424b626e3eb2fc88c3004e6c5505e5b5215f53220404c138e1962ef4af28",
+          "size_bytes": 1800
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_balance.py": {
+          "sha256": "9fc3896ce9417db2b13a9f086cfeecaeb83806112b7067bbda92547d1751677f",
+          "size_bytes": 1831
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_diff.py": {
+          "sha256": "6f54498ca562b2a16b2f84fb7fd2b2b93f875fd0e5f9825a523aabffa5e2f6d0",
+          "size_bytes": 2641
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_figures.py": {
+          "sha256": "a0c18168513cb9a1b697e4071b6abbb4d8548e0ca3847724fd55d011555478e8",
+          "size_bytes": 4647
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux.py": {
+          "sha256": "3851284b24735fff33424f84350d27272d76aabf03309d830d9c44c23ee48018",
+          "size_bytes": 5287
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_valid.py": {
+          "sha256": "a651d6336b2cbe378966b9c8bd36e4ca84341d3337af40262ca2eadf0154cd27",
+          "size_bytes": 5316
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost.py": {
+          "sha256": "dc6bbaafb315d9433f3605b8e99d61760d96123ff47edb91edeab8e15aa698a7",
+          "size_bytes": 2663
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_guard.py": {
+          "sha256": "c61e40908e940945471120395e26694d5fb831fca7ab59070d79f6c91128c01e",
+          "size_bytes": 1357
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mech.py": {
+          "sha256": "d1db449eec560b06752607e56b5afb07cc7818201cb041b2a82a75498d00c0bf",
+          "size_bytes": 4831
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_optics.py": {
+          "sha256": "198dfb49e5060d4039243beb29905a067c11f123e4f8bc95b161db36bb333b7b",
+          "size_bytes": 8949
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_pair.py": {
+          "sha256": "037f32295addeb4717774ff4c3074b9cec46eb787c5bb0f42157ccf89cb1e80e",
+          "size_bytes": 816
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_points.py": {
+          "sha256": "e07f143668b1ba1d0e3b4fc31383a233c5ea8441e09379c8082d5e2475eb74da",
+          "size_bytes": 1788
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return.py": {
+          "sha256": "dd92215d7de0e6b74c93fd6cb5778b4f1c78ae8741687c924fd9867d80963781",
+          "size_bytes": 2927
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_step.py": {
+          "sha256": "0e9e2ec74af854dc55213a586d10797fae781593207672f213ba7fa786d434ed",
+          "size_bytes": 1666
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/tolerance.py": {
+          "sha256": "e382ceca9668d690a7938b74014db1ebc4c2fa7db6b2037d21a02a8320a6f05f",
+          "size_bytes": 2386
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/trace.py": {
+          "sha256": "a5b9ff27e28a01b8d69c021209047ab8d7bf2008d95778a504db6d98176cf329",
+          "size_bytes": 3802
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/validate.py": {
+          "sha256": "def7d3a12a328d4a617a1f0864d703a23be0d6955c9d32a06c11f84318650ab5",
+          "size_bytes": 1850
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/wedge.py": {
+          "sha256": "58057c7259ccdc79f2539906ffa84f3a006b1271fa94395b7208b0a967d2360c",
+          "size_bytes": 1761
+        }
+      }
+    },
+    "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "file_count": 123,
+      "files": {
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/azimuth.csv": {
+          "sha256": "eceac1c8fbbf48d5e10017df9d0b2f4b6b0b164ac5b99c9d1e9be12b1d6a3e80",
+          "size_bytes": 1115
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.csv": {
+          "sha256": "207956506aa2f473d3365ed968a89d9bc11eab2295d05e27fc1d8c9694b4f030",
+          "size_bytes": 118996
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.json": {
+          "sha256": "84ac0a8f35bdfefe43f8f88397b7d289ae867d939802cd85c5faa1516350439d",
+          "size_bytes": 862459
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate_hits.csv": {
+          "sha256": "e7453d80ee42feb1712e47a4edb4405ac76a28011e4adb3d1171acccfb9c7ef1",
+          "size_bytes": 48126
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/chief.csv": {
+          "sha256": "d5693acca54f3f6ca7f23d2db1ea49531af7bc353cb309e48db84cc478a47d17",
+          "size_bytes": 1466124
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/clearance.json": {
+          "sha256": "eaf8087d91d92c7c92742466580f92d38d585926b71d95ccaf9880295704b13b",
+          "size_bytes": 2549580
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/coverage.csv": {
+          "sha256": "88226af82deff9ebd8739f993e31931df7809753e284b53f888ccb34354c71ba",
+          "size_bytes": 82797
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_fine.csv": {
+          "sha256": "d54a7415cd4c31152b06ef0c656e8217e5f8b4f494cd980bbc6156b60353f338",
+          "size_bytes": 24894
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_ghost.csv": {
+          "sha256": "5b284a4e2f91115e19b9a349e1ae698233865ba9baeccc00862607737536cbea",
+          "size_bytes": 4173
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_points_20000.csv": {
+          "sha256": "74f008ffa8855580f6b718de69ad14ec1613eec23d1e7442592d6bb5cb51fd77",
+          "size_bytes": 151905
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_points_60000.csv": {
+          "sha256": "aa3a4018843ece24101fa6a20d3fbb57dc4b48d1aa1d199ae4c44cc666b8eb2c",
+          "size_bytes": 152172
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/diffraction.csv": {
+          "sha256": "fd745c56888cf835c81899c1091f69a21654f335030642e91e4ce469df9bede7",
+          "size_bytes": 19517
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/dispersion.csv": {
+          "sha256": "d05c3b6eea0ddaeaac99ed2570564ee96f96bd3293a720475fceef81d2d1e616",
+          "size_bytes": 17104
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/end_to_end.csv": {
+          "sha256": "6e77919782900d9b3e66167a0e0792586a56634f57197f37fd8567f991959963",
+          "size_bytes": 15567
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/exact.json": {
+          "sha256": "36b44aec346c56fe4ba9eb511206e0c0571cd686a1493fb75e6c02b15cc3a6da",
+          "size_bytes": 2575428
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig1_v5_twoarm_3d_layout_and_clearances.png": {
+          "sha256": "d13f0f3ec64feaac5dd3b211f73a6f2a3fb2b757ef993d51801115e213f63e4b",
+          "size_bytes": 665545
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig2_v5_twoarm_optical_performance_opt250.png": {
+          "sha256": "ad0142a32fcb6483e661a3d2351c2c5d7e715b32a2656f7575584af4337c07d3",
+          "size_bytes": 460469
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig3_v5_assembly_tolerances_and_thermal.png": {
+          "sha256": "ee0b9e3f27c836405c84a41f7e1a69073851659df524b8d33aebfe595992d425",
+          "size_bytes": 397651
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig4_v5_diffraction_crosstalk_and_ghosts.png": {
+          "sha256": "b3620c14a3f7c88fe30c0380b6f2538c9fc0b1cf86051452efc9d75ee248353d",
+          "size_bytes": 395446
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig5_v5_revised_cube_ray_polarization.png": {
+          "sha256": "f9de0987f64f85dd7cde8fc67428887cf11d7e1e4e1dead2f18d44ce57732ad7",
+          "size_bytes": 444688
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig6_v5_p95_diffraction_and_returns.png": {
+          "sha256": "6cdb8622d8d01dbbbda717d8f3fc36dbaf6c949b9bc20d86748c9d7ee4574ac2",
+          "size_bytes": 267229
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_bounds_0.csv": {
+          "sha256": "cca2dd5b01d468b0f38f48c638f2a402c3d624bb2818582d4bbe18f4d8fe7ad8",
+          "size_bytes": 77493
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_bounds_1.csv": {
+          "sha256": "c9f949f779112a03415870d10487b3c3da1965b2be718129ddb41f8b1744ace4",
+          "size_bytes": 74543
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_flux_0.csv": {
+          "sha256": "a9ccffbb7dfba796ee8c39b627826d003b77d4b91ebd3cdedb58fd8698e3e09a",
+          "size_bytes": 203227
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_flux_1.csv": {
+          "sha256": "7b393a69070d17820ad9fc53f85405cfdee17b09a07090005964c86d0fafca5d",
+          "size_bytes": 203409
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_interfaces_0.csv": {
+          "sha256": "c56b15bebc6a85680fe757e7451521abdb1d9e1322592d9cc94c9f814a14ee8d",
+          "size_bytes": 311924
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_interfaces_1.csv": {
+          "sha256": "a2c4be84789100a205b7e133f1cd02a3f3ae05d63fffbcc61009966df70222f9",
+          "size_bytes": 313694
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_rotation_0.csv": {
+          "sha256": "68a8cc56fdb58cc7ae533dff08db4569c7a33c290387c5a40fbf18b762e2790b",
+          "size_bytes": 5896
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_rotation_1.csv": {
+          "sha256": "910cdf046ae63633627ba787b1cec9d31727d3b1a7c896a07f3067645ef0d767",
+          "size_bytes": 6136
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/flux.csv": {
+          "sha256": "fe4a07283022f5a70d3e9cbddcc50da20cb5767a5903d99fdc6ef7ecbbfbcbfc",
+          "size_bytes": 269462
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/frozen_input_hashes.json": {
+          "sha256": "133d822d29be44ad788339f9e3d1bf4d430c58a848e0f601029247ffc3e05265",
+          "size_bytes": 151350
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/geometry.json": {
+          "sha256": "4316052bdbc68ad31a98328aa7312a805bd5c981468c4746a5689b6ead0c2bba",
+          "size_bytes": 1584
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/ghost.csv": {
+          "sha256": "f08e00e6f06a7c1e35a8e3228524a1f4cac162a1a311c73c303288648c9b3081",
+          "size_bytes": 26325
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/illum.csv": {
+          "sha256": "198734eb46269928c41926b0a6305c0a31850081aaaa5265cb8de6f1844fd8a5",
+          "size_bytes": 26031
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/illum_hits.json": {
+          "sha256": "c000937566b13f91c138e3d1aa208ea3396fe7658084753267e2606387c29dd2",
+          "size_bytes": 276
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_base.json": {
+          "sha256": "0fb4a29b7e2386853ee43edca9dbf9bd48dee5dd3743f88a0ef83e7e4ce70219",
+          "size_bytes": 73881
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_before_run.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_candidate.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_control.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_coverage.json": {
+          "sha256": "535702a99b8d4d65e052b751aea5de3bddd85194c7a0c802d59c39a6970d7017",
+          "size_bytes": 23518
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_diffraction.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_dispersion.json": {
+          "sha256": "14813e6a233a77ca9a63c84e52dae77877b685a8c93b7ab8b5930d2917370f7c",
+          "size_bytes": 74545
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_envelopes.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_flux.json": {
+          "sha256": "f1279c37ae4b9f19ecf3bccf6744a06217394a462e4906ec35fead8ad78bc99e",
+          "size_bytes": 58476
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_fold_check.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_ghost.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_illum.json": {
+          "sha256": "7326ef31fe6cd3f48624e83e0a801a612062a6245a05f8561cbf779bc85305a6",
+          "size_bytes": 72629
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_mechanics.json": {
+          "sha256": "bc1f4be7be8a528d662025bcdd3f2f06e662f3f42cd6fd5363d7262e18bc4534",
+          "size_bytes": 72952
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_new_control.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_nominal.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_plots.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_plots_final.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_precise.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_ray_power.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_review.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_source_check.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_balance.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_diff.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_figures.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_flux.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_flux_valid.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_ghost.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_mech.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_optics.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_pair.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_points.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_return.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_step.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_tolerance.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_trace.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_0.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_1.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_final.json": {
+          "sha256": "180abf79c28e383c33492ef1366d92f0013479ddd815382454f98b71a7b5f469",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_tools.json": {
+          "sha256": "e6e502a8f4a23486bf6cc360eecc840f886a660d278c79af38457390f6a339c6",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_wedge.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/jacobian.json": {
+          "sha256": "2632e9e09a88707867f2911fd46d5e4ee1e28dd4207894c4ae06c43538ee0e75",
+          "size_bytes": 24765
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/manifest_sha256.json": {
+          "sha256": "063590abbb8a650df8219e07cf23f609fd62866517c28a4c25f439e1c43df470",
+          "size_bytes": 27563
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_chief.csv": {
+          "sha256": "b5e64ca8c1e15d80be5ccd2842a4b52884a976f4f9978ffe963b2fce642a850a",
+          "size_bytes": 732902
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_fine.csv": {
+          "sha256": "f75c816ae45317635ce753466ac52862e1c9817d092eff05559d9683a31abc8f",
+          "size_bytes": 24899
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_ghost.csv": {
+          "sha256": "6528cc5a55dab6b2874805473da8e37879b2c2e4d32a5a8e2b865a29abd93cc3",
+          "size_bytes": 4166
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/nominal0.csv": {
+          "sha256": "16bc32b408973aa505abeb9ba2157e36fb39fa825fa11d2041a539e179cb2c00",
+          "size_bytes": 379120
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/nominal1.csv": {
+          "sha256": "8d99a1d4f682295b20a73fe79250e9ef89ac64d607d335cb264b4f38018bbdd7",
+          "size_bytes": 380935
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/poses.json": {
+          "sha256": "4ab2143767bd91091b062e018a6e18fbbaacb12fefbcebf2e2ee15818b802174",
+          "size_bytes": 128279
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/preflight.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/primitives.json": {
+          "sha256": "b50d10ff85fbadb22be71a762ef53c1cda5bab272d475d8ba47d731bce70458a",
+          "size_bytes": 741
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_manifest_sha256.json": {
+          "sha256": "639196d9c3e9356a03d3fcc8a850858826cdafa53775bbd59d6b105d745550ef",
+          "size_bytes": 16345
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_REPRODUCE.md": {
+          "sha256": "fc2baa5a4f5d109174aa32c97069c31c17b483843d1e906b66adb0a925b05d4a",
+          "size_bytes": 3472
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_Sparse_Wavelength_TwoArm_Optiland_Opt250_20261215_v5.md": {
+          "sha256": "e637b559a2a0e6f560ffa914c0bd45e34750af9b82b0ffb4178d3ddf471ee294",
+          "size_bytes": 17674
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/refocused.json": {
+          "sha256": "7c1522f8706ce3b652f92b1ac47cfb8580f5114b5a9c2ff53ad3edda26214614",
+          "size_bytes": 861603
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/source_check.csv": {
+          "sha256": "445f33a8ef6b7e8ec1e437abadd867306b49477a377df579159c9fe842628697",
+          "size_bytes": 34906
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/source_hits.csv": {
+          "sha256": "a35fa544ba17d969a196d1ee131181205cc2abbfb2507944316ca6c364116fab",
+          "size_bytes": 60275
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_balance.csv": {
+          "sha256": "48d3672b547c5e0e0e82ebf37c5b3da907c63a2c23ebe6bc0a689f94df69239c",
+          "size_bytes": 62929
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_before.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_bounds_0.csv": {
+          "sha256": "cca2dd5b01d468b0f38f48c638f2a402c3d624bb2818582d4bbe18f4d8fe7ad8",
+          "size_bytes": 77493
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_bounds_1.csv": {
+          "sha256": "c9f949f779112a03415870d10487b3c3da1965b2be718129ddb41f8b1744ace4",
+          "size_bytes": 74543
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_demod.csv": {
+          "sha256": "2d6eedd6da0229f799bed11fa6e312f8209ff0ab1120b970156981b35173f506",
+          "size_bytes": 42190
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_diff.csv": {
+          "sha256": "6608b55f3aa4a8f4fe4c1fb10caf766739dd6e0d2ec4cf2cdd8a621729fdb111",
+          "size_bytes": 30846
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_0.csv": {
+          "sha256": "c1745f12daa7a2b384c2c71c44734106a23dcd590ca669680f72d5b926ecea69",
+          "size_bytes": 203091
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_1.csv": {
+          "sha256": "d978e40546c2af0ed7143f6f8b281963c1305d00d6bf2fd40d11c02f5855dfc0",
+          "size_bytes": 203487
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost_0.csv": {
+          "sha256": "2f92e5b186168d3361d5b454225c0ffb99d3976ddbfbd892affb0d8a5d7d277b",
+          "size_bytes": 142985
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost_1.csv": {
+          "sha256": "9967f85e06c7b3919bbcf0f0b77bf1eeebb0579f30408db807203cae459e84ad",
+          "size_bytes": 142785
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_interfaces_0.csv": {
+          "sha256": "c56b15bebc6a85680fe757e7451521abdb1d9e1322592d9cc94c9f814a14ee8d",
+          "size_bytes": 311924
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_interfaces_1.csv": {
+          "sha256": "a2c4be84789100a205b7e133f1cd02a3f3ae05d63fffbcc61009966df70222f9",
+          "size_bytes": 313694
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ledger_0.csv": {
+          "sha256": "86593046eeea47dd8ae4e3b27ed2e01a6f3792adf5662e1d737cc3b89d3c92aa",
+          "size_bytes": 780408
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ledger_1.csv": {
+          "sha256": "f84ebfa76b72fc6cf80a8b5a7db114812a707bee6946deb7ef95b522aba555cd",
+          "size_bytes": 767352
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mc.csv": {
+          "sha256": "cb73e98777d9bc60b994b3dd8de35af51906254c9bd42ab6f8d6ce0124799cfd",
+          "size_bytes": 66706
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mechanical.json": {
+          "sha256": "8eb7c35fe4b51b61d98aea430d82a4be1fc09f568ecfbeab97e9db954d7407c5",
+          "size_bytes": 2892871
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_p95.json": {
+          "sha256": "3ce3d07725b0d4347e7322d9e29a23c48c395ea6b303e313128fa740b96b1e40",
+          "size_bytes": 10872
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_pair.csv": {
+          "sha256": "89996248e127f908ad2b748e24445a79f2f9d39bc5e949eb8bb7254425f04e33",
+          "size_bytes": 9616
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return.csv": {
+          "sha256": "b7c493757b981da062c6ef1d859c29176dcce9aadd92befcfaeb7ef8bfe5fb33",
+          "size_bytes": 147354
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return_ledger.csv": {
+          "sha256": "d7b85bfb8562eba3f30324103d26f3431b1172bc65a5f5d22fea0b747d77d4a1",
+          "size_bytes": 1402081
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_rotation_0.csv": {
+          "sha256": "68a8cc56fdb58cc7ae533dff08db4569c7a33c290387c5a40fbf18b762e2790b",
+          "size_bytes": 5896
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_rotation_1.csv": {
+          "sha256": "910cdf046ae63633627ba787b1cec9d31727d3b1a7c896a07f3067645ef0d767",
+          "size_bytes": 6136
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_step.csv": {
+          "sha256": "5dc4a072c09db031a84e45c1a1e9678147de192c4fc947764af3c09ad6cb9251",
+          "size_bytes": 732923
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_temporal.csv": {
+          "sha256": "cf7dc566d6986477ab59f96ce96de9fe5ebec9d239e779f9976b59a77f903656",
+          "size_bytes": 13841
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_top10.csv": {
+          "sha256": "44516fcaa2675e39e3c80122ae80f0b2f71c647debe94d92fa5122cfa76ddc7c",
+          "size_bytes": 17760
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/tolerance.csv": {
+          "sha256": "db268ab8c42619a7687472d8ad1a91104c4f88874b11a71348c76f49be492f46",
+          "size_bytes": 1361151
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_0.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_1.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_final.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_tools.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/visibility.csv": {
+          "sha256": "2640064b4ff387cc283560f7ccc7fe22c249210c28ff3ff058637afaf11b94cc",
+          "size_bytes": 152361
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/wedge.csv": {
+          "sha256": "5d0f0dfe2f7cc0bf3c271407abad3fe27c99807962e8136eae9670c7141de1d4",
+          "size_bytes": 21368
+        }
+      }
+    },
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs": {
+      "file_count": 13,
+      "files": {
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/blind_prior_p2p0_public.json": {
+          "sha256": "751edefaf8d98ccd4914f8938432a61db150c1a259c840ffcd5094e4f7451cc4",
+          "size_bytes": 5970
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_4b_lsf_table.csv": {
+          "sha256": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+          "size_bytes": 131167
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_extinction_matrix.csv": {
+          "sha256": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+          "size_bytes": 1609
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_spectrum_table.csv": {
+          "sha256": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+          "size_bytes": 2609561
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_coating_table.csv": {
+          "sha256": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+          "size_bytes": 121857
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/filter_405nm_od5_table.csv": {
+          "sha256": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a",
+          "size_bytes": 121547
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_4b_spectrometer.json": {
+          "sha256": "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a",
+          "size_bytes": 3088
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_5a_cw_frontends.json": {
+          "sha256": "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456",
+          "size_bytes": 11058
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/inputs_manifest.json": {
+          "sha256": "4460418e4c03190ccb8a5375354e520cf170a99f07fc1737518f596b467547a4",
+          "size_bytes": 3163
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/sources_4b_radiance_table.csv": {
+          "sha256": "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414",
+          "size_bytes": 59661
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_factors.npz": {
+          "sha256": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+          "size_bytes": 788842
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_kernels.json": {
+          "sha256": "3296e95a784de38c903e7ce20852ea5e69dff9e047f703634922bf7ac817be2b",
+          "size_bytes": 3264
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/uv_405nm_od5_verification.json": {
+          "sha256": "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848",
+          "size_bytes": 776
+        }
+      }
+    }
+  },
+  "verified_utc": "2026-12-25T09:16:51.716753+00:00",
+  "unchanged": true,
+  "after": {
+    "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "file_count": 42,
+      "files": {
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/base.py": {
+          "sha256": "85f67f8731491c4846129d907f1fb680e5d1fb4e2fcd49164ed5dd2907a7b719",
+          "size_bytes": 1992
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.py": {
+          "sha256": "2d5b1b951eadf1b5eb28bc151e37eff84873a7d34401af7dd5fe8f9408922851",
+          "size_bytes": 4106
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/certify.py": {
+          "sha256": "8394868e27837b1b6ce54369a60e7b3e70295567f0dcefc1809950867fc9d954",
+          "size_bytes": 2222
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/control.py": {
+          "sha256": "d824ceb0b23e2d7727b99a82911f135010b48c245f383c42f4c5a46eac39be8f",
+          "size_bytes": 1834
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/diffraction.py": {
+          "sha256": "6cd339970f937bec06a6453371e55d809b8d7720b663cfeb50bf0353ae686bd1",
+          "size_bytes": 1438
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/dispersion.py": {
+          "sha256": "c44def55308baf01d3ce73660542537c9f8f1f3c7bd72a19b8a08c0817083a3e",
+          "size_bytes": 1396
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/envelopes.py": {
+          "sha256": "c72f87806a7f241cced78330fb8428c74cec7cd8933dd8df21a81a34cb5fedac",
+          "size_bytes": 2347
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fast.py": {
+          "sha256": "a5707ae3cb403948d985156be1c562d17d73f0e06143e50eb6248b529dae4c68",
+          "size_bytes": 1687
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/flux.py": {
+          "sha256": "3e51dbc3614c3214e95b00550baa33118ecd9d344279a8660df6162ae6a61080",
+          "size_bytes": 2042
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fold.py": {
+          "sha256": "7865f16b63234d1eb19046dd264e68a964e6c979f52b5fda6745ad764ac36248",
+          "size_bytes": 3806
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/fold_check.py": {
+          "sha256": "3657ccc1fa6f871506532b3bfefaa3227ae0835362acd725b48f06b8dba6824d",
+          "size_bytes": 3096
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/geometry_model.py": {
+          "sha256": "b65f48c69de52ee99b177515a9670a69f1331f23d9baf2b0767472684f438af4",
+          "size_bytes": 3910
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/ghost.py": {
+          "sha256": "568ccfc6f5941c37959c1ad2a004ff67fe74f29442bdb66b680a08877670a928",
+          "size_bytes": 2043
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/hit_model.py": {
+          "sha256": "08e5e41597bc3496b1c76c8e049d922a9667b2d745d10e5bbdf13befdd5769bb",
+          "size_bytes": 974
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/illum.py": {
+          "sha256": "5b5195ed74d64824c41fb7e9d908998fe2f67a3ad1e0bccdb0b8fb231ec9a79b",
+          "size_bytes": 1382
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/mechanics.py": {
+          "sha256": "34ecdc2cc7958d3f5d150f38cdcb2b09c459fb3e2a742c38bcf09f42eb33aaa6",
+          "size_bytes": 3181
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/new_control.py": {
+          "sha256": "eb5de23b005e95bf9e56c449bb250ade820b41dd595d92421fbb4a10feac8b51",
+          "size_bytes": 1833
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/nominal.py": {
+          "sha256": "96b6101d0e1e66a35cf422fe843b5121214b70d376543ba77953a676a604c26c",
+          "size_bytes": 1515
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/plots.py": {
+          "sha256": "84a70b0fdae28864ce949ce96f665a185a75f5ccc708c3fea4caa62810c54407",
+          "size_bytes": 4978
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/plots_final.py": {
+          "sha256": "8f4999a61e344eed8e93c68ac3d1b7f3790afa098e36fd40392a484b9c656af8",
+          "size_bytes": 5363
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/precise.py": {
+          "sha256": "aba5f32932a0455b33ab8d65412312d61a40b65b603ca00e425794eda1a4a639",
+          "size_bytes": 4623
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/ray_power.py": {
+          "sha256": "f04e9af3f27dbf36f5a61bb7616bda9e9a283011aa2adcce902a3df5f3f2174b",
+          "size_bytes": 5438
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/REPRODUCE.md": {
+          "sha256": "c50d4a7e56bd415acdbc7390eba0bce8cb4ea492e894cf00522b43edac0688b8",
+          "size_bytes": 6088
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/review.py": {
+          "sha256": "a0205b0413101675dfc07b1aec65de468731bea295f6f945ab0349a64db62452",
+          "size_bytes": 2064
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/source_check.py": {
+          "sha256": "7b53424b626e3eb2fc88c3004e6c5505e5b5215f53220404c138e1962ef4af28",
+          "size_bytes": 1800
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_balance.py": {
+          "sha256": "9fc3896ce9417db2b13a9f086cfeecaeb83806112b7067bbda92547d1751677f",
+          "size_bytes": 1831
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_diff.py": {
+          "sha256": "6f54498ca562b2a16b2f84fb7fd2b2b93f875fd0e5f9825a523aabffa5e2f6d0",
+          "size_bytes": 2641
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_figures.py": {
+          "sha256": "a0c18168513cb9a1b697e4071b6abbb4d8548e0ca3847724fd55d011555478e8",
+          "size_bytes": 4647
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux.py": {
+          "sha256": "3851284b24735fff33424f84350d27272d76aabf03309d830d9c44c23ee48018",
+          "size_bytes": 5287
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_valid.py": {
+          "sha256": "a651d6336b2cbe378966b9c8bd36e4ca84341d3337af40262ca2eadf0154cd27",
+          "size_bytes": 5316
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost.py": {
+          "sha256": "dc6bbaafb315d9433f3605b8e99d61760d96123ff47edb91edeab8e15aa698a7",
+          "size_bytes": 2663
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_guard.py": {
+          "sha256": "c61e40908e940945471120395e26694d5fb831fca7ab59070d79f6c91128c01e",
+          "size_bytes": 1357
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mech.py": {
+          "sha256": "d1db449eec560b06752607e56b5afb07cc7818201cb041b2a82a75498d00c0bf",
+          "size_bytes": 4831
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_optics.py": {
+          "sha256": "198dfb49e5060d4039243beb29905a067c11f123e4f8bc95b161db36bb333b7b",
+          "size_bytes": 8949
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_pair.py": {
+          "sha256": "037f32295addeb4717774ff4c3074b9cec46eb787c5bb0f42157ccf89cb1e80e",
+          "size_bytes": 816
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_points.py": {
+          "sha256": "e07f143668b1ba1d0e3b4fc31383a233c5ea8441e09379c8082d5e2475eb74da",
+          "size_bytes": 1788
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return.py": {
+          "sha256": "dd92215d7de0e6b74c93fd6cb5778b4f1c78ae8741687c924fd9867d80963781",
+          "size_bytes": 2927
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/supp_step.py": {
+          "sha256": "0e9e2ec74af854dc55213a586d10797fae781593207672f213ba7fa786d434ed",
+          "size_bytes": 1666
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/tolerance.py": {
+          "sha256": "e382ceca9668d690a7938b74014db1ebc4c2fa7db6b2037d21a02a8320a6f05f",
+          "size_bytes": 2386
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/trace.py": {
+          "sha256": "a5b9ff27e28a01b8d69c021209047ab8d7bf2008d95778a504db6d98176cf329",
+          "size_bytes": 3802
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/validate.py": {
+          "sha256": "def7d3a12a328d4a617a1f0864d703a23be0d6955c9d32a06c11f84318650ab5",
+          "size_bytes": 1850
+        },
+        "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5/wedge.py": {
+          "sha256": "58057c7259ccdc79f2539906ffa84f3a006b1271fa94395b7208b0a967d2360c",
+          "size_bytes": 1761
+        }
+      }
+    },
+    "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "file_count": 123,
+      "files": {
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/azimuth.csv": {
+          "sha256": "eceac1c8fbbf48d5e10017df9d0b2f4b6b0b164ac5b99c9d1e9be12b1d6a3e80",
+          "size_bytes": 1115
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.csv": {
+          "sha256": "207956506aa2f473d3365ed968a89d9bc11eab2295d05e27fc1d8c9694b4f030",
+          "size_bytes": 118996
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate.json": {
+          "sha256": "84ac0a8f35bdfefe43f8f88397b7d289ae867d939802cd85c5faa1516350439d",
+          "size_bytes": 862459
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/candidate_hits.csv": {
+          "sha256": "e7453d80ee42feb1712e47a4edb4405ac76a28011e4adb3d1171acccfb9c7ef1",
+          "size_bytes": 48126
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/chief.csv": {
+          "sha256": "d5693acca54f3f6ca7f23d2db1ea49531af7bc353cb309e48db84cc478a47d17",
+          "size_bytes": 1466124
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/clearance.json": {
+          "sha256": "eaf8087d91d92c7c92742466580f92d38d585926b71d95ccaf9880295704b13b",
+          "size_bytes": 2549580
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/coverage.csv": {
+          "sha256": "88226af82deff9ebd8739f993e31931df7809753e284b53f888ccb34354c71ba",
+          "size_bytes": 82797
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_fine.csv": {
+          "sha256": "d54a7415cd4c31152b06ef0c656e8217e5f8b4f494cd980bbc6156b60353f338",
+          "size_bytes": 24894
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_ghost.csv": {
+          "sha256": "5b284a4e2f91115e19b9a349e1ae698233865ba9baeccc00862607737536cbea",
+          "size_bytes": 4173
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_points_20000.csv": {
+          "sha256": "74f008ffa8855580f6b718de69ad14ec1613eec23d1e7442592d6bb5cb51fd77",
+          "size_bytes": 151905
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/cube_points_60000.csv": {
+          "sha256": "aa3a4018843ece24101fa6a20d3fbb57dc4b48d1aa1d199ae4c44cc666b8eb2c",
+          "size_bytes": 152172
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/diffraction.csv": {
+          "sha256": "fd745c56888cf835c81899c1091f69a21654f335030642e91e4ce469df9bede7",
+          "size_bytes": 19517
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/dispersion.csv": {
+          "sha256": "d05c3b6eea0ddaeaac99ed2570564ee96f96bd3293a720475fceef81d2d1e616",
+          "size_bytes": 17104
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/end_to_end.csv": {
+          "sha256": "6e77919782900d9b3e66167a0e0792586a56634f57197f37fd8567f991959963",
+          "size_bytes": 15567
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/exact.json": {
+          "sha256": "36b44aec346c56fe4ba9eb511206e0c0571cd686a1493fb75e6c02b15cc3a6da",
+          "size_bytes": 2575428
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig1_v5_twoarm_3d_layout_and_clearances.png": {
+          "sha256": "d13f0f3ec64feaac5dd3b211f73a6f2a3fb2b757ef993d51801115e213f63e4b",
+          "size_bytes": 665545
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig2_v5_twoarm_optical_performance_opt250.png": {
+          "sha256": "ad0142a32fcb6483e661a3d2351c2c5d7e715b32a2656f7575584af4337c07d3",
+          "size_bytes": 460469
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig3_v5_assembly_tolerances_and_thermal.png": {
+          "sha256": "ee0b9e3f27c836405c84a41f7e1a69073851659df524b8d33aebfe595992d425",
+          "size_bytes": 397651
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig4_v5_diffraction_crosstalk_and_ghosts.png": {
+          "sha256": "b3620c14a3f7c88fe30c0380b6f2538c9fc0b1cf86051452efc9d75ee248353d",
+          "size_bytes": 395446
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig5_v5_revised_cube_ray_polarization.png": {
+          "sha256": "f9de0987f64f85dd7cde8fc67428887cf11d7e1e4e1dead2f18d44ce57732ad7",
+          "size_bytes": 444688
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/fig6_v5_p95_diffraction_and_returns.png": {
+          "sha256": "6cdb8622d8d01dbbbda717d8f3fc36dbaf6c949b9bc20d86748c9d7ee4574ac2",
+          "size_bytes": 267229
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_bounds_0.csv": {
+          "sha256": "cca2dd5b01d468b0f38f48c638f2a402c3d624bb2818582d4bbe18f4d8fe7ad8",
+          "size_bytes": 77493
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_bounds_1.csv": {
+          "sha256": "c9f949f779112a03415870d10487b3c3da1965b2be718129ddb41f8b1744ace4",
+          "size_bytes": 74543
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_flux_0.csv": {
+          "sha256": "a9ccffbb7dfba796ee8c39b627826d003b77d4b91ebd3cdedb58fd8698e3e09a",
+          "size_bytes": 203227
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_flux_1.csv": {
+          "sha256": "7b393a69070d17820ad9fc53f85405cfdee17b09a07090005964c86d0fafca5d",
+          "size_bytes": 203409
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_interfaces_0.csv": {
+          "sha256": "c56b15bebc6a85680fe757e7451521abdb1d9e1322592d9cc94c9f814a14ee8d",
+          "size_bytes": 311924
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_interfaces_1.csv": {
+          "sha256": "a2c4be84789100a205b7e133f1cd02a3f3ae05d63fffbcc61009966df70222f9",
+          "size_bytes": 313694
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_rotation_0.csv": {
+          "sha256": "68a8cc56fdb58cc7ae533dff08db4569c7a33c290387c5a40fbf18b762e2790b",
+          "size_bytes": 5896
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/final_rotation_1.csv": {
+          "sha256": "910cdf046ae63633627ba787b1cec9d31727d3b1a7c896a07f3067645ef0d767",
+          "size_bytes": 6136
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/flux.csv": {
+          "sha256": "fe4a07283022f5a70d3e9cbddcc50da20cb5767a5903d99fdc6ef7ecbbfbcbfc",
+          "size_bytes": 269462
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/frozen_input_hashes.json": {
+          "sha256": "133d822d29be44ad788339f9e3d1bf4d430c58a848e0f601029247ffc3e05265",
+          "size_bytes": 151350
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/geometry.json": {
+          "sha256": "4316052bdbc68ad31a98328aa7312a805bd5c981468c4746a5689b6ead0c2bba",
+          "size_bytes": 1584
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/ghost.csv": {
+          "sha256": "f08e00e6f06a7c1e35a8e3228524a1f4cac162a1a311c73c303288648c9b3081",
+          "size_bytes": 26325
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/illum.csv": {
+          "sha256": "198734eb46269928c41926b0a6305c0a31850081aaaa5265cb8de6f1844fd8a5",
+          "size_bytes": 26031
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/illum_hits.json": {
+          "sha256": "c000937566b13f91c138e3d1aa208ea3396fe7658084753267e2606387c29dd2",
+          "size_bytes": 276
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_base.json": {
+          "sha256": "0fb4a29b7e2386853ee43edca9dbf9bd48dee5dd3743f88a0ef83e7e4ce70219",
+          "size_bytes": 73881
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_before_run.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_candidate.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_control.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_coverage.json": {
+          "sha256": "535702a99b8d4d65e052b751aea5de3bddd85194c7a0c802d59c39a6970d7017",
+          "size_bytes": 23518
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_diffraction.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_dispersion.json": {
+          "sha256": "14813e6a233a77ca9a63c84e52dae77877b685a8c93b7ab8b5930d2917370f7c",
+          "size_bytes": 74545
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_envelopes.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_flux.json": {
+          "sha256": "f1279c37ae4b9f19ecf3bccf6744a06217394a462e4906ec35fead8ad78bc99e",
+          "size_bytes": 58476
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_fold_check.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_ghost.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_illum.json": {
+          "sha256": "7326ef31fe6cd3f48624e83e0a801a612062a6245a05f8561cbf779bc85305a6",
+          "size_bytes": 72629
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_mechanics.json": {
+          "sha256": "bc1f4be7be8a528d662025bcdd3f2f06e662f3f42cd6fd5363d7262e18bc4534",
+          "size_bytes": 72952
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_new_control.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_nominal.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_plots.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_plots_final.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_precise.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_ray_power.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_review.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_source_check.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_balance.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_diff.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_figures.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_flux.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_flux_valid.json": {
+          "sha256": "6cd325767fd42a1337e797a2e39e25ed12f27665d95178d2207fca3002b7fc69",
+          "size_bytes": 57083
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_ghost.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_mech.json": {
+          "sha256": "a90234187d4b49383b087daaa4a2066821f9298e4246aa0cf080ef7bf4d38285",
+          "size_bytes": 55635
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_optics.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_pair.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_points.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_return.json": {
+          "sha256": "3c4b2470e1c8609fbf53378f0af05349f45a5075baecf69805eb2f2244469daf",
+          "size_bytes": 55312
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_supp_step.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_tolerance.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_trace.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_0.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_1.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_final.json": {
+          "sha256": "180abf79c28e383c33492ef1366d92f0013479ddd815382454f98b71a7b5f469",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_validate_tools.json": {
+          "sha256": "e6e502a8f4a23486bf6cc360eecc840f886a660d278c79af38457390f6a339c6",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/inputs_wedge.json": {
+          "sha256": "546d14ba8fd6168a412e6188ede80137fb4f27008d8cd94ae784efb1c4066cb4",
+          "size_bytes": 55164
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/jacobian.json": {
+          "sha256": "2632e9e09a88707867f2911fd46d5e4ee1e28dd4207894c4ae06c43538ee0e75",
+          "size_bytes": 24765
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/manifest_sha256.json": {
+          "sha256": "063590abbb8a650df8219e07cf23f609fd62866517c28a4c25f439e1c43df470",
+          "size_bytes": 27563
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_chief.csv": {
+          "sha256": "b5e64ca8c1e15d80be5ccd2842a4b52884a976f4f9978ffe963b2fce642a850a",
+          "size_bytes": 732902
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_fine.csv": {
+          "sha256": "f75c816ae45317635ce753466ac52862e1c9817d092eff05559d9683a31abc8f",
+          "size_bytes": 24899
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/new_ghost.csv": {
+          "sha256": "6528cc5a55dab6b2874805473da8e37879b2c2e4d32a5a8e2b865a29abd93cc3",
+          "size_bytes": 4166
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/nominal0.csv": {
+          "sha256": "16bc32b408973aa505abeb9ba2157e36fb39fa825fa11d2041a539e179cb2c00",
+          "size_bytes": 379120
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/nominal1.csv": {
+          "sha256": "8d99a1d4f682295b20a73fe79250e9ef89ac64d607d335cb264b4f38018bbdd7",
+          "size_bytes": 380935
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/poses.json": {
+          "sha256": "4ab2143767bd91091b062e018a6e18fbbaacb12fefbcebf2e2ee15818b802174",
+          "size_bytes": 128279
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/preflight.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/primitives.json": {
+          "sha256": "b50d10ff85fbadb22be71a762ef53c1cda5bab272d475d8ba47d731bce70458a",
+          "size_bytes": 741
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_manifest_sha256.json": {
+          "sha256": "639196d9c3e9356a03d3fcc8a850858826cdafa53775bbd59d6b105d745550ef",
+          "size_bytes": 16345
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_REPRODUCE.md": {
+          "sha256": "fc2baa5a4f5d109174aa32c97069c31c17b483843d1e906b66adb0a925b05d4a",
+          "size_bytes": 3472
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/prior_Sparse_Wavelength_TwoArm_Optiland_Opt250_20261215_v5.md": {
+          "sha256": "e637b559a2a0e6f560ffa914c0bd45e34750af9b82b0ffb4178d3ddf471ee294",
+          "size_bytes": 17674
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/refocused.json": {
+          "sha256": "7c1522f8706ce3b652f92b1ac47cfb8580f5114b5a9c2ff53ad3edda26214614",
+          "size_bytes": 861603
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/source_check.csv": {
+          "sha256": "445f33a8ef6b7e8ec1e437abadd867306b49477a377df579159c9fe842628697",
+          "size_bytes": 34906
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/source_hits.csv": {
+          "sha256": "a35fa544ba17d969a196d1ee131181205cc2abbfb2507944316ca6c364116fab",
+          "size_bytes": 60275
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_balance.csv": {
+          "sha256": "48d3672b547c5e0e0e82ebf37c5b3da907c63a2c23ebe6bc0a689f94df69239c",
+          "size_bytes": 62929
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_before.json": {
+          "sha256": "d40b67719c99232132dc2fd7c389252b8865a910aae68627bd2172ce60b48f5d",
+          "size_bytes": 74888
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_bounds_0.csv": {
+          "sha256": "cca2dd5b01d468b0f38f48c638f2a402c3d624bb2818582d4bbe18f4d8fe7ad8",
+          "size_bytes": 77493
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_bounds_1.csv": {
+          "sha256": "c9f949f779112a03415870d10487b3c3da1965b2be718129ddb41f8b1744ace4",
+          "size_bytes": 74543
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_demod.csv": {
+          "sha256": "2d6eedd6da0229f799bed11fa6e312f8209ff0ab1120b970156981b35173f506",
+          "size_bytes": 42190
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_diff.csv": {
+          "sha256": "6608b55f3aa4a8f4fe4c1fb10caf766739dd6e0d2ec4cf2cdd8a621729fdb111",
+          "size_bytes": 30846
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_0.csv": {
+          "sha256": "c1745f12daa7a2b384c2c71c44734106a23dcd590ca669680f72d5b926ecea69",
+          "size_bytes": 203091
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_flux_1.csv": {
+          "sha256": "d978e40546c2af0ed7143f6f8b281963c1305d00d6bf2fd40d11c02f5855dfc0",
+          "size_bytes": 203487
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost_0.csv": {
+          "sha256": "2f92e5b186168d3361d5b454225c0ffb99d3976ddbfbd892affb0d8a5d7d277b",
+          "size_bytes": 142985
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ghost_1.csv": {
+          "sha256": "9967f85e06c7b3919bbcf0f0b77bf1eeebb0579f30408db807203cae459e84ad",
+          "size_bytes": 142785
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_interfaces_0.csv": {
+          "sha256": "c56b15bebc6a85680fe757e7451521abdb1d9e1322592d9cc94c9f814a14ee8d",
+          "size_bytes": 311924
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_interfaces_1.csv": {
+          "sha256": "a2c4be84789100a205b7e133f1cd02a3f3ae05d63fffbcc61009966df70222f9",
+          "size_bytes": 313694
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ledger_0.csv": {
+          "sha256": "86593046eeea47dd8ae4e3b27ed2e01a6f3792adf5662e1d737cc3b89d3c92aa",
+          "size_bytes": 780408
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_ledger_1.csv": {
+          "sha256": "f84ebfa76b72fc6cf80a8b5a7db114812a707bee6946deb7ef95b522aba555cd",
+          "size_bytes": 767352
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mc.csv": {
+          "sha256": "cb73e98777d9bc60b994b3dd8de35af51906254c9bd42ab6f8d6ce0124799cfd",
+          "size_bytes": 66706
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_mechanical.json": {
+          "sha256": "8eb7c35fe4b51b61d98aea430d82a4be1fc09f568ecfbeab97e9db954d7407c5",
+          "size_bytes": 2892871
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_p95.json": {
+          "sha256": "3ce3d07725b0d4347e7322d9e29a23c48c395ea6b303e313128fa740b96b1e40",
+          "size_bytes": 10872
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_pair.csv": {
+          "sha256": "89996248e127f908ad2b748e24445a79f2f9d39bc5e949eb8bb7254425f04e33",
+          "size_bytes": 9616
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return.csv": {
+          "sha256": "b7c493757b981da062c6ef1d859c29176dcce9aadd92befcfaeb7ef8bfe5fb33",
+          "size_bytes": 147354
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_return_ledger.csv": {
+          "sha256": "d7b85bfb8562eba3f30324103d26f3431b1172bc65a5f5d22fea0b747d77d4a1",
+          "size_bytes": 1402081
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_rotation_0.csv": {
+          "sha256": "68a8cc56fdb58cc7ae533dff08db4569c7a33c290387c5a40fbf18b762e2790b",
+          "size_bytes": 5896
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_rotation_1.csv": {
+          "sha256": "910cdf046ae63633627ba787b1cec9d31727d3b1a7c896a07f3067645ef0d767",
+          "size_bytes": 6136
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_step.csv": {
+          "sha256": "5dc4a072c09db031a84e45c1a1e9678147de192c4fc947764af3c09ad6cb9251",
+          "size_bytes": 732923
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_temporal.csv": {
+          "sha256": "cf7dc566d6986477ab59f96ce96de9fe5ebec9d239e779f9976b59a77f903656",
+          "size_bytes": 13841
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/supp_top10.csv": {
+          "sha256": "44516fcaa2675e39e3c80122ae80f0b2f71c647debe94d92fa5122cfa76ddc7c",
+          "size_bytes": 17760
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/tolerance.csv": {
+          "sha256": "db268ab8c42619a7687472d8ad1a91104c4f88874b11a71348c76f49be492f46",
+          "size_bytes": 1361151
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_0.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_1.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_final.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/verified_tools.json": {
+          "sha256": "08e02b986510750fe79ae36e383283a8796ef059744be363b1b425bcca9fcb98",
+          "size_bytes": 60
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/visibility.csv": {
+          "sha256": "2640064b4ff387cc283560f7ccc7fe22c249210c28ff3ff058637afaf11b94cc",
+          "size_bytes": 152361
+        },
+        "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5/wedge.csv": {
+          "sha256": "5d0f0dfe2f7cc0bf3c271407abad3fe27c99807962e8136eae9670c7141de1d4",
+          "size_bytes": 21368
+        }
+      }
+    },
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs": {
+      "file_count": 13,
+      "files": {
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/blind_prior_p2p0_public.json": {
+          "sha256": "751edefaf8d98ccd4914f8938432a61db150c1a259c840ffcd5094e4f7451cc4",
+          "size_bytes": 5970
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_4b_lsf_table.csv": {
+          "sha256": "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64",
+          "size_bytes": 131167
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_extinction_matrix.csv": {
+          "sha256": "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2",
+          "size_bytes": 1609
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_spectrum_table.csv": {
+          "sha256": "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e",
+          "size_bytes": 2609561
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_coating_table.csv": {
+          "sha256": "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb",
+          "size_bytes": 121857
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/filter_405nm_od5_table.csv": {
+          "sha256": "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a",
+          "size_bytes": 121547
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_4b_spectrometer.json": {
+          "sha256": "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a",
+          "size_bytes": 3088
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_5a_cw_frontends.json": {
+          "sha256": "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456",
+          "size_bytes": 11058
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/inputs_manifest.json": {
+          "sha256": "4460418e4c03190ccb8a5375354e520cf170a99f07fc1737518f596b467547a4",
+          "size_bytes": 3163
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/sources_4b_radiance_table.csv": {
+          "sha256": "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414",
+          "size_bytes": 59661
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_factors.npz": {
+          "sha256": "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03",
+          "size_bytes": 788842
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_kernels.json": {
+          "sha256": "3296e95a784de38c903e7ce20852ea5e69dff9e047f703634922bf7ac817be2b",
+          "size_bytes": 3264
+        },
+        "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/uv_405nm_od5_verification.json": {
+          "sha256": "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848",
+          "size_bytes": 776
+        }
+      }
+    }
+  },
+  "comparison": {
+    "work/02_analysis_code/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "unchanged": true,
+      "file_count_before": 42,
+      "file_count_after": 42,
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "work/04_results_and_datasets/sparse_wavelength_twoarm_optiland_20261215_v5": {
+      "unchanged": true,
+      "file_count_before": 123,
+      "file_count_after": 123,
+      "added": [],
+      "removed": [],
+      "modified": []
+    },
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs": {
+      "unchanged": true,
+      "file_count_before": 13,
+      "file_count_after": 13,
+      "added": [],
+      "removed": [],
+      "modified": []
+    }
+  }
+}
