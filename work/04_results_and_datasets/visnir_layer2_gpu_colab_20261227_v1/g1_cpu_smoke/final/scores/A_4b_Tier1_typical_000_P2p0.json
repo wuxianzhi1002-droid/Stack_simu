@@ -1,0 +1,76 @@
+{
+  "case": {
+    "case_id": "A_4b_Tier1_typical_000_P2p0",
+    "obs_id": "A_4b_Tier1_typical_000",
+    "sample_id": "000",
+    "arm": "A",
+    "route": "4b",
+    "tier": "Tier1_typical",
+    "prior": "P2p0",
+    "stratum": "nominal_interior",
+    "recipe_nm": [
+      30.0,
+      10.0,
+      40.0,
+      40.0
+    ],
+    "calibrated": false,
+    "pair_key": "4b/Tier1_typical/000/P2p0",
+    "seed": 3995345129
+  },
+  "metrics": {
+    "center_nm": 0.4695372740144421,
+    "film_nm": 0.87092781863889,
+    "five_roi_nm": 0.9139673443540036,
+    "max_tilt_deg": 0.00010185586830038611,
+    "film_each_nm": [
+      0.2396206242152097,
+      0.7286428599544763,
+      0.87092781863889,
+      0.4370842418187735
+    ],
+    "roi_signed_nm": [
+      -0.4695372740144421,
+      -0.9139673443540036,
+      -0.025107203674880618,
+      -0.8479089762764164,
+      -0.09116557175246787
+    ],
+    "tilt_signed_deg": [
+      0.00010185586830038611,
+      8.67164063108653e-05
+    ],
+    "dz_signed_nm": 0.28024242927049414,
+    "flags": {
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "failures": {
+      "center": false,
+      "tilt": false,
+      "five_roi": false,
+      "film": false,
+      "trf_rejected": false,
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "legacy_min_film_margin_nm": 8.685292894855763,
+    "film_bound_hit": false,
+    "new_min_film_margin_nm": 9.185292894855763,
+    "new_film_bound_hit": false,
+    "pass": true
+  },
+  "fit_sha256": "8c00093b2b11cfd985572622e26d4d0077adbce2d36bb22e792f185b9dd50b8b"
+}

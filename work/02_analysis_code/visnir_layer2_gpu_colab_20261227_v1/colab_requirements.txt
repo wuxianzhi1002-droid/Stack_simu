@@ -1,0 +1,6 @@
+# Exact target locks. Cell 1 installs only missing distributions.
+numpy==2.4.6
+scipy==1.16.3
+cupy-cuda13x==14.0.1
+pandas==2.3.3
+pillow==11.3.0

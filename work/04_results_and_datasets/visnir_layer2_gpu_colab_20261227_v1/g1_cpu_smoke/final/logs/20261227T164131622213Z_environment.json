@@ -1,0 +1,257 @@
+{
+  "python": "3.12.4",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.8.4",
+    "pillow": "10.3.0",
+    "cupy-cuda13x": null
+  },
+  "signature": "616c77823d407e0df90efcc8ddad8b8197ba4b7e3d3f741b492b58f6a7bc285b",
+  "backend": "numpy",
+  "shard": "0/1",
+  "argv": [
+    "work/02_analysis_code/visnir_layer2_gpu_colab_20261227_v1/run_g1_production.py",
+    "--backend",
+    "numpy",
+    "--sample-smoke",
+    "--out",
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_smoke/final"
+  ],
+  "frozen": {
+    "wiki/02_Literature/Materials/EQ-99X_datasheet_digitized_220_580nm_5nm.csv": [
+      4967,
+      "462db8177d04d97e80163b8f366952b92bf104e905ef2c427975a5b34812793a"
+    ],
+    "work/02_analysis_code/external_fts_noise_budget_20261203_v1/physics_chain.py": [
+      16398,
+      "602183b21d460c9595ebca56e8828c2531030dc43946c403d1c9bf3a696a8263"
+    ],
+    "work/02_analysis_code/external_fts_noise_budget_20261203_v1/stage1_bias_sweep.py": [
+      29264,
+      "61b390b3bbb0f3805cc4fbf723a6044dac4e33574100ff1b283cc102e8b2fa99"
+    ],
+    "work/02_analysis_code/external_fts_noise_budget_20261203_v1/stage1_random_covariance.py": [
+      22514,
+      "36098668e45a4b1e496477074f066c0fdddfc1f0194b92be8ba45a53abd24436"
+    ],
+    "work/02_analysis_code/external_fts_stage2_mc_20261208_v2/monitor.py": [
+      3293,
+      "8d3f7388daaed67360442034f62abe433e96231e3b9f10e9b540cacf0d4802f6"
+    ],
+    "work/02_analysis_code/external_fts_stage2_mc_20261208_v2/spectral_acquisition.py": [
+      9092,
+      "23bbd3a8a9cef69299b84062fb6b4b7e0fc7e91d4d5a5236dd4492f88d4ac155"
+    ],
+    "work/02_analysis_code/external_fts_stage2_mc_20261208_v2/stage2_noise_generator.py": [
+      16706,
+      "0e69ba777a7d96f5abf448d6ed021f85971b41d1dc1dd83ba251060e8d11c8d0"
+    ],
+    "work/02_analysis_code/michelson_5roi_tilt001_20261129_v1/fit_gap_v1.py": [
+      15142,
+      "1bcdbd45eb9adc6942dd8faa0e5cc06587de9933d8d51c0f9fa5b1999d19d447"
+    ],
+    "work/02_analysis_code/michelson_5roi_tilt001_20261129_v1/fit_seven_v1.py": [
+      10963,
+      "984483775bb460efd67c9856e04a695104b57b0fdc344a73ec8977a5bd14f21c"
+    ],
+    "work/02_analysis_code/michelson_5roi_tilt001_20261129_v1/prepare_run_v1.py": [
+      9462,
+      "ceb7d1dbdbf77cb24f10797d79d4072eef65afda29e6297edc5111be08740be5"
+    ],
+    "work/02_analysis_code/pmma_barc_9p_compare_20261216_v1/physics.py": [
+      8736,
+      "c337605612c71306ac81a7876941951da3d9b85de67874d65b4d11356f8b79a7"
+    ],
+    "work/02_analysis_code/pmma_wavelength_transfer_and_nir_20261216_v1/freeze.py": [
+      3927,
+      "fb39efdd3ecb310d2261e19a8df8550e74c1aa5fb36f8c15969fce511e6bd465"
+    ],
+    "work/02_analysis_code/pmma_wavelength_transfer_and_nir_20261216_v1/pmma_baseline.py": [
+      10875,
+      "2b9fe607672c76bee6299d10fdf969f4c8ab8a7f3504b30d4491d1616ca42130"
+    ],
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/common_baseline.py": [
+      26380,
+      "b3e0fe6da61a88c19962b93c1b040a8b960b18f608983b7eea5f3703d6984b80"
+    ],
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/lineshape_and_forward_v3.py": [
+      32222,
+      "58c4f5a237cfd8fb74dc5a0778dea8134fb841790c01d4798db0c88fbddc916c"
+    ],
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261211_v3/m1_h1_eq99x_pareto.py": [
+      17182,
+      "f3f6ba516e49a116abade462b64a92f44a0a95228b0d2654d6efa0e7db08d887"
+    ],
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/blind_solver_v4.py": [
+      30604,
+      "fa3843e94d5b00e71d53b3f7f2d85868143c1895b4b8d800c78d20f657a2f4f0"
+    ],
+    "work/02_analysis_code/sparse_wavelength_phase_shift_20261214_v4/common_baseline_v4.py": [
+      6995,
+      "287e810801da3a9f3507232840750993907f873c388f33e20757316da59c8b94"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/config_and_base.py": [
+      8744,
+      "84e7104763ecb523305dc5ac1f78c58fb66f2891dc349d727240ecf3057daf83"
+    ],
+    "work/02_analysis_code/visnir_405_905_optiland_3d_20261225_v2/layer2_contract_adapter.py": [
+      11236,
+      "708644b1cf0a68abac57ebf58020e09150ee77d050d21a39d41a441582e28bc7"
+    ],
+    "work/02_analysis_code/visnir_prior_commercial_laser_20261221_v1/common_unified.py": [
+      40139,
+      "d25f50ba9675dc5dcd35f6af7844fe8bfeb633955501f8b83e397baa04bb21a1"
+    ],
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/build_inputs_and_protocol.py": [
+      50298,
+      "c3175c8a54fe73f1e267b8053245cdf9e02267628c7cf8a3ce73b608fc5b4b48"
+    ],
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/csv_response_kernel.py": [
+      12899,
+      "47d5507b904be5783d9bc83456a7476a935286263d5fa347aa56d5f36fd82d2c"
+    ],
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/observe_stage_b.py": [
+      55053,
+      "7c54e32e02bdc1d1d54540671245c22a82d22ce77759292020fc28544cb940b2"
+    ],
+    "work/02_analysis_code/visnir_stage_b_screening_20261223_v2/stage_b_config.py": [
+      15267,
+      "c38d12517c9f9ed20046cec20d8834891af5c7d3519f284256fb732e7af60eb8"
+    ],
+    "work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/collected_01/output/guard_filon_correction_01/data.npz": [
+      122330460,
+      "4e3b8ec3f0e27b5f2abe2bb034063cc9b6ee563a2f99a2c173f4c7343fcd8660"
+    ],
+    "work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/collected_01/output/guard_filon_correction_01/report.json": [
+      3408,
+      "e3f1ad9adb1c8e2b8e6f990f31917692b00cfd9e97337fdbcadcbc0d4143f31e"
+    ],
+    "work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/fit.json": [
+      13448,
+      "094dced219e4b34b9ee1d46fa0fe206c26de9fa7aa2822071abb23c50ade2c19"
+    ],
+    "work/04_results_and_datasets/michelson_5roi_tilt001_20261129_v1/joint_inverse_de_03/score.json": [
+      2722,
+      "463f887c391357c2043110b5f86f1cbbc18dc46fb0eb49c8695ced3488633247"
+    ],
+    "work/04_results_and_datasets/michelson_rf_wedge_compare_20261201_v1/common_workpoint_summary.json": [
+      1483,
+      "043901f29c2f0c20e49d61f11d82fc70a0fd8024a438f4cbb526483585b49d4e"
+    ],
+    "work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/bundle/code/model.py": [
+      5284,
+      "bcfb069bb7e902353b70bc4fba0320e056d955d91824f08b26814248348d48d3"
+    ],
+    "work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/bundle/frozen/interfaces.py": [
+      4309,
+      "0cf0358f518f9e9fa6e8d8b82dd5a6b9c4e3b8027eb5119f566b29ff6a4cbf61"
+    ],
+    "work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/collection_20261021_111120/data/known.json": [
+      1717,
+      "1722b48397f22a5941a6f73de3a018a6c444ee4c08ec7c5b943b2dfba33136c8"
+    ],
+    "work/04_results_and_datasets/oap_corrected_fullband_inverse_20261021_v1/data/instrument.npz": [
+      8957834,
+      "3c15ddce53251c5a36708729d3dce70f4364cbfae9b57457134d719e3329e635"
+    ],
+    "work/04_results_and_datasets/pmma_wavelength_transfer_and_nir_20261216_v1/references/cu_johnson.yml": [
+      1707,
+      "265ef243207866361daff0544b5d11fe7142bb2ec79681913546d4334f81a009"
+    ],
+    "work/04_results_and_datasets/pmma_wavelength_transfer_and_nir_20261216_v1/references/tio2_siefke.yml": [
+      52162,
+      "9b03947949e54cd98f58a989bd031a5fddb1a36a9d9f7fd64d5ff2bd68c2885c"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_injections_4b.csv": [
+      12496,
+      "b87dab738e67146d35385d5b7b220d12674d95dc853375a640d20ac9ef3573e9"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/layer2_injections_5a.csv": [
+      8860,
+      "c77ccb610fd75e2ad1a3dda0ab3d33c2c5530e178dd492804f73ce26c7e09608"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/manifest_sha256.json": [
+      27848,
+      "ca2e90e129c22db30019f6ac050032759d2ef64263f1687291db1521fe73dbf6"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/optical_transfer_contract_405_905_v2.json": [
+      3156,
+      "de6166207d338f210cc5641fe63549807ad8382d33dc31e4e1142b159eccbca0"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/optical_transfer_contract_405_905_v2.npz": [
+      583902,
+      "ba5e51a7bdc55f393c3a4d17575e881363b083feb562be30634015e4034cc704"
+    ],
+    "work/04_results_and_datasets/visnir_405_905_optiland_3d_20261225_v2/pmma_thermal_trf_retries_5a.json": [
+      2372,
+      "d926ace379690f1b738731167936201ed1b728aa1b694b18a54f922b3d3e3a94"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/blind_prior_p2p0_public.json": [
+      5970,
+      "751edefaf8d98ccd4914f8938432a61db150c1a259c840ffcd5094e4f7451cc4"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_4b_lsf_table.csv": [
+      131167,
+      "0d3d5403f6e283b4f9724ce2de402736f4fbee1fcf140dd812dedb46db1deb64"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_extinction_matrix.csv": [
+      1609,
+      "336991c7e60b2254e2f7f659e441cdc56372bfd4ec143ef3b966c08817a76ce2"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_5a_spectrum_table.csv": [
+      2609561,
+      "4180ded15f3a9d20b36aad38288b4cd74865dd6069feac3bbf5a253e52b1a16e"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/calibration_coating_table.csv": [
+      121857,
+      "2a764b09f8b51a1f83a6839dcb53711879cc7c008f57ef64ac500af7e6b639cb"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/filter_405nm_od5_table.csv": [
+      121547,
+      "21faf204474ce35c4f2511dc5f2afd82dc4a3c2b9f269a7927a16c9f462ba87a"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_4b_spectrometer.json": [
+      3088,
+      "80e611c85c0446fee046482510a64840f130091a45c86a4e5f6a85c60eb41c5a"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/hardware_5a_cw_frontends.json": [
+      11058,
+      "f1ed21a3f3c8b3866ecdfafac1b673d101f06a2a2ce879dc931539a756f8d456"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/inputs_manifest.json": [
+      3163,
+      "4460418e4c03190ccb8a5375354e520cf170a99f07fc1737518f596b467547a4"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/sources_4b_radiance_table.csv": [
+      59661,
+      "6a26c45bdcff7c0a5af74b7a400c4c3fc5e0363b65d1b651b6593c778c520414"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_factors.npz": [
+      788842,
+      "b37d987bd066d73f73447d5e994347825535d7114d6a1a8870b72a82a0778a03"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/speckle_4d_kernels.json": [
+      3264,
+      "3296e95a784de38c903e7ce20852ea5e69dff9e047f703634922bf7ac817be2b"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/inputs/uv_405nm_od5_verification.json": [
+      776,
+      "72291d2f573705ad4aa855a1e8d30ca60b7f2586a31e5e75ee669584187e3848"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/observations/M1_T1_Tier1__4b_K10__00.npz": [
+      4868,
+      "a2b9de8dc6af527cad4338e7fd8c3f2bd3f936937f3f2637038a0cf57b67e452"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/observations/M1_T1_Tier1__5a_K8_margin__00.npz": [
+      3616,
+      "6f6ca9a74a82ff46d09e160e30790302ad252a2de8610d51cea18703716a0a31"
+    ],
+    "work/04_results_and_datasets/visnir_stage_b_screening_20261223_v2/protocol_stage_b_exec_v3.json": [
+      12725,
+      "e9274b5b72c2414e57002b42101434bfc4761d3f788e54592b5aa47c5996b8f3"
+    ]
+  }
+}

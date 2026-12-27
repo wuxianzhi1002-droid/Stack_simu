@@ -1,0 +1,76 @@
+{
+  "case": {
+    "case_id": "A_4b_Tier1_typical_000_A01",
+    "obs_id": "A_4b_Tier1_typical_000",
+    "sample_id": "000",
+    "arm": "A",
+    "route": "4b",
+    "tier": "Tier1_typical",
+    "prior": "A01",
+    "stratum": "nominal_interior",
+    "recipe_nm": [
+      30.0,
+      10.0,
+      40.0,
+      40.0
+    ],
+    "calibrated": false,
+    "pair_key": "4b/Tier1_typical/000/A01",
+    "seed": 2652188698
+  },
+  "metrics": {
+    "center_nm": 0.09754803556916158,
+    "film_nm": 2.3372508507716887,
+    "five_roi_nm": 0.5441807320388321,
+    "max_tilt_deg": 0.00010236067301986132,
+    "film_each_nm": [
+      1.0228520945108208,
+      0.9988387763405182,
+      2.3372508507716887,
+      0.2948734485857969
+    ],
+    "roi_signed_nm": [
+      -0.09754803556916158,
+      -0.5441807320388321,
+      0.349084660900509,
+      -0.47470694778054245,
+      0.2796108766422193
+    ],
+    "tilt_signed_deg": [
+      0.00010236067301986132,
+      8.643845530613686e-05
+    ],
+    "dz_signed_nm": 0.21634397003644779,
+    "flags": {
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "failures": {
+      "center": false,
+      "tilt": false,
+      "five_roi": false,
+      "film": false,
+      "trf_rejected": false,
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "legacy_min_film_margin_nm": 8.415096978469721,
+    "film_bound_hit": false,
+    "new_min_film_margin_nm": 8.915096978469721,
+    "new_film_bound_hit": false,
+    "pass": true
+  },
+  "fit_sha256": "b35392072c923f85ec20fe568469f641454a86c27899cc6c3dfa5bcb8137417e"
+}

@@ -1,0 +1,85 @@
+{
+  "python_asts": {
+    "audit_inputs.py": "2e21fc5b1b98870171b6054ab5d0166bbe39927065b5bfc1c07122aa51e68a36",
+    "compat.py": "859fb6dee338da951c6516d7dce2159e0cc5b1f401dc049a4420318fcbb126e9",
+    "design_n200.py": "497e7d821c7e16ef39168475baba94b260314cb28b9e043809833dd71a1f1b07",
+    "fit.py": "75a0f92199701d50dea3f378893e344e09a56d265460df1a29c14b933ccb6426",
+    "gen_truth_n200.py": "bb28ea5932b292b086acd558505275a4f49769d9b641daced665c28b93701ce5",
+    "gpu_backend.py": "4ee1233fc423a59580eb247b41698c2742ce13d460357a2cb37b20878d510065",
+    "inputs.py": "fdbcb82e86fba20a313394e2d7a837ce3e3ec33aa84bb0b7df5b67562a600a5e",
+    "observe_n200.py": "97ed00de7b3e50b8681cd12ebf9a841e2a538d80e1a5f0a282e1b49c2ba1616a",
+    "package_colab_inputs.py": "9da734ff5675537f67fde02c539d3d76b1c6924d4ec60b0c9578712517258607",
+    "prepare_input_lock.py": "a58a5b4a21c145dc7a987496487d693314027cecc32223e7ee53b036a65f2ecf",
+    "probe.py": "20851601bd77a30c6e8e37eeafa73d3f629dfcdf4a66768ac06c70e7a618be51",
+    "profile_search.py": "41a3d86db8d7687c090a4fbc2518019d44741242f1672e928fce2b6ba0c7df8d",
+    "run_g0_equivalence.py": "b12c333058f34ebd86f894b207c70ea250d88e3437048ccd2071a657d5f9786b",
+    "run_g1_production.py": "0c63235e251a92b76f4d461c2d7343c3254db58c6275b046228c215ded5831e3",
+    "seal_manifest.py": "b29def228bf52412ac0e650e6ca57959b5ce3b5e634a3e14af650d978a63125b",
+    "static_checks.py": "1d52400420acfbe4244d2eeb750b53f6019efbb0d6dd361fe08e964cf2a19e10",
+    "summarize_and_plot.py": "9b8a647b023cf535f961be819d35ceaa25bcc1fa5f94682bbab230107ae9464c",
+    "verify_readonly.py": "543c7bde4576868da4855649f38a7ce5241ae798ea07b206461af91030597042",
+    "verify_repair.py": "16fb369358fd6e2c86a89ec142a20986cec4df18317a491837defaa7432d958c"
+  },
+  "notebook_sha256": "942328c3a84e9df9d5e11576979d60708f103dc0267d8f745377efe6f13f6216",
+  "notebook_code_cells": 4,
+  "protected_input_count": 58,
+  "numpy2_trapz_absent_simulation": true,
+  "frozen_observer_adapted_ast_routes": [
+    "4b off",
+    "4b calibrated",
+    "5a off"
+  ],
+  "solver_truth_read_probes_denied": 9,
+  "solver_public_read_probes_passed": 4,
+  "numpy_alias_path_probes": {
+    "4b": {
+      "removed": [
+        "in1d",
+        "row_stack",
+        "trapz"
+      ],
+      "profile_seeds": 4
+    },
+    "5a": {
+      "removed": [
+        "in1d",
+        "row_stack",
+        "trapz"
+      ],
+      "profile_seeds": 4
+    }
+  },
+  "current_cpu_reference_recheck": {
+    "4b": {
+      "B64_energies": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      },
+      "B17_jacobian": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      }
+    },
+    "5a": {
+      "B64_energies": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      },
+      "B17_jacobian": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "local_scipy_de_batch_sizes": [
+    64,
+    64
+  ],
+  "scipy_1_16_actual_runtime": false,
+  "numpy_2_actual_runtime": false,
+  "cuda_actual_runtime": false
+}

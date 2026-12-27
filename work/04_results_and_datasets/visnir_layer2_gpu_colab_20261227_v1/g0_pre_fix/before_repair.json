@@ -1,0 +1,107 @@
+{
+  "protected_files": 15524,
+  "old_sample": {
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/01_pass_rates.png": [
+      233810,
+      "eabfe9b25961a68c49e6673b56aeede3e31152b626d7d755eadece7cd592f56c"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/02_paired_differences.png": [
+      237275,
+      "8c31709cc3a068d6ba4c17722effd5ea554a45cd860f12cd4968f902df9189ea"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/03_failures.png": [
+      94097,
+      "f695322a424595b1c1e34b80ee05d5b91a07e8505ac58f9d261ce2fc47a10ba5"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/04_timing.png": [
+      57060,
+      "0eda28fd279e41a37cdb9c7f03fd722435a1ad306f9bcdf22376085a31f41ff9"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/fits/A_4b_Tier1_typical_000_A01.json": [
+      41912,
+      "cd59000be6ab7beecb9fd20b972747611ddafb6825a5b8514156563171bc5bb8"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/fits/B_4b_Tier1_typical_000_A01.json": [
+      41915,
+      "54d2c569f5d8eeffd71be24a482d2d24f6237f201132b537471458d768124bc7"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/logs/20261227T162138405459Z_environment.json": [
+      12050,
+      "b47df4d08ba005a797806ae6122644851609819af21a928270591f2ee8a919fb"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/logs/20261227T162138405459Z_observe.log": [
+      241,
+      "8fa966e26c5874682b8b445f2762f90be9f07712da76e4886db2fbb4f3861c4a"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/logs/20261227T162138405459Z_score.log": [
+      1803,
+      "16fb2df8590de09f6794d4fc13f7cb256d4e716dd8622c885f463a08742551f6"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/logs/20261227T162138405459Z_solve.log": [
+      249,
+      "b84a97ab04efc4e45bd5b2ea84bcf86bf1144bb14daa1aee6bc5db6cddc55c01"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/manifest_sha256.json": [
+      16550,
+      "aab555dc0b4d108f6cbcb4c7f30fccfb782bfbbf7576dcf62e6a4e3153e1fa49"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/observations/A_4b_Tier1_typical_000.json": [
+      1351,
+      "a2b46a7326ef37d88a87a1e0fa5a08b84c874a595e1bafa2c6140aaf425eb30f"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/observations/A_4b_Tier1_typical_000.npz": [
+      5123,
+      "454c267798ae4fda88fd4ffa5cb8909590ac026f86fbbd9f021ac9dbdab43bcf"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/observations/B_4b_Tier1_typical_000.json": [
+      1351,
+      "9da22adafddcccc9f48c481a5e9c0942b2c4120207b52ca69720d9dcf721f394"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/observations/B_4b_Tier1_typical_000.npz": [
+      5127,
+      "776fe55927479b629e5f5687fdec0b643b94ff911326d36529b51896af98e689"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/private/truth.json": [
+      47992,
+      "a91710f83a0e240fc935cf769e45a1698d33e3d36d5c5742cd817427971b1446"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/public_plan.json": [
+      1447044,
+      "245e65ed3fcccdc0966ebe304b2b3732390fdee04675e253beab5081c7b89478"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/public_prior.json": [
+      25295,
+      "71c413d36e7bba9af3acd48c8cd51c67c662f426ece1364675031fc0c605880a"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/scores/A_4b_Tier1_typical_000_A01.json": [
+      1938,
+      "ce98a7deda991af3b5744d5caae8edd2824b147361a3b04656dbdb492f1985b7"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/scores/B_4b_Tier1_typical_000_A01.json": [
+      1941,
+      "3a7d260896355c3f0f5c28e67eaa08f015bf842053a3bd2f63bc42be615cd8e8"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/summary.json": [
+      15633,
+      "a9205872ae81892f8c7643f5ead1c6b8f84c1be2ecfd40273c9cb3c5add5f563"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/track_b_noiseless.json": [
+      2206,
+      "e2a7d30444c3e34467a4582238ddd44463e380765bcca088e0ce4e17e5dd1208"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g1_cpu_sample/truth_commitment.json": [
+      306,
+      "60e62c1f781c29b25e7afa212e5e1134bce5c0a97edd6fa0d94f92dec5a7b14c"
+    ]
+  },
+  "original_g0": {
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/cpu_reference_g0.json": [
+      325951,
+      "3ca390cca40dba50c11401e57c82b854bdf5ae91d5bb51f28b15db07cb00eb3e"
+    ],
+    "work/04_results_and_datasets/visnir_layer2_gpu_colab_20261227_v1/g0_pre_fix/cpu_reference_g0.json": [
+      325951,
+      "3ca390cca40dba50c11401e57c82b854bdf5ae91d5bb51f28b15db07cb00eb3e"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "python_asts": {
+    "audit_inputs.py": "2e21fc5b1b98870171b6054ab5d0166bbe39927065b5bfc1c07122aa51e68a36",
+    "compat.py": "859fb6dee338da951c6516d7dce2159e0cc5b1f401dc049a4420318fcbb126e9",
+    "design_n200.py": "497e7d821c7e16ef39168475baba94b260314cb28b9e043809833dd71a1f1b07",
+    "fit.py": "1c74840214f78390934d83e4f60641580c911e488cd0356c50ba188cf09f3e09",
+    "gen_truth_n200.py": "bb28ea5932b292b086acd558505275a4f49769d9b641daced665c28b93701ce5",
+    "gpu_backend.py": "4ee1233fc423a59580eb247b41698c2742ce13d460357a2cb37b20878d510065",
+    "inputs.py": "fdbcb82e86fba20a313394e2d7a837ce3e3ec33aa84bb0b7df5b67562a600a5e",
+    "observe_n200.py": "97ed00de7b3e50b8681cd12ebf9a841e2a538d80e1a5f0a282e1b49c2ba1616a",
+    "package_colab_inputs.py": "9da734ff5675537f67fde02c539d3d76b1c6924d4ec60b0c9578712517258607",
+    "prepare_input_lock.py": "a58a5b4a21c145dc7a987496487d693314027cecc32223e7ee53b036a65f2ecf",
+    "probe.py": "20851601bd77a30c6e8e37eeafa73d3f629dfcdf4a66768ac06c70e7a618be51",
+    "run_g0_equivalence.py": "93decff4581d4c7612b60d3773ad3223efe1d0743b5c5a1bc8cbb99695b58591",
+    "run_g1_production.py": "66e77b467daf4de619e23adc8b2575a7e843d0f0298b7ab9f454ffee36d7eb34",
+    "seal_manifest.py": "7f9f44ecee60ccf5d10c199cf766e7972c5aca9b9e969ac250988cf039adf801",
+    "static_checks.py": "06a6aa99fd73e50ef7e698c3375a97d2746a720da530f95f3e69358cd7711958",
+    "summarize_and_plot.py": "ecc356178aa4e0e4666e7212ba249439993a08553996ebdfd50768b7948738af",
+    "verify_readonly.py": "543c7bde4576868da4855649f38a7ce5241ae798ea07b206461af91030597042"
+  },
+  "notebook_sha256": "901ec44ccdf08e99c9b43c475c9fba5976dba9e926787866ff6e923475a041f4",
+  "notebook_code_cells": 4,
+  "protected_input_count": 58,
+  "numpy2_trapz_absent_simulation": true,
+  "frozen_observer_adapted_ast_routes": [
+    "4b off",
+    "4b calibrated",
+    "5a off"
+  ],
+  "solver_truth_read_probes_denied": 2,
+  "current_cpu_reference_recheck": {
+    "4b": {
+      "B64_energies": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      },
+      "B17_jacobian": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      }
+    },
+    "5a": {
+      "B64_energies": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      },
+      "B17_jacobian": {
+        "absolute_max": 0.0,
+        "relative_max_norm": 0.0,
+        "pass": true
+      }
+    }
+  },
+  "local_scipy_de_batch_sizes": [
+    64,
+    64
+  ],
+  "scipy_1_16_actual_runtime": false,
+  "numpy_2_actual_runtime": false,
+  "cuda_actual_runtime": false
+}

@@ -1,0 +1,76 @@
+{
+  "case": {
+    "case_id": "B_4b_Tier1_typical_000_A01",
+    "obs_id": "B_4b_Tier1_typical_000",
+    "sample_id": "000",
+    "arm": "B",
+    "route": "4b",
+    "tier": "Tier1_typical",
+    "prior": "A01",
+    "stratum": "nominal_interior",
+    "recipe_nm": [
+      30.0,
+      10.0,
+      40.0,
+      40.0
+    ],
+    "calibrated": true,
+    "pair_key": "4b/Tier1_typical/000/A01",
+    "seed": 2652188698
+  },
+  "metrics": {
+    "center_nm": 0.011091504958926635,
+    "film_nm": 2.278064597390788,
+    "five_roi_nm": 0.4653958300986095,
+    "max_tilt_deg": 0.00010411888078182708,
+    "film_each_nm": [
+      0.9518122751297824,
+      1.024262483890503,
+      2.278064597390788,
+      0.27124068686198655
+    ],
+    "roi_signed_nm": [
+      -0.011091504958926635,
+      -0.4653958300986095,
+      0.44321282018075625,
+      -0.3835281130801276,
+      0.3613451031622743
+    ],
+    "tilt_signed_deg": [
+      0.00010411888078182708,
+      8.535618293273187e-05
+    ],
+    "dz_signed_nm": 0.21690378447214442,
+    "flags": {
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "failures": {
+      "center": false,
+      "tilt": false,
+      "five_roi": false,
+      "film": false,
+      "trf_rejected": false,
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "legacy_min_film_margin_nm": 8.389673270919737,
+    "film_bound_hit": false,
+    "new_min_film_margin_nm": 8.889673270919737,
+    "new_film_bound_hit": false,
+    "pass": true
+  },
+  "fit_sha256": "c2e89e6dd82a5afe7660ee08466b4d73f43ad55426fbb62201ba9d9fd2053121"
+}

@@ -1,0 +1,236 @@
+{
+  "protected_files": 15524,
+  "protected_changes": [],
+  "old_sample_file_count": 23,
+  "old_sample_unchanged": true,
+  "old_g0_unchanged": true,
+  "old_g0_sha256": "3ca390cca40dba50c11401e57c82b854bdf5ae91d5bb51f28b15db07cb00eb3e",
+  "new_g0_sha256": "87da6aac976ab2828550aaf51d55327084cb0fad599fb660567aa861c3f783f7",
+  "new_g0_pass": true,
+  "new_smoke_manifest_sha256": "26f63197a488d3e22cca509175f513c5cd89fa56a9c95311bb2c37972ebb3de3",
+  "new_smoke_sealed_files": 30,
+  "new_smoke_gate": {
+    "n_scheduled": 4,
+    "n_pass": 4,
+    "pass": true,
+    "cases": {
+      "A_4b_Tier1_typical_000_A01": {
+        "center_nm": 0.09754803556916158,
+        "film_nm": 2.3372508507716887,
+        "five_roi_nm": 0.5441807320388321,
+        "max_tilt_deg": 0.00010236067301986132,
+        "film_each_nm": [
+          1.0228520945108208,
+          0.9988387763405182,
+          2.3372508507716887,
+          0.2948734485857969
+        ],
+        "roi_signed_nm": [
+          -0.09754803556916158,
+          -0.5441807320388321,
+          0.349084660900509,
+          -0.47470694778054245,
+          0.2796108766422193
+        ],
+        "tilt_signed_deg": [
+          0.00010236067301986132,
+          8.643845530613686e-05
+        ],
+        "dz_signed_nm": 0.21634397003644779,
+        "flags": {
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "failures": {
+          "center": false,
+          "tilt": false,
+          "five_roi": false,
+          "film": false,
+          "trf_rejected": false,
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "legacy_min_film_margin_nm": 8.415096978469721,
+        "film_bound_hit": false,
+        "new_min_film_margin_nm": 8.915096978469721,
+        "new_film_bound_hit": false,
+        "pass": true
+      },
+      "B_4b_Tier1_typical_000_A01": {
+        "center_nm": 0.011091504958926635,
+        "film_nm": 2.278064597390788,
+        "five_roi_nm": 0.4653958300986095,
+        "max_tilt_deg": 0.00010411888078182708,
+        "film_each_nm": [
+          0.9518122751297824,
+          1.024262483890503,
+          2.278064597390788,
+          0.27124068686198655
+        ],
+        "roi_signed_nm": [
+          -0.011091504958926635,
+          -0.4653958300986095,
+          0.44321282018075625,
+          -0.3835281130801276,
+          0.3613451031622743
+        ],
+        "tilt_signed_deg": [
+          0.00010411888078182708,
+          8.535618293273187e-05
+        ],
+        "dz_signed_nm": 0.21690378447214442,
+        "flags": {
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "failures": {
+          "center": false,
+          "tilt": false,
+          "five_roi": false,
+          "film": false,
+          "trf_rejected": false,
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "legacy_min_film_margin_nm": 8.389673270919737,
+        "film_bound_hit": false,
+        "new_min_film_margin_nm": 8.889673270919737,
+        "new_film_bound_hit": false,
+        "pass": true
+      },
+      "A_5a_Tier1_typical_000_A01": {
+        "center_nm": 0.5352562352811674,
+        "film_nm": 1.6060281223544308,
+        "five_roi_nm": 1.0019956881063634,
+        "max_tilt_deg": 0.0001069688020903228,
+        "film_each_nm": [
+          1.0909515516611137,
+          0.1860358741479029,
+          1.6060281223544308,
+          0.011153525201045511
+        ],
+        "roi_signed_nm": [
+          0.5352562352811674,
+          0.06851678245597131,
+          1.0019956881063634,
+          0.16603854481203034,
+          0.9044739257503045
+        ],
+        "tilt_signed_deg": [
+          0.0001069688020903228,
+          8.46184613500973e-05
+        ],
+        "dz_signed_nm": 0.41089530136062535,
+        "flags": {
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "failures": {
+          "center": false,
+          "tilt": false,
+          "five_roi": false,
+          "film": false,
+          "trf_rejected": false,
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "legacy_min_film_margin_nm": 9.227899880662337,
+        "film_bound_hit": false,
+        "new_min_film_margin_nm": 9.727899880662337,
+        "new_film_bound_hit": false,
+        "pass": true
+      },
+      "A_4b_Tier1_typical_000_P2p0": {
+        "center_nm": 0.4695372740144421,
+        "film_nm": 0.87092781863889,
+        "five_roi_nm": 0.9139673443540036,
+        "max_tilt_deg": 0.00010185586830038611,
+        "film_each_nm": [
+          0.2396206242152097,
+          0.7286428599544763,
+          0.87092781863889,
+          0.4370842418187735
+        ],
+        "roi_signed_nm": [
+          -0.4695372740144421,
+          -0.9139673443540036,
+          -0.025107203674880618,
+          -0.8479089762764164,
+          -0.09116557175246787
+        ],
+        "tilt_signed_deg": [
+          0.00010185586830038611,
+          8.67164063108653e-05
+        ],
+        "dz_signed_nm": 0.28024242927049414,
+        "flags": {
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "failures": {
+          "center": false,
+          "tilt": false,
+          "five_roi": false,
+          "film": false,
+          "trf_rejected": false,
+          "execution_failure": false,
+          "saturation_failure": false,
+          "missing_channel": false,
+          "demod_ill_conditioned": false,
+          "track_mismatch": false,
+          "psd_violation": false,
+          "solver_fallback": false,
+          "fringe_jump": false
+        },
+        "legacy_min_film_margin_nm": 8.685292894855763,
+        "film_bound_hit": false,
+        "new_min_film_margin_nm": 9.185292894855763,
+        "new_film_bound_hit": false,
+        "pass": true
+      }
+    }
+  },
+  "cache_artifacts": []
+}

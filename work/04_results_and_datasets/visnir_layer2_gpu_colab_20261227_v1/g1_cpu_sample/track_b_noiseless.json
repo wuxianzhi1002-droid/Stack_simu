@@ -1,0 +1,91 @@
+{
+  "fit": {
+    "start": [
+      100.005,
+      2e-05,
+      -2e-05,
+      33.0,
+      8.0,
+      44.0,
+      36.0,
+      0.003
+    ],
+    "fit": [
+      100.0,
+      -6.715924795682496e-16,
+      1.5746244752464468e-15,
+      29.999999999999915,
+      10.000000000000105,
+      39.99999999999999,
+      39.99999999999999,
+      -6.960055942932154e-19
+    ],
+    "status": 3,
+    "accepted": true,
+    "nfev": 10,
+    "optimality": 1.3680138047086246e-09,
+    "res_rms": 1.1270462767294025e-14,
+    "termination": "`xtol` termination condition is satisfied."
+  },
+  "metrics": {
+    "center_nm": 0.0,
+    "film_nm": 1.0480505352461478e-13,
+    "five_roi_nm": 6.870595393884611e-12,
+    "max_tilt_deg": 1.5746244752464468e-15,
+    "film_each_nm": [
+      8.526512829121202e-14,
+      1.0480505352461478e-13,
+      7.105427357601002e-15,
+      7.105427357601002e-15
+    ],
+    "roi_signed_nm": [
+      0.0,
+      2.9303750000246755e-12,
+      -2.9303750000246755e-12,
+      -6.870595393884611e-12,
+      6.870595393884611e-12
+    ],
+    "tilt_signed_deg": [
+      -6.715924795682496e-16,
+      1.5746244752464468e-15
+    ],
+    "dz_signed_nm": -6.960055942932154e-16,
+    "flags": {
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "failures": {
+      "center": false,
+      "tilt": false,
+      "five_roi": false,
+      "film": false,
+      "trf_rejected": false,
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": false
+    },
+    "film_bound_hit": false,
+    "pass": true
+  },
+  "independent_forward_max_abs": 2.7755575615628914e-16,
+  "capture_row_sum_range": [
+    0.576416015625,
+    0.990966796875
+  ],
+  "diagonal_range": [
+    0.554443359375,
+    0.990966796875
+  ],
+  "pass": true
+}

@@ -1,0 +1,74 @@
+{
+  "case": {
+    "case_id": "A_4b_Tier1_typical_000_A01",
+    "obs_id": "A_4b_Tier1_typical_000",
+    "sample_id": "000",
+    "arm": "A",
+    "route": "4b",
+    "tier": "Tier1_typical",
+    "prior": "A01",
+    "stratum": "nominal_interior",
+    "recipe_nm": [
+      30.0,
+      10.0,
+      40.0,
+      40.0
+    ],
+    "calibrated": false,
+    "pair_key": "4b/Tier1_typical/000/A01",
+    "seed": 2652188698
+  },
+  "metrics": {
+    "center_nm": 3249.766629438213,
+    "film_nm": 15.940567073114806,
+    "five_roi_nm": 3254.1328663643208,
+    "max_tilt_deg": 0.0010006677850568808,
+    "film_each_nm": [
+      12.612129057683738,
+      9.886631021949121,
+      14.896635404013104,
+      15.940567073114806
+    ],
+    "roi_signed_nm": [
+      3249.766629438213,
+      3254.1328663643208,
+      3245.400392512105,
+      3247.064093288556,
+      3252.46916558787
+    ],
+    "tilt_signed_deg": [
+      -0.0010006677850568808,
+      0.0006193756602801688
+    ],
+    "dz_signed_nm": 3273.522392883867,
+    "flags": {
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": true
+    },
+    "failures": {
+      "center": true,
+      "tilt": false,
+      "five_roi": true,
+      "film": true,
+      "trf_rejected": false,
+      "execution_failure": false,
+      "saturation_failure": false,
+      "missing_channel": false,
+      "demod_ill_conditioned": false,
+      "track_mismatch": false,
+      "psd_violation": false,
+      "solver_fallback": false,
+      "fringe_jump": true
+    },
+    "legacy_min_film_margin_nm": -0.47269526713888077,
+    "film_bound_hit": true,
+    "pass": false
+  },
+  "fit_sha256": "cd59000be6ab7beecb9fd20b972747611ddafb6825a5b8514156563171bc5bb8"
+}
